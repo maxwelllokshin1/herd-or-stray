@@ -1,0 +1,6 @@
+# One word or phrase per line, checked as whole words against every prompt,
+# answer, other name and typo. Add to this list; # starts a comment.
+damn
+crap
+idiot
+stupid

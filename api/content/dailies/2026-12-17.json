@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-17",
+  "prompts": [
+    {
+      "id": "yellowfruit",
+      "label": "herd"
+    },
+    {
+      "id": "beach",
+      "label": "stray"
+    },
+    {
+      "id": "ballsport",
+      "label": "herd"
+    },
+    {
+      "id": "wings",
+      "label": "stray"
+    },
+    {
+      "id": "breakfast",
+      "label": "stray"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+/* full-screen backdrop behind every screen; never takes input */
+.pasture {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: #64b6f8;
+}
+
+.pasture canvas {
+  display: block;
+}

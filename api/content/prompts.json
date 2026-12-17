@@ -1,0 +1,1481 @@
+{
+  "_note": "Starting counts are estimates; replace them with survey numbers. 'aliases' = other names, 'typos' = known misspellings, 'broad' = too broad (player retries).",
+  "prompts": [
+    {
+      "id": "toast",
+      "text": "Name something you put on toast.",
+      "broad": [
+        "food",
+        "spread",
+        "topping",
+        "sauce"
+      ],
+      "answers": [
+        {
+          "name": "Butter",
+          "count": 40,
+          "aliases": [
+            "butta"
+          ],
+          "typos": [
+            "buter",
+            "buttter"
+          ]
+        },
+        {
+          "name": "Jam",
+          "count": 18,
+          "aliases": [
+            "jelly",
+            "preserves",
+            "strawberry jam"
+          ]
+        },
+        {
+          "name": "Peanut butter",
+          "count": 12,
+          "aliases": [
+            "pb",
+            "peanutbutter"
+          ],
+          "typos": [
+            "penut butter"
+          ]
+        },
+        {
+          "name": "Avocado",
+          "count": 8,
+          "aliases": [
+            "avo",
+            "smashed avocado"
+          ],
+          "typos": [
+            "avacado",
+            "avocato"
+          ]
+        },
+        {
+          "name": "Honey",
+          "count": 5
+        },
+        {
+          "name": "Marmalade",
+          "count": 4,
+          "typos": [
+            "marmelade"
+          ]
+        },
+        {
+          "name": "Cream cheese",
+          "count": 3
+        },
+        {
+          "name": "Nutella",
+          "count": 3,
+          "aliases": [
+            "chocolate spread",
+            "hazelnut spread"
+          ],
+          "typos": [
+            "nutela"
+          ]
+        },
+        {
+          "name": "Eggs",
+          "count": 2,
+          "aliases": [
+            "fried egg",
+            "poached egg",
+            "scrambled eggs"
+          ]
+        },
+        {
+          "name": "Baked beans",
+          "count": 2,
+          "aliases": [
+            "beans"
+          ]
+        },
+        {
+          "name": "Cheese",
+          "count": 2,
+          "aliases": [
+            "melted cheese"
+          ]
+        },
+        {
+          "name": "Cinnamon sugar",
+          "count": 1,
+          "aliases": [
+            "cinnamon"
+          ]
+        },
+        {
+          "name": "Vegemite",
+          "count": 1,
+          "aliases": [
+            "marmite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "farm",
+      "text": "Name an animal you'd see on a farm.",
+      "broad": [
+        "animal",
+        "animals",
+        "livestock",
+        "mammal",
+        "bird"
+      ],
+      "answers": [
+        {
+          "name": "Cow",
+          "count": 30,
+          "aliases": [
+            "cattle",
+            "bull",
+            "calf",
+            "dairy cow"
+          ]
+        },
+        {
+          "name": "Pig",
+          "count": 18,
+          "aliases": [
+            "hog",
+            "swine",
+            "piglet"
+          ]
+        },
+        {
+          "name": "Chicken",
+          "count": 16,
+          "aliases": [
+            "hen",
+            "rooster",
+            "chick"
+          ]
+        },
+        {
+          "name": "Sheep",
+          "count": 12,
+          "aliases": [
+            "lamb",
+            "ewe",
+            "ram"
+          ],
+          "typos": [
+            "sheap"
+          ]
+        },
+        {
+          "name": "Horse",
+          "count": 10,
+          "aliases": [
+            "pony",
+            "foal"
+          ]
+        },
+        {
+          "name": "Goat",
+          "count": 6,
+          "aliases": [
+            "kid goat"
+          ]
+        },
+        {
+          "name": "Duck",
+          "count": 3
+        },
+        {
+          "name": "Dog",
+          "count": 2,
+          "aliases": [
+            "sheepdog",
+            "farm dog"
+          ]
+        },
+        {
+          "name": "Cat",
+          "count": 1,
+          "aliases": [
+            "barn cat"
+          ]
+        },
+        {
+          "name": "Donkey",
+          "count": 1
+        },
+        {
+          "name": "Llama",
+          "count": 1
+        },
+        {
+          "name": "Alpaca",
+          "count": 1
+        },
+        {
+          "name": "Turkey",
+          "count": 1
+        },
+        {
+          "name": "Goose",
+          "count": 1,
+          "aliases": [
+            "geese"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lose",
+      "text": "Name something people lose all the time.",
+      "broad": [
+        "stuff",
+        "things",
+        "item",
+        "items"
+      ],
+      "answers": [
+        {
+          "name": "Keys",
+          "count": 38,
+          "aliases": [
+            "car keys",
+            "house keys"
+          ]
+        },
+        {
+          "name": "Phone",
+          "count": 16,
+          "aliases": [
+            "cell phone",
+            "mobile",
+            "cellphone",
+            "mobile phone"
+          ]
+        },
+        {
+          "name": "Glasses",
+          "count": 10,
+          "aliases": [
+            "spectacles",
+            "reading glasses"
+          ]
+        },
+        {
+          "name": "Wallet",
+          "count": 8
+        },
+        {
+          "name": "Remote",
+          "count": 8,
+          "aliases": [
+            "tv remote",
+            "remote control",
+            "clicker"
+          ]
+        },
+        {
+          "name": "Socks",
+          "count": 6,
+          "aliases": [
+            "sock",
+            "odd socks"
+          ]
+        },
+        {
+          "name": "Sunglasses",
+          "count": 3,
+          "aliases": [
+            "shades"
+          ]
+        },
+        {
+          "name": "Umbrella",
+          "count": 2
+        },
+        {
+          "name": "Pen",
+          "count": 2
+        },
+        {
+          "name": "Hair tie",
+          "count": 2,
+          "aliases": [
+            "hair band",
+            "hairband",
+            "scrunchie",
+            "bobble"
+          ]
+        },
+        {
+          "name": "Purse",
+          "count": 2,
+          "aliases": [
+            "handbag"
+          ]
+        },
+        {
+          "name": "Earrings",
+          "count": 1,
+          "aliases": [
+            "earring"
+          ]
+        },
+        {
+          "name": "Their mind",
+          "count": 1,
+          "aliases": [
+            "mind",
+            "marbles"
+          ]
+        },
+        {
+          "name": "Patience",
+          "count": 1
+        },
+        {
+          "name": "Track of time",
+          "count": 1,
+          "aliases": [
+            "time"
+          ]
+        },
+        {
+          "name": "Lighter",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "rainbow",
+      "text": "Name a colour of the rainbow.",
+      "broad": [
+        "color",
+        "colour",
+        "colors",
+        "colours",
+        "rainbow"
+      ],
+      "answers": [
+        {
+          "name": "Red",
+          "count": 30
+        },
+        {
+          "name": "Blue",
+          "count": 20
+        },
+        {
+          "name": "Green",
+          "count": 14
+        },
+        {
+          "name": "Yellow",
+          "count": 12
+        },
+        {
+          "name": "Purple",
+          "count": 10,
+          "aliases": [
+            "violet"
+          ]
+        },
+        {
+          "name": "Orange",
+          "count": 9
+        },
+        {
+          "name": "Indigo",
+          "count": 5,
+          "typos": [
+            "indego"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "text": "Name a pizza topping.",
+      "broad": [
+        "meat",
+        "vegetables",
+        "veggies",
+        "toppings",
+        "topping"
+      ],
+      "answers": [
+        {
+          "name": "Pepperoni",
+          "count": 42,
+          "typos": [
+            "peperoni",
+            "pepperonni",
+            "pepparoni"
+          ]
+        },
+        {
+          "name": "Mushrooms",
+          "count": 12,
+          "aliases": [
+            "shrooms"
+          ]
+        },
+        {
+          "name": "Cheese",
+          "count": 10,
+          "aliases": [
+            "extra cheese",
+            "mozzarella"
+          ]
+        },
+        {
+          "name": "Sausage",
+          "count": 8,
+          "aliases": [
+            "italian sausage"
+          ]
+        },
+        {
+          "name": "Pineapple",
+          "count": 7
+        },
+        {
+          "name": "Onions",
+          "count": 5,
+          "aliases": [
+            "red onion"
+          ]
+        },
+        {
+          "name": "Olives",
+          "count": 4,
+          "aliases": [
+            "black olives",
+            "green olives"
+          ]
+        },
+        {
+          "name": "Peppers",
+          "count": 4,
+          "aliases": [
+            "bell pepper",
+            "green pepper",
+            "pepper"
+          ]
+        },
+        {
+          "name": "Ham",
+          "count": 3
+        },
+        {
+          "name": "Bacon",
+          "count": 2
+        },
+        {
+          "name": "Anchovies",
+          "count": 1,
+          "aliases": [
+            "anchovy"
+          ]
+        },
+        {
+          "name": "Spinach",
+          "count": 1
+        },
+        {
+          "name": "Chicken",
+          "count": 1,
+          "aliases": [
+            "bbq chicken"
+          ]
+        },
+        {
+          "name": "Jalapenos",
+          "count": 1,
+          "aliases": [
+            "jalapeno"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yellowfruit",
+      "text": "Name a fruit that's yellow.",
+      "broad": [
+        "fruit",
+        "citrus"
+      ],
+      "answers": [
+        {
+          "name": "Banana",
+          "count": 60,
+          "typos": [
+            "bannana",
+            "banana"
+          ]
+        },
+        {
+          "name": "Lemon",
+          "count": 22
+        },
+        {
+          "name": "Pineapple",
+          "count": 6
+        },
+        {
+          "name": "Mango",
+          "count": 4
+        },
+        {
+          "name": "Pear",
+          "count": 2
+        },
+        {
+          "name": "Apple",
+          "count": 2,
+          "aliases": [
+            "yellow apple",
+            "golden delicious"
+          ]
+        },
+        {
+          "name": "Grapefruit",
+          "count": 1
+        },
+        {
+          "name": "Star fruit",
+          "count": 1,
+          "aliases": [
+            "starfruit",
+            "carambola"
+          ]
+        },
+        {
+          "name": "Passion fruit",
+          "count": 1
+        },
+        {
+          "name": "Peach",
+          "count": 1
+        },
+        {
+          "name": "Quince",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "beach",
+      "text": "Name something you take to the beach.",
+      "broad": [
+        "stuff",
+        "things",
+        "gear"
+      ],
+      "answers": [
+        {
+          "name": "Towel",
+          "count": 30,
+          "aliases": [
+            "beach towel"
+          ]
+        },
+        {
+          "name": "Sunscreen",
+          "count": 22,
+          "aliases": [
+            "sun cream",
+            "sunblock",
+            "suncream",
+            "spf",
+            "sun lotion"
+          ],
+          "typos": [
+            "sunscrean"
+          ]
+        },
+        {
+          "name": "Umbrella",
+          "count": 12,
+          "aliases": [
+            "beach umbrella",
+            "parasol"
+          ]
+        },
+        {
+          "name": "Sunglasses",
+          "count": 8,
+          "aliases": [
+            "shades"
+          ]
+        },
+        {
+          "name": "Chair",
+          "count": 6,
+          "aliases": [
+            "beach chair",
+            "deck chair",
+            "deckchair"
+          ]
+        },
+        {
+          "name": "Swimsuit",
+          "count": 5,
+          "aliases": [
+            "bathing suit",
+            "swimming costume",
+            "bikini",
+            "trunks",
+            "swimmers"
+          ]
+        },
+        {
+          "name": "Bucket and spade",
+          "count": 4,
+          "aliases": [
+            "bucket",
+            "spade",
+            "pail",
+            "shovel"
+          ]
+        },
+        {
+          "name": "Book",
+          "count": 3
+        },
+        {
+          "name": "Snacks",
+          "count": 3,
+          "aliases": [
+            "picnic",
+            "sandwiches"
+          ]
+        },
+        {
+          "name": "Ball",
+          "count": 2,
+          "aliases": [
+            "beach ball"
+          ]
+        },
+        {
+          "name": "Cooler",
+          "count": 2,
+          "aliases": [
+            "cool box",
+            "esky",
+            "cooler box"
+          ]
+        },
+        {
+          "name": "Hat",
+          "count": 2,
+          "aliases": [
+            "sun hat",
+            "sunhat"
+          ]
+        },
+        {
+          "name": "Bag",
+          "count": 2,
+          "aliases": [
+            "beach bag"
+          ]
+        },
+        {
+          "name": "Kite",
+          "count": 1
+        },
+        {
+          "name": "Water",
+          "count": 1,
+          "aliases": [
+            "water bottle",
+            "drinks"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ballsport",
+      "text": "Name a sport played with a ball.",
+      "broad": [
+        "ball",
+        "sport",
+        "sports",
+        "football",
+        "ball game"
+      ],
+      "answers": [
+        {
+          "name": "Soccer",
+          "count": 26,
+          "aliases": [
+            "association football",
+            "footy"
+          ],
+          "typos": [
+            "socer",
+            "soccor"
+          ]
+        },
+        {
+          "name": "Basketball",
+          "count": 24,
+          "aliases": [
+            "hoops",
+            "bball"
+          ],
+          "typos": [
+            "basket ball"
+          ]
+        },
+        {
+          "name": "Baseball",
+          "count": 12
+        },
+        {
+          "name": "Tennis",
+          "count": 10
+        },
+        {
+          "name": "American football",
+          "count": 8,
+          "aliases": [
+            "gridiron",
+            "nfl"
+          ]
+        },
+        {
+          "name": "Golf",
+          "count": 5
+        },
+        {
+          "name": "Volleyball",
+          "count": 5,
+          "aliases": [
+            "beach volleyball"
+          ]
+        },
+        {
+          "name": "Rugby",
+          "count": 3
+        },
+        {
+          "name": "Cricket",
+          "count": 3
+        },
+        {
+          "name": "Bowling",
+          "count": 1,
+          "aliases": [
+            "ten pin bowling"
+          ]
+        },
+        {
+          "name": "Table tennis",
+          "count": 1,
+          "aliases": [
+            "ping pong",
+            "pingpong"
+          ]
+        },
+        {
+          "name": "Dodgeball",
+          "count": 1
+        },
+        {
+          "name": "Handball",
+          "count": 1
+        },
+        {
+          "name": "Gaelic football",
+          "count": 1,
+          "aliases": [
+            "gaa"
+          ]
+        },
+        {
+          "name": "Hurling",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "wings",
+      "text": "Name something that has wings.",
+      "broad": [
+        "animal",
+        "insect",
+        "bug",
+        "thing"
+      ],
+      "answers": [
+        {
+          "name": "Bird",
+          "count": 40
+        },
+        {
+          "name": "Plane",
+          "count": 24,
+          "aliases": [
+            "airplane",
+            "aeroplane",
+            "jet",
+            "aircraft"
+          ]
+        },
+        {
+          "name": "Butterfly",
+          "count": 8,
+          "typos": [
+            "butterfy"
+          ]
+        },
+        {
+          "name": "Bee",
+          "count": 5,
+          "aliases": [
+            "bumblebee"
+          ]
+        },
+        {
+          "name": "Angel",
+          "count": 5
+        },
+        {
+          "name": "Bat",
+          "count": 5
+        },
+        {
+          "name": "Fly",
+          "count": 3,
+          "aliases": [
+            "housefly"
+          ]
+        },
+        {
+          "name": "Dragon",
+          "count": 3
+        },
+        {
+          "name": "Chicken",
+          "count": 2
+        },
+        {
+          "name": "Fairy",
+          "count": 2,
+          "aliases": [
+            "fairies"
+          ]
+        },
+        {
+          "name": "Dragonfly",
+          "count": 1
+        },
+        {
+          "name": "Pegasus",
+          "count": 1
+        },
+        {
+          "name": "Moth",
+          "count": 1
+        },
+        {
+          "name": "Wasp",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "text": "Name a breakfast food.",
+      "broad": [
+        "food",
+        "breakfast",
+        "meal"
+      ],
+      "answers": [
+        {
+          "name": "Eggs",
+          "count": 30,
+          "aliases": [
+            "scrambled eggs",
+            "fried eggs",
+            "boiled egg"
+          ]
+        },
+        {
+          "name": "Pancakes",
+          "count": 18,
+          "aliases": [
+            "flapjacks",
+            "hotcakes"
+          ]
+        },
+        {
+          "name": "Cereal",
+          "count": 14,
+          "aliases": [
+            "cornflakes",
+            "granola"
+          ]
+        },
+        {
+          "name": "Bacon",
+          "count": 10
+        },
+        {
+          "name": "Toast",
+          "count": 8
+        },
+        {
+          "name": "Waffles",
+          "count": 6
+        },
+        {
+          "name": "Porridge",
+          "count": 5,
+          "aliases": [
+            "oatmeal",
+            "oats"
+          ]
+        },
+        {
+          "name": "French toast",
+          "count": 3
+        },
+        {
+          "name": "Sausage",
+          "count": 2
+        },
+        {
+          "name": "Bagel",
+          "count": 2
+        },
+        {
+          "name": "Yogurt",
+          "count": 1,
+          "aliases": [
+            "yoghurt"
+          ]
+        },
+        {
+          "name": "Muffin",
+          "count": 1
+        },
+        {
+          "name": "Croissant",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "vegkids",
+      "text": "Name a vegetable kids hate.",
+      "broad": [
+        "vegetables",
+        "veggies",
+        "greens",
+        "vegetable"
+      ],
+      "answers": [
+        {
+          "name": "Broccoli",
+          "count": 36,
+          "typos": [
+            "brocolli",
+            "brocoli",
+            "broccolli"
+          ]
+        },
+        {
+          "name": "Brussels sprouts",
+          "count": 28,
+          "aliases": [
+            "brussel sprouts",
+            "sprouts",
+            "brussels"
+          ]
+        },
+        {
+          "name": "Spinach",
+          "count": 9
+        },
+        {
+          "name": "Peas",
+          "count": 6
+        },
+        {
+          "name": "Cabbage",
+          "count": 4
+        },
+        {
+          "name": "Cauliflower",
+          "count": 4
+        },
+        {
+          "name": "Carrots",
+          "count": 3
+        },
+        {
+          "name": "Asparagus",
+          "count": 3
+        },
+        {
+          "name": "Kale",
+          "count": 2
+        },
+        {
+          "name": "Green beans",
+          "count": 2,
+          "aliases": [
+            "string beans"
+          ]
+        },
+        {
+          "name": "Beets",
+          "count": 1,
+          "aliases": [
+            "beetroot"
+          ]
+        },
+        {
+          "name": "Celery",
+          "count": 1
+        },
+        {
+          "name": "Mushrooms",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "ship",
+      "text": "Name a famous ship.",
+      "broad": [
+        "ship",
+        "boat"
+      ],
+      "answers": [
+        {
+          "name": "Titanic",
+          "count": 62,
+          "aliases": [
+            "rms titanic"
+          ],
+          "typos": [
+            "titantic"
+          ]
+        },
+        {
+          "name": "Mayflower",
+          "count": 8
+        },
+        {
+          "name": "Black Pearl",
+          "count": 6
+        },
+        {
+          "name": "Noah's Ark",
+          "count": 4,
+          "aliases": [
+            "ark"
+          ]
+        },
+        {
+          "name": "Santa Maria",
+          "count": 4
+        },
+        {
+          "name": "Enterprise",
+          "count": 4,
+          "aliases": [
+            "uss enterprise",
+            "starship enterprise"
+          ]
+        },
+        {
+          "name": "Queen Mary",
+          "count": 3
+        },
+        {
+          "name": "Lusitania",
+          "count": 2
+        },
+        {
+          "name": "Bismarck",
+          "count": 2
+        },
+        {
+          "name": "Cutty Sark",
+          "count": 1
+        },
+        {
+          "name": "Millennium Falcon",
+          "count": 1
+        },
+        {
+          "name": "Pinta",
+          "count": 1
+        },
+        {
+          "name": "Endurance",
+          "count": 1
+        },
+        {
+          "name": "Mary Rose",
+          "count": 1
+        },
+        {
+          "name": "Victory",
+          "count": 1,
+          "aliases": [
+            "hms victory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drawer",
+      "text": "Name something you find in a kitchen drawer.",
+      "broad": [
+        "stuff",
+        "junk",
+        "things",
+        "kitchen stuff"
+      ],
+      "answers": [
+        {
+          "name": "Cutlery",
+          "count": 14,
+          "aliases": [
+            "silverware",
+            "utensils",
+            "flatware"
+          ]
+        },
+        {
+          "name": "Spoon",
+          "count": 14
+        },
+        {
+          "name": "Knife",
+          "count": 12,
+          "aliases": [
+            "knives"
+          ]
+        },
+        {
+          "name": "Fork",
+          "count": 12
+        },
+        {
+          "name": "Scissors",
+          "count": 8
+        },
+        {
+          "name": "Batteries",
+          "count": 6,
+          "aliases": [
+            "battery"
+          ]
+        },
+        {
+          "name": "Takeaway menus",
+          "count": 4,
+          "aliases": [
+            "takeout menus",
+            "menus"
+          ]
+        },
+        {
+          "name": "Rubber bands",
+          "count": 4,
+          "aliases": [
+            "elastic bands"
+          ]
+        },
+        {
+          "name": "Tape",
+          "count": 3,
+          "aliases": [
+            "sellotape",
+            "scotch tape"
+          ]
+        },
+        {
+          "name": "Can opener",
+          "count": 3,
+          "aliases": [
+            "tin opener"
+          ]
+        },
+        {
+          "name": "Spatula",
+          "count": 3
+        },
+        {
+          "name": "Pens",
+          "count": 3
+        },
+        {
+          "name": "Twist ties",
+          "count": 2
+        },
+        {
+          "name": "Bottle opener",
+          "count": 2
+        },
+        {
+          "name": "Matches",
+          "count": 2
+        },
+        {
+          "name": "Corkscrew",
+          "count": 1
+        },
+        {
+          "name": "Whisk",
+          "count": 1
+        },
+        {
+          "name": "Ladle",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "orchestra",
+      "text": "Name an instrument in an orchestra.",
+      "broad": [
+        "instrument",
+        "strings",
+        "brass",
+        "woodwind",
+        "percussion"
+      ],
+      "answers": [
+        {
+          "name": "Violin",
+          "count": 40,
+          "aliases": [
+            "fiddle"
+          ],
+          "typos": [
+            "violen"
+          ]
+        },
+        {
+          "name": "Cello",
+          "count": 12,
+          "aliases": [
+            "violoncello"
+          ],
+          "typos": [
+            "chello"
+          ]
+        },
+        {
+          "name": "Flute",
+          "count": 10
+        },
+        {
+          "name": "Trumpet",
+          "count": 8
+        },
+        {
+          "name": "Drums",
+          "count": 7,
+          "aliases": [
+            "timpani",
+            "kettle drum"
+          ]
+        },
+        {
+          "name": "Clarinet",
+          "count": 5
+        },
+        {
+          "name": "Piano",
+          "count": 4
+        },
+        {
+          "name": "Harp",
+          "count": 4
+        },
+        {
+          "name": "Trombone",
+          "count": 3
+        },
+        {
+          "name": "Oboe",
+          "count": 2
+        },
+        {
+          "name": "Viola",
+          "count": 2
+        },
+        {
+          "name": "French horn",
+          "count": 1,
+          "aliases": [
+            "horn"
+          ]
+        },
+        {
+          "name": "Tuba",
+          "count": 1
+        },
+        {
+          "name": "Double bass",
+          "count": 1,
+          "aliases": [
+            "bass",
+            "contrabass",
+            "upright bass"
+          ]
+        },
+        {
+          "name": "Triangle",
+          "count": 1
+        },
+        {
+          "name": "Bassoon",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "rainy",
+      "text": "Name something you do on a rainy day.",
+      "broad": [
+        "nothing",
+        "stuff",
+        "things"
+      ],
+      "answers": [
+        {
+          "name": "Read",
+          "count": 22,
+          "aliases": [
+            "read a book",
+            "reading"
+          ]
+        },
+        {
+          "name": "Watch a movie",
+          "count": 18,
+          "aliases": [
+            "movie",
+            "watch movies",
+            "watch a film",
+            "film"
+          ]
+        },
+        {
+          "name": "Watch TV",
+          "count": 12,
+          "aliases": [
+            "tv",
+            "television",
+            "netflix"
+          ]
+        },
+        {
+          "name": "Sleep",
+          "count": 12,
+          "aliases": [
+            "nap",
+            "take a nap",
+            "sleeping",
+            "stay in bed"
+          ]
+        },
+        {
+          "name": "Play video games",
+          "count": 9,
+          "aliases": [
+            "video games",
+            "gaming",
+            "games"
+          ]
+        },
+        {
+          "name": "Board games",
+          "count": 4,
+          "aliases": [
+            "play board games"
+          ]
+        },
+        {
+          "name": "Bake",
+          "count": 4,
+          "aliases": [
+            "baking"
+          ]
+        },
+        {
+          "name": "Jump in puddles",
+          "count": 4,
+          "aliases": [
+            "puddles",
+            "splash in puddles"
+          ]
+        },
+        {
+          "name": "Stay inside",
+          "count": 4,
+          "aliases": [
+            "stay in",
+            "stay home",
+            "stay indoors"
+          ]
+        },
+        {
+          "name": "Puzzle",
+          "count": 3,
+          "aliases": [
+            "jigsaw",
+            "do a puzzle"
+          ]
+        },
+        {
+          "name": "Drink tea",
+          "count": 2,
+          "aliases": [
+            "tea",
+            "cup of tea"
+          ]
+        },
+        {
+          "name": "Clean",
+          "count": 2,
+          "aliases": [
+            "cleaning",
+            "tidy"
+          ]
+        },
+        {
+          "name": "Cuddle",
+          "count": 2
+        },
+        {
+          "name": "Listen to music",
+          "count": 2,
+          "aliases": [
+            "music"
+          ]
+        },
+        {
+          "name": "Relax",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

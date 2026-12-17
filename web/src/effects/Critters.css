@@ -1,0 +1,14 @@
+/* positioned by its bottom-centre point */
+.critter {
+  position: fixed;
+  z-index: 850;
+  transform: translate(-50%, -100%) scaleX(var(--facing, 1));
+  pointer-events: none;
+  line-height: 0;
+}
+
+.critter__canvas {
+  display: block;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}

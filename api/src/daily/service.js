@@ -1,0 +1,290 @@
+import { randomInt } from 'node:crypto'
+import { pool, withTx } from '../db.js'
+import { gameDay } from './clock.js'
+import { score, outcome, MAX_TOTAL } from './scoring.js'
+import { makeMatcher } from './text.js'
+
+export const TIME_LIMIT_MS = Number(process.env.DAILY_TIME_LIMIT_MS) || 20_000
+const GRACE_MS = 1500 // network slack on top of the visible timer
+
+// ---- reset time ------------------------------------------------------------
+
+/**
+ * Runs every minute (and at start-up). At the reset:
+ *  - yesterday's daily closes: its accepted answers are added to the counts
+ *    for next time (past scores don't change, they were stored as played)
+ *  - today's daily is published and its counts frozen for the day
+ */
+export async function tick(now = new Date()) {
+  const today = gameDay(now)
+  const log = []
+
+  const { rows: toClose } = await pool.query(`SELECT day FROM dailies WHERE status = 'live' AND day < $1`, [today])
+  for (const { day } of toClose) {
+    await withTx(async (c) => {
+      const { rows } = await c.query(`SELECT status FROM dailies WHERE day = $1 FOR UPDATE`, [day])
+      if (rows[0]?.status !== 'live') return
+      await c.query(
+        `UPDATE answers a SET count = a.count + x.n
+         FROM (SELECT pa.answer_id, count(*)::int AS n
+               FROM play_answers pa JOIN plays p ON p.id = pa.play_id
+               WHERE p.day = $1 AND NOT p.preview AND pa.answer_id IS NOT NULL
+               GROUP BY pa.answer_id) x
+         WHERE a.id = x.answer_id`,
+        [day],
+      )
+      await c.query(`UPDATE dailies SET status = 'closed', closed_at = now() WHERE day = $1`, [day])
+      log.push(`closed ${day}`)
+    })
+  }
+
+  await withTx(async (c) => {
+    const { rows } = await c.query(`SELECT status FROM dailies WHERE day = $1 FOR UPDATE`, [today])
+    if (rows[0]?.status !== 'scheduled') return
+    await c.query(
+      `INSERT INTO daily_counts (day, prompt_id, answer_id, count)
+       SELECT $1, a.prompt_id, a.id, a.count
+       FROM answers a JOIN daily_prompts dp ON dp.prompt_id = a.prompt_id AND dp.day = $1
+       ON CONFLICT DO NOTHING`,
+      [today],
+    )
+    await c.query(`UPDATE dailies SET status = 'live', published_at = now() WHERE day = $1`, [today])
+    log.push(`published ${today}`)
+  })
+  return log
+}
+
+export function startScheduler() {
+  const run = () =>
+    tick()
+      .then((log) => log.forEach((l) => console.log(`[daily] ${l}`)))
+      .catch((err) => console.error('[daily] tick failed', err))
+  run()
+  return setInterval(run, 60_000)
+}
+
+// ---- playing ---------------------------------------------------------------
+
+export class GameError extends Error {
+  constructor(status, message) {
+    super(message)
+    this.status = status
+  }
+}
+
+// Which day a request plays: today, or (preview mode) a scheduled future day.
+async function dayFor(c, requested) {
+  const today = gameDay()
+  if (!requested || requested === today) {
+    const { rows } = await c.query('SELECT day, status FROM dailies WHERE day = $1', [today])
+    if (rows[0]?.status !== 'live') throw new GameError(404, "There's no daily today yet. Check back soon!")
+    return { day: today, preview: false }
+  }
+  if (process.env.DAILY_PREVIEW !== '1') throw new GameError(403, 'Previews are turned off')
+  const { rows } = await c.query('SELECT day FROM dailies WHERE day = $1', [requested])
+  if (!rows[0]) throw new GameError(404, `Nothing scheduled for ${requested}`)
+  return { day: requested, preview: true }
+}
+
+async function questionsOf(c, day) {
+  const { rows } = await c.query(
+    `SELECT dp.position, dp.label, dp.prompt_id, p.text
+     FROM daily_prompts dp JOIN prompts p ON p.id = dp.prompt_id
+     WHERE dp.day = $1 ORDER BY dp.position`,
+    [day],
+  )
+  return rows
+}
+
+// Counts used for scoring: frozen for a live day, current ones for a preview.
+async function countsFor(c, day, promptId) {
+  const frozen = await c.query('SELECT answer_id, count FROM daily_counts WHERE day = $1 AND prompt_id = $2', [day, promptId])
+  if (frozen.rows.length) return frozen.rows
+  const { rows } = await c.query('SELECT id AS answer_id, count FROM answers WHERE prompt_id = $1', [promptId])
+  return rows
+}
+
+async function findPlay(c, day, playerId, lock = false) {
+  const { rows } = await c.query(`SELECT * FROM plays WHERE day = $1 AND player_id = $2${lock ? ' FOR UPDATE' : ''}`, [day, playerId])
+  return rows[0] ?? null
+}
+
+// Fisher-Yates with a crypto-strength random source
+function shuffled(list) {
+  const a = [...list]
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = randomInt(i + 1)
+    ;[a[i], a[j]] = [a[j], a[i]]
+  }
+  return a
+}
+
+// The order this player sees the questions in (plays from before the shuffle
+// existed keep the day's order).
+function orderOf(play, questions) {
+  const all = questions.map((q) => q.position)
+  const order = play?.question_order
+  return order?.length === all.length && all.every((p) => order.includes(p)) ? order.map(Number) : all
+}
+
+// A question whose time ran out is scored 0, even if the player left.
+async function expireLate(c, playId) {
+  await c.query(
+    `UPDATE play_answers SET locked_at = now(), timed_out = true, points = 0
+     WHERE play_id = $1 AND locked_at IS NULL AND opened_at < now() - make_interval(secs => $2::float / 1000)`,
+    [playId, TIME_LIMIT_MS + GRACE_MS],
+  )
+}
+
+function resultOf(q, row) {
+  return {
+    position: q.position,
+    label: q.label,
+    prompt: q.text,
+    answer: row.answer_name ?? null,
+    input: row.input,
+    share: row.share,
+    points: row.points,
+    timedOut: row.timed_out,
+    outcome: outcome(q.label, row.points, row.timed_out),
+  }
+}
+
+/** Everything the client needs to draw the daily for a player. */
+export async function state({ day: requested, playerId }) {
+  return withTx(async (c) => {
+    const { day, preview } = await dayFor(c, requested)
+    const questions = await questionsOf(c, day)
+    const play = playerId ? await findPlay(c, day, playerId) : null
+    let progress = []
+    if (play) {
+      await expireLate(c, play.id)
+      const { rows } = await c.query(
+        `SELECT pa.*, a.name AS answer_name FROM play_answers pa LEFT JOIN answers a ON a.id = pa.answer_id
+         WHERE pa.play_id = $1 ORDER BY pa.position`,
+        [play.id],
+      )
+      progress = rows
+    }
+    const byPos = new Map(progress.map((r) => [r.position, r]))
+    const order = orderOf(play, questions)
+    const out = order.map((pos, i) => {
+      const q = questions.find((x) => x.position === pos)
+      return { ...view(q, byPos.get(pos)), number: i + 1 }
+    })
+    function view(q, row) {
+      if (!row) return { position: q.position, label: q.label, state: 'new' }
+      if (!row.locked_at) {
+        const remainingMs = Math.max(0, TIME_LIMIT_MS - (Date.now() - new Date(row.opened_at).getTime()))
+        return { position: q.position, label: q.label, state: 'open', prompt: q.text, remainingMs }
+      }
+      return { ...resultOf(q, row), state: 'locked' }
+    }
+    const done = out.every((q) => q.state === 'locked')
+    return {
+      day,
+      preview,
+      timeLimitMs: TIME_LIMIT_MS,
+      maxTotal: MAX_TOTAL,
+      started: !!play,
+      done,
+      total: out.reduce((s, q) => s + (q.points ?? 0), 0),
+      questions: out,
+    }
+  })
+}
+
+export async function start({ day: requested, playerId, name }) {
+  await withTx(async (c) => {
+    const { day, preview } = await dayFor(c, requested)
+    await c.query(
+      `INSERT INTO plays (day, player_id, player_name, preview, question_order) VALUES ($1, $2, $3, $4, $5)
+       ON CONFLICT (day, player_id) DO NOTHING`,
+      [day, playerId, name, preview, shuffled((await questionsOf(c, day)).map((q) => q.position))],
+    )
+  })
+  return state({ day: requested, playerId })
+}
+
+/** Starts the clock on a question and reveals its prompt. One at a time, in order. */
+export async function open({ day: requested, playerId, position }) {
+  await withTx(async (c) => {
+    const { day } = await dayFor(c, requested)
+    const play = await findPlay(c, day, playerId, true)
+    if (!play) throw new GameError(409, 'Start the daily first')
+    await expireLate(c, play.id)
+    const { rows } = await c.query('SELECT position, locked_at FROM play_answers WHERE play_id = $1', [play.id])
+    const locked = new Set(rows.filter((r) => r.locked_at).map((r) => r.position))
+    const opened = rows.find((r) => r.position === position)
+    if (!opened) {
+      const order = orderOf(play, await questionsOf(c, day))
+      for (const p of order.slice(0, order.indexOf(position))) {
+        if (!locked.has(p)) throw new GameError(409, 'Answer the earlier questions first')
+      }
+      await c.query('INSERT INTO play_answers (play_id, position, opened_at) VALUES ($1, $2, now())', [play.id, position])
+    }
+  })
+  return state({ day: requested, playerId })
+}
+
+/**
+ * A guess. Accepted -> locked in and scored. Too broad / not listed -> saved
+ * as a miss and the player tries again with the time left. Out of time -> 0.
+ */
+export async function answer({ day: requested, playerId, position, text }) {
+  return withTx(async (c) => {
+    const { day, preview } = await dayFor(c, requested)
+    const play = await findPlay(c, day, playerId)
+    if (!play) throw new GameError(409, 'Start the daily first')
+    const { rows } = await c.query('SELECT * FROM play_answers WHERE play_id = $1 AND position = $2 FOR UPDATE', [
+      play.id,
+      position,
+    ])
+    const row = rows[0]
+    if (!row) throw new GameError(409, 'Open the question first')
+    const q = (await questionsOf(c, day)).find((x) => x.position === position)
+    const reply = (extra) => ({ ...extra, position })
+
+    if (row.locked_at) return reply({ status: 'locked' })
+
+    const elapsed = Date.now() - new Date(row.opened_at).getTime()
+    if (elapsed > TIME_LIMIT_MS + GRACE_MS) {
+      await c.query(`UPDATE play_answers SET locked_at = now(), timed_out = true, points = 0 WHERE play_id = $1 AND position = $2`, [
+        play.id,
+        position,
+      ])
+      return reply({ status: 'locked', timedOut: true, points: 0, outcome: outcome(q.label, 0, true) })
+    }
+    const remainingMs = Math.max(0, TIME_LIMIT_MS - elapsed)
+
+    const spellings = await c.query('SELECT spelling, answer_id AS "answerId", kind FROM answer_spellings WHERE prompt_id = $1', [
+      q.prompt_id,
+    ])
+    const broad = await c.query('SELECT term FROM broad_terms WHERE prompt_id = $1', [q.prompt_id])
+    const m = makeMatcher(spellings.rows, broad.rows.map((r) => r.term))(String(text ?? '').slice(0, 80))
+
+    if (m.result === 'empty') return reply({ status: 'retry', reason: 'empty', remainingMs })
+    if (m.result !== 'match') {
+      if (!preview) {
+        await c.query(
+          'INSERT INTO misses (day, prompt_id, play_id, input, normalized, reason) VALUES ($1, $2, $3, $4, $5, $6)',
+          [day, q.prompt_id, play.id, String(text).slice(0, 80), m.text, m.result],
+        )
+      }
+      return reply({ status: 'retry', reason: m.result, remainingMs })
+    }
+
+    const counts = await countsFor(c, day, q.prompt_id)
+    const total = counts.reduce((s, r) => s + r.count, 0)
+    // an answer added after the freeze still counts as the minimum, 1
+    const count = counts.find((r) => r.answer_id === m.answerId)?.count ?? 1
+    const { share, points } = score(q.label, count, total + (counts.some((r) => r.answer_id === m.answerId) ? 0 : 1))
+    await c.query(
+      `UPDATE play_answers SET locked_at = now(), answer_id = $3, input = $4, share = $5, points = $6
+       WHERE play_id = $1 AND position = $2`,
+      [play.id, position, m.answerId, String(text).slice(0, 80), share, points],
+    )
+    const { rows: names } = await c.query('SELECT name FROM answers WHERE id = $1', [m.answerId])
+    return reply({ status: 'locked', answer: names[0].name, share, points, outcome: outcome(q.label, points) })
+  })
+}

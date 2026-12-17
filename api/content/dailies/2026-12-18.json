@@ -1,0 +1,25 @@
+{
+  "day": "2026-12-18",
+  "prompts": [
+    {
+      "id": "vegkids",
+      "label": "herd"
+    },
+    {
+      "id": "ship",
+      "label": "stray"
+    },
+    {
+      "id": "drawer",
+      "label": "stray"
+    },
+    {
+      "id": "orchestra",
+      "label": "herd"
+    },
+    {
+      "id": "rainy",
+      "label": "herd"
+    }
+  ]
+}

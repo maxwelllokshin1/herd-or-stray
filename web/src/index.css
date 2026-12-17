@@ -1,0 +1,42 @@
+@font-face {
+  font-family: 'KiwiSoda';
+  src: url('./assets/fonts/KiwiSoda.ttf') format('truetype');
+  font-display: block;
+}
+
+:root {
+  font-family: 'KiwiSoda', monospace;
+  font-size: 20px;
+  /* keep pixel edges crisp */
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: grayscale;
+  font-smooth: never;
+}
+
+body {
+  margin: 0;
+}
+
+/* form controls don't inherit fonts by default */
+button,
+input {
+  font: inherit;
+}
+
+/* pixel-art canvases scale up without blurring in every browser */
+.pixel-fire,
+.pixel-layer {
+  image-rendering: crisp-edges; /* older Firefox */
+  image-rendering: pixelated;
+}
+
+/* hidden after being smashed by the wrecking ball */
+[data-exploded] {
+  visibility: hidden !important;
+}
+
+.no-select,
+.no-select * {
+  user-select: none;
+  -webkit-user-select: none;
+}
