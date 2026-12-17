@@ -97,3 +97,55 @@ CREATE INDEX IF NOT EXISTS misses_day_idx ON misses (day, prompt_id);
 
 -- Each player gets the day's questions in their own random order.
 ALTER TABLE plays ADD COLUMN IF NOT EXISTS question_order smallint[];
+
+-- The prompt's label, so rounds can be picked straight from the database.
+ALTER TABLE prompts ADD COLUMN IF NOT EXISTS label text;
+
+-- Unlimited mode: practice rounds of 5 random prompts, as many as you like.
+-- They never change the answer counts.
+CREATE TABLE IF NOT EXISTS unlimited_rounds (
+  id         serial PRIMARY KEY,
+  player_id  text NOT NULL,
+  created_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS unlimited_rounds_player_idx ON unlimited_rounds (player_id, created_at);
+
+CREATE TABLE IF NOT EXISTS unlimited_questions (
+  round_id  integer NOT NULL REFERENCES unlimited_rounds(id) ON DELETE CASCADE,
+  position  smallint NOT NULL,          -- the order they're played in
+  prompt_id text NOT NULL REFERENCES prompts(id),
+  label     text NOT NULL CHECK (label IN ('herd', 'stray')),
+  opened_at timestamptz,
+  locked_at timestamptz,
+  answer_id integer REFERENCES answers(id),
+  input     text,
+  share     real,
+  points    smallint,
+  timed_out boolean NOT NULL DEFAULT false,
+  PRIMARY KEY (round_id, position)
+);
+
+-- Better judging: answers and spellings the AI referee added while people
+-- played (kind 'ai'), and every ruling it made, so each guess is judged once.
+ALTER TABLE answers ADD COLUMN IF NOT EXISTS source text NOT NULL DEFAULT 'bank';
+ALTER TABLE answer_spellings DROP CONSTRAINT IF EXISTS answer_spellings_kind_check;
+ALTER TABLE answer_spellings ADD CONSTRAINT answer_spellings_kind_check CHECK (kind IN ('name', 'alias', 'typo', 'ai'));
+
+CREATE TABLE IF NOT EXISTS judgements (
+  prompt_id  text NOT NULL REFERENCES prompts(id) ON DELETE CASCADE,
+  normalized text NOT NULL,
+  verdict    text NOT NULL CHECK (verdict IN ('match', 'new', 'too_broad', 'invalid')),
+  answer_id  integer REFERENCES answers(id) ON DELETE SET NULL,
+  note       text,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  PRIMARY KEY (prompt_id, normalized)
+);
+
+-- The short "why it doesn't count" line the referee wrote for a guess.
+ALTER TABLE judgements ADD COLUMN IF NOT EXISTS reason text NOT NULL DEFAULT '';
+
+-- Unlimited: the time per question the player picked in Settings.
+ALTER TABLE unlimited_rounds ADD COLUMN IF NOT EXISTS time_limit_ms integer NOT NULL DEFAULT 20000;
+
+-- How hard a prompt is (easy, medium, hard): days go from easy to hard.
+ALTER TABLE prompts ADD COLUMN IF NOT EXISTS level text NOT NULL DEFAULT 'medium';

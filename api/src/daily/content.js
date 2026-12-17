@@ -1,34 +1,30 @@
 // Daily content lives in files so it can be written and reviewed like code:
-//   content/prompts.json        the prompt bank (answers, other names, typos, starting counts)
-//   content/dailies/<day>.json  which 5 prompts run on a day, each labelled herd or stray
+//   content/prompts.json        the prompt bank: each prompt is labelled herd or
+//                               stray and has its answers, other names, typos and
+//                               starting counts
 //   content/blocked-words.txt   words that must never appear in a prompt or answer
-import { readFile, readdir } from 'node:fs/promises'
+// The server picks each day's 5 prompts from the bank by itself (see planDays).
+import { readFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { addDays, isDay } from './clock.js'
+import { randomInt } from 'node:crypto'
+import { addDays } from './clock.js'
 import { normalize, singular } from './text.js'
 
 export const CONTENT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../content')
 export const PROMPTS_PER_DAY = 5
 export const MIN_PER_LABEL = 2
-export const RECENT_DAYS = 30 // a prompt can't run again within this many days
+export const PLAN_AHEAD_DAYS = 7 // keep a week scheduled
+export const LEVELS = ['easy', 'medium', 'hard']
+// Each day (and each Unlimited round) gets harder as it goes.
+export const DAY_LEVELS = ['easy', 'medium', 'hard', 'hard', 'hard']
 
 export async function readBank() {
   const raw = JSON.parse(await readFile(path.join(CONTENT_DIR, 'prompts.json'), 'utf8'))
   return raw.prompts
 }
 
-export async function readDaily(day) {
-  const file = path.join(CONTENT_DIR, 'dailies', `${day}.json`)
-  return JSON.parse(await readFile(file, 'utf8'))
-}
-
-export async function listDailyFiles() {
-  const files = await readdir(path.join(CONTENT_DIR, 'dailies')).catch(() => [])
-  return files.filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).map((f) => f.slice(0, 10)).sort()
-}
-
-async function readBlocked() {
+export async function readBlocked() {
   const text = await readFile(path.join(CONTENT_DIR, 'blocked-words.txt'), 'utf8').catch(() => '')
   return text
     .split('\n')
@@ -52,6 +48,8 @@ export function checkPrompt(prompt, blocked) {
   const problems = []
   const where = `prompt "${prompt.id}"`
   if (!prompt.text?.trim()) problems.push(`${where}: has no text`)
+  if (prompt.label !== 'herd' && prompt.label !== 'stray') problems.push(`${where}: needs "label": "herd" or "stray"`)
+  if (!LEVELS.includes(prompt.level)) problems.push(`${where}: needs "level": "easy", "medium" or "hard"`)
   if (!prompt.answers?.length) return [...problems, `${where}: has no answers`]
 
   for (const a of prompt.answers) {
@@ -87,80 +85,41 @@ export function checkPrompt(prompt, blocked) {
   return problems
 }
 
-/**
- * Checks a day's file against the bank. `lastRun` maps prompt id -> the most
- * recent other day it ran (from the database and the other day files).
- */
-export async function checkDaily(day, { bank, lastRun = new Map() } = {}) {
-  bank ??= await readBank()
-  const blocked = await readBlocked()
-  const problems = []
-  let daily
-  try {
-    daily = await readDaily(day)
-  } catch (err) {
-    return { daily: null, problems: [`${day}: can't read content/dailies/${day}.json (${err.message})`] }
-  }
-  if (daily.day !== day) problems.push(`${day}: file says "day": "${daily.day}"`)
-  const picks = daily.prompts ?? []
-  if (picks.length !== PROMPTS_PER_DAY) problems.push(`${day}: has ${picks.length} prompts, needs ${PROMPTS_PER_DAY}`)
-
-  const byId = new Map(bank.map((p) => [p.id, p]))
-  for (const label of ['herd', 'stray']) {
-    const n = picks.filter((p) => p.label === label).length
-    if (n < MIN_PER_LABEL) problems.push(`${day}: only ${n} ${label} prompt(s), needs at least ${MIN_PER_LABEL}`)
-  }
-  const ids = new Set()
-  for (const pick of picks) {
-    if (ids.has(pick.id)) problems.push(`${day}: "${pick.id}" is used twice`)
-    ids.add(pick.id)
-    if (pick.label !== 'herd' && pick.label !== 'stray') problems.push(`${day}: "${pick.id}" needs label "herd" or "stray"`)
-    const prompt = byId.get(pick.id)
-    if (!prompt) {
-      problems.push(`${day}: "${pick.id}" is not in prompts.json`)
-      continue
-    }
-    problems.push(...checkPrompt(prompt, blocked))
-    const last = lastRun.get(pick.id)
-    if (last && last > addDays(day, -RECENT_DAYS) && last < addDays(day, RECENT_DAYS)) {
-      problems.push(`${day}: "${pick.id}" also runs on ${last} (needs ${RECENT_DAYS} days apart)`)
-    }
-  }
-  return { daily, problems }
-}
-
 // The checks a person has to do; printed by `npm run daily check`.
 export const MANUAL_CHECKS = [
   'Each prompt is clear and fits its label',
   'Obvious answers are all on the list',
   'No rude words or private people\'s names',
-  "You've played it once on a phone (npm run daily preview <day>)",
+  "You've played it once on a phone (npm run daily -- preview <day>)",
 ]
 
 /** Writes the bank into the database. Counts already in the database are kept. */
 export async function syncBank(client, bank) {
   for (const p of bank) {
     await client.query(
-      `INSERT INTO prompts (id, text) VALUES ($1, $2) ON CONFLICT (id) DO UPDATE SET text = EXCLUDED.text`,
-      [p.id, p.text],
+      `INSERT INTO prompts (id, text, label, level) VALUES ($1, $2, $3, $4)
+       ON CONFLICT (id) DO UPDATE SET text = EXCLUDED.text, label = EXCLUDED.label, level = EXCLUDED.level`,
+      [p.id, p.text, p.label, p.level],
     )
     const ids = new Map()
     for (const a of p.answers) {
       // a new answer gets its starting count; an existing one keeps what plays added
       const { rows } = await client.query(
         `INSERT INTO answers (prompt_id, name, count) VALUES ($1, $2, $3)
-         ON CONFLICT (prompt_id, name) DO UPDATE SET name = EXCLUDED.name
+         ON CONFLICT (prompt_id, name) DO UPDATE SET source = 'bank'
          RETURNING id`,
         [p.id, a.name, Math.max(1, a.count | 0)],
       )
       ids.set(a.name, rows[0].id)
     }
-    await client.query('DELETE FROM answer_spellings WHERE prompt_id = $1', [p.id])
+    // spellings saved by the old AI referee are kept; the file wins where they clash
+    await client.query(`DELETE FROM answer_spellings WHERE prompt_id = $1 AND kind <> 'ai'`, [p.id])
     const unique = new Map()
     for (const s of spellingsOf(p)) if (s.spelling && !unique.has(s.spelling)) unique.set(s.spelling, s)
     for (const s of unique.values()) {
       await client.query(
-        'INSERT INTO answer_spellings (prompt_id, spelling, answer_id, kind) VALUES ($1, $2, $3, $4)',
+        `INSERT INTO answer_spellings (prompt_id, spelling, answer_id, kind) VALUES ($1, $2, $3, $4)
+         ON CONFLICT (prompt_id, spelling) DO UPDATE SET answer_id = EXCLUDED.answer_id, kind = EXCLUDED.kind`,
         [p.id, s.spelling, ids.get(s.answer), s.kind],
       )
     }
@@ -188,31 +147,89 @@ export async function scheduleDay(client, daily) {
   return { ok: true }
 }
 
-/** prompt id -> days it runs, from the database and the day files. */
+/** prompt id -> the days it runs (past and scheduled), from the database. */
 export async function runDays(client) {
   const runs = new Map()
-  const add = (id, day) => runs.set(id, [...(runs.get(id) ?? []), day])
-  if (client) {
-    const { rows } = await client.query('SELECT prompt_id, day FROM daily_prompts')
-    for (const r of rows) add(r.prompt_id, r.day)
-  }
-  for (const day of await listDailyFiles()) {
-    const d = await readDaily(day).catch(() => null)
-    for (const p of d?.prompts ?? []) if (!(runs.get(p.id) ?? []).includes(day)) add(p.id, day)
-  }
+  const { rows } = await client.query('SELECT prompt_id, day FROM daily_prompts ORDER BY day')
+  for (const r of rows) runs.set(r.prompt_id, [...(runs.get(r.prompt_id) ?? []), r.day])
   return runs
 }
 
-// Nearest other day each prompt runs, for checkDaily's "not run recently" rule.
-export function lastRunFor(day, runs) {
-  const nearest = new Map()
-  for (const [id, days] of runs) {
-    const others = days.filter((d) => d !== day)
-    if (!others.length) continue
-    others.sort((a, b) => Math.abs(Date.parse(a) - Date.parse(day)) - Math.abs(Date.parse(b) - Date.parse(day)))
-    nearest.set(id, others[0])
+const shuffle = (list) => {
+  const a = [...list]
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = randomInt(i + 1)
+    ;[a[i], a[j]] = [a[j], a[i]]
   }
-  return nearest
+  return a
 }
 
-export { isDay }
+/**
+ * Picks 5 prompts for a day: 2 or 3 Herd, the rest Stray, going from easy to
+ * hard (DAY_LEVELS). Within a slot, prompts that have never run go first, then
+ * the ones furthest from any day they run. If no prompt of a slot's level is
+ * left, the nearest level stands in.
+ */
+export function pickFor(day, usable, runs) {
+  const distance = (id) => {
+    const days = runs.get(id) ?? []
+    if (!days.length) return Infinity
+    return Math.min(...days.map((d) => Math.abs(Date.parse(d) - Date.parse(day)) / 86_400_000))
+  }
+  const rank = (p) => LEVELS.indexOf(p.level ?? 'medium')
+  const herdCount = randomInt(2) ? 3 : 2
+  const labels = shuffle(DAY_LEVELS.map((_, i) => (i < herdCount ? 'herd' : 'stray')))
+  const taken = new Set()
+  const picks = []
+  for (const [i, level] of DAY_LEVELS.entries()) {
+    const want = LEVELS.indexOf(level)
+    const best = shuffle(usable.filter((p) => p.label === labels[i] && !taken.has(p.id)))
+      .map((p) => ({ p, off: Math.abs(rank(p) - want), gap: Math.min(distance(p.id), 1e6) }))
+      .sort((a, b) => a.off - b.off || b.gap - a.gap)[0] // stable: ties stay shuffled
+    if (!best) return null
+    taken.add(best.p.id)
+    picks.push({ id: best.p.id, label: labels[i], level: best.p.level ?? 'medium' })
+  }
+  // a stand-in from another level still goes in difficulty order
+  picks.sort((a, b) => rank(a) - rank(b))
+  return { day, prompts: picks }
+}
+
+/**
+ * Makes sure today and the next PLAN_AHEAD_DAYS days have a daily. Scheduled
+ * (not yet live) days that use a prompt no longer in the bank, or one that now
+ * fails its checks, are picked again (with redo, every scheduled day is).
+ * Returns what it did.
+ */
+export async function planDays(client, bank, today, ahead = PLAN_AHEAD_DAYS, { redo = false } = {}) {
+  const blocked = await readBlocked()
+  // only prompts that pass their checks and are loaded (npm run daily -- sync)
+  const { rows: loaded } = await client.query('SELECT id FROM prompts')
+  const inDb = new Set(loaded.map((r) => r.id))
+  const usable = bank.filter((p) => inDb.has(p.id) && checkPrompt(p, blocked).length === 0)
+  const labelOf = new Map(usable.map((p) => [p.id, p.label]))
+  const runs = await runDays(client)
+  const log = []
+  for (let i = 0; i <= ahead; i++) {
+    const day = addDays(today, i)
+    const { rows } = await client.query(
+      `SELECT d.status, array_agg(dp.prompt_id) AS ids, array_agg(dp.label) AS labels FROM dailies d
+       LEFT JOIN daily_prompts dp ON dp.day = d.day WHERE d.day = $1 GROUP BY d.status`,
+      [day],
+    )
+    const existing = rows[0]
+    if (existing && existing.status !== 'scheduled') continue
+    if (!redo && existing && existing.ids.every((id, k) => id && labelOf.get(id) === existing.labels[k])) continue
+    // forget this day's old picks before choosing again
+    for (const id of existing?.ids ?? []) runs.set(id, (runs.get(id) ?? []).filter((d) => d !== day))
+    const daily = pickFor(day, usable, runs)
+    if (!daily) {
+      log.push(`can't plan ${day}: the bank needs at least ${MIN_PER_LABEL} usable herd and stray prompts`)
+      continue
+    }
+    await scheduleDay(client, daily)
+    for (const p of daily.prompts) runs.set(p.id, [...(runs.get(p.id) ?? []), day])
+    log.push(`planned ${day}: ${daily.prompts.map((p) => `${p.id} (${p.label})`).join(', ')}`)
+  }
+  return log
+}

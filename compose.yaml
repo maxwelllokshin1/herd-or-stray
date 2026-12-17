@@ -23,6 +23,7 @@ services:
       DAILY_AUTOLOAD: "1"
       DAILY_PREVIEW: "1"
       DAILY_TZ: America/New_York
+      # optional AI referee for answers nobody listed (see README / api/src/daily/judge.js)
     volumes:
       - ./api:/app
       - /app/node_modules

@@ -33,14 +33,20 @@ export function singular(text) {
  * spellings: [{ spelling (normalized), answerId, kind: 'name' | 'alias' | 'typo' }]
  * broad: normalized terms that are too broad
  */
+// Matches that fix the player's spelling, narrow a guess down to the listed
+// answer it's a kind of ("russian beet" -> Beet), or read it as a listed answer:
+// the game asks "Did you mean ...?" before locking these in.
+export const SUGGEST_VIA = new Set(['typo', 'general', 'fuzzy', 'ai'])
+
 export function makeMatcher(spellings, broad = []) {
+  const ai = new Map() // spellings the old AI referee matched to an answer
   const exact = new Map()
   const alias = new Map()
   const plural = new Map()
   const typo = new Map()
   for (const s of spellings) {
-    if (s.kind === 'typo') {
-      typo.set(s.spelling, s.answerId)
+    if (s.kind === 'typo' || s.kind === 'ai') {
+      ;(s.kind === 'typo' ? typo : ai).set(s.spelling, s.answerId)
       continue
     }
     ;(s.kind === 'name' ? exact : alias).set(s.spelling, s.answerId)
@@ -57,7 +63,95 @@ export function makeMatcher(spellings, broad = []) {
     const one = singular(text)
     if (plural.has(one)) return { result: 'match', answerId: plural.get(one), via: 'plural', text }
     if (typo.has(text)) return { result: 'match', answerId: typo.get(text), via: 'typo', text }
+    if (ai.has(text)) return { result: 'match', answerId: ai.get(text), via: 'ai', text }
     if (broadSet.has(text) || broadSet.has(one)) return { result: 'too_broad', text }
+    // 4. a kind of a listed answer counts as that answer ("monarch butterfly")
+    const kind = kindOf(one, plural)
+    if (kind) return { result: 'match', answerId: kind, via: 'general', text }
+    // 5. a slip of the keyboard on a longer word ("spagetti", "brocolli"),
+    //    also inside a longer guess ("monarch buterfly")
+    const near = closest(one, plural) ?? closestTail(one, plural)
+    if (near) return { result: 'match', answerId: near, via: 'fuzzy', text }
     return { result: 'not_listed', text }
   }
+}
+
+// Two-word names whose last word is a different thing: a hot dog is no dog.
+const NOT_A_KIND = new Set(
+  `hot dog|corn dog|prairie dog|sea dog|sea lion|mountain lion|ant lion|sea horse|sea cow|guinea pig|sea cucumber|sea urchin
+  |sea star|star fish|jelly fish|cat fish|lady bug|butter fly|dragon fly|fire fly|fruit fly|pine apple|egg plant|root beer
+  |ginger ale|cotton candy|egg roll|spring roll|hot pocket|french toast|water bear|koala bear|moon pie|sweet bread|ice berg
+  |horse radish|honey dew|water melon|grape fruit|star fruit|passion fruit|dragon fruit|bread fruit|jack fruit
+  |kiwi fruit|monkey bread|chicken nugget|chicken finger|buffalo wing|sea weed|sea shell|sea monkey|polar express|toy story`
+    .split('|')
+    .map((t) => t.trim()),
+)
+// Words that make something not the real thing ("toy car", "gummy bear").
+const NOT_REAL = new Set(['toy', 'fake', 'stuffed', 'plastic', 'rubber', 'gummy', 'teddy', 'cartoon', 'robot', 'lego'])
+
+// The listed answer a guess is a kind of, judged by its last words:
+// "monarch butterfly" -> Butterfly, "golden retriever" -> (alias "retriever") Dog.
+// The longest listed ending wins, so "mint chocolate chip" finds "chocolate chip".
+function kindOf(text, spellings) {
+  const words = text.split(' ')
+  for (let i = 1; i < words.length; i++) {
+    const tail = words.slice(i).join(' ')
+    if (!spellings.has(tail)) continue
+    if (words.slice(0, i).some((w) => NOT_REAL.has(w))) return null
+    if (NOT_A_KIND.has(`${words[i - 1]} ${tail}`)) return null
+    return spellings.get(tail)
+  }
+  return null
+}
+
+// A near-miss on the last word of a longer guess ("monarch buterfly").
+function closestTail(text, spellings) {
+  const words = text.split(' ')
+  if (words.length < 2 || NOT_REAL.has(words[0])) return null
+  return closest(words.at(-1), spellings)
+}
+
+// How many letters can be off: none for short words, where one letter turns
+// "beans" into "jeans", one from 6 letters, two from 10.
+export function slack(text) {
+  return text.length >= 10 ? 2 : text.length >= 6 ? 1 : 0
+}
+
+/** Edit distance with swapped neighbours counted as one edit. */
+export function distance(a, b, max = Infinity) {
+  if (Math.abs(a.length - b.length) > max) return max + 1
+  let prev2 = null
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j)
+  for (let i = 1; i <= a.length; i++) {
+    const row = [i]
+    let best = i
+    for (let j = 1; j <= b.length; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1
+      let d = Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + cost)
+      if (prev2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d = Math.min(d, prev2[j - 2] + 1)
+      row.push(d)
+      best = Math.min(best, d)
+    }
+    if (best > max) return max + 1
+    prev2 = prev
+    prev = row
+  }
+  return prev[b.length]
+}
+
+// The one answer a guess is a near-miss of, or null when none (or several) are.
+function closest(text, spellings) {
+  const max = slack(text)
+  if (!max) return null
+  let best = max + 1
+  let found = new Set()
+  for (const [spelling, id] of spellings) {
+    if (spelling[0] !== text[0]) continue // typos rarely hit the first letter
+    const d = distance(text, spelling, max)
+    if (d < best) {
+      best = d
+      found = new Set([id])
+    } else if (d === best) found.add(id)
+  }
+  return best <= max && found.size === 1 ? [...found][0] : null
 }

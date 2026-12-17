@@ -1,35 +1,25 @@
-// Share = that answer's frozen count / all counts for the prompt.
+// Every answer scores 1 to 100, measured against the most popular answer to
+// the same prompt (top):
 //
-// Share            Herd  Stray
-// 30% or more       100     10
-// 10% to < 30%       60     30
-// 3% to < 10%        30     60
-// under 3%           10    100
-
-const HERD = [100, 60, 30, 10]
-const STRAY = [10, 30, 60, 100]
-
-// Which row of the table. Integer maths, so 30 of 100 is exactly 30%.
-function band(count, total) {
-  if (count * 100 >= total * 30) return 0
-  if (count * 100 >= total * 10) return 1
-  if (count * 100 >= total * 3) return 2
-  return 3
-}
-
-export function score(label, count, total) {
-  if (!total || !count) return { share: 0, points: label === 'herd' ? 10 : 100 }
-  const row = band(count, total)
-  return { share: count / total, points: (label === 'herd' ? HERD : STRAY)[row] }
+//   Herd   the most popular answer scores 100; others score by how close
+//          they came to it (half as many people -> 50)
+//   Stray  the rarest answers score close to 100; the most popular scores 1
+//
+// An answer nobody has given yet counts as 0 people.
+export function score(label, count, total, top) {
+  const share = total ? count / total : 0
+  const near = top ? Math.min(1, count / top) : 0
+  const points = label === 'herd' ? Math.round(100 * near) : Math.round(100 * (1 - near))
+  return { share, points: Math.max(1, Math.min(100, points)) }
 }
 
 // Which animation plays for a result.
-//  Herd:  100 big flock with rams, 60/30 a few sheep, 10 alone
-//  Stray: 100 lone wolf, 60/30 the meadow's edge, 10 the woolly pile
+//  Herd:  90+ big flock with rams, 30+ a few sheep, below that alone
+//  Stray: 90+ lone wolf, 30+ the meadow's edge, below that the woolly pile
 export function outcome(label, points, timedOut = false) {
   if (timedOut) return 'timeout'
-  if (label === 'herd') return points === 100 ? 'flock' : points === 10 ? 'alone' : 'few'
-  return points === 100 ? 'wolf' : points === 10 ? 'pile' : 'edge'
+  if (label === 'herd') return points >= 90 ? 'flock' : points < 30 ? 'alone' : 'few'
+  return points >= 90 ? 'wolf' : points < 30 ? 'pile' : 'edge'
 }
 
 export const MAX_TOTAL = 500

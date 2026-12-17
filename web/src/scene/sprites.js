@@ -105,6 +105,30 @@ function tuft(rand, h) {
 }
 
 // ---- clouds -----------------------------------------------------------------
+// Cloud colours at each time of day (same order as SKIES in world.js):
+// [top, body, underside]. At sunset the sun is below the clouds, so their
+// bellies glow gold and their tops turn purple.
+export const CLOUD_TONES = [
+  ['#fff4ec', '#fbdcd8', '#d8b4cc'], // dawn
+  ['#ffffff', '#f6f9ff', '#c8dcf4'], // morning
+  ['#ffffff', '#ffffff', '#c8dcf4'], // midday
+  ['#fffaf0', '#fff0dc', '#d4d6e6'], // afternoon
+  ['#fff0d0', '#ffcfa0', '#ff9c78'], // golden hour
+  ['#9c5296', '#ff7c78', '#ffc650'], // sunset
+  ['#4a5890', '#38467c', '#2a3462'], // night
+].map((tones) => tones.map(px))
+
+// Paints one cloud shape in every time of day's colours. zone(x, y) gives
+// 0 (outside), 1 top, 2 body, 3 underside.
+function toned(w, h, zone) {
+  const zones = new Uint8Array(w * h)
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) zones[y * w + x] = zone(x, y)
+  return CLOUD_TONES.map((tones) => paint(w, h, (x, y) => {
+    const z = zones[y * w + x]
+    return z ? tones[z - 1] : 0
+  }))
+}
+
 function cloud(rand) {
   const w = 28 + ((rand() * 34) | 0)
   const h = 10 + ((rand() * 8) | 0)
@@ -112,12 +136,12 @@ function cloud(rand) {
     const r = 3 + rand() * (h * 0.55)
     return { x: r + rand() * (w - 2 * r), y: h - r * (0.6 + rand() * 0.4), r }
   })
-  return paint(w, h, (x, y) => {
-    const inside = puffs.some((p) => (x - p.x) ** 2 + ((y - p.y) * 1.2) ** 2 <= p.r * p.r)
-    if (!inside) return 0
-    const t = y / h
-    if (t > 0.75) return px('#c8dcf4')
-    return px('#ffffff')
+  const inside = (x, y) => puffs.some((p) => (x - p.x) ** 2 + ((y - p.y) * 1.2) ** 2 <= p.r * p.r)
+  return toned(w, h, (x, y) => {
+    if (!inside(x, y)) return 0
+    if (y / h > 0.72) return 3
+    // the top edge of each puff catches the light
+    return !inside(x, y - 2) ? 1 : 2
   })
 }
 
@@ -129,10 +153,9 @@ function mistWisp(rand) {
     const r = 2 + rand() * (h * 0.6)
     return { x: r + rand() * (w - 2 * r), y: h - r * (0.5 + rand() * 0.5), r }
   })
-  return paint(w, h, (x, y) => {
-    const inside = puffs.some((p) => ((x - p.x) / 2) ** 2 + (y - p.y) ** 2 <= p.r * p.r)
-    if (!inside) return 0
-    return px(y > h * 0.6 ? '#dce8f6' : '#ffffff')
+  return toned(w, h, (x, y) => {
+    if (!puffs.some((p) => ((x - p.x) / 2) ** 2 + (y - p.y) ** 2 <= p.r * p.r)) return 0
+    return y > h * 0.6 ? 3 : 2
   })
 }
 

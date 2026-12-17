@@ -55,5 +55,8 @@ export function sceneFor(daily, { feast = false } = {}) {
     }
   }
   const eaten = Math.round(herd * wolf)
-  return { target: { active: true, herd, wolf, lastRarity, feast, eaten }, effects }
+  // the sun moves on with every answered question; night falls for the feast
+  const answered = daily.questions.filter((q) => q.state === 'locked').length
+  const phase = feast ? 6 : answered
+  return { target: { active: true, herd, wolf, lastRarity, feast, eaten, phase }, effects }
 }

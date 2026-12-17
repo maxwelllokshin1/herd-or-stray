@@ -1,7 +1,7 @@
 import express from 'express'
 import { pool } from './db.js'
 import { migrate, autoload } from './setup.js'
-import { dailyRoutes } from './daily/routes.js'
+import { dailyRoutes, unlimitedRoutes, playerRoutes } from './daily/routes.js'
 import { startScheduler } from './daily/service.js'
 
 const app = express()
@@ -17,6 +17,8 @@ app.get('/api/health', async (_req, res) => {
 })
 
 app.use('/api/daily', dailyRoutes)
+app.use('/api/unlimited', unlimitedRoutes)
+app.use('/api/player', playerRoutes)
 
 await migrate()
 if (process.env.DAILY_AUTOLOAD === '1') await autoload()

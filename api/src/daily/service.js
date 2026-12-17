@@ -1,8 +1,10 @@
 import { randomInt } from 'node:crypto'
 import { pool, withTx } from '../db.js'
 import { gameDay } from './clock.js'
+import { planDays, readBank } from './content.js'
 import { score, outcome, MAX_TOTAL } from './scoring.js'
-import { makeMatcher } from './text.js'
+import { resolveGuess } from './guess.js'
+import { SUGGEST_VIA } from './text.js'
 
 export const TIME_LIMIT_MS = Number(process.env.DAILY_TIME_LIMIT_MS) || 20_000
 const GRACE_MS = 1500 // network slack on top of the visible timer
@@ -18,6 +20,14 @@ const GRACE_MS = 1500 // network slack on top of the visible timer
 export async function tick(now = new Date()) {
   const today = gameDay(now)
   const log = []
+
+  // keep today and the coming week scheduled
+  try {
+    const bank = await readBank()
+    log.push(...(await withTx((c) => planDays(c, bank, today))))
+  } catch (err) {
+    log.push(`planning failed: ${err.message}`)
+  }
 
   const { rows: toClose } = await pool.query(`SELECT day FROM dailies WHERE status = 'live' AND day < $1`, [today])
   for (const { day } of toClose) {
@@ -197,6 +207,7 @@ export async function state({ day: requested, playerId }) {
 export async function start({ day: requested, playerId, name }) {
   await withTx(async (c) => {
     const { day, preview } = await dayFor(c, requested)
+    if (!name && !preview) throw new GameError(400, 'Enter your name on the title screen first.')
     await c.query(
       `INSERT INTO plays (day, player_id, player_name, preview, question_order) VALUES ($1, $2, $3, $4, $5)
        ON CONFLICT (day, player_id) DO NOTHING`,
@@ -232,6 +243,16 @@ export async function open({ day: requested, playerId, position }) {
  * as a miss and the player tries again with the time left. Out of time -> 0.
  */
 export async function answer({ day: requested, playerId, position, text }) {
+  const receivedAt = Date.now() // looking up the answer takes a moment; that time isn't the player's
+  const input = String(text ?? '').slice(0, 80)
+  const promptId = await withTx(async (c) => {
+    const { day } = await dayFor(c, requested)
+    const q = (await questionsOf(c, day)).find((x) => x.position === position)
+    if (!q) throw new GameError(404, 'No such question')
+    return q.prompt_id
+  })
+  const m = await resolveGuess(promptId, input)
+
   return withTx(async (c) => {
     const { day, preview } = await dayFor(c, requested)
     const play = await findPlay(c, day, playerId)
@@ -247,7 +268,7 @@ export async function answer({ day: requested, playerId, position, text }) {
 
     if (row.locked_at) return reply({ status: 'locked' })
 
-    const elapsed = Date.now() - new Date(row.opened_at).getTime()
+    const elapsed = receivedAt - new Date(row.opened_at).getTime()
     if (elapsed > TIME_LIMIT_MS + GRACE_MS) {
       await c.query(`UPDATE play_answers SET locked_at = now(), timed_out = true, points = 0 WHERE play_id = $1 AND position = $2`, [
         play.id,
@@ -257,34 +278,36 @@ export async function answer({ day: requested, playerId, position, text }) {
     }
     const remainingMs = Math.max(0, TIME_LIMIT_MS - elapsed)
 
-    const spellings = await c.query('SELECT spelling, answer_id AS "answerId", kind FROM answer_spellings WHERE prompt_id = $1', [
-      q.prompt_id,
-    ])
-    const broad = await c.query('SELECT term FROM broad_terms WHERE prompt_id = $1', [q.prompt_id])
-    const m = makeMatcher(spellings.rows, broad.rows.map((r) => r.term))(String(text ?? '').slice(0, 80))
-
     if (m.result === 'empty') return reply({ status: 'retry', reason: 'empty', remainingMs })
     if (m.result !== 'match') {
       if (!preview) {
         await c.query(
           'INSERT INTO misses (day, prompt_id, play_id, input, normalized, reason) VALUES ($1, $2, $3, $4, $5, $6)',
-          [day, q.prompt_id, play.id, String(text).slice(0, 80), m.text, m.result],
+          [day, q.prompt_id, play.id, input, m.text, m.result],
         )
       }
-      return reply({ status: 'retry', reason: m.result, remainingMs })
+      return reply({ status: 'retry', reason: m.result, why: m.reason, remainingMs })
+    }
+
+    // a fixed spelling or a close answer: check with the player first
+    if (SUGGEST_VIA.has(m.via)) {
+      const { rows } = await c.query('SELECT name FROM answers WHERE id = $1', [m.answerId])
+      return reply({ status: 'suggest', suggestion: rows[0].name, remainingMs })
     }
 
     const counts = await countsFor(c, day, q.prompt_id)
     const total = counts.reduce((s, r) => s + r.count, 0)
-    // an answer added after the freeze still counts as the minimum, 1
-    const count = counts.find((r) => r.answer_id === m.answerId)?.count ?? 1
-    const { share, points } = score(q.label, count, total + (counts.some((r) => r.answer_id === m.answerId) ? 0 : 1))
+    const top = Math.max(0, ...counts.map((r) => r.count))
+    // an answer added after the day's counts were frozen counts with its own count
+    const frozen = counts.find((r) => r.answer_id === m.answerId)
+    const { rows: names } = await c.query('SELECT name, count FROM answers WHERE id = $1', [m.answerId])
+    const count = frozen?.count ?? names[0].count
+    const { share, points } = score(q.label, count, total + (frozen ? 0 : count), Math.max(top, count))
     await c.query(
       `UPDATE play_answers SET locked_at = now(), answer_id = $3, input = $4, share = $5, points = $6
        WHERE play_id = $1 AND position = $2`,
-      [play.id, position, m.answerId, String(text).slice(0, 80), share, points],
+      [play.id, position, m.answerId, input, share, points],
     )
-    const { rows: names } = await c.query('SELECT name FROM answers WHERE id = $1', [m.answerId])
     return reply({ status: 'locked', answer: names[0].name, share, points, outcome: outcome(q.label, points) })
   })
 }

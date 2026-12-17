@@ -1,0 +1,47 @@
+// Player settings, kept in this browser. Read them with useSettings() in
+// components or getSettings() anywhere else.
+import { useSyncExternalStore } from 'react'
+
+const KEY = 'herdSettings'
+
+export const NIGHT_CHOICES = [1, 3, 5, 10, 0] // 0 = keep going until you stop
+export const TIME_CHOICES = [10, 15, 20, 30, 45, 60] // seconds per question (unlimited)
+
+const DEFAULTS = {
+  nights: 3,
+  timeSeconds: 20,
+  sound: true,
+  tutorialOnStart: true,
+}
+
+function load() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY) ?? '{}')
+    const s = { ...DEFAULTS, ...saved }
+    if (!NIGHT_CHOICES.includes(s.nights)) s.nights = DEFAULTS.nights
+    if (!TIME_CHOICES.includes(s.timeSeconds)) s.timeSeconds = DEFAULTS.timeSeconds
+    return s
+  } catch {
+    return { ...DEFAULTS }
+  }
+}
+
+let current = load()
+const listeners = new Set()
+
+export const getSettings = () => current
+
+export function updateSettings(patch) {
+  current = { ...current, ...patch }
+  localStorage.setItem(KEY, JSON.stringify(current))
+  listeners.forEach((l) => l())
+}
+
+function subscribe(listener) {
+  listeners.add(listener)
+  return () => listeners.delete(listener)
+}
+
+export const useSettings = () => useSyncExternalStore(subscribe, getSettings)
+
+export const nightsLabel = (n) => (n === 0 ? 'Endless' : `${n} night${n === 1 ? '' : 's'}`)

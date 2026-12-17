@@ -31,7 +31,7 @@ function BirdFrame({ frame }) {
 }
 
 /**
- * A bird (ireland_bird.png) flies in from off screen, perches on
+ * A bird (sprites/bird) flies in from off screen, perches on
  * `getTarget()` for a few seconds (following it as it tilts or moves), then
  * flies off the other way.
  */
@@ -65,7 +65,7 @@ export function Bird({ getTarget, fontSize, onDone }) {
       id = setInterval(() => {
         tick++
         const perch = perchPoint()
-        const flap = frames[facing].fly[tick % 4]
+        const flap = frames[facing].fly[tick % frames[facing].fly.length]
         if (tick <= FLY_TICKS) {
           const t = tick / FLY_TICKS
           setView({
@@ -74,7 +74,7 @@ export function Bird({ getTarget, fontSize, onDone }) {
             frame: flap,
           })
         } else if (tick <= FLY_TICKS + PERCH_TICKS) {
-          setView({ ...perch, frame: frames[facing].perch[Math.random() < 0.25 ? 1 : 0] })
+          setView({ ...perch, frame: frames[facing].perch[Math.random() < 0.25 ? 1 : 0] ?? frames[facing].perch[0] })
         } else {
           leaving ??= perch
           const t = (tick - FLY_TICKS - PERCH_TICKS) / FLY_TICKS

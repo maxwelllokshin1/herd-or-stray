@@ -1,0 +1,149 @@
+.tutorial {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
+  box-sizing: border-box;
+  background: rgba(30, 27, 38, 0.55);
+  overflow-y: auto;
+}
+
+.tutorial__card {
+  width: min(520px, 100%);
+  box-sizing: border-box;
+  padding: 16px;
+  background: #fff6d8;
+  color: #2a1d3a;
+  border: 4px solid #2a1d3a;
+  box-shadow: inset 0 -6px 0 #e8d9a8, 0 6px 0 #2a1d3a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  outline: none;
+}
+
+.tutorial__card p,
+.tutorial__card h2 {
+  margin: 0;
+}
+
+.tutorial__step {
+  font-size: 0.8rem;
+}
+
+.tutorial__title {
+  font-size: 1.5rem;
+}
+
+.tutorial__text {
+  line-height: 1.4;
+}
+
+.tutorial__picture,
+.tutorial__placeholder {
+  width: 100%;
+  max-height: 38vh;
+  max-height: 38dvh;
+  border: 3px solid #2a1d3a;
+  box-sizing: border-box;
+}
+
+.tutorial__picture {
+  display: block;
+  object-fit: contain;
+  background: #e8d9a8;
+}
+
+.tutorial__placeholder {
+  aspect-ratio: 16 / 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  word-break: break-all;
+  border-style: dashed;
+  background: #f3e7c0;
+}
+
+.tutorial__dots {
+  display: flex;
+  gap: 6px;
+}
+
+.tutorial__dots span {
+  width: 10px;
+  height: 10px;
+  background: #e8d9a8;
+  border: 2px solid #2a1d3a;
+}
+
+.tutorial__dots span.is-current {
+  background: #ffd23a;
+}
+
+.tutorial__nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+
+.tutorial button {
+  border: 3px solid #2a1d3a;
+  padding: 8px 14px;
+  background: #ffd23a;
+  color: #2a1d3a;
+  cursor: pointer;
+  box-shadow: inset 0 -4px 0 #e09a10, 0 4px 0 #2a1d3a;
+}
+
+.tutorial button:active {
+  transform: translateY(4px);
+  box-shadow: inset 0 -4px 0 #e09a10;
+}
+
+.tutorial button:disabled {
+  visibility: hidden;
+}
+
+.tutorial__next {
+  font-size: 1.1rem;
+}
+
+/* bottom of the screen: skip the whole thing */
+.tutorial .tutorial__skip {
+  width: min(520px, 100%);
+  background: #fff6d8;
+  box-shadow: inset 0 -4px 0 #e8d9a8, 0 4px 0 #2a1d3a;
+}
+
+/* top-left "?" (the gear sits top-right) */
+.tutorial-button {
+  position: fixed;
+  top: max(12px, env(safe-area-inset-top));
+  left: max(12px, env(safe-area-inset-left));
+  z-index: 5;
+  width: 56px;
+  height: 56px;
+  font-size: 2rem;
+  line-height: 1;
+  border: 4px solid #2a1d3a;
+  background: #ffd23a;
+  color: #2a1d3a;
+  box-shadow: inset 0 -5px 0 #e09a10, 0 4px 0 #2a1d3a;
+  cursor: pointer;
+}
+
+.tutorial-button:active {
+  transform: translateY(4px);
+  box-shadow: inset 0 -5px 0 #e09a10;
+}

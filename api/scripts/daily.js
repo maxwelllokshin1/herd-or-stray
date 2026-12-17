@@ -1,25 +1,18 @@
 #!/usr/bin/env node
-// Tools for making and running the daily. Run inside the api container:
+// Tools for running the daily. Run inside the api container:
 //   docker compose exec api npm run daily -- <command>
 //
-//   suggest [n]     prompts that haven't run in the last 30 days (default 10)
-//   check <day>     run the checks on content/dailies/<day>.json
-//   load <day>...   load the prompt bank and schedule those days (must pass checks)
+//   check           run the checks on every prompt in content/prompts.json
+//   sync            load content/prompts.json into the database (keeps counts players added)
+//   plan [--redo]   make sure today and the next 7 days are scheduled (the server also does this every minute);
+//                   --redo picks every day that isn't live yet again (after big changes to the bank)
+//   show [day]      what's scheduled for a day (default: today)
 //   preview <day>   print the link to play a scheduled day on your phone
-//   report <day>    after the day: misses, timeouts, and whether the next week is ready
-//   tick            publish/close now instead of waiting for the minute timer
+//   report [day]    after the day: misses, timeouts, and whether the next week is ready
+//   tick            publish/close/plan now instead of waiting for the minute timer
 import { pool, withTx } from '../src/db.js'
 import { addDays, gameDay, isDay } from '../src/daily/clock.js'
-import {
-  MANUAL_CHECKS,
-  RECENT_DAYS,
-  checkDaily,
-  lastRunFor,
-  readBank,
-  runDays,
-  scheduleDay,
-  syncBank,
-} from '../src/daily/content.js'
+import { MANUAL_CHECKS, checkPrompt, planDays, readBank, readBlocked, syncBank } from '../src/daily/content.js'
 import { migrate } from '../src/setup.js'
 import { tick } from '../src/daily/service.js'
 
@@ -33,69 +26,42 @@ function fail(msg) {
   process.exit(1)
 }
 
-async function suggest(n = 10) {
+async function check() {
   const bank = await readBank()
-  const runs = await runDays(pool)
-  const today = gameDay()
-  const rows = bank
-    .map((p) => {
-      const ran = (runs.get(p.id) ?? []).sort()
-      const last = ran.filter((d) => d <= addDays(today, 60)).at(-1)
-      return { p, last }
-    })
-    .filter(({ last }) => !last || last < addDays(today, -RECENT_DAYS))
-    .sort((a, b) => (a.last ?? '').localeCompare(b.last ?? ''))
-    .slice(0, n)
-  if (!rows.length) return console.log('Every prompt has run recently: add new ones to content/prompts.json')
-  console.log(`Prompts not run in the last ${RECENT_DAYS} days (oldest first):\n`)
-  for (const { p, last } of rows) {
-    console.log(`  ${p.id.padEnd(16)} ${String(p.answers.length).padStart(3)} answers   last run: ${last ?? 'never'}`)
-    console.log(`    ${p.text}`)
+  const blocked = await readBlocked()
+  const problems = bank.flatMap((p) => checkPrompt(p, blocked))
+  const ids = new Set()
+  for (const p of bank) {
+    if (ids.has(p.id)) problems.push(`prompt id "${p.id}" is used twice`)
+    ids.add(p.id)
   }
-}
-
-async function check(day) {
-  const bank = await readBank()
-  const { daily, problems } = await checkDaily(day, { bank, lastRun: lastRunFor(day, await runDays(pool)) })
-  if (daily) {
-    const byId = new Map(bank.map((p) => [p.id, p]))
-    console.log(`\n${day}\n`)
-    for (const pick of daily.prompts ?? []) {
-      const p = byId.get(pick.id)
-      if (!p) continue
-      const total = p.answers.reduce((s, a) => s + (a.count | 0), 0)
-      console.log(`  [${pick.label.toUpperCase()}] ${p.text}`)
-      const list = [...p.answers].sort((a, b) => b.count - a.count)
-      console.log(`    ${list.map((a) => `${a.name} ${Math.round((a.count / total) * 100)}%`).join(', ')}\n`)
-    }
-  }
+  const herd = bank.filter((p) => p.label === 'herd').length
+  const stray = bank.filter((p) => p.label === 'stray').length
+  console.log(`${bank.length} prompts: ${herd} Herd, ${stray} Stray (about ${Math.floor(bank.length / 5)} days before repeats)\n`)
   console.log('Automatic checks:')
   if (problems.length) problems.forEach((p) => console.log(`  ✗ ${p}`))
-  else {
-    console.log('  ✓ 5 prompts, at least 2 Herd and 2 Stray, none run recently')
-    console.log('  ✓ every answer has a starting count of at least 1')
-    console.log('  ✓ no spelling points to two different answers')
-    console.log('  ✓ no blocked words')
-  }
+  else console.log('  ✓ every prompt has a label, answers with counts of at least 1, no spelling pointing to two answers, no blocked words')
   console.log('\nCheck these yourself:')
   MANUAL_CHECKS.forEach((m) => console.log(`  [ ] ${m}`))
   return problems.length === 0
 }
 
-async function load(list) {
-  const bank = await readBank()
-  await withTx(async (c) => {
-    await syncBank(c, bank)
-    const runs = await runDays(c)
-    for (const day of list) {
-      const { daily, problems } = await checkDaily(day, { bank, lastRun: lastRunFor(day, runs) })
-      if (problems.length) throw new Error(`${day} fails its checks (run: npm run daily -- check ${day})`)
-      const r = await scheduleDay(c, daily)
-      if (!r.ok) throw new Error(r.reason)
-      console.log(`scheduled ${day}`)
-    }
-  })
-  console.log('prompt bank loaded')
+async function show(day) {
+  const { rows } = await pool.query(
+    `SELECT d.status, dp.label, p.id, p.text,
+            (SELECT string_agg(a.name || ' ' || round(100.0 * a.count / t.total) || '%', ', ' ORDER BY a.count DESC)
+             FROM answers a, (SELECT sum(count) AS total FROM answers WHERE prompt_id = p.id) t
+             WHERE a.prompt_id = p.id) AS answers
+     FROM dailies d JOIN daily_prompts dp ON dp.day = d.day JOIN prompts p ON p.id = dp.prompt_id
+     WHERE d.day = $1 ORDER BY dp.position`,
+    [day],
+  )
+  if (!rows.length) return console.log(`Nothing scheduled for ${day}`)
+  console.log(`\n${day} (${rows[0].status})\n`)
+  for (const r of rows) {
+    console.log(`  [${r.label.toUpperCase()}] ${r.text}   (${r.id})`)
+    console.log(`    ${r.answers.length > 300 ? r.answers.slice(0, 300) + '...' : r.answers}\n`)
+  }
 }
 
 async function report(day) {
@@ -146,16 +112,21 @@ async function report(day) {
 try {
   await migrate()
   switch (cmd) {
-    case 'suggest':
-      await suggest(Number(args[0]) || 10)
-      break
     case 'check':
-      if (!args.length) fail('Usage: check <day>')
-      for (const d of days(args)) if (!(await check(d))) process.exitCode = 1
+      if (!(await check())) process.exitCode = 1
       break
-    case 'load':
-      if (!args.length) fail('Usage: load <day> [<day>...]')
-      await load(days(args))
+    case 'sync': {
+      if (!(await check())) fail('\nFix the problems above first.')
+      const bank = await readBank()
+      await withTx((c) => syncBank(c, bank))
+      console.log(`\nloaded ${bank.length} prompts`)
+      break
+    }
+    case 'plan':
+      console.log((await withTx(async (c) => planDays(c, await readBank(), gameDay(), undefined, { redo: args.includes('--redo') }))).join('\n') || 'the next week is already planned')
+      break
+    case 'show':
+      await show(days([args[0] ?? gameDay()])[0])
       break
     case 'preview':
       if (!args[0]) fail('Usage: preview <day>')
@@ -165,11 +136,12 @@ try {
     case 'report':
       await report(days([args[0] ?? addDays(gameDay(), -1)])[0])
       break
+      break
     case 'tick':
-      console.log((await tick()).join('\n') || 'nothing to publish or close')
+      console.log((await tick()).join('\n') || 'nothing to do')
       break
     default:
-      console.log('Commands: suggest, check <day>, load <day>..., preview <day>, report [day], tick')
+      console.log('Commands: check, sync, plan [--redo], show [day], preview <day>, report [day], tick')
   }
 } catch (err) {
   console.error(err.message)

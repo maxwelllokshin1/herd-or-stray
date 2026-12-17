@@ -1,4 +1,5 @@
 import fartUrl from '../assets/sounds/fart.mp3'
+import { getSettings } from '../settings/settings'
 
 // Web Audio instead of <audio>: once the context is unlocked by a tap it can
 // play from a timer (our hold delay), which mobile Safari otherwise blocks.
@@ -24,6 +25,7 @@ for (const type of ['pointerdown', 'pointerup', 'touchend', 'keydown']) {
 }
 
 export function playFart() {
+  if (!getSettings().sound) return
   if (!ctx) {
     new Audio(fartUrl).play().catch(() => {})
     return

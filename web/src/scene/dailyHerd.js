@@ -4,139 +4,33 @@
 //                (more for a more popular answer)
 //  Stray answer  you wander away from the flock and the zipper on your sheep
 //                costume opens (more for a rarer answer), showing the wolf inside
-//  End of day    the wolf bursts out and eats sheep: how many depends on how
-//                much wolf is showing, and it gets fatter with every one
-import { canvas, flipped, px } from './pixels'
-import { MAX_FAT, WOLF_FUR, wolfFrames } from './wolf'
+//  End of day    the wolf bursts out of the costume. It snaps up a few sheep
+//                in the flock first, then the rest scatter and it runs down
+//                stragglers until it has eaten its share (how many depends on
+//                how much wolf is showing); it gets fatter with every one. The
+//                sheep that get away run clean off the meadow (the ones on the
+//                hills behind too, see Pasture.jsx), leaving the wolf alone,
+//                still hungry, looking around for more.
+import { MAX_FAT, costumeFrame, fatFrame } from './wolf'
+import { FEET, frameOf, nextMood, randomBreed } from './flockArt'
 
-const SHEEP_FEET = 26 // rows from the top of a sheep/wolf sprite to below its feet
+// flock states -> the animation each one plays (see flockArt.js)
+const MOOD_OF = { walk: 'walking', look: 'idle', sniff: 'sniff', graze: 'eating' }
+const STATE_OF = { walking: 'walk', idle: 'look', sniff: 'sniff', eating: 'graze' }
 const ROWS = 4
 const SHEEP_SPEED = 0.45
 const PLAYER_SPEED = 0.5
 const UNZIP_SPEED = 0.004 // costume fraction per step (a full unzip takes ~4s)
-const CHOMP_STEPS = 30
+const CHOMP_STEPS = 22
+const HUNT_SPEED = 1.9 // the wolf on the hunt: faster than any sheep
+const FLEE_SPEED = [1.05, 1.4] // sheep that get away
+const STRAGGLER_SPEED = 0.55 // the ones the wolf will catch
+// of the sheep it eats, about this share are caught before the flock scatters
+const PACK_SHARE = 0.6
+const OFF = 8 // how far past the edge of the meadow fleeing sheep run
+export const packCount = (eaten) => (eaten <= 1 ? eaten : Math.ceil(eaten * PACK_SHARE))
 
 const arrived = (a) => Math.abs(a.x - a.tx) < 0.01
-
-// ---- the costume: your sheep sprite with a zipper along its side ----------
-
-const ZIP_HEAD = 20 // the zipper runs along the fleece from behind the head...
-const ZIP_TAIL = 3 // ...to the tail (columns of the right-facing sprite)
-const ZIP_ROW = 14 // ...through the middle of the body
-const TEETH = [px('#3a3a3a'), px('#e0b030')]
-const PULL = px('#ffd23a')
-const FUR = px(WOLF_FUR.grey)
-const FUR_DARK = px(WOLF_FUR.dark)
-const EYE = px(WOLF_FUR.eye)
-const FANG = px('#ffffff')
-const INK = px('#1e1b26')
-
-const pixelsOf = new WeakMap()
-function readPixels(frame) {
-  if (!pixelsOf.has(frame)) {
-    const g = frame.getContext('2d', { willReadFrequently: true })
-    pixelsOf.set(frame, new Uint32Array(g.getImageData(0, 0, frame.width, frame.height).data.buffer.slice(0)))
-  }
-  return pixelsOf.get(frame)
-}
-
-/** The sheep frame with the zipper opened by f (0 = shut, 1 = all the way). */
-function costume(frame, f) {
-  const N = frame.width
-  const src = readPixels(frame)
-  const out = src.slice()
-  const at = (x, y) => (x >= 0 && y >= 0 && x < N && y < N ? y * N + x : -1)
-  const set = (x, y, c) => {
-    const i = at(x, y)
-    if (i >= 0) out[i] = c
-  }
-  const solid = (x, y) => at(x, y) >= 0 && src[at(x, y)] >>> 24 > 0
-  // the body bobs up a pixel while walking: follow it
-  let top = 0
-  while (top < N && !solid(12, top)) top++
-  const row = ZIP_ROW + (top - 4)
-  const pull = ZIP_HEAD - f * (ZIP_HEAD - ZIP_TAIL)
-  const openAt = (x) => (x < pull ? -1 : 0.5 + 6 * f * ((x - pull) / (ZIP_HEAD - pull + 0.001)) ** 0.7)
-  // inside the fleece (not on its dark outline)
-  const inner = (x, y) => solid(x, y) && solid(x - 1, y) && solid(x + 1, y) && solid(x, y - 1) && solid(x, y + 1)
-
-  for (let x = ZIP_TAIL; x <= ZIP_HEAD; x++) {
-    const hw = openAt(x)
-    if (hw < 0) {
-      if (inner(x, row)) set(x, row, TEETH[x & 1]) // closed teeth
-      continue
-    }
-    for (let dy = -Math.ceil(hw) - 1; dy <= Math.ceil(hw) + 1; dy++) {
-      const y = row + dy
-      if (!inner(x, y)) continue
-      if (Math.abs(dy) <= hw) set(x, y, Math.abs(dy) < hw * 0.35 && hw > 2 ? FUR_DARK : FUR)
-      else set(x, y, TEETH[(x + y) & 1]) // teeth along both edges of the gap
-    }
-  }
-  if (f > 0 && f < 1) {
-    // the pull tab
-    const x = Math.round(pull)
-    set(x - 1, row - 1, INK)
-    set(x, row - 1, PULL)
-    set(x, row, PULL)
-    set(x, row + 1, PULL)
-    set(x, row + 2, INK)
-    set(x + 1, row, INK)
-  }
-  if (f >= 0.35) {
-    // wolf ears push up through the wool behind the head
-    for (const ex of [ZIP_HEAD - 6, ZIP_HEAD - 2]) {
-      let y0 = 0
-      while (y0 < N && !solid(ex, y0)) y0++
-      set(ex - 1, y0, INK)
-      set(ex - 1, y0 - 1, INK)
-      set(ex, y0, FUR)
-      set(ex, y0 - 1, FUR)
-      set(ex, y0 - 2, INK)
-      set(ex + 1, y0, FUR)
-      set(ex + 1, y0 - 1, INK)
-      set(ex + 2, y0, INK)
-    }
-  }
-  if (f >= 0.5) {
-    // a yellow eye in the gap, then a toothy grin
-    set(ZIP_HEAD - 3, row - 1, EYE)
-    set(ZIP_HEAD - 2, row - 1, EYE)
-    set(ZIP_HEAD - 1, row - 1, INK)
-  }
-  if (f >= 0.75) {
-    for (let x = ZIP_HEAD - 5; x <= ZIP_HEAD - 1; x++) set(x, row + 2, x & 1 ? FANG : INK)
-  }
-  const c = canvas(N, N)
-  const g = c.getContext('2d')
-  const img = g.createImageData(N, N)
-  new Uint32Array(img.data.buffer).set(out)
-  g.putImageData(img, 0, 0)
-  return c
-}
-
-// the empty sheep costume left lying on the grass
-function fleecePile() {
-  const w = 22
-  const h = 7
-  const c = canvas(w, h)
-  const g = c.getContext('2d')
-  const img = g.createImageData(w, h)
-  const cells = new Uint32Array(img.data.buffer)
-  const inside = (x, y) => ((x + 0.5 - 11) / 10.5) ** 2 + ((y + 0.5 - 7) / 6) ** 2 <= 1
-  for (let y = 0; y < h; y++) {
-    for (let x = 0; x < w; x++) {
-      if (!inside(x, y)) continue
-      const edge = !inside(x - 1, y) || !inside(x + 1, y) || !inside(x, y - 1)
-      cells[y * w + x] = edge ? INK : (x + y * 3) % 5 === 0 ? px('#a7a7a7') : px('#e3e3e3')
-    }
-  }
-  for (let x = 15; x < 20; x++) for (let y = 3; y < 6; y++) if (inside(x, y)) cells[y * w + x] = px('#b4a780') // the face
-  cells[4 * w + 17] = INK
-  for (let x = 4; x < 14; x++) cells[2 * w + x] = TEETH[x & 1] // the open zipper
-  g.putImageData(img, 0, 0)
-  return c
-}
 
 function drawMarker(g, x, y) {
   g.fillStyle = '#1e1b26'
@@ -156,10 +50,8 @@ function drawMarker(g, x, y) {
 
 // ---- the daily on the meadow ----------------------------------------------
 
-export function createDailyHerd({ world, sheepArt, rand, from = [] }) {
+export function createDailyHerd({ world, wolfArt, flockArt, rand, from = [] }) {
   const between = (a, b) => a + rand() * (b - a)
-  const costumes = new Map()
-  const fleece = fleecePile()
   let geo
   let flock = []
   let player
@@ -169,78 +61,112 @@ export function createDailyHerd({ world, sheepArt, rand, from = [] }) {
   let task = null
   let shown = null
   let time = 0
+  // the wolf is out for the feast: 'run' as it happens, 'gone' after a reload
+  // (every sheep has already fled). The meadow's background sheep follow it.
+  let panic = false
+  // the flock is a loose group around a centre that drifts across the meadow
+  const herd = { cx: 0, tcx: 0, retarget: 0 }
 
   function layout(w) {
     const { W, H, groundY } = w
     const gap = Math.max(3, Math.floor((H - groundY - 4) / (ROWS + 1)))
     const lines = Array.from({ length: ROWS }, (_, r) => groundY + 1 + r * gap)
-    const crowdMax = Math.max(24, Math.round(W * 0.5) - 24)
-    const cx = (-10 + crowdMax) / 2
-    const slots = []
-    for (let r = 0; r < ROWS; r++) {
-      for (let x = -10 + (r % 2) * 4; x <= crowdMax; x += 9) slots.push({ x, line: lines[r], r })
-    }
-    // fill from the middle of the crowd outwards
-    slots.sort((a, b) => Math.abs(a.x - cx) + Math.abs(a.r - 1.5) * 5 - (Math.abs(b.x - cx) + Math.abs(b.r - 1.5) * 5))
     const front = Math.min(H - 2, groundY + 1 + ROWS * gap)
-    const homeX = Math.round(cx)
-    const maxX = W - 34
-    geo = { W, H, slots, front, homeX, awayX: (r) => Math.round(homeX + (0.3 + 0.7 * r) * Math.max(0, maxX - homeX)) }
+    geo = { W, H, lines, front, minX: -6, maxX: W - 28 }
+    herd.cx = herd.tcx = Math.round(W * 0.5) - 16
   }
   layout(world)
 
-  const slotFor = (i) => {
-    const s = geo.slots[i % geo.slots.length]
-    const layer = Math.floor(i / geo.slots.length) // more sheep than room: pack them in tighter
-    return { x: s.x + layer * 3, line: s.line + layer }
+  const clampX = (x) => Math.max(geo.minX, Math.min(geo.maxX, x))
+  // the flock grazes all over the meadow, not bunched up on one side
+  const spread = () => geo.W * 0.46
+  const spotNear = () => clampX(herd.cx + between(-1, 1) * spread())
+  const randomLine = () => geo.lines[Math.floor(rand() * geo.lines.length)]
+  // you stray towards whichever side of the flock has more room
+  const awayX = (rarity) => {
+    const side = herd.cx + 16 < geo.W / 2 ? 1 : -1
+    const edge = side > 0 ? geo.maxX : geo.minX
+    const start = herd.cx + side * (spread() + 6)
+    return Math.round(clampX(start + (edge - start) * (0.25 + 0.75 * rarity)))
   }
 
-  const newSheep = (i, start) => {
-    const slot = slotFor(i)
-    return { x: start?.x ?? slot.x, line: slot.line, tx: slot.x, dir: 1, delay: 0, moving: false, turnAt: Math.floor(between(200, 900)) }
-  }
+  const newSheep = (x) => ({
+    x,
+    tx: x,
+    line: randomLine(),
+    tline: 0,
+    dir: rand() < 0.5 ? 1 : -1,
+    breed: randomBreed(rand, flockArt),
+    state: 'graze',
+    timer: Math.floor(between(60, 400)),
+    phase: Math.floor(rand() * 48),
+    delay: 0,
+    moving: false,
+  })
 
-  const newPlayer = (x) => ({ x, tx: x, dir: 1, f: 0, mode: 'sheep', fat: 0, chomp: 0, moving: false, line: geo.front })
+  const newPlayer = (x) => ({ x, tx: x, dir: 1, f: 0, mode: 'sheep', fat: 0, chomp: 0, prowl: 0, moving: false, line: geo.front })
 
   // jump straight to a target (first load, or after a resize)
   function snap(t) {
     const eaten = t.feast ? t.eaten : 0
-    flock = Array.from({ length: Math.max(0, t.herd - eaten) }, (_, i) => newSheep(i + eaten))
-    const x = t.wolf > 0 && !t.feast ? geo.awayX(t.lastRarity ?? 0.5) : geo.homeX
+    flock = []
+    // after the feast the ones that got away are long gone
+    if (eaten === 0) for (let i = 0; i < t.herd; i++) flock.push(newSheep(spotNear()))
+    panic = eaten > 0 ? 'gone' : false
+    const x = t.wolf > 0 && !t.feast ? awayX(t.lastRarity ?? 0.5) : clampX(herd.cx)
     player = newPlayer(x)
     player.f = t.wolf
     if (t.wolf >= 0.999 || (t.feast && t.eaten > 0)) {
       player.mode = 'wolf'
       player.fat = Math.min(MAX_FAT, Math.ceil(eaten / 2.5))
-      pile = { x: x + 4 }
+      pile = { x, dir: player.dir }
     }
     queue = []
     task = null
   }
 
   // ---- tasks, run one after another ----
-  const walkTo = (x) => ({
-    start: () => (player.tx = Math.max(-4, Math.min(geo.W - 30, x))),
+  const walkTo = (getX) => ({
+    start: () => (player.tx = clampX(getX())),
     step: () => arrived(player),
   })
+
+  // the wolf trots back into the middle of the flock before the feast
+  const sneakIn = () => ({
+    start() {
+      player.tx = clampX(herd.cx)
+      player.sneaking = true
+    },
+    step() {
+      if (!arrived(player)) return false
+      player.sneaking = false
+      return true
+    },
+  })
+
+  const wait = (steps) => ({ step: () => --steps <= 0 })
 
   const spawn = (n) => ({
     start() {
       for (let k = 0; k < n; k++) {
-        const s = newSheep(flock.length)
-        const fromLeft = rand() < 0.7 // most come from the far side of the flock
-        s.x = fromLeft ? -34 - k * 6 : geo.W + 4 + k * 6
+        // run in from the nearer edge to a spot in the flock
+        const fromLeft = herd.cx + 16 < geo.W / 2 ? rand() < 0.75 : rand() < 0.25
+        const s = newSheep(fromLeft ? -34 - k * 6 : geo.W + 4 + k * 6)
+        s.tx = spotNear()
+        s.state = 'walk'
+        s.running = true // newcomers run in, then settle down to walk
+        s.timer = 99999
         s.delay = k * 18
         flock.push(s)
       }
     },
-    step: () => flock.every((s) => arrived(s) && s.delay <= 0),
+    step: () => flock.every((s) => s.state !== 'walk' || s.timer < 99999),
   })
 
   const reveal = () => {
     player.mode = 'wolf'
     player.f = 1
-    pile = { x: player.x + 4 }
+    pile = { x: player.x, dir: player.dir }
     puff(player.x + 16, player.line - 14, 30)
   }
 
@@ -253,46 +179,132 @@ export function createDailyHerd({ world, sheepArt, rand, from = [] }) {
     },
   })
 
+  // the wolf eats `eaten` sheep: first in the flock, then the ones running away
   const feast = (eaten) => {
-    let left = eaten
-    let total = 0
+    let stage = 'burst'
+    let toPack = 0
     let prey = null
+    let pause = 0
+    const eat = () => {
+      puff(prey.x + 16, prey.line - 12, 22)
+      flock = flock.filter((s) => s !== prey)
+      player.fat = Math.min(MAX_FAT, Math.ceil(++player.eaten / 2.5))
+      prey = null
+    }
+    const nearest = (list) => list.reduce((a, b) => (Math.abs(a.x - player.x) < Math.abs(b.x - player.x) ? a : b))
+    // the hunt: run at the prey (even a moving one), stop with the head over it, chomp
+    const hunt = () => {
+      if (player.chomp > 0) {
+        if (--player.chomp === 0) eat()
+        return false
+      }
+      const side = prey.x < player.x ? 14 : -14
+      player.tx = clampX(prey.x + side)
+      if (Math.abs(player.x - player.tx) > 2.5) return false
+      player.x = player.tx
+      player.dir = prey.x < player.x ? -1 : 1
+      prey.state = 'look' // caught
+      prey.tx = prey.x
+      prey.timer = 99999
+      prey.delay = 0
+      player.chomp = CHOMP_STEPS
+      return false
+    }
+    const scatter = () => {
+      // the ones still to be eaten are the slowest, nearest the wolf
+      const byNear = [...flock].sort((a, b) => Math.abs(a.x - player.x) - Math.abs(b.x - player.x))
+      const stragglers = new Set(byNear.slice(0, eaten - player.eaten))
+      for (const s of flock) {
+        const away = s.x + 16 >= player.x + 16 ? 1 : -1
+        const edge = away > 0 ? geo.W + OFF : -32 - OFF // right off the meadow
+        s.state = 'walk'
+        s.running = true
+        s.fled = true
+        s.timer = 99999
+        s.delay = Math.floor(between(0, 14))
+        s.tline = randomLine()
+        if (stragglers.has(s)) {
+          s.straggler = true
+          s.speed = STRAGGLER_SPEED
+          s.tx = clampX(s.x + (edge - s.x) * between(0.25, 0.45)) // tires out partway
+        } else {
+          s.speed = between(...FLEE_SPEED)
+          s.tx = edge
+        }
+      }
+    }
     return {
       step() {
-        if (player.mode === 'sheep') {
-          if (eaten === 0) return true
-          // any wolf showing at all bursts out to eat
-          player.f = Math.min(1, player.f + 0.02)
-          if (player.f >= 1) reveal()
-          return false
-        }
-        if (player.chomp > 0) {
-          if (--player.chomp === 0) {
-            puff(prey.x + 16, prey.line - 12, 22)
-            flock = flock.filter((s) => s !== prey)
-            total++
-            left--
-            player.fat = Math.min(MAX_FAT, Math.ceil(total / 2.5))
-            prey = null
+        if (stage === 'burst') {
+          if (eaten === 0 && player.mode === 'sheep') return true
+          // any wolf showing at all bursts out
+          if (player.mode === 'sheep') {
+            player.f = Math.min(1, player.f + 0.02)
+            if (player.f < 1) return false
+            reveal()
           }
+          player.eaten = 0
+          player.hunting = true
+          panic = 'run'
+          toPack = Math.min(packCount(eaten), flock.length)
+          // the flock freezes in fright, staring at the wolf
+          for (const s of flock) {
+            s.state = 'look'
+            s.timer = 99999
+            s.tx = s.x
+            s.dir = player.x > s.x ? 1 : -1
+          }
+          pause = 40
+          stage = 'pack'
           return false
         }
-        if (prey && !arrived(player)) return false
-        if (prey) {
-          player.dir = prey.x < player.x ? -1 : 1
-          player.chomp = CHOMP_STEPS
-          return false
+        if (pause > 0) return --pause < 0
+        if (stage === 'pack') {
+          if (!prey && player.eaten >= toPack) {
+            stage = 'chase'
+            scatter()
+            return false
+          }
+          prey ??= nearest(flock)
+          return hunt()
         }
-        if (left <= 0 || !flock.length) {
-          player.tx = geo.homeX
-          return true
+        if (stage === 'chase') {
+          if (!prey) {
+            const left = flock.filter((s) => s.straggler)
+            if (player.eaten >= eaten || !left.length) {
+              stage = 'done'
+              // any left over run off too
+              for (const s of left) {
+                s.straggler = false
+                s.speed = between(...FLEE_SPEED)
+                s.tx = s.x + 16 >= player.x + 16 ? geo.W + OFF : -32 - OFF
+              }
+              player.hunting = false
+              player.tx = clampX(geo.W * 0.5 - 16)
+              return false
+            }
+            prey = nearest(left)
+          }
+          return hunt()
         }
-        prey = flock.reduce((a, b) => (Math.abs(a.x - player.x) < Math.abs(b.x - player.x) ? a : b))
-        // stop with the wolf's head over the sheep
-        player.tx = Math.max(-4, Math.min(geo.W - 30, prey.x + (prey.x < player.x ? 14 : -14)))
-        return false
+        return arrived(player)
       },
     }
+  }
+
+  // after the feast the wolf is still hungry: it keeps glancing about, eyeing
+  // the sheep that got away, and now and then pads a few steps after them
+  function prowl() {
+    if (player.moving || --player.prowl > 0) return
+    if (rand() < 0.25) {
+      player.tx = clampX(player.x + between(-48, 48))
+      player.prowl = Math.floor(between(20, 50))
+      return
+    }
+    const survivor = flock.length && rand() < 0.4 ? flock[Math.floor(rand() * flock.length)] : null
+    player.dir = survivor ? (survivor.x < player.x ? -1 : 1) : -player.dir
+    // a quick double-take now and then, otherwise a longer stare
+    player.prowl = Math.floor(rand() < 0.3 ? between(12, 24) : between(40, 110))
   }
 
   function puff(x, y, n) {
@@ -302,6 +314,51 @@ export function createDailyHerd({ world, sheepArt, rand, from = [] }) {
     }
   }
 
+  const move = (a, v) => {
+    const dx = a.tx - a.x
+    a.moving = Math.abs(dx) > v
+    if (a.moving) {
+      a.x += Math.sign(dx) * v
+      a.dir = Math.sign(dx)
+    } else a.x = a.tx
+  }
+
+  function updateSheep(s) {
+    if (s.delay > 0) {
+      s.delay--
+      return
+    }
+    if (s.state === 'walk') {
+      move(s, s.speed ?? (s.running ? SHEEP_SPEED * 2.4 : SHEEP_SPEED))
+      if (s.tline) s.line += Math.sign(s.tline - s.line) * Math.min(0.15, Math.abs(s.tline - s.line))
+      if (!s.moving && (!s.tline || s.line === s.tline)) {
+        s.state = 'look' // walking -> idle (the ones that got away cower)
+        s.running = false
+        s.speed = undefined
+        s.timer = Math.floor(between(60, 260))
+      }
+      return
+    }
+    if (s.fled || --s.timer > 0) return
+    // wandered too far from the flock: walk back
+    if (Math.abs(s.x - herd.cx) > spread() + 8) {
+      s.state = 'walk'
+      s.tx = spotNear()
+      s.tline = 0
+      s.timer = 0
+      return
+    }
+    // idle -> walking or sniff, sniff -> eating, eating -> idle
+    const next = nextMood(MOOD_OF[s.state], rand)
+    s.state = STATE_OF[next.mood]
+    s.timer = next.steps
+    if (s.state === 'walk') {
+      s.tx = spotNear()
+      s.tline = rand() < 0.5 ? randomLine() : 0
+      s.timer = 0
+    } else if (s.state === 'look' && rand() < 0.5) s.dir *= -1
+  }
+
   // ---- public ----
   return {
     setTarget(t) {
@@ -309,21 +366,28 @@ export function createDailyHerd({ world, sheepArt, rand, from = [] }) {
         const fresh = !t.feast && t.wolf === 0 && t.herd <= 3
         if (fresh) {
           // the meadow sheep you were watching gather into your flock
-          player = newPlayer(from[1]?.x ?? geo.homeX)
-          player.tx = geo.homeX
+          player = newPlayer(from[1]?.x ?? herd.cx)
+          player.tx = clampX(herd.cx)
           flock = Array.from({ length: t.herd }, (_, i) => {
-            const s = newSheep(i)
-            s.x = from[0] && i === 0 ? from[0].x : rand() < 0.5 ? -34 - i * 10 : geo.W + 4 + i * 10
+            const s = newSheep(from[0] && i === 0 ? from[0].x : rand() < 0.5 ? -34 - i * 10 : geo.W + 4 + i * 10)
+            s.state = 'walk'
+            s.tx = spotNear()
             return s
           })
         } else snap(t)
         shown = t
         return
       }
-      if (t.herd > shown.herd) queue.push(walkTo(geo.homeX), spawn(t.herd - shown.herd))
-      if (t.wolf > shown.wolf + 1e-6) queue.push(walkTo(geo.awayX(t.lastRarity ?? 0.5)), unzip(t.wolf))
-      if (t.feast && !shown.feast) queue.push(feast(t.eaten))
+      if (t.herd > shown.herd) queue.push(walkTo(() => herd.cx), spawn(t.herd - shown.herd))
+      if (t.wolf > shown.wolf + 1e-6) queue.push(walkTo(() => awayX(t.lastRarity ?? 0.5)), unzip(t.wolf))
+      // night falls, the wolf sneaks into the middle of the flock, then bursts out
+      if (t.feast && !shown.feast) queue.push(wait(150), sneakIn(), feast(t.eaten))
       shown = t
+    },
+
+    /** false, 'run' (the wolf just burst out) or 'gone' (every sheep has fled). */
+    get panic() {
+      return panic
     },
 
     relayout(w) {
@@ -339,27 +403,18 @@ export function createDailyHerd({ world, sheepArt, rand, from = [] }) {
       }
       if (task && task.step()) task = null
 
-      const speed = player.mode === 'wolf' ? 0.8 - player.fat * 0.08 : PLAYER_SPEED
-      const move = (a, v) => {
-        const dx = a.tx - a.x
-        a.moving = Math.abs(dx) > v
-        if (a.moving) {
-          a.x += Math.sign(dx) * v
-          a.dir = Math.sign(dx)
-        } else a.x = a.tx
+      // the flock's centre wanders slowly while nothing else is going on
+      if (--herd.retarget <= 0) {
+        herd.tcx = clampX(between(geo.W * 0.4, geo.W * 0.6) - 16)
+        herd.retarget = Math.floor(between(900, 1800))
       }
-      move(player, speed)
-      for (const s of flock) {
-        if (s.delay > 0) {
-          s.delay--
-          continue
-        }
-        move(s, SHEEP_SPEED)
-        if (!s.moving && --s.turnAt <= 0) {
-          s.dir *= -1 // idle sheep look about now and then
-          s.turnAt = Math.floor(between(200, 900))
-        }
-      }
+      if (!task) herd.cx += Math.sign(herd.tcx - herd.cx) * Math.min(0.08, Math.abs(herd.tcx - herd.cx))
+
+      if (player.mode === 'wolf' && shown?.feast && !task && !queue.length) prowl()
+      move(player, player.hunting ? HUNT_SPEED : player.sneaking ? 1.1 : player.mode === 'wolf' ? 1.2 - player.fat * 0.1 : PLAYER_SPEED)
+      for (const s of flock) updateSheep(s)
+      // the ones that fled are gone once they're off the meadow
+      flock = flock.filter((s) => !s.fled || s.straggler || (s.x > -32 - OFF + 1 && s.x < geo.W + OFF - 1))
       for (const p of puffs) {
         p.x += p.vx
         p.y += p.vy
@@ -377,37 +432,35 @@ export function createDailyHerd({ world, sheepArt, rand, from = [] }) {
         list.push({
           y: s.line,
           draw(g) {
-            const art = sheepArt[s.dir]
-            const frame = s.moving ? art.run[Math.floor((time + s.line * 3) / 8) % 4] : art.run[3]
-            g.drawImage(frame, Math.round(s.x), s.line - SHEEP_FEET)
+            const mood = s.state === 'walk' && s.delay > 0 ? 'idle' : MOOD_OF[s.state]
+            g.drawImage(frameOf(flockArt, s.breed, s.dir, mood, time, s.phase), Math.round(s.x), Math.round(s.line) - FEET)
           },
         })
       }
-      if (pile) list.push({ y: player.line - 0.5, draw: (g) => g.drawImage(fleece, Math.round(pile.x), player.line - fleece.height) })
+      if (pile) {
+        const skin = wolfArt[pile.dir].skin
+        list.push({ y: player.line - 0.5, draw: (g) => g.drawImage(skin, Math.round(pile.x), player.line - wolfArt.skinFeet) })
+      }
       list.push({
         y: player.line,
         draw(g) {
           const x = Math.round(player.x)
-          const top = player.line - SHEEP_FEET
+          const art = wolfArt[player.dir]
+          const step = Math.floor(time / 8) % 2 // a bounce while trotting
+          let top
           if (player.mode === 'wolf') {
-            const art = wolfFrames(player.fat)[player.dir]
-            const frame = player.chomp
-              ? Math.floor(player.chomp / 8) % 2
-                ? art.howl
-                : art.stand
-              : player.moving
-                ? art.run[Math.floor(time / 8) % 2]
-                : art.stand
-            g.drawImage(frame, x, top)
+            top = player.line - wolfArt.feet
+            if (player.chomp) {
+              // head down on the sheep, bobbing as it chews
+              g.drawImage(fatFrame(art.fat, player.fat), x, top + (Math.floor(player.chomp / 6) % 2))
+            } else if (player.moving && player.fat === 0) g.drawImage(art.run[Math.floor(time / 8) % art.run.length], x, top)
+            else if (player.moving) {
+              // too full to stretch out: a heavy waddle
+              g.drawImage(fatFrame(art.fat, player.fat), x, top - step)
+            } else g.drawImage(fatFrame(art.fat, player.fat), x, top)
           } else {
-            const i = player.moving ? Math.floor(time / 8) % 4 : 3
-            const q = Math.round(player.f * 40)
-            const key = `${i}:${q}:${player.dir}`
-            if (!costumes.has(key)) {
-              const c = costume(sheepArt[1].run[i], q / 40)
-              costumes.set(key, player.dir === 1 ? c : flipped(c))
-            }
-            g.drawImage(costumes.get(key), x, top)
+            top = player.line - wolfArt.costumeFeet
+            g.drawImage(costumeFrame(art.costume, player.f), x, top - (player.moving ? step : 0))
           }
           drawMarker(g, x + 16, top - 2 + (Math.floor(time / 24) % 2))
         },

@@ -48,14 +48,6 @@
 }
 
 .daily-card__hint,
-.daily-card__message {
-  min-height: 1.3em;
-}
-
-.daily-card__message {
-  color: #c2361f;
-}
-
 .daily-card__outcome {
   font-size: 1.2rem;
 }
@@ -76,30 +68,33 @@
   background: #a05ac0;
 }
 
+/* a small square next to the answer box: a solid ring that empties
+   clockwise from the top middle, with the seconds left in the middle */
 .timer {
+  --fill: #4cbc2c;
+  flex: none;
   position: relative;
-  width: 100%;
-  height: 24px;
-  border: 3px solid #2a1d3a;
-  background: #e8d9a8;
+  width: 46px;
+  height: 46px;
   box-sizing: border-box;
+  border: 3px solid #2a1d3a;
+  background: conic-gradient(#e8d9a8 var(--gone), var(--fill) var(--gone));
 }
 
-.timer__bar {
-  height: 100%;
-  background: #4cbc2c;
-}
-
-.timer__bar.is-low {
-  background: #e84a2e;
+.timer.is-low {
+  --fill: #e84a2e;
 }
 
 .timer__text {
   position: absolute;
-  inset: 0;
-  line-height: 18px;
-  color: #fff;
-  text-shadow: 2px 0 #2a1d3a, -2px 0 #2a1d3a, 0 2px #2a1d3a, 0 -2px #2a1d3a;
+  inset: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff6d8;
+  border: 2px solid #2a1d3a;
+  font-size: 0.95rem;
+  color: #2a1d3a;
 }
 
 .answer-form {
@@ -112,6 +107,57 @@
   flex: 1;
   min-width: 0;
   font-size: 1.1rem;
+  transition:
+    background-color 0.15s steps(2),
+    border-color 0.15s steps(2);
+}
+
+/* the answer box reacts before the result card: a pulse while it's being
+   checked, green when it counts, a red flash (and a shake) when it doesn't,
+   amber for "Did you mean" */
+.screen .answer-form--checking input,
+.screen .answer-form--checking input:focus-visible {
+  animation: checking 0.6s steps(2) infinite alternate;
+}
+
+@keyframes checking {
+  to {
+    border-color: #ffd23a;
+  }
+}
+
+.screen .answer-form--right input,
+.screen .answer-form--right input:focus-visible {
+  border-color: #2f8a3a;
+  background-color: #ffffff;
+  color: #1d5a25;
+}
+
+.screen .answer-form--right button:disabled:not(.gear-button) {
+  background: #3fa34d;
+  color: #fff;
+  box-shadow: inset 0 -4px 0 #2a7a35, 0 4px 0 #2a1d3a;
+}
+
+.screen .answer-form--wrong input,
+.screen .answer-form--wrong input:focus-visible {
+  border-color: #d0301a;
+  animation: wrong-flash 0.5s steps(3) both;
+}
+
+@keyframes wrong-flash {
+  from {
+    background-color: #ffd5cc;
+  }
+}
+
+.screen .answer-form--maybe input,
+.screen .answer-form--maybe input:focus-visible {
+  border-color: #e0a020;
+}
+
+.daily-card__got {
+  color: #2f8a3a;
 }
 
 .screen .big-button {
@@ -119,20 +165,212 @@
   padding: 10px 20px;
 }
 
-.points {
-  font-size: 2.4rem;
-  color: #ffd23a;
-  text-shadow: 3px 0 #2a1d3a, -3px 0 #2a1d3a, 0 3px #2a1d3a, 0 -3px #2a1d3a, 3px 3px #2a1d3a;
+/* ---- a right answer: an anime impact frame. The card blows out to white,
+   snaps to an inverted black-and-white frame with speed lines, whites out
+   again, then shudders back as the score card comes in. */
+.daily-card--flash {
+  position: relative;
+  animation: impact 0.5s steps(1) both;
 }
 
-.total {
+.daily-card--flash::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  pointer-events: none;
+  background: #ffffff;
+  animation: impact-white 0.5s steps(1) both;
+}
+
+@keyframes impact {
+  0% {
+    transform: scale(1.07);
+  }
+  12% {
+    transform: scale(1.04);
+    filter: invert(1) grayscale(1) contrast(3);
+  }
+  24% {
+    transform: scale(1.02);
+    filter: none;
+  }
+  36% {
+    transform: translate(-5px, 2px);
+  }
+  48% {
+    transform: translate(4px, -2px);
+  }
+  60% {
+    transform: translate(-2px, 1px);
+  }
+  72%,
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes impact-white {
+  0% {
+    opacity: 1;
+  }
+  12% {
+    opacity: 0.35;
+    background: repeating-conic-gradient(from 3deg at 50% 50%, #ffffff 0deg 4deg, transparent 4deg 13deg);
+  }
+  24% {
+    opacity: 0.85;
+    background: #ffffff;
+  }
+  36%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.daily-card--enter {
+  animation: pop 0.3s steps(4) both;
+}
+
+/* ---- the score: counts up to its percent, then its title stamps in */
+.score-meter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+
+.score-meter__number {
+  font-size: 2.6rem;
+  line-height: 1;
+  color: #ffd23a;
+  text-shadow: 3px 0 #2a1d3a, -3px 0 #2a1d3a, 0 3px #2a1d3a, 0 -3px #2a1d3a, 3px 3px #2a1d3a, 0 6px #2a1d3a;
+  font-variant-numeric: tabular-nums;
+}
+
+.score-meter--big .score-meter__number {
   font-size: 3.5rem;
+}
+
+.score-meter__title {
+  min-height: 1.4em;
+  font-size: 1.2rem;
+  color: #2a1d3a;
+  visibility: hidden;
+}
+
+.score-meter__title--in {
+  visibility: visible;
+  animation: stamp 0.35s steps(5) both;
+}
+
+@keyframes stamp {
+  0% {
+    transform: scale(2) rotate(-6deg);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(0.9) rotate(2deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(0);
+  }
+}
+
+/* a top score: the number shines */
+.score-meter--best .score-meter__number {
+  animation: shine 0.5s steps(2) 3;
+}
+
+@keyframes shine {
+  50% {
+    color: #ffffff;
+    transform: scale(1.08);
+  }
+}
+
+.score-meter__number span {
+  font-size: 0.45em;
+}
+
+/* ---- the end of the night */
+.final__eaten {
+  font-size: 2.2rem;
+  line-height: 1.1;
   color: #ffd23a;
   text-shadow: 3px 0 #2a1d3a, -3px 0 #2a1d3a, 0 3px #2a1d3a, 0 -3px #2a1d3a, 3px 3px #2a1d3a, 0 6px #2a1d3a;
 }
 
-.total span {
-  font-size: 1.5rem;
+.final__title {
+  font-size: 1.3rem;
+  color: #2a1d3a;
+}
+
+.final__stats {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.final__total {
+  font-size: 1.8rem;
+}
+
+.final__total small {
+  font-size: 0.5em;
+}
+
+/* New game | Back to pasture, then Copy score | Share score */
+.final__buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  width: min(360px, 100%);
+}
+
+.final__buttons button {
+  font-size: 0.9rem;
+}
+
+.share-said {
+  grid-column: 1 / -1;
+  min-height: 1.2em;
+  font-size: 0.8rem;
+  color: #2f8a3a;
+}
+
+/* time ran out: the question timer, empty, showing 0 */
+.summary__points.timer {
+  width: 38px;
+  height: 38px;
+  --fill: #e84a2e;
+}
+
+.summary__points.timer .timer__text {
+  inset: 4px;
+  font-size: 0.8rem;
+}
+
+.summary__points small {
+  font-size: 0.55em;
+}
+
+.share-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.share-buttons__said {
+  flex-basis: 100%;
+  min-height: 1.2em;
+  font-size: 0.8rem;
+  color: #2f8a3a;
 }
 
 .summary {
@@ -195,10 +433,10 @@
   .daily-card__prompt {
     font-size: 1.2rem;
   }
-  .daily-card--compact .points {
-    font-size: 1.8rem;
+  .score-meter__number {
+    font-size: 2rem;
   }
-  .total {
+  .score-meter--big .score-meter__number {
     font-size: 2.6rem;
   }
   .summary__prompt {
@@ -208,4 +446,93 @@
 
 .daily-card__small {
   font-size: 0.75rem;
+}
+
+/* why a guess didn't count: red, and it pops up on every try */
+.daily-card__message {
+  min-height: 1.4em;
+  color: #d0301a;
+}
+
+.daily-card__pop {
+  display: inline-block;
+  animation: pop 0.28s steps(4) both;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* 3, 2, 1, Go! before a round */
+.countdown {
+  align-items: center;
+  text-align: center;
+  min-height: 220px;
+  justify-content: center;
+}
+
+.countdown__number {
+  display: inline-block;
+  font-size: 5rem;
+  line-height: 1;
+  color: #2a1d3a;
+  animation: pop 0.4s steps(5) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .daily-card--flash::after {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .daily-card__pop,
+  .countdown__number,
+  .daily-card--flash,
+  .daily-card--enter,
+  .score-meter__title--in,
+  .score-meter--best .score-meter__number,
+  .screen .answer-form--checking input,
+  .screen .answer-form--checking input:focus-visible,
+  .screen .answer-form--wrong input,
+  .screen .answer-form--wrong input:focus-visible {
+    animation: none;
+  }
+}
+
+/* "Did you mean -> Spaghetti?": the answer it would count as, in green */
+.daily-card__suggest {
+  color: #2a1d3a;
+}
+
+.screen .daily-card__suggest .suggestion,
+.screen .daily-card__suggest .suggestion:hover,
+.screen .daily-card__suggest .suggestion:active {
+  all: unset;
+  color: #2f9a1c;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* seconds until the result moves on by itself */
+.next-in {
+  display: inline-block;
+  min-width: 1.6em;
+  margin-left: 6px;
+  padding: 0 4px;
+  background: #2a1d3a;
+  color: #fff6d8;
+  font-size: 0.8em;
 }

@@ -1,9 +1,21 @@
 import { hash, loopNoise, paint, px, seeded } from './pixels'
+import { customLayer } from './scenery'
 
 // Every layer is pre-painted once into a strip that loops every `period`
 // pixels, then just slid sideways at its own `speed` (parallax).
 
-const SKY = ['#2f86e8', '#46a0f2', '#64b6f8', '#86caff', '#ade0ff'].map(px)
+// The sky at each time of day, top band first, down to the horizon. Index
+// matches the daily's phase: 0 early morning ... 2 midday (also the sky when
+// no game is on) ... 5 sunset, 6 night. The scene crossfades between them.
+export const SKIES = [
+  ['#4f7fd0', '#6a93dc', '#8aa8e4', '#b0b8e6', '#d8c0dc', '#f4c8c0', '#ffd6b0', '#ffe4bc'], // dawn
+  ['#3a8ee6', '#469aed', '#55a6f2', '#66b2f6', '#7cc0fa', '#94cefd', '#b0dcff', '#cde9ff'], // morning
+  ['#2f86e8', '#3a92ee', '#46a0f2', '#55abf5', '#64b6f8', '#76c1fc', '#8fcfff', '#ade0ff'], // midday
+  ['#347fdc', '#438de4', '#559ceb', '#6cacef', '#8abcf0', '#accbea', '#d4d8dc', '#f2e0bc'], // afternoon
+  ['#3f6cc0', '#5a7ec8', '#7f90cc', '#a89ec8', '#d2a8b4', '#f0b49a', '#ffc77e', '#ffdc80'], // golden hour
+  ['#2c2466', '#4a2c7e', '#76348e', '#a83c90', '#d84c86', '#f86a70', '#ff9050', '#ffb83a', '#ffdc5a', '#fff08a'], // sunset
+  ['#070b26', '#0b1232', '#10193e', '#15204a', '#1b2856', '#223062', '#2a3a6e', '#33447a'], // night
+].map((list) => list.map(px))
 
 const clamp01 = (v) => Math.max(0, Math.min(1, v))
 
@@ -147,19 +159,32 @@ function meadow(H, groundY) {
   return { canvas, period, speed: 1 }
 }
 
-export function buildWorld(W, H) {
+// `custom` holds your own art for any layer (see scenery.js); the rest are
+// painted here.
+export function buildWorld(W, H, custom = {}) {
   const rand = seeded(2024)
   const groundY = Math.round(H * 0.8)
-  const sky = paint(W, H, (x, y) => ramp(SKY, y / (H * 0.6)))
-  return {
-    W,
-    H,
-    groundY,
-    sky,
+  // the painted layers are always made, in the same order, so the random
+  // numbers they use (and so their look) don't change when you swap one out
+  const painted = {
     farMountains: farMountains(H, rand),
     nearMountains: nearMountains(H, rand),
     farHills: farHills(H, rand),
     midHills: midHills(H, rand),
     meadow: meadow(H, groundY),
+  }
+  const layer = (key) => (custom[key] ? customLayer(custom[key], W, H, groundY, painted[key].speed) : painted[key])
+  // the lower bands are a little narrower, so the glow hugs the horizon
+  const skies = SKIES.map((colours) => paint(W, H, (x, y) => ramp(colours, (y / (H * 0.58)) ** 0.85)))
+  return {
+    W,
+    H,
+    groundY,
+    skies,
+    farMountains: layer('farMountains'),
+    nearMountains: layer('nearMountains'),
+    farHills: layer('farHills'),
+    midHills: layer('midHills'),
+    meadow: layer('meadow'),
   }
 }

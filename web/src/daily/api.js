@@ -37,3 +37,39 @@ export const getDaily = () => call('')
 export const startDaily = (name) => call('/start', { name })
 export const openQuestion = (position) => call('/open', { position })
 export const sendAnswer = (position, text) => call('/answer', { position, text })
+
+// ---- unlimited mode: practice rounds, as many as you like -------------------
+// The round being played is remembered so a refresh picks it back up.
+const ROUND_KEY = 'unlimitedRound'
+const savedRound = () => Number(localStorage.getItem(ROUND_KEY)) || undefined
+
+async function callUnlimited(path, body) {
+  const round = savedRound()
+  const init = body
+    ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ round, ...body, playerId: playerId() }) }
+    : undefined
+  const qs = body ? '' : `?${new URLSearchParams({ playerId: playerId(), ...(round ? { round } : {}) })}`
+  const res = await fetch(`/api/unlimited${path}${qs}`, init)
+  const data = await res.json().catch(() => ({}))
+  if (res.status === 404 && !body) {
+    localStorage.removeItem(ROUND_KEY) // that round is gone: start fresh
+    return callUnlimited('')
+  }
+  if (!res.ok) throw new Error(data.error || 'Could not reach the server')
+  if (data.round) localStorage.setItem(ROUND_KEY, data.round)
+  return data
+}
+
+export const unlimitedApi = {
+  get: () => callUnlimited(''),
+  start: (timeLimitMs) => callUnlimited('/new', { round: undefined, timeLimitMs }),
+  open: (position) => callUnlimited('/open', { position }),
+  answer: (position, text) => callUnlimited('/answer', { position, text }),
+}
+
+export const dailyApi = {
+  get: getDaily,
+  start: startDaily,
+  open: openQuestion,
+  answer: sendAnswer,
+}

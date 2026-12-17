@@ -13,4 +13,42 @@
 
 .pasture canvas {
   display: block;
+  /* the scene is drawn small and scaled up by a whole number: keep every
+     pixel a sharp square instead of letting the browser blur it */
+  image-rendering: crisp-edges; /* older Firefox */
+  image-rendering: pixelated;
+}
+
+/* the time of day (set from daylight.js) fades between questions */
+.pasture canvas {
+  transition: filter 2.5s ease;
+}
+
+.pasture__tint {
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: multiply;
+  transition: background-color 2.5s ease;
+  /* the land only: the sky is painted in its own colours */
+  -webkit-mask-image: linear-gradient(to bottom, transparent 30%, #000 52%);
+  mask-image: linear-gradient(to bottom, transparent 30%, #000 52%);
+}
+
+/* the sunset's red glow: only over the land (fading in below the mountains),
+   saturating the fields and the sheep rather than darkening them */
+.pasture__land-glow {
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: overlay;
+  transition: background-color 2.5s ease;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 42%, #000 62%);
+  mask-image: linear-gradient(to bottom, transparent 42%, #000 62%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pasture canvas,
+  .pasture__land-glow,
+  .pasture__tint {
+    transition: none;
+  }
 }
