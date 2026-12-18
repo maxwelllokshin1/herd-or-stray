@@ -1,0 +1,89 @@
+# Production: run on the server with
+#   docker compose -f compose.prod.yaml up -d --build
+# Settings and secrets come from a .env file next to this one (see .env.example).
+# compose.yaml is still the development setup.
+
+x-logs: &logs
+  # keep Docker's log files from filling the disk
+  logging:
+    driver: json-file
+    options:
+      max-size: "10m"
+      max-file: "5"
+
+services:
+  web:
+    build:
+      context: ./web
+      dockerfile: Dockerfile.prod
+      args:
+        VITE_SITE_URL: https://${SITE_DOMAIN:?set SITE_DOMAIN in .env}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp" # HTTP/3
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN}
+    volumes:
+      - caddy-data:/data # the HTTPS certificates. Keep this volume.
+      - caddy-config:/config
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    <<: *logs
+
+  api:
+    build: ./api
+    command: ["node", "src/index.js"]
+    user: node # not root
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DATABASE_URL: postgres://herd:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@db:5432/herd
+      # load api/content/prompts.json on every start: edit it, deploy, done.
+      # Answer counts that players added are kept.
+      DAILY_AUTOLOAD: "1"
+      DAILY_PREVIEW: "0" # never on in production: it shows future dailies
+      DAILY_TZ: ${DAILY_TZ:-America/New_York}
+      # one proxy (Caddy) sits in front. Make it 2 if you add Cloudflare's proxy.
+      TRUST_PROXY: "1"
+      GITHUB_FEEDBACK_REPO: ${GITHUB_FEEDBACK_REPO:-}
+      GITHUB_FEEDBACK_TOKEN: ${GITHUB_FEEDBACK_TOKEN:-}
+      # daily report and 🔴 SYSTEM ALERTs (docs/deploy.md, step 8)
+      DISCORD_WEBHOOK_URL: ${DISCORD_WEBHOOK_URL:-}
+      SITE_DOMAIN: ${SITE_DOMAIN}
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/api/health"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    <<: *logs
+
+  db:
+    image: postgres:17-alpine
+    # no ports: only the API can reach it. To look inside, use
+    #   docker compose -f compose.prod.yaml exec db psql -U herd herd
+    environment:
+      POSTGRES_USER: herd
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: herd
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U herd -d herd"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+    <<: *logs
+
+volumes:
+  db-data:
+  caddy-data:
+  caddy-config:

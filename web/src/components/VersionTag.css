@@ -1,0 +1,14 @@
+/* bottom-right corner, styled like the privacy line on the left */
+.version-tag {
+  position: fixed;
+  right: max(10px, env(safe-area-inset-right));
+  bottom: max(8px, env(safe-area-inset-bottom));
+  z-index: 4;
+  margin: 0;
+  font-size: 0.65rem;
+  line-height: 1.35;
+  color: #fff6d8;
+  text-shadow: 1px 0 #2a1d3a, -1px 0 #2a1d3a, 0 1px #2a1d3a, 0 -1px #2a1d3a;
+  pointer-events: none;
+  white-space: nowrap;
+}

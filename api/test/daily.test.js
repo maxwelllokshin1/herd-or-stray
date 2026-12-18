@@ -4,6 +4,7 @@ import { SUGGEST_VIA, distance, makeMatcher, normalize, singular } from '../src/
 import { score, outcome } from '../src/daily/scoring.js'
 import { DAY_LEVELS, LEVELS, checkPrompt, pickFor, readBank, readBlocked, spellingsOf } from '../src/daily/content.js'
 import { addDays } from '../src/daily/clock.js'
+import { clusterGuesses, displayName } from '../src/daily/learn.js'
 
 test('normalize cleans capitals, spaces, punctuation and articles', () => {
   assert.equal(normalize('  Peanut   BUTTER!! '), 'peanut butter')
@@ -168,4 +169,37 @@ test('spellings saved as "ai" (from the old AI referee) still ask "Did you mean"
   ])
   assert.equal(m('jam').via, 'exact')
   assert.deepEqual([m('Strawberry jam').answerId, m('Strawberry jam').via], [1, 'ai'])
+})
+
+// ---- learning new answers from tries ----------------------------------------
+
+test('learn: misspellings join the most-tried spelling', () => {
+  const g = (raw, player) => ({ key: singular(normalize(raw)), raw, player })
+  const clusters = clusterGuesses([
+    g('Penguin', 'a'), g('penguins', 'b'), g('pengiun', 'c'), g('Penguin', 'd'),
+    g('owl', 'a'), g('owl', 'a'), // one player twice is still one player
+    g('emu', 'e'),
+  ])
+  const penguin = clusters.find((c) => c.key === 'penguin')
+  assert.equal(penguin.players.size, 4)
+  assert.deepEqual([...penguin.keys.keys()].sort(), ['pengiun', 'penguin'])
+  assert.equal(displayName(penguin), 'Penguin')
+  assert.equal(clusters.find((c) => c.key === 'owl').players.size, 1)
+  // short words are never merged ("owl" and "own" are different things)
+  assert.equal(clusterGuesses([g('owl', 'a'), g('own', 'b')]).length, 2)
+})
+
+test('learn: display names keep how people typed them, minus shouting', () => {
+  assert.equal(displayName({ key: 'peanut butter', raws: new Map([['PEANUT BUTTER', 3], ['peanut  butter', 1]]) }), 'Peanut butter')
+  assert.equal(displayName({ key: 'watch tv', raws: new Map([['watch TV', 2]]) }), 'Watch TV')
+})
+
+test('learn: learned spellings match, learned typos are suggested', () => {
+  const match = makeMatcher([
+    { spelling: 'penguin', answerId: 9, kind: 'learned' },
+    { spelling: 'pengiun', answerId: 9, kind: 'learned_typo' },
+  ])
+  assert.equal(match('Penguins').via, 'plural')
+  assert.equal(match('penguin').via, 'alias')
+  assert.ok(SUGGEST_VIA.has(match('pengiun').via))
 })

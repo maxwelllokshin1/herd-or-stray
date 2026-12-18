@@ -1,0 +1,75 @@
+# Hard stray: more spelling and geography.
+%stray hard
+
+silentt | Name a word with a silent T. | word, letter, spelling
+  Castle; Listen; Often; Whistle; Fasten; Ballet; Christmas; Mortgage; Soften; Glisten; Hasten; Wrestle; Bustle; Hustle; Thistle; Moisten; Chestnut; Gourmet; Buffet; Depot; Debut; Rapport; Beret; Bouquet; Valet; Crochet; Watch; Match; Catch; Kitchen; Butcher; Witch; Pitch; Itch; Often; Rustle; Apostle; Epistle; Mistletoe; Nestle; Trestle; Jostle; Ricochet; Cabaret; Croquet; Merlot
+
+silentu | Name a word with a silent U. | word, letter, spelling
+  Guitar; Guess; Guest; Build; Biscuit; Tongue; League; Guard; Guide; Guilt; Circuit; Plague; Vague; Rogue; Dialogue; Colleague; Fatigue; Intrigue; Antique; Unique; Technique; Boutique; Plaque; Baguette; Conquer; Mosquito; Liquor; Guinea; Guise; Guy; Disguise; Guarantee; Built; Buy; Opaque; Physique; Croquet; Guild; Morgue
+
+silentd | Name a word with a silent D. | word, letter, spelling
+  Wednesday; Handsome; Sandwich; Handkerchief; Grandma; Grandpa; Grandson; Hedge; Edge; Badge; Bridge; Fudge; Judge; Ledge; Lodge; Dodge; Budget; Gadget; Pledge; Knowledge; Grudge; Wedge; Nudge; Smudge; Ridge; Fridge; Windmill; Landscape; Handbag; Grandstand; Hodgepodge; Sledge; Porridge; Cartridge
+
+silentc | Name a word with a silent C. | word, letter, spelling
+  Scissors; Scene; Muscle; Science; Scent; Ascend; Indict; Yacht; Black; Duck; Back; Clock; Snack; Luck; Neck; Rock; Sick; Truck; Fascinate; Discipline; Descend; Crescent; Abscess; Adolescent; Conscious; Scenery; Obscene; Victuals; Czar; Acquire; Acquaint; Acknowledge; Scimitar; Fluorescent; Ascent; Miscellaneous; Corpuscle
+
+eiword | Name a word spelled with "ei." | word, spelling, letters
+  Receive; Weird; Ceiling; Neighbor; Eight; Weight; Vein; Rein; Seize; Either; Neither; Height; Heir; Foreign; Leisure; Protein; Caffeine; Deceive; Perceive; Conceit; Sleigh; Beige; Reign; Their; Freight; Receipt; Seismic; Feisty; Heist; Sovereign; Counterfeit; Forfeit; Surveillance; Veil; Weigh; Eighteen; Being; Reindeer; Albeit; Deity; Heifer; Kaleidoscope; Seinfeld; Einstein; Geiger; Rottweiler
+
+ieword | Name a word spelled with "ie." | word, spelling, letters
+  Believe; Field; Piece; Friend; Chief; Thief; Pie; Tie; Die; Lie; Cookie; Movie; Niece; Priest; Shield; Yield; Brief; Grief; Relief; Achieve; Fierce; Pierce; Diet; Quiet; Science; Patient; Ancient; Client; Society; Variety; Anxiety; Soldier; Fiery; Siege; Shriek; Belief; Hippie; Zombie; Smoothie; Brownie; Calorie; Prairie; Pixie; Hoodie; Selfie; Barbie; Pierogi
+
+numberinword | Name a word with a number hidden inside it. | word, number, spelling
+  Often; Tone; Bone; Money; Phone; Someone; Weight; Freight; Canine; Attention; Kitten; Mitten; Bitten; Written; Listen; Lonely; Alone; Gone; Done; Honey; Stone; Throne; Network; Fourteen; Seventeen; Nineteen; Height; Sixties; Tension; Tennis; Content; Patent; Potent; Twofold; Fortune; Fourth; Tenant; Intend; Teenager; Bonehead; Anyone; Everyone; Honest
+
+bodypartinword | Name a word with a body part hidden inside it. | word, body, spelling
+  Machine; Charm; Heart; Elegant; Mistletoe; Tulip; Ship; Shine; Kneel; Handle; Lunge; Tribe; Gumball; Clipboard; Harmony; Search; Earth; Legend; Chipmunk; Spinach; Toenail; Shipwreck; Earring; Pearl; Beard; Leggings; Chinchilla; Warmth; Alarm; Pharmacy; Farmer; Spearmint; Heartbeat; Handsome; Thumbtack; Footnote; Eyelet; Lipstick; Hipster; Fearless; Tribune; Legacy
+
+animalinword | Name a word with an animal hidden inside it. | word, animal, spelling
+  Caterpillar; Category; Catalog; Scatter; Batman; Battery; Combat; Antelope; Elephant; Giant; Plant; Pants; Important; Doggone; Hotdog; Rattle; Pirate; Grateful; Separate; Karate; Carrot; Pigeon; Spigot; Pigment; Coward; Scowl; Bowling; Howl; Knowledge; Bowl; Beehive; Beef; Pigtail; Hamster; Cowboy; Goatee; Antler; Scrape; Grape; Paper; Tape; Shape; Drape; Escape; Bratwurst
+
+mediterranean | Name a country on the Mediterranean Sea. | country, sea, europe
+  Italy; Spain; France; Greece; Turkey; Egypt; Israel; Lebanon; Syria; Cyprus; Malta; Croatia; Libya; Tunisia; Algeria; Morocco; Monaco; Albania; Montenegro; Slovenia; Bosnia and Herzegovina; Gibraltar; Palestine
+
+pacific | Name a country on the Pacific Ocean. | country, ocean, nation
+  United States; Canada; Mexico; Japan; China; Australia; New Zealand; Chile; Peru; Ecuador; Colombia; Philippines; Indonesia; Russia; South Korea; North Korea; Taiwan; Vietnam; Malaysia; Papua New Guinea; Fiji; Samoa; Tonga; Panama; Costa Rica; Nicaragua; El Salvador; Guatemala; Honduras; Kiribati; Palau; Micronesia; Marshall Islands; Solomon Islands; Vanuatu; Tuvalu; Nauru; Brunei; Cambodia; Thailand; Singapore
+
+kcountry | Name a country that starts with K or L. | country, nation
+  Kenya; Kuwait; Kazakhstan; Kyrgyzstan; Kiribati; Kosovo; Korea =south korea =north korea; Laos; Latvia; Lebanon; Lesotho; Liberia; Libya; Liechtenstein; Lithuania; Luxembourg
+
+fourletter | Name a country with a four-letter name. | country, nation
+  Chad; Cuba; Fiji; Iran; Iraq; Laos; Mali; Oman; Peru; Togo
+
+doublecountry | Name a country with a double letter in its name. | country, nation, spelling
+  Philippines; Morocco; Cameroon; Greece; Russia; Andorra; Seychelles; Marshall Islands; Guinea-Bissau; Saint Kitts and Nevis
+
+bcapital | Name a capital city that starts with B. | city, capital
+  Berlin; Beijing; Bangkok; Brussels; Budapest; Buenos Aires; Bogota; Belgrade; Bucharest; Bratislava; Bern; Baghdad; Beirut; Belmopan; Bamako; Bangui; Banjul; Bishkek; Brasilia; Bridgetown; Brazzaville; Bujumbura; Baku; Bissau; Bandar Seri Begawan; Basseterre
+
+mcapital | Name a capital city that starts with M. | city, capital
+  Madrid; Moscow; Mexico City; Manila; Montevideo; Minsk; Monaco; Muscat; Male; Managua; Maputo; Maseru; Mbabane; Mogadishu; Monrovia; Moroni; Majuro; Manama; Madison; Montgomery; Montpelier
+
+scapital | Name a capital city that starts with S. | city, capital
+  Seoul; Singapore; Stockholm; Santiago; Sofia; Sarajevo; San Jose; San Juan; San Salvador; Santo Domingo; Skopje; Suva; Sanaa; Sucre; Saint John's; Sacramento; Salem; Salt Lake City; Santa Fe; Springfield; Saint Paul; Sao Tome; Saint George's; Stanley
+
+
+musiccity | Name a city famous for music. | city, music, place
+  Nashville; New Orleans; Memphis; Vienna; Liverpool; Detroit; Los Angeles; New York; Austin; Seattle; Chicago; London; Salzburg; Havana; Rio de Janeiro; Kingston; Seville; Paris; Berlin; Atlanta; Manchester; Dublin; Mumbai; Lagos; Buenos Aires; Leipzig; Bayreuth; Clarksdale; Muscle Shoals; Branson
+
+cityfood | Name a city famous for a food. | city, food, place
+  Philadelphia; Chicago; New York; Buffalo; New Orleans; Naples; Paris; Brussels; Bologna; Hamburg; Frankfurt; Boston; Memphis; Kansas City; Lyon; Tokyo; Osaka; Bangkok; Hong Kong; Singapore; Mumbai; Lima; Mexico City; Oaxaca; Montreal; Baltimore; Cleveland; Nashville; Austin; San Francisco; Dijon; Parma; Champagne; Cheddar; Worcester; Peking; Buffalo
+
+citysky | Name a city with a famous skyline. | city, place
+  New York; Chicago; Hong Kong; Dubai; Shanghai; Singapore; Tokyo; Toronto; Seattle; Sydney; London; Paris; San Francisco; Los Angeles; Kuala Lumpur; Seoul; Miami; Frankfurt; Houston; Dallas; Atlanta; Boston; Philadelphia; Bangkok; Taipei; Doha; Abu Dhabi; Vancouver; Melbourne; Pittsburgh; Panama City; Rio de Janeiro; Moscow; Shenzhen; Mumbai; Jakarta; Denver; Las Vegas; Cleveland
+
+usmountain | Name a famous peak or mountain in North America. | mountain, peak
+  Denali =mount mckinley; Mount Rainier; Mount Whitney; Pikes Peak; Mount Hood; Mount St. Helens; Mount Washington; Mount Rushmore; Mount Shasta; Mount Mitchell; Longs Peak; Grand Teton; Half Dome; El Capitan; Mount Elbert; Mount Baker; Mount Logan; Mount Robson; Popocatepetl; Pico de Orizaba; Stone Mountain; Mount Olympus; Mount Marcy; Clingmans Dome; Mount Saint Elias; Mount Adams; Mount Jefferson; Kings Peak; Humphreys Peak; Wheeler Peak; Mount Katahdin; Sugarloaf; Mount Hamilton; Mauna Kea
+
+asiawater | Name a body of water that touches Asia. | water, sea, ocean
+  Pacific Ocean; Indian Ocean; Arctic Ocean; South China Sea; East China Sea; Sea of Japan; Yellow Sea; Bay of Bengal; Arabian Sea; Persian Gulf; Red Sea; Mediterranean Sea; Black Sea; Caspian Sea; Philippine Sea; Andaman Sea; Java Sea; Gulf of Thailand; Sea of Okhotsk; Bering Sea; Strait of Malacca; Aral Sea; Dead Sea; Celebes Sea; Banda Sea; Laccadive Sea; Gulf of Oman; Taiwan Strait; Korea Strait; Timor Sea; Gulf of Aden; Lake Baikal
+
+mapthing | Name something you'd find on a map. | map, geography
+  Compass rose =compass; Legend =key; Scale; Roads; Rivers; Mountains; Cities; Borders; Oceans; Lakes; Countries; Latitude; Longitude; Equator; Grid; Title; North arrow; Capital cities; Highways; Railroads; Parks; Forests; Deserts; Islands; Coastline; Contour lines; Elevation; Time zones; Prime meridian; Tropic of Cancer; Airports; Landmarks; X marks the spot
+
+geographyword | Name a word you'd learn in geography class. | geography, word, term
+  Continent; Country; Ocean; Equator; Latitude; Longitude; Hemisphere; Peninsula; Island; Climate; Population; Capital; Border; Map; Globe; Compass; Mountain; River; Delta; Plateau; Archipelago; Isthmus; Tundra; Savanna; Rainforest; Desert; Glacier; Erosion; Tectonic plates; Volcano; Earthquake; Prime meridian; Time zone; Topography; Biome; Watershed; Monsoon; Strait; Gulf; Bay; Canyon; Valley; Atlas; Cartography; Census; Urban; Rural; Migration; Region; Terrain

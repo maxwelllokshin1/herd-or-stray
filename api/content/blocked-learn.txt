@@ -1,0 +1,125 @@
+# Words an answer learned from players may never contain (api/src/daily/learn.js).
+# Only learning uses this list; the question bank is checked against
+# blocked-words.txt, which learning also uses.
+#
+# One word or phrase per line, matched as whole words: "ass" blocks "ass" and
+# "kiss my ass", not "class" or "assassin". A line ending in * also matches
+# inside other words: "fuck*" blocks "fuckface" and "motherfucker".
+# Add to it any time; # starts a comment.
+
+# --- always blocked, even inside other words ---
+fuck*
+fuk
+fck*
+cunt*
+nigger*
+nigga*
+faggot*
+cocksuck*
+bullshit*
+horseshit*
+dipshit*
+shithead*
+shitface*
+jizz*
+dickhead*
+asshole*
+arsehole*
+dumbass*
+jackass*
+dildo*
+blowjob*
+handjob*
+kkk*
+
+# --- profanity ---
+shit
+shits
+shitty
+shite
+ass
+asses
+arse
+bastard
+bastards
+bitch
+bitches
+bitchy
+bollocks
+bugger
+cock
+cocks
+cum
+dick
+dicks
+douche
+douchebag
+goddamn
+piss
+pissed
+prick
+pussy
+slut
+sluts
+tits
+titties
+twat
+wank
+wanker
+whore
+whores
+wtf
+stfu
+lmao
+lol
+
+# --- sexual ---
+anal
+blow job
+boner
+boob
+boobs
+erection
+hand job
+horny
+hooker
+masturbate
+nude
+nudes
+orgasm
+penis
+porn
+porno
+sex
+sexy
+testicle
+testicles
+vagina
+vibrator
+
+# --- slurs and hate ---
+chink
+coon
+dyke
+fag
+fags
+gook
+hitler
+kike
+nazi
+nazis
+paki
+raghead
+retard
+retarded
+spic
+tranny
+wetback
+
+# --- violence and drugs ---
+cocaine
+heroin
+meth
+rape
+rapist
+suicide

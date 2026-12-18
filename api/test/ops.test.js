@@ -1,0 +1,111 @@
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { LEARN, needed, readLearnBlocked, unlearnCommand, usable } from '../src/daily/learn.js'
+import { blame, formatAlert, splitMessage } from '../src/ops/discord.js'
+import { formatReport } from '../src/ops/report.js'
+
+// ---- learning: who counts, how many must agree, what's never learned --------
+
+test('learn: busy questions need more players to agree', () => {
+  assert.equal(needed(0), LEARN.minPlayers)
+  assert.equal(needed(100), LEARN.minPlayers)
+  assert.equal(needed(1000), 20)
+})
+
+test('learn: rude guesses are never learned, normal words that contain them are', async () => {
+  const blocked = await readLearnBlocked()
+  for (const bad of ['fuckface', 'mother fucker', 'kiss my ass', 'bull shit', 'stupid']) assert.equal(usable(bad, blocked), false, bad)
+  for (const ok of ['class', 'assassin', 'bass guitar', 'mother figure', 'shiitake', 'cocktail', 'scuttle']) assert.equal(usable(ok, blocked), true, ok)
+})
+
+test('learn: the unlearn command is safe to paste', () => {
+  assert.equal(unlearnCommand('fruit', 'Kiwi"; rm -rf ~ `x`'), './deploy/unlearn.sh fruit "kiwi rm rf x"')
+})
+
+// ---- Discord -----------------------------------------------------------------
+
+test('discord: long messages split on lines, under the limit', () => {
+  const parts = splitMessage(['a'.repeat(15), 'b'.repeat(15), 'c'.repeat(45)].join('\n'), 20)
+  assert.deepEqual(parts, ['a'.repeat(15), 'b'.repeat(15), 'c'.repeat(20), 'c'.repeat(20), 'c'.repeat(5)])
+})
+
+test('discord: an update in the last day gets the blame', () => {
+  const rel = { commit: 'abc123', subject: 'new scoring', author: 'Max', at: '2026-12-19T10:00:00Z' }
+  assert.match(blame('the database', Date.parse('2026-12-19T13:00:00Z'), rel), /^Probably the last update \(abc123 "new scoring" by Max, 3 hours ago\), otherwise the database$/)
+  assert.equal(blame('the database', Date.parse('2026-12-21T13:00:00Z'), rel), 'the database')
+  assert.equal(blame('', Date.parse('2026-12-21T13:00:00Z'), null), '')
+})
+
+test('discord: the system alert has every part', () => {
+  const text = formatAlert({ what: 'W', where: 'H', todo: 'T', look: 'L', blame: 'B' })
+  assert.match(text, /^🔴 🔴 🔴 🔴 🔴 {2}SYSTEM ALERT 🔴 🔴 🔴 🔴 🔴\n/)
+  for (const part of ['What happened:** W', 'Where it happened:** H', 'What to do about it:** T', 'Where to look:** L', 'Who to blame:** B']) {
+    assert.ok(text.includes(part), part)
+  }
+  assert.ok(!formatAlert({ what: 'W', where: 'H', todo: 'T', look: 'L', blame: '' }).includes('Who to blame'))
+})
+
+// ---- the daily report -------------------------------------------------------------
+
+const base = {
+  today: '2026-12-19',
+  gameUp: true,
+  site: 'https://example.com',
+  todayStatus: 'live',
+  planned: 7,
+  planAhead: 7,
+  repeats: [],
+  stats: { players: 212, answers: 980, rounds: 64 },
+  learned: [{ prompt_id: 'fruit', text: 'Name a fruit.', name: 'Kiwi', players: 5 }],
+  unused: { herd: 551, stray: 551 },
+  server: { backupAt: Date.parse('2026-12-19T09:15:00Z'), backupSize: '3.1MB', disk: 41, memFree: 63, known: true },
+  errors: [],
+  now: Date.parse('2026-12-19T14:00:00Z'),
+}
+
+test('report: a good day', () => {
+  assert.equal(
+    formatReport(base),
+    [
+      '✅ **Herd or Stray: Dec 19** ✅',
+      '- No repeating questions',
+      '- 212 played yesterday',
+      '- 980 daily answers',
+      '- 64 unlimited rounds',
+      '',
+      '🧠 Learned 1 answer:',
+      '1. Question: Name a fruit. | Answer: Kiwi | 5 players | unlearn = `./deploy/unlearn.sh fruit "kiwi"`',
+      '',
+      '💾 Backup 4:15am, 3.1MB · disk 41% used · memory OK',
+      '',
+      '✅ Questions never used: 1,102 (~220 days left)',
+    ].join('\n'),
+  )
+})
+
+test('report: problems show up', () => {
+  const text = formatReport({
+    ...base,
+    gameUp: false,
+    todayStatus: 'scheduled',
+    planned: 5,
+    repeats: [{ day: '2026-12-23', text: 'Name a *bird*.', last: '2026-03-02' }],
+    learned: [],
+    unused: { herd: 20, stray: 300 },
+    server: { ...base.server, backupAt: Date.parse('2026-12-17T09:15:00Z'), disk: 93, memFree: 4 },
+    errors: [{ kind: 'Request failed', place: 'POST /api/daily/answer', hint: 'docker compose logs api', times: 12 }],
+  })
+  assert.match(text, /^🔴 \*\*Herd or Stray: Dec 19\*\* 🔴\n- 🔴 The game isn't reachable/)
+  assert.match(text, /Today's daily isn't live \(scheduled\)/)
+  assert.match(text, /Only 5 of the next 7 days are planned/)
+  assert.match(text, /⚠️ REPEATING QUESTION INCOMING \| Dec 23 \| Name a \\\*bird\\\*\. \(last ran Mar 2\)/)
+  assert.match(text, /🧠 No new answers learned/)
+  assert.match(text, /💾 🔴 last backup Dec 17 4:15am, 3\.1MB · 🔴 disk 93% used · ⚠️ memory low \(4% free\)/)
+  assert.match(text, /🔴 Questions never used: 320 \(~8 days left\)/)
+  assert.match(text, /⚠️ Errors in the last 24h: 12\n- Request failed ×12 \| POST \/api\/daily\/answer \| `docker compose logs api`$/)
+})
+
+test('report: no errors means no errors section', () => {
+  assert.ok(!formatReport(base).includes('Errors'))
+  assert.match(formatReport({ ...base, unused: { herd: 100, stray: 100 } }), /⚠️ Questions never used: 200 \(~40 days left\)/)
+})

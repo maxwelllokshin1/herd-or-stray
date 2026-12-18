@@ -4,6 +4,7 @@ import { GameError, answer, open, start, state } from './service.js'
 import { deletePlayer } from './privacy.js'
 import { submitFeedback } from '../feedback/feedback.js'
 import { newRound, unlimitedAnswer, unlimitedOpen, unlimitedState } from './unlimited.js'
+import { requestFailed } from '../ops/errors.js'
 
 const PLAYER_ID = /^[A-Za-z0-9_-]{8,64}$/
 
@@ -39,7 +40,7 @@ const handle = (fn, { needsPlayer = true } = {}) => async (req, res) => {
     res.json(await fn(args, req))
   } catch (err) {
     if (err instanceof GameError) return res.status(err.status).json({ error: err.message })
-    console.error(err)
+    requestFailed(req, err)
     res.status(500).json({ error: 'Something went wrong' })
   }
 }

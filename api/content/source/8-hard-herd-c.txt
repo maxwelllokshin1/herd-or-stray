@@ -1,0 +1,217 @@
+# Hard herd, part three: "isn't" twists, places and associations.
+%herd hard
+
+wingsnotbird | Name something with wings that isn't a bird. | animal, insect, thing
+  Airplane =plane; Butterfly; Bat; Bee; Angel; Dragonfly; Fly; Moth; Dragon; Mosquito; Fairy; Ladybug; Pegasus; Chicken wings
+
+legsnotanimal | Name something with legs that isn't alive. | stuff, things, furniture
+  Table; Chair; Desk; Bed; Pants =jeans; Stool; Couch; Ladder; Tripod; Piano; Easel; Bench; Robot; Ironing board
+
+eyesnotanimal | Name something with an eye that can't see. | stuff, things
+  Needle; Potato; Hurricane =storm; Tornado; Camera; Hook; Peacock feather; Bullseye =target; Eye of the tiger; Private eye; Black eye; Dice; Doll; Teddy bear
+
+facenotperson | Name something with a face that isn't a person. | stuff, things
+  Clock; Watch; Coin; Mountain =cliff; Emoji; Moon; Doll; Smiley face; Card; Cube; Dice; Statue; Mask; Building
+
+handsnotperson | Name something with hands that isn't a person. | stuff, things
+  Clock; Watch; Monkey; Robot; Gorilla; Mannequin; Statue; Card game; Puppet; Glove; Raccoon; Koala; Scarecrow; Teddy bear
+
+headnotanimal | Name something with a head that isn't alive. | stuff, things
+  Hammer; Nail; Pin; Lettuce =cabbage; Bed; Shower; Golf club; Coin; Screw; Garlic; Match; Arrow; Table; Drum
+
+mouthnotperson | Name something with a mouth that can't talk. | stuff, things
+  River; Cave; Jar; Bottle; Volcano; Tunnel; Puppet; Fish; Bag; Canyon; Harbor; Doll; Glove; Envelope
+
+tonguenotanimal | Name something with a tongue that isn't alive. | stuff, things
+  Shoe; Bell; Boot; Flame; Wagon; Buckle; Sneaker; Belt; Zipper; Book; Envelope; Clarinet reed; Car; Glacier
+
+necknotperson | Name something with a neck that isn't a person. | stuff, things
+  Bottle; Guitar; Giraffe; Shirt =collar; Vase; Violin; Swan; Turtleneck; Lamp; Bass; Banjo; Ukulele; Flask; Hourglass
+
+spineno | Name something with a spine that isn't an animal. | stuff, things
+  Book; Cactus; Hedgehog; Porcupine; Mountain ridge; Notebook; Binder; Pine cone; Sea urchin; Rose; Comb; Leaf; Feather; Building
+
+nosenotface | Name something with a nose that isn't a person. | stuff, things
+  Airplane; Rocket; Car; Boat; Dog; Elephant; Clown; Pig; Wine; Snowman; Pinocchio; Mole; Missile; Bullet
+
+armsnotperson | Name something with arms that isn't a person. | stuff, things, furniture
+  Chair; Couch =sofa; Octopus; Starfish; Robot; Crane; Record player; Galaxy; Jacket; Squid; Lamp; Statue; Windmill; Throne
+
+sweetnotdessert | Name a vegetable that's sweet. | vegetable, food
+  Corn; Carrots; Sweet potato; Peas; Bell pepper; Beets; Squash; Onion; Tomato; Pumpkin; Parsnip; Butternut squash; Yam; Red pepper
+
+sleepnot | Name something that's "asleep" but isn't a person. | stuff, things
+  Foot =leg; Arm; Hand; Volcano; Computer; Bear =hibernating; Baby; Town; Seed; Phone; Dog; Plant; Giant; Dragon
+
+runsnotlegs | Name something that runs but has no legs. | stuff, things
+  Water =river; Nose; Car =engine; Faucet; Clock; Computer; Business; Refrigerator; Train; Paint; Makeup; Stockings; Election; Program
+
+wavenotwater | Name something that waves. | stuff, things
+  Flag; Hand; Ocean =waves; Hair; Grass; Trees; Queen; Fan; Wheat; Crowd; Banner; Scarf; Ribbon; Cat tail
+
+
+scarymovie | Name a scary movie. | movie, film, horror
+  Halloween; The Exorcist; It; Scream; Friday the 13th; A Nightmare on Elm Street; The Shining; Saw; Psycho; Paranormal Activity; The Conjuring; Jaws; Child's Play; The Ring
+
+bestmovie | Name a movie everyone has seen. | movie, film
+  Titanic; Star Wars; The Lion King; Frozen; Home Alone; Harry Potter; Jurassic Park; The Wizard of Oz; Toy Story; Avatar; Shrek; Finding Nemo; Back to the Future; The Avengers
+
+bestsong | Name a song everyone knows the words to. | song, music
+  Happy Birthday; Twinkle Twinkle Little Star; The Star-Spangled Banner =national anthem; Jingle Bells; Bohemian Rhapsody; Sweet Caroline; Don't Stop Believin'; Let It Go; Hey Jude; YMCA; Old MacDonald; Take Me Out to the Ball Game; Livin' on a Prayer; Baby Shark
+
+partygame | Name a game people play at a party. | game, games, fun
+  Charades; Spin the bottle; Twister; Truth or dare; Musical chairs; Pin the tail on the donkey; Cards; Pictionary; Never have I ever; Karaoke; Limbo; Hot potato; Two truths and a lie
+
+carride | Name a game played in the car. | game, games, fun
+  I Spy; License plate game; 20 Questions; Punch buggy =slug bug; Would you rather; Car bingo; The alphabet game; Sing along; Name that tune; Counting cows; The quiet game; Rock paper scissors; Twenty questions; Ghost
+
+hawaii | Name something associated with Hawaii. | island, place, vacation
+  Hula =hula dance; Leis =lei; Surfing; Beaches; Pineapples; Volcanoes; Luau; Aloha; Ukulele; Grass skirt; Palm trees; Pearl Harbor; Waikiki; Coconuts
+
+italything | Name something you think of with Italy. | country, europe, place
+  Pizza; Pasta; Rome; Venice; Leaning Tower of Pisa; Colosseum; Wine; Gelato; Spaghetti; The Pope =vatican; Gondolas; Ferrari; Fashion
+
+francething | Name something you think of with France. | country, europe, place
+  Eiffel Tower; Paris; Wine; Croissants; Baguettes; Cheese; Berets; Fashion; Louvre; Mona Lisa; Romance; Escargot; Champagne; Napoleon
+
+japanthing | Name something you think of with Japan. | country, asia, place
+  Sushi; Tokyo; Anime; Mount Fuji; Samurai; Cherry blossoms; Kimono; Ninjas; Ramen; Godzilla; Bullet train; Sumo; Origami; Nintendo
+
+mexicothing | Name something you think of with Mexico. | country, place
+  Tacos; Sombreros; Tequila; Mariachi; Beaches; Burritos; Pinatas; Salsa; Cancun; Day of the Dead; Aztecs; Pyramids; Spanish; Chili peppers
+
+egypt | Name something you think of with Egypt. | country, africa, place
+  Pyramids; Pharaohs =king tut; Mummies; Sphinx; Nile; Desert; Camels; Cleopatra; Hieroglyphics; Sand; Cairo; Tombs; Scarabs; Papyrus
+
+australiathing | Name something you think of with Australia. | country, place
+  Kangaroos; Koalas; Sydney Opera House; Outback; Crocodiles; Great Barrier Reef; Boomerangs; Beaches; Accent; Vegemite; Spiders; Surfing; Didgeridoo; Snakes
+
+chinathing | Name something you think of with China. | country, asia, place
+  Great Wall; Pandas; Rice; Chopsticks; Dragons; Beijing; Dumplings; Kung fu; Tea; Lanterns; Silk; Fireworks; Noodles; Forbidden City
+
+england | Name something you think of with England. | country, europe, place
+  Queen =king =royal family; Tea; London; Big Ben; Rain; Fish and chips; Accent; Buckingham Palace; Red buses =double decker bus; Soccer; Harry Potter; Beatles; Castles; Crumpets
+
+newyork | Name something you think of with New York City. | city, place
+  Statue of Liberty; Times Square; Taxis; Empire State Building; Broadway; Central Park; Pizza; Subway; Skyscrapers; Traffic; Wall Street; Brooklyn Bridge; Hot dogs; Bagels
+
+paris | Name something you'd see in Paris. | city, place, europe
+  Eiffel Tower; Louvre; Arc de Triomphe; Notre Dame; Mona Lisa; Seine; Cafes; Champs-Elysees; Croissants; Artists; Fashion; Sacre-Coeur; Bicycles; Love locks
+
+vegas | Name something you'd see in Las Vegas. | city, place
+  Casinos; Slot machines; Lights; Elvis; Shows; Hotels; Wedding chapels; Gamblers; Showgirls; Buffets; Fountains; Desert; Neon signs; Magicians
+
+
+arctic | Name something you'd see on a trip to the Arctic. | place, cold, snow
+  Polar bears; Snow; Ice; Northern lights; Penguins; Seals; Walruses; Icebergs; Whales; Igloos; Glaciers; Arctic foxes; Reindeer; Snowmobiles
+
+desertthing | Name something you'd see in a desert. | place, sand, hot
+  Sand; Cactus; Camels; Snakes; Sun; Lizards; Scorpions; Tumbleweed; Oasis; Dunes; Rocks; Vultures; Mirage; Skulls
+
+jungle | Name something you'd see in a jungle. | place, nature, animal
+  Monkeys; Trees; Snakes; Vines; Tigers; Parrots; Frogs; Bugs; Waterfalls; Jaguars; Gorillas; Rivers; Flowers; Spiders
+
+underwater | Name something you'd see while scuba diving. | sea, ocean, water
+  Fish; Coral; Sharks; Turtles; Jellyfish; Dolphins; Octopus; Starfish; Seaweed; Shipwreck; Eels; Stingrays; Crabs; Whales
+
+mountaintop | Name something you'd see at the top of a mountain. | place, nature
+  Snow; View; Clouds; Rocks; Flag; Trees; Goats; Eagles; Climbers; Sky; Cabin; Ski lift; Sunrise; Lake
+
+farmersmarket | Name something you'd buy at a farmers market. | food, produce, stuff
+  Vegetables; Fruit; Honey; Flowers; Eggs; Bread; Jam; Cheese; Tomatoes; Corn; Strawberries; Apples; Plants; Soap
+
+dollarstore | Name something you'd buy at a dollar store. | stuff, things, items
+  Candy; Party supplies; Cleaning supplies; Greeting cards; Snacks; Toys; Balloons; Gift bags; Batteries; School supplies; Paper plates; Decorations; Kitchen tools; Makeup
+
+pharmacy | Name something you'd buy at a pharmacy. | stuff, things, medicine
+  Medicine; Prescriptions; Band-aids; Vitamins; Toothpaste; Shampoo; Makeup; Candy; Cough drops; Sunscreen; Pain reliever; Snacks; Greeting cards
+
+hardware | Name something you'd buy at a hardware store. | stuff, tools, things
+  Tools; Nails; Paint; Screws; Hammer; Wood; Light bulbs; Keys; Tape; Glue; Rope; Lumber; Plants; Pipes
+
+gasstation | Name something you'd buy at a gas station. | stuff, things, snacks
+  Gas; Snacks; Drinks =soda; Candy; Coffee; Lottery tickets; Chips; Ice; Hot dogs; Gum; Water; Energy drinks; Maps
+
+airportbuy | Name something you'd buy at an airport. | stuff, things
+  Snacks; Water; Coffee; Magazines; Books; Gum; Souvenirs; Neck pillow; Headphones; Sandwiches; Candy; Perfume; Phone charger; Sunglasses
+
+museum | Name something you'd see in a museum. | stuff, things, art
+  Paintings; Dinosaur bones =dinosaurs; Statues =sculptures; Mummies; Artifacts; Fossils; Exhibits; Tour guides; Gift shop; Armor; Coins; Old pottery; Rocks; Maps
+
+church | Name something you'd see in a church. | stuff, things
+  Pews; Cross; Bible; Altar; Priest =pastor; Stained glass; Candles; Choir; Organ; Hymn books; Statues; Collection plate; Wedding; Bells
+
+castlething | Name something you'd see in a castle. | stuff, things
+  King; Queen; Throne; Knights; Moat; Towers; Drawbridge; Dungeon; Armor; Crown; Dragon; Swords; Banners; Princess
+
+spaceship | Name something you'd see on a spaceship. | stuff, things, space
+  Astronauts; Controls; Windows; Aliens; Space suits; Computers; Stars; Seats; Beds; Food tubes; Oxygen tanks; Robots; Screens; Captain
+
+classtrip | Name a place schools go on field trips. | place, trip, location
+  Zoo; Museum; Aquarium; Farm; Science center; Planetarium; Fire station; Park; Theater; Factory; Library; Capitol; Historic site; Pumpkin patch
+
+datespot | Name a place people go on a date. | place, location, spot
+  Restaurant; Movies; Park; Beach; Coffee shop; Bar; Mini golf; Bowling alley; Museum; Concert; Zoo; Ice skating rink; Amusement park; Picnic
+
+kidsparty | Name a place kids have birthday parties. | place, location, spot
+  Home =house; Park; Bowling alley; Trampoline park; Chuck E. Cheese; Pizza place; Skating rink; Pool; McDonald's; Arcade; Zoo; Laser tag; Backyard; Movie theater
+
+wherekeys | Name a place people hide a spare key. | place, location, spot
+  Under the doormat =doormat; Under a rock =rock; Flowerpot =plant; Mailbox; Above the door; Neighbor's house; Under a gnome; Car; Garage; Lockbox; Shoe; Porch light; Bird house; Wallet
+
+hideout | Name a place kids hide during hide and seek. | place, location, spot
+  Closet; Under the bed; Behind the couch; Behind a door; Shower =bathtub; Behind a tree; Under a table; Behind curtains; Garage; Cabinet; Bush; Laundry basket; Attic; Car
+
+vacationspot | Name a place people go on spring break. | place, location, trip
+  Beach; Florida; Mexico =cancun; Cruise; Home; Las Vegas; Disney World; Camping; Skiing; Bahamas; Hawaii; Grandma's house; Panama City; Daytona
+
+sweatyplace | Name a place where it's always hot. | place, location
+  Desert; Sauna; Equator; Sun; Kitchen; Florida; Arizona; Africa; Oven; Death Valley; Jungle; Volcano; Mexico
+
+coldplace | Name a place where it's always cold. | place, location
+  Antarctica =south pole; North Pole =arctic; Alaska; Freezer; Siberia; Canada; Iceland; Greenland; Russia; Mountains; Fridge; Space; Igloo; Office
+
+quietplace | Name a place where you have to be quiet. | place, location
+  Library; Church; Hospital; Movie theater; Classroom; Funeral; Museum; Test; Court; Nursery; Spa; Theater; Meeting; Bedroom
+
+dirtyplace | Name a place that's always dirty. | place, location
+  Bathroom =public restroom; Kitchen; Teen's bedroom; Garage; Subway; Gas station bathroom; Car; Dump; Basement; Locker room; Kids' room; Sink; Barn; Office fridge
+
+celebrity | Name a famous person known by one name. | name, celebrity, person
+  Beyonce; Madonna; Cher; Adele; Rihanna; Prince; Elvis; Oprah; Shakira; Drake; Pele; Sting; Bono; Zendaya
+
+famouspresident | Name a famous U.S. president. | president, leader, person
+  Abraham Lincoln =lincoln; George Washington =washington; John F. Kennedy =jfk =kennedy; Franklin Roosevelt =fdr; Theodore Roosevelt =teddy roosevelt; Thomas Jefferson =jefferson; Ronald Reagan =reagan; Barack Obama =obama; Bill Clinton =clinton; Richard Nixon =nixon; Ulysses S. Grant =grant; Jimmy Carter =carter; Dwight Eisenhower =eisenhower; Harry Truman =truman
+
+presidentface | Name something that has a president's face on it. | stuff, things
+  Money =dollar bill; Coins =penny =quarter; Mount Rushmore; Stamps; Posters; T-shirts; Campaign signs; Statues; Books; Paintings; Mugs; Buttons; Bobbleheads; Magazines
+
+ateendream | Name something teenagers can't wait to do. | stuff, things
+  Drive =get a license; Move out; Graduate; Vote; Date; Turn 18; Go to college; Get a job; Stay out late; Go to prom; Get a car; Travel; Get a tattoo
+
+firstjob | Name something people spend their first paycheck on. | stuff, things, purchase
+  Clothes; Car; Food; Phone; Video games; Shoes; Rent; Gifts for parents; Concert tickets; Savings; Dinner out; Gas; Bills; Jewelry
+
+oldcar | Name something people do when their car breaks down. | stuff, things
+  Call a tow truck =tow; Call for help; Call a friend; Pop the hood =look at the engine; Hazard lights; Walk; Cry; Kick the tire; Call insurance; Wait; Flag down a car; Swear; Push the car; Call a mechanic
+
+firstaid | Name something you'd find in a first aid kit. | stuff, medical, supplies
+  Band-aids =bandages; Gauze; Tape; Antiseptic =antiseptic wipes; Scissors; Tweezers; Gloves; Pain reliever; Ointment; Cotton balls; Ice pack; Thermometer; Alcohol wipes; Splint
+
+broken | Name something people break by accident. | stuff, things
+  Glass; Plate; Phone; Mirror; Window; Vase; Bone; Glasses; Lamp; Remote; TV; Toy; Promise; Nail
+
+tobring | Name something you'd bring to a baby shower. | gift, stuff, things
+  Diapers; Gift =present; Baby clothes =onesies; Card; Blanket; Stroller; Toys; Bottles; Wipes; Food; Books; Pacifiers; Car seat; Bibs
+
+firstdayschool | Name something a student brings to their first day of school. | stuff, things, supplies
+  Backpack; Pencils; Lunch; Notebook; Water bottle; Folder; Binder; Glue; Crayons; Calculator; Supplies; Ruler; Erasers; Smile
+
+winterstorm | Name something you'd do during a snowstorm. | stuff, things
+  Stay inside; Shovel snow; Drink hot chocolate; Watch TV; Build a fire; Sleep; Read; Play board games; Build a snowman; Bake; Watch movies; Make soup; Sled; Light candles
+
+thanksgivingside | Name a food you'd find at a Thanksgiving dinner besides turkey. | food, dish
+  Stuffing; Mashed potatoes; Pumpkin pie; Cranberry sauce; Gravy; Green beans; Sweet potatoes; Rolls; Corn; Pecan pie; Mac and cheese; Ham; Salad; Deviled eggs
+
+restroom | Name something you find in a public restroom. | stuff, things
+  Toilet; Sink; Soap; Paper towels; Hand dryer; Toilet paper; Mirror; Trash can; Stalls; Urinal; Graffiti; Baby changing table; Air freshener; Lock

@@ -1,0 +1,134 @@
+# Hard stray: history, arts, food and culture.
+%stray hard
+
+romangod | Name a Roman god or goddess. | god, goddess, rome
+  Jupiter; Mars; Venus; Neptune; Mercury; Minerva; Juno; Apollo; Diana; Vulcan; Pluto; Bacchus; Cupid; Ceres; Vesta; Saturn; Janus; Aurora; Fortuna; Faunus; Bellona; Flora; Proserpina; Terra; Sol; Luna; Victoria; Liber; Quirinus; Pomona
+
+norsegod | Name a Norse god or mythical figure. | god, myth, viking
+  Odin; Thor; Loki; Freya; Frigg; Baldur; Tyr; Heimdall; Frey; Hel; Njord; Bragi; Idun; Skadi; Sif; Ymir; Fenrir; Jormungandr; Valkyries; Mimir; Vidar; Vali; Hodr; Ullr; Forseti; Sleipnir; Surtr; Hugin; Munin; Yggdrasil
+
+egyptgod | Name an Egyptian god or goddess. | god, goddess, egypt
+  Ra; Osiris; Isis; Anubis; Horus; Set; Thoth; Bastet; Hathor; Sekhmet; Ptah; Amun; Nut; Geb; Sobek; Khnum; Maat; Nephthys; Aten; Bes; Khonsu; Hapi; Shu; Tefnut; Taweret; Apophis; Neith; Atum; Montu; Wadjet
+
+mythcreature | Name a mythical creature. | myth, creature, monster
+  Dragon; Unicorn; Mermaid; Phoenix; Griffin; Centaur; Pegasus; Minotaur; Medusa; Hydra; Cyclops; Sphinx; Kraken; Bigfoot =sasquatch; Yeti; Loch Ness Monster =nessie; Vampire; Werewolf; Fairy; Troll; Goblin; Elf; Gnome; Leprechaun; Banshee; Chimera; Basilisk; Cerberus; Siren; Harpy; Satyr; Wendigo; Chupacabra; Kelpie; Golem; Djinn =genie; Ogre; Pixie; Hippogriff; Thunderbird; Kitsune; Manticore
+
+shakespeare | Name a play by Shakespeare. | play, book, theater
+  Romeo and Juliet; Hamlet; Macbeth; Othello; King Lear; A Midsummer Night's Dream; Julius Caesar; The Tempest; Much Ado About Nothing; Twelfth Night; The Merchant of Venice; The Taming of the Shrew; As You Like It; Richard III; Henry V; Antony and Cleopatra; The Comedy of Errors; The Winter's Tale; Coriolanus; Titus Andronicus; Measure for Measure; All's Well That Ends Well; Henry IV; Richard II; Cymbeline; Pericles; Troilus and Cressida; Timon of Athens; The Two Gentlemen of Verona; Love's Labour's Lost; King John; Henry VIII; The Merry Wives of Windsor
+
+composer | Name a famous classical composer. | composer, music, musician
+  Mozart; Beethoven; Bach; Chopin; Tchaikovsky; Vivaldi; Handel; Haydn; Brahms; Schubert; Wagner; Debussy; Verdi; Puccini; Stravinsky; Liszt; Mendelssohn; Dvorak; Rachmaninoff; Strauss; Mahler; Ravel; Grieg; Prokofiev; Schumann; Holst; Elgar; Copland; Gershwin; Saint-Saens; Bizet; Rossini; Satie; Pachelbel; Mussorgsky; Shostakovich; Sibelius; Berlioz; Purcell; Bernstein; Philip Glass; John Williams; Hans Zimmer
+
+inventor | Name a famous inventor. | inventor, scientist, person
+  Thomas Edison =edison; Alexander Graham Bell =graham bell; Nikola Tesla =tesla; Benjamin Franklin =franklin; Wright brothers =orville wright =wilbur wright; Henry Ford =ford; Leonardo da Vinci =da vinci; Johannes Gutenberg =gutenberg; James Watt =watt; Steve Jobs =jobs; Bill Gates; Eli Whitney; Samuel Morse =morse; Guglielmo Marconi =marconi; Alfred Nobel =nobel; George Washington Carver; Tim Berners-Lee; Louis Braille =braille; Galileo; Archimedes; Isaac Newton; Charles Babbage; Elisha Otis; Levi Strauss; Hedy Lamarr; John Logie Baird; Karl Benz; Rudolf Diesel; Garrett Morgan; Willis Carrier; Philo Farnsworth; King Gillette; Robert Fulton; Cyrus McCormick; Steve Wozniak; Marie Curie; Grace Hopper; Madam C.J. Walker
+
+explorer | Name a famous explorer. | explorer, person, history
+  Christopher Columbus =columbus; Marco Polo; Ferdinand Magellan =magellan; Vasco da Gama; Lewis and Clark =lewis =clark; Neil Armstrong; Leif Erikson; James Cook =captain cook; Amerigo Vespucci; Hernan Cortes =cortes; Francisco Pizarro; Ponce de Leon; Roald Amundsen; Ernest Shackleton; Robert Falcon Scott; Edmund Hillary; Tenzing Norgay; Sacagawea; Hernando de Soto; Henry Hudson; Jacques Cartier; Samuel de Champlain; Zheng He; Ibn Battuta; Francis Drake; Walter Raleigh; John Cabot; Vitus Bering; David Livingstone; Henry Stanley; Amelia Earhart; Jacques Cousteau; Robert Peary; Matthew Henson; Daniel Boone; Erik the Red; Bartolomeu Dias
+
+painting | Name a famous painting. | painting, art, picture
+  Mona Lisa; The Starry Night =starry night; The Last Supper; The Scream; Girl with a Pearl Earring; The Birth of Venus; American Gothic; The Persistence of Memory; Guernica; Water Lilies; Sunflowers; The Creation of Adam; Nighthawks; The Night Watch; The Great Wave; The Kiss; Las Meninas; The Garden of Earthly Delights; Whistler's Mother; Campbell's Soup Cans; A Sunday Afternoon on the Island of La Grande Jatte; Impression, Sunrise; Liberty Leading the People; The School of Athens; Washington Crossing the Delaware; The Son of Man; Christina's World; Arrangement in Grey and Black; The Arnolfini Portrait; Self-Portrait with Bandaged Ear; Les Demoiselles d'Avignon; The Hay Wain; Dogs Playing Poker
+
+empire | Name an empire from history. | empire, history, country
+  Roman Empire =roman =rome; Ottoman Empire =ottoman; British Empire; Mongol Empire =mongol; Persian Empire; Byzantine Empire; Aztec Empire =aztec; Inca Empire =inca; Egyptian Empire; Holy Roman Empire; Russian Empire; Spanish Empire; Chinese Empire; Han Dynasty; Mughal Empire; Maurya Empire; Austro-Hungarian Empire; French Empire =napoleonic empire; Japanese Empire; Mali Empire; Songhai Empire; Ming Dynasty; Qing Dynasty; Babylonian Empire; Assyrian Empire; Macedonian Empire; Carthaginian Empire; Portuguese Empire; Ethiopian Empire; Khmer Empire; Sumerian Empire; Akkadian Empire
+
+civilization | Name an ancient civilization. | civilization, history, ancient
+  Egyptians =egypt; Greeks =greece; Romans =rome; Mayans =maya; Aztecs; Incas; Mesopotamians =mesopotamia; Sumerians; Babylonians; Persians; Chinese; Indus Valley; Phoenicians; Vikings; Celts; Etruscans; Minoans; Mycenaeans; Hittites; Assyrians; Carthaginians; Olmecs; Khmer; Nubians; Kush; Akkadians; Huns; Mongols; Byzantines; Anasazi; Toltecs; Zapotecs; Maori; Aboriginal Australians; Harappan
+
+famouswar | Name a famous war. | war, history, battle
+  World War II =ww2 =world war 2; World War I =ww1 =world war 1; Civil War =american civil war; Vietnam War; Revolutionary War =american revolution; Korean War; Cold War; Gulf War; War of 1812; Hundred Years' War; Napoleonic Wars; Crusades; Trojan War; Peloponnesian War; Punic Wars; Wars of the Roses; Thirty Years' War; Seven Years' War; Spanish Civil War; Mexican-American War; Spanish-American War; Crimean War; Boer War; Iraq War; War in Afghanistan; Falklands War; Six-Day War; French Revolution; Opium Wars; Russian Revolution
+
+kingqueen | Name a famous king or queen. | king, queen, royal
+  Queen Elizabeth =elizabeth ii =elizabeth; King Henry VIII =henry viii; Queen Victoria =victoria; King Charles =charles iii; Cleopatra; King Tut =tutankhamun; King Arthur; Marie Antoinette; Louis XIV; Napoleon; Queen Mary; King George; Alexander the Great; Charlemagne; Catherine the Great; Richard the Lionheart; Henry V; King Solomon; King David; Ramses; Nefertiti; Queen Isabella; Ferdinand; Peter the Great; Montezuma; Mansa Musa; Queen Anne; William the Conqueror; Edward VII; Louis XVI; Nicholas II; Akbar; Elizabeth I; Hirohito
+
+partnerdance | Name a ballroom or partner dance. | dance, dancing, ballroom
+  Waltz; Tango; Salsa; Foxtrot; Cha-cha; Rumba; Swing; Samba; Quickstep; Jive; Paso doble; Lindy hop; Merengue; Bachata; Mambo; Polka; Two-step; Square dance; Jitterbug; Charleston; Viennese waltz; Line dance; Ballroom; Kizomba; Zouk; Lambada; Hustle; Bolero; East Coast swing; West Coast swing; Argentine tango; Contra dance; Minuet; Quadrille
+
+musical | Name a Broadway musical. | musical, show, theater
+  Hamilton; Wicked; The Lion King; Phantom of the Opera; Les Miserables; Cats; Chicago; Rent; Grease; Mamma Mia; The Sound of Music; West Side Story; Annie; Hairspray; Dear Evan Hansen; Book of Mormon; Cabaret; Oklahoma; Fiddler on the Roof; Into the Woods; Mary Poppins; Aladdin; Frozen; Beauty and the Beast; Jersey Boys; Kinky Boots; Hello, Dolly; My Fair Lady; Miss Saigon; A Chorus Line; Evita; Jesus Christ Superstar; Joseph and the Amazing Technicolor Dreamcoat; Sweeney Todd; Little Shop of Horrors; The Music Man; Guys and Dolls; South Pacific; Moulin Rouge; Hadestown; Six; Waitress; Matilda; Newsies; Spamalot; School of Rock; The Producers; Avenue Q; Les Mis
+
+beatles | Name a song by the Beatles. | song, music, beatles
+  Hey Jude; Let It Be; Yesterday; Here Comes the Sun; Come Together; Help; Twist and Shout; All You Need Is Love; Yellow Submarine; I Want to Hold Your Hand; A Hard Day's Night; Can't Buy Me Love; Love Me Do; She Loves You; Eleanor Rigby; Penny Lane; Strawberry Fields Forever; Something; Blackbird; Ob-La-Di, Ob-La-Da; Lucy in the Sky with Diamonds; Hello, Goodbye; Get Back; Revolution; Help!; Michelle; In My Life; Norwegian Wood; Ticket to Ride; Day Tripper; Paperback Writer; While My Guitar Gently Weeps; Across the Universe; The Long and Winding Road; Octopus's Garden; Here, There and Everywhere; With a Little Help from My Friends; Sgt. Pepper's Lonely Hearts Club Band; Drive My Car; I Saw Her Standing There; Nowhere Man; Back in the U.S.S.R.; Hey Bulldog; Taxman; Golden Slumbers; Dear Prudence; Rocky Raccoon; Helter Skelter; Birthday; I Am the Walrus; Magical Mystery Tour
+
+band | Name a famous rock band. | band, music, group
+  The Beatles =beatles; The Rolling Stones =rolling stones; Queen; Led Zeppelin; Pink Floyd; AC/DC =acdc; Nirvana; U2; Aerosmith; The Who; Guns N' Roses; Metallica; Van Halen; Kiss; Bon Jovi; Foo Fighters; Red Hot Chili Peppers; Pearl Jam; Fleetwood Mac; The Eagles =eagles; The Doors; Journey; Coldplay; Radiohead; Green Day; Def Leppard; Black Sabbath; The Clash; Ramones; Rush; Lynyrd Skynyrd; Creedence Clearwater Revival =ccr; The Police; Oasis; Blink-182; Linkin Park; Arctic Monkeys; Imagine Dragons; Deep Purple; The Beach Boys; Iron Maiden; Boston; Styx; Toto; Kansas; Heart; Chicago; ZZ Top; The Kinks; Genesis; Weezer; Muse; The Strokes; The Killers
+
+boyband | Name a famous pop group or boy band. | band, group, music
+  Backstreet Boys; NSYNC =n sync; One Direction; New Kids on the Block; Jonas Brothers; BTS; Spice Girls; Destiny's Child; Boyz II Men; The Jackson 5; ABBA; Westlife; Take That; Blackpink; Fifth Harmony; Little Mix; The Supremes; TLC; Hanson; 98 Degrees; Big Time Rush; New Edition; Menudo; The Monkees; Bee Gees; Pussycat Dolls; Girls Aloud; S Club 7; Wham; Duran Duran; Maroon 5; Jackson 5; The Temptations; Il Divo; Pentatonix; Fugees; Black Eyed Peas
+
+sportslegend | Name a sports legend. | athlete, sports, player
+  Michael Jordan =jordan; Muhammad Ali =ali; Babe Ruth; Pele; Serena Williams; Tiger Woods; Usain Bolt; Michael Phelps; Wayne Gretzky; LeBron James; Tom Brady; Lionel Messi =messi; Cristiano Ronaldo =ronaldo; Roger Federer; Simone Biles; Kobe Bryant; Jackie Robinson; Jesse Owens; Diego Maradona; Venus Williams; Rafael Nadal; Novak Djokovic; Shaquille O'Neal; Magic Johnson; Larry Bird; Kareem Abdul-Jabbar; Joe Montana; Jerry Rice; Hank Aaron; Mike Tyson; Carl Lewis; Nadia Comaneci; Mia Hamm; Billie Jean King; Arnold Palmer; Jack Nicklaus; Babe Didrikson; Martina Navratilova; Bo Jackson; Lou Gehrig; Willie Mays; Mark Spitz; Katie Ledecky
+
+breakfastworld | Name a breakfast food from around the world. | breakfast, food, dish
+  Pancakes; Croissant; Full English breakfast; Waffles; Eggs Benedict; French toast; Huevos rancheros; Shakshuka; Congee; Dosa; Bagel and lox; Churros; Crepes; Porridge; Chilaquiles; Breakfast burrito; Biscuits and gravy; Miso soup; Natto; Idli; Paratha; Ful medames; Arepas; Gallo pinto; Muesli; Granola; Dim sum; Kaya toast; Menemen; Pain au chocolat; Blini; Syrniki; Baked beans on toast; Black pudding; Vegemite toast; Tamagoyaki; Poha; Pho; Nasi lemak
+
+frenchfood | Name a French food. | food, dish, french
+  Croissant; Baguette; Crepes; Escargot; Quiche; Creme brulee; Macarons; Ratatouille; Coq au vin; Beef bourguignon; French onion soup; Souffle; Brie; Camembert; Pain au chocolat; Eclair; Bouillabaisse; Cassoulet; Foie gras; Croque monsieur; Tarte tatin; Madeleines; Profiteroles; Duck confit; Steak frites; Salade nicoise; Mousse; Gratin dauphinois; Brioche; Mille-feuille; Clafoutis; Frog legs; Tartiflette; Vichyssoise; Bearnaise; Hollandaise; Beignets
+
+greekfood | Name a Greek or Middle Eastern food. | food, dish
+  Gyro; Hummus; Falafel; Baklava; Souvlaki; Tzatziki; Pita; Feta; Moussaka; Spanakopita; Dolmas =stuffed grape leaves; Kebab; Shawarma; Tabbouleh; Baba ganoush; Greek salad; Kofta; Halloumi; Fattoush; Labneh; Shakshuka; Couscous; Kibbeh; Manakish; Mujadara; Pastitsio; Kunafa; Halva; Loukoumades; Avgolemono; Dolmades; Tahini; Za'atar; Turkish delight; Lamb chops; Olives
+
+asianfood | Name a Thai, Korean or Vietnamese dish. | food, dish, asian
+  Pad Thai; Pho; Kimchi; Bibimbap; Bulgogi; Green curry; Tom yum; Banh mi; Spring rolls; Korean BBQ; Pad see ew; Massaman curry; Red curry; Mango sticky rice; Tteokbokki; Japchae; Bun cha; Satay; Larb; Som tam =papaya salad; Galbi; Kimchi stew; Korean fried chicken; Fresh rolls =summer rolls; Banh xeo; Bun bo hue; Tom kha; Panang curry; Pad kra pao; Khao soi; Samgyeopsal; Sundubu; Mandu; Japchae; Cao lau; Thai iced tea; Che
+
+potatodish | Name a type of potato dish. | potato, food, dish
+  Mashed potatoes; French fries; Baked potato; Hash browns; Potato salad; Tater tots; Potato chips; Scalloped potatoes; Au gratin; Roasted potatoes; Twice-baked potatoes; Latkes =potato pancakes; Gnocchi; Home fries; Curly fries; Wedges; Poutine; Potato soup; Pierogi; Shepherd's pie; Rosti; Duchess potatoes; Hasselback potatoes; Potato skins; Waffle fries; Smashed potatoes; Croquettes; Colcannon; Patatas bravas; Aloo gobi; Vichyssoise; Samosa; Boxty; Knish; Pommes Anna
+
+ricedish | Name a food made with rice. | food, dish, rice
+  Fried rice; Sushi; Risotto; Paella; Rice pudding; Jambalaya; Biryani; Burrito; Rice and beans; Congee; Pilaf; Spanish rice; Arancini; Rice Krispies treats; Stuffed peppers; Gumbo; Bibimbap; Onigiri; Dolmas; Horchata; Rice cakes; Mochi; Sticky rice; Chicken and rice; Kheer; Arroz con pollo; Jollof rice; Nasi goreng; Dirty rice; Rice noodles; Sake; Mango sticky rice; Rice paper rolls; Cabbage rolls; Fried rice balls; Poke bowl
+
+dessertworld | Name a dessert from another country. | dessert, sweet, treat
+  Tiramisu; Baklava; Creme brulee; Churros; Flan; Mochi; Gelato; Macarons; Cannoli; Tres leches; Pavlova; Gulab jamun; Strudel =apple strudel; Black Forest cake; Panna cotta; Profiteroles; Sticky toffee pudding; Trifle; Lamingtons; Brigadeiros; Alfajores; Dulce de leche; Halo-halo; Bingsu; Kulfi; Turkish delight; Eclairs; Madeleines; Crepes; Sachertorte; Kunafa; Mango sticky rice; Dorayaki; Pastel de nata; Stroopwafel; Tarte tatin; Banoffee pie; Beignets; Panettone; Basbousa
+
+sauce | Name a sauce. | sauce, condiment, topping
+  Ketchup; Barbecue sauce; Soy sauce; Hot sauce; Marinara; Alfredo; Pesto; Gravy; Hollandaise; Teriyaki; Salsa; Ranch; Tartar sauce; Sriracha; Buffalo sauce; Honey mustard; Cheese sauce; Hoisin; Fish sauce; Worcestershire; Chimichurri; Bearnaise; Bechamel; Aioli; Tzatziki; Mole; Enchilada sauce; Sweet and sour; Peanut sauce; Curry sauce; Vodka sauce; Bolognese; Caramel sauce; Chocolate sauce; Cranberry sauce; Applesauce; Oyster sauce; Remoulade; Romesco; Gochujang; Nam pla; Ponzu; Tahini
+
+citrus | Name a citrus fruit. | fruit, citrus
+  Orange; Lemon; Lime; Grapefruit; Tangerine; Clementine; Mandarin; Kumquat; Blood orange; Pomelo; Key lime; Yuzu; Satsuma; Tangelo; Meyer lemon; Citron; Bergamot; Ugli fruit; Navel orange; Calamansi; Finger lime; Kaffir lime; Minneola; Sweetie; Buddha's hand; Valencia orange; Seville orange; Sudachi
+
+applevariety | Name a variety of apple. | apple, fruit
+  Granny Smith; Red Delicious; Gala; Fuji; Honeycrisp; Golden Delicious; McIntosh; Pink Lady; Braeburn; Jazz; Ambrosia; Cosmic Crisp; Envy; Empire; Jonagold; Cortland; Rome; Macoun; Crispin =mutsu; Northern Spy; Winesap; Gravenstein; SweeTango; Opal; Zestar; Snapdragon; Pinata; Cripps Pink; Jonathan; Baldwin; Stayman; Paula Red; Arkansas Black; Crabapple; Ginger Gold; Liberty; Melrose
+
+bean | Name a type of bean. | bean, legume, food
+  Black beans; Kidney beans; Pinto beans; Green beans; Chickpeas =garbanzo beans; Lima beans; Navy beans; Baked beans; Lentils; Soybeans =edamame; Jelly beans; Coffee beans; Cannellini beans; Great northern beans; Black-eyed peas; Fava beans; String beans; Refried beans; Mung beans; Adzuki beans; Cocoa beans; Vanilla beans; Butter beans; Cranberry beans; Wax beans; Snap peas; Runner beans; Borlotti beans; Split peas; Peanuts
+
+sausage | Name a type of sausage or cured meat. | meat, sausage, deli
+  Hot dog; Bratwurst; Pepperoni; Salami; Chorizo; Kielbasa; Italian sausage; Bologna; Summer sausage; Andouille; Bacon; Ham; Prosciutto; Pastrami; Corned beef; Jerky; Breakfast sausage; Blood sausage; Mortadella; Liverwurst; Frankfurter; Knackwurst; Weisswurst; Boudin; Linguica; Merguez; Soppressata; Capicola; Pancetta; Bresaola; Lap cheong; Vienna sausage; Spam; Haggis; Chistorra; Black pudding; Kabanos; Landjaeger
+
+steak | Name a cut of meat. | meat, beef, cut
+  Ribeye; Sirloin; Filet mignon =tenderloin; T-bone; Porterhouse; New York strip =strip steak; Brisket; Flank steak; Skirt steak; Chuck; Prime rib; Pork chop; Ribs =spare ribs; Rump roast; Short ribs; Tri-tip; Ground beef; Wings; Breast; Thigh; Drumstick; Leg of lamb; Lamb chop; Pork belly; Pork shoulder; Ham; Hanger steak; Flat iron; Oxtail; Shank; Loin; Rack of lamb; Baby back ribs; Round steak; Cube steak; Tomahawk; Sweetbreads; Tongue; Liver
+
+cereal | Name a famous breakfast cereal. | cereal, breakfast, food
+  Cheerios; Frosted Flakes; Lucky Charms; Corn Flakes; Froot Loops; Cinnamon Toast Crunch; Rice Krispies; Cap'n Crunch; Raisin Bran; Honey Nut Cheerios; Fruity Pebbles; Cocoa Puffs; Special K; Apple Jacks; Trix; Reese's Puffs; Frosted Mini-Wheats; Golden Grahams; Corn Pops; Cocoa Krispies; Honey Bunches of Oats; Life; Kix; Chex; Wheaties; Grape-Nuts; Count Chocula; Cookie Crisp; Shredded Wheat; Weetabix; Granola; Muesli; Crunch Berries; Honey Smacks; Coco Pops; Alpha-Bits; Booberry; Franken Berry; Krave
+
+sodabrand | Name a brand of soda. | soda, drink, brand
+  Coca-Cola =coke; Pepsi; Sprite; Dr Pepper; Mountain Dew; Fanta; 7 Up; Root beer =a&w; Canada Dry; Sunkist; Crush; Diet Coke; Coke Zero; Barq's; Mug; Fresca; Schweppes; Big Red; Sierra Mist; Starry; RC Cola; Squirt; Jarritos; Inca Kola; Irn-Bru; Vanilla Coke; Cherry Coke; Pibb; Ginger ale; Cream soda; Orangina; Faygo; Shasta; Jones Soda; Moxie; Tab; Surge; Vernors; Olipop; Poppi
+
+fastfoodmenu | Name a famous fast food menu item. | food, menu, fast food
+  Big Mac; Whopper; French fries; Chicken nuggets =mcnuggets; Happy Meal; Frosty; Quarter Pounder; McFlurry; Crunchwrap Supreme; Filet-O-Fish; Egg McMuffin; Blizzard; Baconator; Chicken sandwich; Hash browns; Crunchy taco; Chalupa; Doritos Locos Tacos; Curly fries; Spicy chicken sandwich; Waffle fries; Chicken fries; Double-Double; Animal style fries; Footlong; Cheesy Gordita Crunch; Nacho fries; McRib; Mexican pizza; Jr. Bacon Cheeseburger; Shamrock Shake; Apple pie; Onion rings; Biscuit; Milkshake; Hot 'n Spicy McChicken; Popcorn chicken
+
+clothingbrand | Name a clothing brand. | clothes, brand, fashion
+  Nike; Adidas; Gucci; Levi's; Gap; Zara; H&M; Old Navy; Ralph Lauren =polo; Tommy Hilfiger; Calvin Klein; Under Armour; Puma; Lululemon; Hollister; Abercrombie and Fitch; American Eagle; Uniqlo; Forever 21; Prada; Louis Vuitton; Chanel; Versace; Armani; Burberry; The North Face; Patagonia; Columbia; Hanes; Champion; Vans; Converse; Supreme; Banana Republic; J.Crew; Guess; Lacoste; Fila; Reebok; Wrangler; Carhartt; Dior; Balenciaga; Fendi; Hermes; Michael Kors; Coach; Gildan; Shein
+
+toybrand | Name a famous toy or game brand. | toy, brand, game
+  Lego; Barbie; Hot Wheels; Nerf; Mattel; Hasbro; Fisher-Price; Play-Doh; Monopoly; Nintendo; PlayStation; Xbox; Matchbox; Tonka; Crayola; Melissa and Doug; LeapFrog; Little Tikes; Playmobil; Polly Pocket; Transformers; G.I. Joe; My Little Pony; Care Bears; Beanie Babies; American Girl; Cabbage Patch Kids; Tamagotchi; Furby; Pokemon; Bratz; Funko; Squishmallows; K'NEX; Lincoln Logs; Mega Bloks; Paw Patrol; Hatchimals; Magna-Tiles; Rubik's; Etch A Sketch; Easy-Bake Oven
+
+techcompany | Name a famous tech company. | company, tech, brand
+  Apple; Google; Microsoft; Amazon; Facebook =meta; Samsung; Tesla; Netflix; IBM; Intel; Sony; Dell; HP; Nvidia; Oracle; Adobe; Twitter =x; Uber; Airbnb; Spotify; LinkedIn; Snapchat; TikTok; Zoom; PayPal; eBay; Yahoo; Cisco; Lenovo; Huawei; Nokia; Motorola; LG; Panasonic; Toshiba; Asus; Acer; AMD; Qualcomm; Salesforce; SpaceX; OpenAI; Anthropic; Instagram; Pinterest; Reddit; Dropbox; Slack; Shopify; Alibaba; Tencent; Xiaomi; Atari; Nintendo
+
+magictrick | Name a magic trick. | magic, trick, illusion
+  Pull a rabbit out of a hat =rabbit out of a hat; Saw a person in half =sawing a woman in half; Card trick =pick a card; Disappearing coin =coin trick; Levitation; Escape act =straitjacket escape; Mind reading; Linking rings; Cups and balls; Tablecloth pull; Disappearing act; Floating card; Bending spoons; Coin behind the ear; Rope trick; Scarf trick; Making a dove appear =dove; Water escape; Zombie ball; Ambitious card; Three card monte; Metamorphosis; Teleportation; Card through glass; Sword swallowing; Walking through walls
+
+circusact | Name a circus act. | circus, act, show
+  Clowns; Trapeze; Tightrope walking =tightrope; Juggling; Acrobats; Lion tamer; Fire breathing; Sword swallowing; Human cannonball; Elephants; Unicycle; Contortionist; Stilt walking; Knife throwing; Strongman; Aerial silks; Trick riding; Plate spinning; Ringmaster; Magician; Trampoline; Bearded lady; Motorcycle globe =globe of death; Hoop diving; Fire dancing; Mime; Ventriloquist; Hula hoop; Teeterboard; Russian swing; Cyr wheel; Wheel of death
+
+famousship | Name a famous ship. | ship, boat, vessel
+  Titanic; Mayflower; Santa Maria; Nina; Pinta; USS Constitution; Queen Mary; Lusitania; Black Pearl; Bismarck; USS Enterprise; Noah's Ark; Endurance; HMS Beagle; Edmund Fitzgerald; Mary Rose; Cutty Sark; Victory =hms victory; Argo; Bounty; Monitor; Merrimack; USS Arizona; Yamato; Andrea Doria; Carpathia; Britannic; Mary Celeste; Queen Anne's Revenge; Flying Dutchman; Golden Hind; Endeavour; Vasa; Kon-Tiki; Calypso; Batavia; Nautilus; Going Merry; Pequod; Jolly Roger; Love Boat; Minnow; Orca; Poseidon
+
+holidayworld | Name a holiday celebrated around the world. | holiday, festival, celebration
+  Christmas; New Year's =new year; Easter; Halloween; Thanksgiving; Hanukkah; Diwali; Ramadan; Eid; Lunar New Year =chinese new year; Valentine's Day; Passover; Day of the Dead; Mardi Gras =carnival; Holi; St. Patrick's Day; Kwanzaa; Oktoberfest; Yom Kippur; Rosh Hashanah; Boxing Day; Cinco de Mayo; Bastille Day; Independence Day; Mother's Day; Father's Day; Labor Day; Earth Day; April Fools' Day; Guy Fawkes Night; Songkran; Vesak; Mid-Autumn Festival; Dragon Boat Festival; Lantern Festival; Nowruz; Hogmanay; Midsummer; Purim; Canada Day; Australia Day; Anzac Day; Juneteenth; Thanksgiving
+
+sportpositions | Name a position on a sports team. | position, player, team
+  Quarterback; Pitcher; Catcher; Goalie =goalkeeper; Point guard; Center; Forward; Defender; Striker; Midfielder; Shortstop; First base; Second base; Third base; Outfielder; Running back; Wide receiver; Linebacker; Tight end; Kicker; Punter; Safety; Cornerback; Left wing; Right wing; Shooting guard; Power forward; Small forward; Setter; Libero; Outside hitter; Sweeper; Fullback; Halfback; Winger; Wicketkeeper; Bowler; Batter; Designated hitter; Relief pitcher; Coach; Captain
+
+yoga | Name a yoga pose. | yoga, pose, exercise
+  Downward dog; Child's pose; Warrior =warrior one =warrior two; Tree pose; Cobra; Mountain pose; Lotus; Corpse pose =savasana; Cat-cow; Bridge; Plank; Triangle; Pigeon; Crow; Boat; Chair pose; Headstand; Shoulder stand; Happy baby; Camel; Upward dog; Half moon; Eagle; Fish pose; Plow; Wheel; Dancer; Garland; Sphinx; Cobbler's pose; Lizard; Frog; Sun salutation; Easy pose; Seated forward bend; Extended side angle; Lord of the dance

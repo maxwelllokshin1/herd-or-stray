@@ -43,9 +43,9 @@ export default function PrivacyNotice({ onClose, onFeedback }) {
             be a nickname, and it doesn't need to be your real name.
           </li>
           <li>
-            <strong>Your answers:</strong> what you typed, which listed answer it counted as, your score, and when you
-            opened and answered each question. Daily guesses that don't count are saved with your play. Unlimited guesses
-            that don't count are saved on their own, with no ID or name.
+            <strong>Your answers:</strong> every guess you type on a question (including ones that don't count), which
+            listed answer it counted as, your score, and when you opened and answered each question. They're saved with
+            your player ID, for the daily and Unlimited alike.
           </li>
           <li>
             <strong>Feedback you send</strong> through the in-game form: the kind (idea, bug, question or other) and
@@ -69,8 +69,10 @@ export default function PrivacyNotice({ onClose, onFeedback }) {
           </li>
           <li>To read your feedback and fix bugs or add ideas, and to filter out spam sent through the form.</li>
           <li>
-            To keep the questions going on their own: the game picks each day's questions automatically, and guesses that
-            weren't on the list help us add new answers and catch misspellings by hand.
+            To keep the questions going on their own: the game picks each day's questions automatically, and the answer
+            lists grow by themselves. When several different players type the same thing that isn't on the list yet
+            (misspellings are grouped together), it becomes a new answer, counted as if each of them had given it. Only
+            the answer is added, never who typed it.
           </li>
         </ul>
 

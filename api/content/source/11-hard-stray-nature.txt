@@ -1,0 +1,141 @@
+# Hard stray: animals, nature and science.
+%stray hard
+
+shark | Name a type of shark. | shark, fish, animal
+  Great white; Hammerhead; Tiger shark; Whale shark; Bull shark; Mako; Nurse shark; Blue shark; Lemon shark; Thresher; Basking shark; Megalodon; Goblin shark; Reef shark; Greenland shark; Leopard shark; Wobbegong; Angel shark; Cookiecutter shark; Sand tiger; Oceanic whitetip; Dogfish; Frilled shark; Blacktip; Porbeagle; Sixgill; Megamouth; Bamboo shark; Horn shark; Saw shark
+
+whale | Name a type of whale or dolphin. | whale, dolphin, animal
+  Blue whale; Humpback; Killer whale =orca; Sperm whale; Beluga; Narwhal; Gray whale; Bottlenose dolphin; Minke; Fin whale; Right whale; Bowhead; Pilot whale; Sei whale; Spinner dolphin; Pink river dolphin; Porpoise; Risso's dolphin; Beaked whale; Bryde's whale; Dusky dolphin; Hector's dolphin; Vaquita; Common dolphin; Spotted dolphin; Irrawaddy dolphin; Pygmy sperm whale; Melon-headed whale; False killer whale
+
+birdprey | Name a bird of prey. | bird, raptor, predator
+  Eagle =bald eagle =golden eagle; Hawk =red-tailed hawk; Falcon =peregrine falcon; Owl; Vulture; Osprey; Kestrel; Condor; Kite; Harrier; Buzzard; Barn owl; Great horned owl; Snowy owl; Goshawk; Merlin; Hobby; Secretary bird; Harpy eagle; Caracara; Sparrowhawk; Gyrfalcon; Lammergeier; Sea eagle; Shrike; Skua; Fish eagle
+
+insectfly | Name an insect that can fly. | insect, bug, animal
+  Butterfly; Bee; Fly; Mosquito; Dragonfly; Moth; Ladybug; Wasp; Hornet; Firefly; Beetle; Grasshopper; Locust; Cicada; Gnat; Horsefly; Damselfly; Mayfly; Termite; Cricket; Bumblebee; Yellow jacket; Housefly; Fruit fly; Stink bug; June bug; Lacewing; Katydid; Crane fly; Hoverfly; Midge; Earwig; Praying mantis; Cockroach
+
+rodent | Name a rodent. | rodent, animal, mammal
+  Mouse; Rat; Squirrel; Hamster; Guinea pig; Beaver; Chipmunk; Gerbil; Porcupine; Prairie dog; Groundhog =woodchuck; Chinchilla; Capybara; Vole; Lemming; Gopher; Muskrat; Marmot; Dormouse; Mole rat; Degu; Agouti; Nutria; Jerboa; Flying squirrel; Pack rat; Kangaroo rat; Paca; Pika; Shrew; Rabbit; Hare
+
+nocturnal | Name a nocturnal animal. | animal, creature, night
+  Owl; Bat; Raccoon; Opossum; Hedgehog; Fox; Skunk; Firefly; Moth; Badger; Aardvark; Armadillo; Kiwi; Lemur; Loris; Tarsier; Hyena; Leopard; Coyote; Wolf; Mouse; Rat; Cockroach; Scorpion; Gecko; Frog; Toad; Porcupine; Ocelot; Kinkajou; Sugar glider; Bushbaby; Aye-aye; Hamster; Cat; Possum; Wombat
+
+hibernate | Name an animal that hibernates. | animal, creature
+  Bear; Groundhog =woodchuck; Bat; Hedgehog; Chipmunk; Squirrel; Frog; Turtle; Snake; Skunk; Raccoon; Bumblebee; Ladybug; Snail; Dormouse; Marmot; Prairie dog; Badger; Lemur; Toad; Lizard; Poorwill; Ground squirrel; Hamster; Jumping mouse; Box turtle; Garter snake; Wood frog; Echidna; Opossum
+
+australiaanimal | Name an animal from Australia. | animal, australia, wildlife
+  Kangaroo; Koala; Wombat; Platypus; Emu; Kookaburra; Tasmanian devil; Dingo; Wallaby; Echidna; Cassowary; Crocodile; Quokka; Sugar glider; Possum; Cockatoo; Box jellyfish; Funnel-web spider; Redback spider; Bilby; Numbat; Frilled lizard; Thorny devil; Lyrebird; Taipan; Galah; Tree kangaroo; Quoll; Bandicoot; Budgie; Goanna; Great white shark
+
+arcticanimal | Name an animal that lives in the Arctic or Antarctic. | animal, cold, wildlife
+  Polar bear; Penguin; Seal; Walrus; Arctic fox; Snowy owl; Reindeer =caribou; Narwhal; Beluga; Orca; Musk ox; Arctic hare; Lemming; Puffin; Emperor penguin; Leopard seal; Krill; Albatross; Ermine; Wolverine; Snow goose; Arctic tern; Elephant seal; Snow petrel; Arctic wolf; Harp seal; Bowhead whale; Ptarmigan; Sea lion
+
+desertanimal | Name an animal that lives in the desert. | animal, desert, wildlife
+  Camel; Scorpion; Rattlesnake; Lizard; Coyote; Roadrunner; Fennec fox; Meerkat; Tortoise; Gila monster; Vulture; Jackrabbit; Armadillo; Kangaroo rat; Tarantula; Horned lizard; Dingo; Oryx; Addax; Javelina; Bobcat; Sidewinder; Thorny devil; Dung beetle; Kit fox; Desert iguana; Gerbil; Jerboa; Ostrich; Hyena; Cougar
+
+rainforestanimal | Name an animal that lives in the rainforest. | animal, jungle, wildlife
+  Monkey; Jaguar; Sloth; Toucan; Parrot; Gorilla; Orangutan; Poison dart frog; Anaconda; Chimpanzee; Macaw; Tree frog; Boa constrictor; Tapir; Capybara; Ocelot; Leopard; Okapi; Piranha; Tarantula; Leafcutter ant; Lemur; Bat; Iguana; Chameleon; Tiger; Hornbill; Bird of paradise; Howler monkey; Spider monkey; Bonobo; Kinkajou; Harpy eagle; Cassowary
+
+spots | Name an animal with spots. | animal, pattern, wildlife
+  Leopard; Cheetah; Dalmatian; Giraffe; Ladybug; Jaguar; Hyena; Cow; Deer =fawn; Frog; Salamander; Whale shark; Snow leopard; Ocelot; Appaloosa; Pufferfish; Stingray; Owl; Gecko; Trout; Seal; Moray eel; Pig; Serval; Bobcat; Toad; Butterfly; Fish; Beetle
+
+longneck | Name an animal with a long neck. | animal, creature
+  Giraffe; Swan; Flamingo; Ostrich; Camel; Llama; Alpaca; Goose; Heron; Crane; Emu; Dinosaur =brachiosaurus; Turtle; Gerenuk; Egret; Okapi; Snake; Cormorant; Pelican; Stork; Vulture; Horse; Anhinga; Loch Ness Monster; Plesiosaur; Sauropod; Diplodocus
+
+changecolor | Name an animal that can change color. | animal, creature
+  Chameleon; Octopus; Squid; Cuttlefish; Arctic fox; Flounder; Seahorse; Frog =tree frog; Anole; Snowshoe hare; Crab spider; Ermine; Golden tortoise beetle; Mimic octopus; Pacific tree frog; Gecko; Stoat; Ptarmigan; Weasel; Shrimp; Flatfish; Grouse; Peacock flounder
+
+farmanimal2 | Name an animal that's raised for food. | animal, livestock, meat
+  Cow =cattle; Pig; Chicken; Sheep; Goat; Turkey; Duck; Fish; Salmon; Shrimp; Rabbit; Bison; Deer; Goose; Quail; Ostrich; Catfish; Tilapia; Lamb; Buffalo; Oyster; Crawfish; Yak; Llama; Alpaca; Pheasant; Emu; Trout; Mussel; Crickets
+
+herdanimal | Name an animal that lives in a herd. | animal, herd, group
+  Cows; Sheep; Horses; Elephants; Zebras; Buffalo; Deer; Bison; Wildebeest; Gazelles; Goats; Antelope; Giraffes; Caribou =reindeer; Camels; Elk; Musk oxen; Yaks; Llamas; Hippos; Impala; Moose; Pigs; Donkeys; Water buffalo; Springbok; Dinosaurs
+
+animalgroup | Name a funny name for a group of animals. | group, animals, name
+  Murder of crows =murder; Pride of lions =pride; Parliament of owls =parliament; Gaggle of geese =gaggle; School of fish =school; Pod of whales =pod; Pack of wolves =pack; Flock of sheep =flock; Herd of cows =herd; Swarm of bees =swarm; Colony of ants =colony; Crash of rhinos =crash; Tower of giraffes =tower; Bloat of hippos =bloat; Business of ferrets =business; Dazzle of zebras =dazzle; Exaltation of larks; Murmuration of starlings =murmuration; Troop of monkeys =troop; Shrewdness of apes; Army of frogs; Smack of jellyfish =smack; Parade of elephants; Clowder of cats =clowder; Litter of puppies =litter; Gang of turkeys; Mob of kangaroos =mob; Ambush of tigers =ambush; Cackle of hyenas =cackle; Bed of clams; Prickle of porcupines; Charm of finches; Romp of otters =romp; Unkindness of ravens =unkindness; Kindle of kittens; Leap of leopards; Coalition of cheetahs
+
+animalsound | Name the sound an animal makes. | sound, noise
+  Moo; Oink; Woof =bark; Meow; Quack; Neigh; Baa; Cluck; Hiss; Roar; Tweet =chirp; Ribbit =croak; Howl; Purr; Buzz; Squeak; Hoot; Gobble; Bray =hee haw; Growl; Bleat; Cock-a-doodle-doo; Coo; Trumpet; Squawk; Caw; Honk; Chatter; Grunt; Whinny; Bellow; Snort; Yip; Yelp; Click; Screech; Chirrup; Bugle; Warble; Whistle
+
+seabird | Name a bird that lives near water. | bird, birds, water
+  Seagull =gull; Pelican; Duck; Swan; Goose; Penguin; Flamingo; Heron; Puffin; Albatross; Crane; Kingfisher; Cormorant; Loon; Egret; Stork; Sandpiper; Tern; Booby; Osprey; Frigatebird; Ibis; Mallard; Spoonbill; Grebe; Plover; Gannet; Petrel; Coot; Merganser; Shearwater; Avocet; Kittiwake; Oystercatcher; Bittern
+
+colorfulbird | Name a colorful bird. | bird, birds, color
+  Parrot; Peacock; Macaw; Toucan; Flamingo; Cardinal; Blue jay; Hummingbird; Kingfisher; Parakeet; Cockatoo; Lorikeet; Goldfinch; Bluebird; Oriole; Bird of paradise; Mandarin duck; Quetzal; Tanager; Puffin; Rooster; Pheasant; Robin; Bee-eater; Lovebird; Painted bunting; Indigo bunting; Golden pheasant; Lilac-breasted roller; Rainbow lorikeet; Gouldian finch; Scarlet ibis; Hoopoe
+
+cloud | Name a type of cloud. | cloud, sky, weather
+  Cumulus; Cirrus; Stratus; Nimbus; Cumulonimbus; Altostratus; Altocumulus; Cirrostratus; Cirrocumulus; Stratocumulus; Nimbostratus; Mammatus; Lenticular; Fog; Contrail; Shelf cloud; Wall cloud; Funnel cloud; Noctilucent; Pileus; Mackerel sky; Thunderhead; Rain cloud; Storm cloud; Anvil cloud
+
+rock | Name a type of rock or mineral. | rock, stone, mineral
+  Granite; Marble; Limestone; Sandstone; Basalt; Obsidian; Quartz; Slate; Shale; Pumice; Coal; Diamond; Flint; Gypsum; Talc; Mica; Feldspar; Gneiss; Schist; Chalk; Jade; Amethyst; Pyrite =fool's gold; Hematite; Magnetite; Calcite; Halite =rock salt; Geode; Conglomerate; Soapstone; Lava rock; Gold; Silver; Copper; Iron ore; Graphite; Fluorite; Agate; Jasper; Onyx; Turquoise; Malachite; Topaz; Opal
+
+metaltype | Name a metal. | metal, element, material
+  Gold; Silver; Iron; Copper; Aluminum; Steel; Bronze; Brass; Tin; Lead; Zinc; Nickel; Titanium; Platinum; Mercury; Chrome =chromium; Cobalt; Tungsten; Lithium; Magnesium; Uranium; Plutonium; Sodium; Potassium; Calcium; Palladium; Pewter; Manganese; Cadmium; Iridium; Osmium; Rhodium; Vanadium; Bismuth; Gallium; Beryllium; Sterling silver; Stainless steel; Cast iron; Solder
+
+gas | Name a gas. | gas, air, element
+  Oxygen; Hydrogen; Helium; Nitrogen; Carbon dioxide; Carbon monoxide; Methane; Neon; Argon; Propane; Chlorine; Ozone; Steam =water vapor; Natural gas; Butane; Ammonia; Fluorine; Krypton; Xenon; Radon; Laughing gas =nitrous oxide; Tear gas; Hydrogen sulfide; Sulfur dioxide; Ethylene; Acetylene; Freon; Air; Chloroform; Mustard gas
+
+planetmoon | Name a moon in our solar system. | moon, space, planet
+  The Moon =luna; Titan; Europa; Ganymede; Io; Callisto; Phobos; Deimos; Triton; Charon; Enceladus; Mimas; Rhea; Iapetus; Dione; Tethys; Miranda; Oberon; Titania; Ariel; Umbriel; Hyperion; Phoebe; Nereid; Proteus; Amalthea; Pandora; Janus
+
+spacething | Name a famous spacecraft or space mission. | space, rocket, mission
+  Apollo 11 =apollo; Sputnik; Voyager; Hubble; Space Shuttle =challenger =columbia; International Space Station =iss; Gemini; Mercury; Curiosity; Perseverance; Mars rover; James Webb; Cassini; New Horizons; Pioneer; Vostok; Skylab; Mir; SpaceX; Falcon 9; Saturn V; Viking; Juno; Galileo; Kepler; Rosetta; Artemis; Discovery; Endeavour; Atlantis; Spirit; Opportunity; Chandrayaan; Ingenuity; Dragon
+
+astronautfamous | Name a famous astronaut. | astronaut, space, person
+  Neil Armstrong =armstrong; Buzz Aldrin =aldrin; Yuri Gagarin =gagarin; Sally Ride; John Glenn; Alan Shepard; Chris Hadfield; Michael Collins; Mae Jemison; Valentina Tereshkova; Scott Kelly; Mark Kelly; Jim Lovell; Christa McAuliffe; Gus Grissom; Ed White; Pete Conrad; Gene Cernan; Alan Bean; Peggy Whitson; Tim Peake; Eileen Collins; Jim Irwin; Edgar Mitchell; Charlie Duke; Harrison Schmitt; John Young; Tom Stafford; Leonov =alexei leonov; Kalpana Chawla
+
+scienceunit | Name a branch of science. | science, subject
+  Biology; Chemistry; Physics; Astronomy; Geology; Ecology; Zoology; Botany; Genetics; Anatomy; Meteorology; Oceanography; Psychology; Neuroscience; Microbiology; Biochemistry; Paleontology; Seismology; Entomology; Ornithology; Mineralogy; Astrophysics; Thermodynamics; Quantum mechanics; Virology; Immunology; Pharmacology; Forensics; Computer science; Mathematics; Archaeology; Anthropology; Sociology; Nanotechnology; Robotics; Climatology; Volcanology; Cosmology; Marine biology; Toxicology
+
+labequipment | Name something in a science lab. | science, lab, equipment
+  Microscope; Beaker; Test tube; Bunsen burner; Goggles; Lab coat; Pipette; Flask; Petri dish; Scale; Thermometer; Gloves; Graduated cylinder; Funnel; Tongs; Slides; Centrifuge; Burette; Fume hood; Eyewash station; Fire extinguisher; Magnifying glass; Dropper; Stirring rod; Hot plate; Spectrometer; Periodic table; Skeleton; Chemicals; Specimens
+
+mathterm | Name a math word. | math, word, number
+  Addition; Subtraction; Multiplication; Division; Fraction; Equation; Algebra; Geometry; Calculus; Decimal; Percent; Angle; Triangle; Square root; Exponent; Variable; Integer; Sum; Product; Quotient; Remainder; Ratio; Average; Mean; Median; Mode; Probability; Graph; Axis; Slope; Radius; Diameter; Circumference; Area; Perimeter; Volume; Pi; Prime number; Factor; Infinity; Hypotenuse; Theorem; Function; Matrix; Vector; Logarithm; Derivative; Integral; Tangent; Sine; Cosine; Polygon; Parallel; Perpendicular
+
+muscle | Name a muscle in the human body. | muscle, body, part
+  Biceps; Triceps; Abs =abdominals; Quads =quadriceps; Hamstrings; Calves; Glutes =gluteus maximus; Pecs =pectorals; Deltoids =delts; Lats; Heart; Diaphragm; Traps =trapezius; Obliques; Tongue; Forearm; Hip flexors; Rotator cuff; Achilles; Masseter; Sartorius; Soleus; Gastrocnemius; Rhomboids; Adductors; Abductors; Erector spinae; Serratus; Tibialis; Psoas; Latissimus dorsi
+
+vaccine | Name an illness people get vaccinated against. | illness, disease, shot
+  Flu =influenza; Measles; Polio; Tetanus; Chicken pox; Mumps; Rubella; Hepatitis =hepatitis b =hepatitis a; Whooping cough =pertussis; Diphtheria; Smallpox; COVID-19 =covid; Shingles; HPV; Pneumonia; Meningitis; Rabies; Yellow fever; Typhoid; Tuberculosis =tb; Cholera; Japanese encephalitis; RSV; Rotavirus; Malaria; Ebola; Dengue
+
+phobia | Name a common phobia. | fear, phobia
+  Spiders =arachnophobia; Heights =acrophobia; Snakes; Flying; Clowns; Small spaces =claustrophobia; Public speaking; The dark; Needles; Germs; Dogs; Water; Crowds; Thunder =storms; Death; Blood; Dentists; Bees; Birds; Open spaces =agoraphobia; Holes =trypophobia; Being alone; Elevators; Bridges; Doctors; Driving; Mice; Clowns; Commitment; Number 13; Long words; Cats; Ghosts; Deep water; Failure; Fire
+
+
+poisonous | Name a poisonous plant or mushroom. | plant, poison, nature
+  Poison ivy; Poison oak; Poison sumac; Hemlock; Nightshade =deadly nightshade =belladonna; Oleander; Foxglove; Death cap; Destroying angel; Fly agaric; Castor bean; Lily of the valley; Rhododendron; Azalea; Daffodil bulbs; Yew; Wolfsbane =monkshood; Jimsonweed; Mistletoe; Holly berries; Rhubarb leaves; Dieffenbachia; Water hemlock; Oleander; Rosary pea; Angel's trumpet; Hydrangea; Tomato leaves; Poinsettia; Pokeweed; Manchineel; Giant hogweed
+
+houseplant | Name a plant people keep indoors. | plant, houseplant, flower
+  Cactus; Succulent; Aloe vera =aloe; Snake plant; Pothos; Spider plant; Peace lily; Fern =boston fern; Rubber plant; Fiddle leaf fig; Monstera; Orchid; ZZ plant; Jade plant; Philodendron; Bamboo =lucky bamboo; Ivy; African violet; Bonsai; Money tree; Calathea; Dracaena; Croton; Bird of paradise; Christmas cactus; Air plant; Venus flytrap; Prayer plant; Herbs; Basil; Begonia; Anthurium; Poinsettia; String of pearls; Parlor palm
+
+deciduous | Name a tree that loses its leaves in fall. | tree, plant, leaves
+  Maple; Oak; Birch; Elm; Ash; Beech; Aspen; Poplar; Willow; Walnut; Chestnut; Cherry; Apple; Dogwood; Hickory; Sycamore; Magnolia; Linden; Cottonwood; Ginkgo; Larch; Hawthorn; Alder; Sweetgum; Tulip tree; Redbud; Hornbeam; Catalpa; Locust; Mulberry; Bald cypress; Pear; Buckeye; Sassafras
+
+evergreen | Name an evergreen tree. | tree, plant
+  Pine; Spruce; Fir; Cedar; Christmas tree; Redwood; Sequoia; Hemlock; Juniper; Cypress; Yew; Holly; Palm; Eucalyptus; Douglas fir; Blue spruce; Live oak; Magnolia; Olive; Arborvitae; Monkey puzzle; Larch; Balsam fir; Bristlecone pine; Norway spruce; Scots pine; Leyland cypress; Bay laurel; Rhododendron
+
+herbs | Name an herb used in cooking. | herb, spice, plant
+  Basil; Parsley; Cilantro; Rosemary; Thyme; Oregano; Mint; Dill; Sage; Chives; Bay leaf; Tarragon; Lemongrass; Marjoram; Lavender; Chervil; Fennel; Lovage; Savory; Sorrel; Curry leaves; Kaffir lime leaves; Thai basil; Garlic chives; Shiso; Epazote; Borage; Lemon balm; Stevia; Culantro; Watercress
+
+mushroom | Name a type of mushroom. | mushroom, fungus, food
+  Button; Portobello; Shiitake; Cremini =baby bella; Oyster; Morel; Chanterelle; Truffle; Enoki; Porcini; Maitake =hen of the woods; Lion's mane; King trumpet; Puffball; Chicken of the woods; Death cap; Fly agaric; Reishi; Cordyceps; Black trumpet; Wood ear; Matsutake; Hedgehog; Shimeji; Beech; Straw mushroom; Honey fungus; Toadstool; Inky cap
+
+bulbplant | Name something that grows from a bulb. | plant, flower, bulb
+  Tulip; Daffodil; Onion; Garlic; Lily; Hyacinth; Crocus; Iris; Amaryllis; Allium; Snowdrop; Dahlia; Gladiolus; Freesia; Shallot; Leek; Fennel; Ranunculus; Anemone; Begonia; Canna; Calla lily; Grape hyacinth; Narcissus; Bluebell; Fritillaria; Star of Bethlehem; Scilla; Ginger
+
+seacreature | Name a sea creature that isn't a fish. | sea, ocean, animal
+  Whale; Dolphin; Octopus; Jellyfish; Starfish =sea star; Crab; Lobster; Seal; Sea turtle; Squid; Shrimp; Sea urchin; Sea horse; Coral; Sea lion; Walrus; Manatee; Otter; Clam; Oyster; Sea cucumber; Anemone; Sponge; Krill; Nautilus; Sea slug; Penguin; Cuttlefish; Barnacle; Mussel; Scallop; Conch; Sea snake; Plankton; Dugong; Orca; Narwhal; Porpoise
+
+vitamin | Name a vitamin or mineral. | vitamin, nutrient, health
+  Vitamin C; Vitamin D; Vitamin A; Vitamin B12; Vitamin E; Vitamin K; Iron; Calcium; Zinc; Magnesium; Potassium; Folic acid =folate; Biotin; Niacin; Riboflavin; Thiamine; Sodium; Iodine; Selenium; Copper; Manganese; Phosphorus; Chromium; Omega-3; Fluoride; Vitamin B6; Pantothenic acid; Choline; Molybdenum; Electrolytes
+
+eyepart | Name a part of the eye. | eye, body, part
+  Pupil; Iris; Retina; Cornea; Lens; Eyelid; Eyelash; Sclera; Optic nerve; Tear duct; Eyebrow; Macula; Conjunctiva; Vitreous humor; Rods; Cones; Ciliary muscle; Choroid; Fovea; Aqueous humor; Tear gland; Blind spot; Eye socket; Eyeball
+
+mouthpart | Name a type of tooth or part of your mouth. | mouth, tooth, body
+  Molar; Incisor; Canine; Wisdom tooth; Premolar; Baby teeth; Gums; Tongue; Lips; Palate =roof of mouth; Uvula; Tonsils; Enamel; Root; Crown; Jaw; Saliva; Taste buds; Cheeks; Dentin; Pulp; Frenulum; Bicuspid; Eye tooth; Fang
+
+forecast | Name something a weather forecaster talks about. | weather, news, stuff, things
+  Temperature; Rain; Snow; Wind; Humidity; Clouds; Sunshine; Storms; Hurricanes; Tornadoes; Fog; Pressure; Cold front; Warm front; Heat index; Wind chill; UV index; Pollen count; Dew point; Radar; Forecast; High pressure; Low pressure; Jet stream; Hail; Sleet; Frost; Drought; Air quality; Visibility; El Nino; Barometer; Doppler radar; Precipitation; Thunderstorm; Lightning; Sunrise; Sunset; Tides
+
+energysource | Name a source of energy. | energy, power, fuel
+  Solar =sun; Wind; Coal; Oil =petroleum; Natural gas; Nuclear; Hydroelectric =water; Geothermal; Biomass; Wood; Batteries; Hydrogen; Tidal; Waves; Gasoline; Propane; Ethanol; Biodiesel; Food; Electricity; Fire; Uranium; Steam; Methane; Fusion; Kerosene; Diesel; Peat; Muscle; Lightning

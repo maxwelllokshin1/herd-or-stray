@@ -128,8 +128,8 @@ CREATE TABLE IF NOT EXISTS unlimited_questions (
 -- Better judging: answers and spellings the AI referee added while people
 -- played (kind 'ai'), and every ruling it made, so each guess is judged once.
 ALTER TABLE answers ADD COLUMN IF NOT EXISTS source text NOT NULL DEFAULT 'bank';
-ALTER TABLE answer_spellings DROP CONSTRAINT IF EXISTS answer_spellings_kind_check;
-ALTER TABLE answer_spellings ADD CONSTRAINT answer_spellings_kind_check CHECK (kind IN ('name', 'alias', 'typo', 'ai'));
+-- (the full list of kinds is set further down: this file runs on every start,
+-- so narrowing it here would fail once a learned spelling exists)
 
 CREATE TABLE IF NOT EXISTS judgements (
   prompt_id  text NOT NULL REFERENCES prompts(id) ON DELETE CASCADE,
@@ -169,3 +169,38 @@ CREATE TABLE IF NOT EXISTS feedback (
 );
 CREATE INDEX IF NOT EXISTS feedback_status_idx ON feedback (status, created_at);
 CREATE INDEX IF NOT EXISTS feedback_player_idx ON feedback (player_id, created_at);
+
+-- Every guess typed on a question (up to 20), so the answer list can learn
+-- from them (api/src/daily/learn.js).
+ALTER TABLE play_answers ADD COLUMN IF NOT EXISTS tries text[] NOT NULL DEFAULT '{}';
+ALTER TABLE unlimited_questions ADD COLUMN IF NOT EXISTS tries text[] NOT NULL DEFAULT '{}';
+
+-- Spellings of answers learned from players: the head spelling, and the
+-- misspellings grouped with it (these get "Did you mean ...?").
+ALTER TABLE answer_spellings DROP CONSTRAINT IF EXISTS answer_spellings_kind_check;
+ALTER TABLE answer_spellings ADD CONSTRAINT answer_spellings_kind_check
+  CHECK (kind IN ('name', 'alias', 'typo', 'ai', 'learned', 'learned_typo'));
+
+-- Learned answers: when they were learned and how many trusted players typed
+-- them, for the daily Discord report (api/src/ops/report.js).
+ALTER TABLE answers ADD COLUMN IF NOT EXISTS learned_at timestamptz;
+ALTER TABLE answers ADD COLUMN IF NOT EXISTS learned_players integer;
+
+-- Spellings removed with `npm run daily -- unlearn`: never learned again.
+CREATE TABLE IF NOT EXISTS unlearned (
+  prompt_id  text NOT NULL REFERENCES prompts(id) ON DELETE CASCADE,
+  spelling   text NOT NULL,
+  removed_at timestamptz NOT NULL DEFAULT now(),
+  PRIMARY KEY (prompt_id, spelling)
+);
+
+-- Problems the server ran into, for the daily Discord report (kept 30 days).
+CREATE TABLE IF NOT EXISTS server_errors (
+  id      serial PRIMARY KEY,
+  at      timestamptz NOT NULL DEFAULT now(),
+  kind    text NOT NULL, -- what went wrong, e.g. 'Request failed'
+  place   text NOT NULL, -- where: a route or a background job
+  message text NOT NULL,
+  hint    text NOT NULL DEFAULT '' -- where to look
+);
+CREATE INDEX IF NOT EXISTS server_errors_at_idx ON server_errors (at);

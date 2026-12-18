@@ -1,10 +1,13 @@
 import { randomInt } from 'node:crypto'
 import { pool, withTx } from '../db.js'
-import { gameDay } from './clock.js'
+import { addDays, gameDay } from './clock.js'
 import { planDays, readBank } from './content.js'
 import { score, outcome, MAX_TOTAL } from './scoring.js'
 import { resolveGuess } from './guess.js'
 import { SUGGEST_VIA } from './text.js'
+import { LEARN } from './learn.js'
+import { alert } from '../ops/discord.js'
+import { LOGS, recordError } from '../ops/errors.js'
 
 export const TIME_LIMIT_MS = Number(process.env.DAILY_TIME_LIMIT_MS) || 20_000
 const GRACE_MS = 1500 // network slack on top of the visible timer
@@ -65,12 +68,73 @@ export async function tick(now = new Date()) {
 }
 
 export function startScheduler() {
-  const run = () =>
-    tick()
-      .then((log) => log.forEach((l) => console.log(`[daily] ${l}`)))
-      .catch((err) => console.error('[daily] tick failed', err))
+  let failures = 0
+  const run = async () => {
+    try {
+      const log = await tick()
+      failures = 0
+      for (const l of log) {
+        if (/failed|can't plan/.test(l)) await scheduleProblem(l)
+        else console.log(`[daily] ${l}`)
+      }
+      await checkToday()
+    } catch (err) {
+      failures++
+      if (failures === 1 || failures % 60 === 0) await recordError({ kind: 'Scheduler failed', place: 'daily scheduler (every minute)', err })
+      else console.error('[daily] tick failed', err.message)
+      // one bad minute can be a blip; three in a row means dailies stop changing over
+      if (failures === 3) {
+        await alert('tick', {
+          what: `The daily scheduler has failed 3 minutes in a row: ${err.message}`,
+          where: 'API, daily scheduler (api/src/daily/service.js, tick)',
+          todo: 'Check the database is up (docker compose -f compose.prod.yaml ps). Restart the API: docker compose -f compose.prod.yaml restart api',
+          look: LOGS,
+          blame: 'the database connection, or a bug in the scheduler',
+        })
+      }
+    }
+  }
   run()
   return setInterval(run, 60_000)
+}
+
+// the scheduler runs every minute: save the same problem at most once an hour
+const noted = new Map()
+function firstThisHour(key) {
+  const last = noted.get(key)
+  if (last && Date.now() - last < 60 * 60_000) return false
+  noted.set(key, Date.now())
+  return true
+}
+
+// planning problems: saved for the report, an alert if today or tomorrow has no daily
+async function scheduleProblem(line) {
+  if (!firstThisHour(line)) return
+  await recordError({ kind: 'Planning problem', place: 'daily planner', err: line, hint: 'docker compose -f compose.prod.yaml exec api npm run daily -- check' })
+  const soon = [gameDay(), addDays(gameDay(), 1)]
+  if (soon.some((d) => line.includes(d)) || /planning failed/.test(line)) {
+    await alert('plan', {
+      what: line,
+      where: 'API, daily planner (api/src/daily/content.js, planDays)',
+      todo: 'Run the checks and fix what they list in api/content/prompts.json, then ship it: npm run daily -- check, then ./deploy/update.sh',
+      look: 'docker compose -f compose.prod.yaml exec api npm run daily -- check',
+      blame: 'a problem in api/content/prompts.json',
+    })
+  }
+}
+
+// a minute after the reset, today's daily must be live
+async function checkToday() {
+  const { rows } = await pool.query('SELECT status FROM dailies WHERE day = $1', [gameDay()])
+  if (rows[0]?.status === 'live' || !firstThisHour('today')) return
+  await recordError({ kind: "Today's daily isn't live", place: 'daily scheduler', err: `status: ${rows[0]?.status ?? 'not planned'}` })
+  await alert('today', {
+    what: `Today's daily (${gameDay()}) isn't live (status: ${rows[0]?.status ?? 'not planned'}). Players see no daily.`,
+    where: 'API, daily scheduler (api/src/daily/service.js, tick)',
+    todo: 'Publish it by hand: docker compose -f compose.prod.yaml exec api npm run daily -- tick. If that says it can\'t plan, run npm run daily -- check',
+    look: LOGS,
+    blame: 'the daily planner or the question bank',
+  })
 }
 
 // ---- playing ---------------------------------------------------------------
@@ -277,6 +341,13 @@ export async function answer({ day: requested, playerId, position, text }) {
       return reply({ status: 'locked', timedOut: true, points: 0, outcome: outcome(q.label, 0, true) })
     }
     const remainingMs = Math.max(0, TIME_LIMIT_MS - elapsed)
+    // every guess is kept with the question, for learning new answers (learn.js)
+    if (input.trim()) {
+      await c.query(
+        'UPDATE play_answers SET tries = tries || $3::text WHERE play_id = $1 AND position = $2 AND cardinality(tries) < $4',
+        [play.id, position, input, LEARN.maxTriesKept],
+      )
+    }
 
     if (m.result === 'empty') return reply({ status: 'retry', reason: 'empty', remainingMs })
     if (m.result !== 'match') {

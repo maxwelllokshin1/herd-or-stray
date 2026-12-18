@@ -10,6 +10,7 @@ import { MAX_TOTAL, score } from './scoring.js'
 import { GameError, TIME_LIMIT_MS } from './service.js'
 import { resolveGuess } from './guess.js'
 import { SUGGEST_VIA } from './text.js'
+import { LEARN } from './learn.js'
 
 const GRACE_MS = 1500
 const MAX_ROUNDS_PER_HOUR = 60 // stops a script from filling the database
@@ -166,6 +167,13 @@ export async function unlimitedAnswer({ playerId, round, position, text }) {
       return { status: 'locked', timedOut: true, points: 0, position }
     }
     const remainingMs = Math.max(0, limit - elapsed)
+    // every guess is kept with the question, for learning new answers (learn.js)
+    if (input.trim()) {
+      await c.query(
+        'UPDATE unlimited_questions SET tries = tries || $3::text WHERE round_id = $1 AND position = $2 AND cardinality(tries) < $4',
+        [round, position, input, LEARN.maxTriesKept],
+      )
+    }
     if (m.result === 'empty') return { status: 'retry', reason: 'empty', remainingMs, position }
     if (m.result !== 'match') {
       await c.query('INSERT INTO misses (day, prompt_id, input, normalized, reason) VALUES ($1, $2, $3, $4, $5)', [

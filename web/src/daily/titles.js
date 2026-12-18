@@ -54,7 +54,7 @@ export const dailyNumber = (day) => Math.round((Date.parse(`${day}T12:00:00Z`) -
 /** "Daily #2", or "Night 1 of 3" in an unlimited game. */
 export function nightName({ daily, game }) {
   if (!game) return daily.mode === 'unlimited' ? 'Unlimited' : `Daily #${dailyNumber(daily.day)}`
-  return game.nights ? `Night ${game.night} of ${game.nights}` : `Night ${game.night}`
+  return game.nights ? `Unlimited` : `Unlimited`
 }
 
 // ---- the copied / shared score (the only place emojis appear) ----
@@ -72,7 +72,7 @@ export function shareText({ daily, scene, game }) {
   const questions = [...daily.questions].sort((a, b) => a.number - b.number)
   const { herd, eaten } = scene.target
   return [
-    `Herd or Strayed 🐑${game || daily.mode === 'unlimited' ? ` ${nightName({ daily, game })}` : `#${dailyNumber(daily.day)}`}`,
+    `Herd or Stray 🐑${game || daily.mode === 'unlimited' ? ` ${nightName({ daily, game })}` : `#${dailyNumber(daily.day)}`}`,
     questions.map(emojiFor).join(''),
     `${eaten} of ${herd} eaten`,
     window.location.origin,

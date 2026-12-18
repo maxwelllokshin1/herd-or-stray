@@ -1,0 +1,171 @@
+# Hard stray: geography. Narrow categories, long tails.
+%stray hard
+
+middleeast | Name a country in the Middle East. | country, asia, desert
+  Saudi Arabia; Israel; Iran; Iraq; Egypt; Jordan; Syria; Lebanon; Turkey; Kuwait; Qatar; United Arab Emirates =uae; Oman; Yemen; Bahrain; Palestine; Cyprus
+
+centralamerica | Name a country in Central America or the Caribbean. | country, island, nation
+  Mexico; Costa Rica; Panama; Guatemala; Honduras; Nicaragua; El Salvador; Belize; Cuba; Jamaica; Haiti; Dominican Republic; Bahamas; Barbados; Trinidad and Tobago; Puerto Rico; Grenada; Saint Lucia; Antigua and Barbuda; Dominica; Saint Kitts and Nevis; Saint Vincent
+
+spanishspeaking | Name a country where Spanish is the main language. | country, nation, language
+  Spain; Mexico; Argentina; Colombia; Peru; Chile; Venezuela; Cuba; Ecuador; Bolivia; Guatemala; Honduras; Uruguay; Paraguay; Costa Rica; Panama; Nicaragua; El Salvador; Dominican Republic; Puerto Rico; Equatorial Guinea
+
+frenchspeaking | Name a country where French is an official language. | country, nation, language
+  France; Canada; Belgium; Switzerland; Haiti; Monaco; Luxembourg; Senegal; Ivory Coast =cote d'ivoire; Madagascar; Cameroon; Congo; Mali; Niger; Chad; Rwanda; Burundi; Benin; Togo; Gabon; Guinea; Burkina Faso; Djibouti; Seychelles; Vanuatu; Comoros; Central African Republic
+
+portuguese | Name a country where Portuguese is spoken. | country, nation, language
+  Brazil; Portugal; Angola; Mozambique; Cape Verde; Guinea-Bissau; East Timor =timor-leste; Sao Tome and Principe; Macau; Equatorial Guinea; Goa
+
+englishcountry | Name a country where English is an official language. | country, nation, language
+  United States =usa =america; United Kingdom =uk =england; Canada; Australia; New Zealand; Ireland; India; South Africa; Nigeria; Jamaica; Philippines; Singapore; Kenya; Ghana; Pakistan; Malta; Bahamas; Barbados; Uganda; Zimbabwe; Botswana; Fiji; Belize; Liberia; Sierra Leone; Cameroon; Rwanda; Zambia; Trinidad and Tobago; Guyana
+
+borderchina | Name a country that borders China. | country, asia, neighbor
+  Russia; India; Mongolia; North Korea; Vietnam; Nepal; Pakistan; Kazakhstan; Laos; Myanmar =burma; Bhutan; Afghanistan; Kyrgyzstan; Tajikistan
+
+borderrussia | Name a country that borders Russia. | country, neighbor, nation
+  China; Ukraine; Finland; Kazakhstan; Mongolia; Norway; Estonia; Latvia; Lithuania; Poland; Belarus; Georgia; Azerbaijan; North Korea
+
+
+equator | Name a country the equator passes through. | country, nation
+  Brazil; Ecuador; Colombia; Kenya; Indonesia; Uganda; Somalia; Gabon; Congo =republic of the congo; Democratic Republic of the Congo =drc; Sao Tome and Principe; Kiribati; Maldives
+
+iacountry | Name a country whose name ends in "ia." | country, nation
+  Australia; India; Russia; Colombia; Nigeria; Indonesia; Saudi Arabia; Ethiopia; Bolivia; Croatia; Serbia; Romania; Bulgaria; Austria; Tunisia; Algeria; Zambia; Tanzania; Slovenia; Slovakia; Albania; Estonia; Latvia; Lithuania; Georgia; Armenia; Mongolia; Malaysia; Cambodia; Somalia; Namibia; Gambia; Liberia; Mauritania; Macedonia; Micronesia; Saint Lucia
+
+acountry | Name a country that starts with A. | country, nation
+  Australia; Argentina; Austria; Afghanistan; Albania; Algeria; Andorra; Angola; Armenia; Azerbaijan; Antigua and Barbuda
+
+ncountry | Name a country that starts with N. | country, nation
+  Norway; Netherlands; New Zealand; Nepal; Nigeria; Nicaragua; Niger; North Korea; Namibia; Nauru; North Macedonia
+
+pcountry | Name a country that starts with P. | country, nation
+  Peru; Poland; Portugal; Pakistan; Panama; Philippines; Paraguay; Papua New Guinea; Palau; Palestine
+
+gcountry | Name a country that starts with G. | country, nation
+  Germany; Greece; Ghana; Guatemala; Georgia; Guinea; Guyana; Gabon; Gambia; Grenada; Greenland; Guinea-Bissau
+
+tcountry | Name a country that starts with T. | country, nation
+  Thailand; Turkey; Taiwan; Tanzania; Tunisia; Togo; Tonga; Trinidad and Tobago; Tajikistan; Turkmenistan; Tuvalu; Tibet
+
+icountry | Name a country that starts with I. | country, nation
+  India; Italy; Ireland; Iceland; Indonesia; Iran; Iraq; Israel; Ivory Coast
+
+
+worldcup | Name a country that has won the men's World Cup. | country, soccer, football
+  Brazil; Germany; Italy; Argentina; France; Uruguay; England; Spain
+
+monarchy | Name a country that has a king or queen. | country, nation, royal
+  United Kingdom =england =britain; Spain; Sweden; Norway; Denmark; Netherlands; Belgium; Japan; Thailand; Saudi Arabia; Morocco; Jordan; Bhutan; Monaco; Liechtenstein; Luxembourg; Brunei; Oman; Kuwait; Qatar; Bahrain; Tonga; Eswatini =swaziland; Lesotho; Cambodia; Malaysia; Canada; Australia; New Zealand; Jamaica
+
+olympics | Name a city that has hosted the Olympics. | city, olympics, place
+  Los Angeles; London; Paris; Beijing; Tokyo; Athens; Sydney; Atlanta; Barcelona; Rio de Janeiro; Moscow; Montreal; Munich; Seoul; Mexico City; Rome; Berlin; Amsterdam; Stockholm; Helsinki; Melbourne; Antwerp; St. Louis; Salt Lake City; Lake Placid; Sochi; Vancouver; Calgary; Turin; Nagano; Lillehammer; Sarajevo; Innsbruck; Squaw Valley; Pyeongchang; Albertville; Grenoble; Sapporo; Oslo; Cortina d'Ampezzo; St. Moritz; Chamonix
+
+africacapital | Name a capital city in Africa. | city, capital, africa
+  Cairo; Nairobi; Lagos; Abuja; Pretoria; Cape Town; Addis Ababa; Accra; Dakar; Rabat; Tunis; Algiers; Kinshasa; Khartoum; Kampala; Dar es Salaam; Dodoma; Harare; Lusaka; Luanda; Maputo; Windhoek; Gaborone; Antananarivo; Kigali; Mogadishu; Tripoli; Bamako; Niamey; Freetown; Monrovia; Yaounde; Libreville; Asmara; Djibouti; Lilongwe; Ouagadougou; Conakry; Banjul; Bujumbura; Maseru; Mbabane; Port Louis; Victoria; Juba
+
+southamericacapital | Name a capital city in Latin America or the Caribbean. | city, capital
+  Buenos Aires; Lima; Bogota; Santiago; Caracas; Quito; Brasilia; Montevideo; La Paz; Asuncion; Sucre; Georgetown; Paramaribo; Panama City; San Jose; Managua; Tegucigalpa; San Salvador; Guatemala City; Belmopan; Mexico City; Havana; Kingston; Santo Domingo; Port-au-Prince; Nassau
+
+asiacapital | Name a capital city in Asia. | city, capital, asia
+  Tokyo; Beijing; Seoul; Bangkok; New Delhi; Manila; Jakarta; Kuala Lumpur; Hanoi; Singapore; Taipei; Kathmandu; Islamabad; Dhaka; Kabul; Tehran; Baghdad; Riyadh; Doha; Abu Dhabi; Muscat; Ulaanbaatar; Phnom Penh; Vientiane; Naypyidaw; Thimphu; Colombo; Male; Pyongyang; Astana; Tashkent; Bishkek; Dushanbe; Ashgabat; Damascus; Beirut; Amman; Jerusalem; Kuwait City; Manama; Sanaa; Dili
+
+europecapital | Name a capital city in Europe. | city, capital, europe
+  London; Paris; Rome; Berlin; Madrid; Lisbon; Dublin; Amsterdam; Brussels; Vienna; Prague; Warsaw; Budapest; Athens; Stockholm; Oslo; Copenhagen; Helsinki; Reykjavik; Bern; Moscow; Kyiv; Bucharest; Sofia; Belgrade; Zagreb; Ljubljana; Bratislava; Tallinn; Riga; Vilnius; Minsk; Chisinau; Tirana; Skopje; Sarajevo; Podgorica; Valletta; Luxembourg; Monaco; Vaduz; Andorra la Vella; San Marino; Vatican City; Edinburgh; Cardiff; Belfast
+
+chinacity | Name a city in China. | city, china, asia
+  Beijing; Shanghai; Hong Kong; Shenzhen; Guangzhou; Chengdu; Wuhan; Xi'an; Chongqing; Tianjin; Hangzhou; Nanjing; Macau; Suzhou; Harbin; Qingdao; Dalian; Kunming; Xiamen; Shenyang; Lhasa; Guilin; Changsha; Zhengzhou; Jinan; Hefei; Fuzhou; Urumqi; Lanzhou; Sanya
+
+indiacity | Name a city in India. | city, india, asia
+  Mumbai =bombay; Delhi =new delhi; Bangalore =bengaluru; Kolkata =calcutta; Chennai =madras; Hyderabad; Jaipur; Agra; Pune; Ahmedabad; Goa; Varanasi; Lucknow; Kochi; Udaipur; Amritsar; Chandigarh; Surat; Kanpur; Nagpur; Indore; Bhopal; Mysore; Jodhpur; Darjeeling; Shimla; Rishikesh; Patna; Coimbatore; Visakhapatnam
+
+brazilcity | Name a city in Brazil. | city, brazil, south america
+  Rio de Janeiro =rio; Sao Paulo; Brasilia; Salvador; Fortaleza; Belo Horizonte; Manaus; Recife; Curitiba; Porto Alegre; Belem; Florianopolis; Natal; Goiania; Campinas; Santos; Foz do Iguacu; Maceio; Joao Pessoa; Cuiaba; Paraty; Ouro Preto; Buzios
+
+russiacity | Name a city in Russia. | city, russia, europe
+  Moscow; St. Petersburg =saint petersburg =leningrad; Sochi; Vladivostok; Kazan; Novosibirsk; Yekaterinburg; Volgograd =stalingrad; Murmansk; Kaliningrad; Omsk; Samara; Nizhny Novgorod; Irkutsk; Krasnoyarsk; Rostov; Ufa; Perm; Yakutsk; Sevastopol; Smolensk; Novgorod
+
+greecesites | Name a Greek island or city. | city, greece, island
+  Athens; Santorini; Mykonos; Crete; Rhodes; Corfu; Thessaloniki; Sparta; Olympia; Delphi; Corinth; Zakynthos; Naxos; Paros; Kos; Patmos; Ithaca; Lesbos; Hydra; Kefalonia; Thebes; Marathon; Piraeus; Heraklion; Patras; Meteora
+
+scandinaviacity | Name a city in Scandinavia. | city, scandinavia, europe
+  Stockholm; Oslo; Copenhagen; Helsinki; Bergen; Gothenburg; Malmo; Aarhus; Reykjavik; Uppsala; Trondheim; Stavanger; Odense; Tromso; Turku; Tampere; Aalborg; Kiruna; Lillehammer; Billund; Kiruna; Rovaniemi
+
+
+statecapital | Name a U.S. state capital. | city, capital, state
+  Sacramento; Austin; Albany; Tallahassee; Boston; Denver; Atlanta; Phoenix; Nashville; Honolulu; Juneau; Salt Lake City; Boise; Olympia; Springfield; Columbus; Indianapolis; Lansing; Madison; Saint Paul =st paul; Des Moines; Lincoln; Topeka; Oklahoma City; Little Rock; Baton Rouge; Jackson; Montgomery; Raleigh; Columbia; Richmond; Annapolis; Dover; Trenton; Harrisburg; Hartford; Providence; Montpelier; Concord; Augusta; Charleston; Frankfort; Jefferson City; Cheyenne; Helena; Bismarck; Pierre; Santa Fe; Carson City; Salem
+
+mountainrange | Name a mountain range. | mountain, mountains, range
+  Rocky Mountains =rockies; Himalayas; Andes; Alps; Appalachians =appalachian mountains; Sierra Nevada; Pyrenees; Urals; Atlas Mountains; Cascades; Smoky Mountains; Carpathians; Apennines; Dolomites; Karakoram; Hindu Kush; Tian Shan; Altai; Caucasus; Great Dividing Range; Drakensberg; Ozarks; Adirondacks; Blue Ridge; Teton Range; Brooks Range; Alaska Range; Sierra Madre; Coast Mountains; White Mountains; Black Hills; Catskills
+
+europeriver | Name a river in Europe. | river, europe, water
+  Thames; Danube; Rhine; Seine; Volga; Elbe; Loire; Po; Tiber; Rhone; Oder; Vistula; Dnieper; Don; Ebro; Tagus; Douro; Shannon; Severn; Meuse; Moselle; Main; Arno; Garonne; Neva; Guadalquivir; Mersey; Tyne; Clyde; Liffey
+
+usriver | Name a river in North America. | river, water
+  Mississippi; Missouri; Colorado; Hudson; Ohio; Rio Grande; Columbia; Yukon; St. Lawrence; Snake; Potomac; Delaware; Tennessee; Arkansas; Red River; Mackenzie; Platte; Sacramento; Susquehanna; Charles; Chicago; Niagara; Fraser; Missouri; James; Savannah; Connecticut; Brazos; Willamette; Allegheny; Monongahela
+
+gulfstrait | Name a gulf, bay or strait. | water, sea, ocean
+  Gulf of Mexico; Persian Gulf; Bay of Bengal; Hudson Bay; Strait of Gibraltar; Bering Strait; Gulf of Aden; Bay of Biscay; Chesapeake Bay; San Francisco Bay; Gulf of Alaska; Gulf of Thailand; English Channel; Strait of Hormuz; Strait of Magellan; Bay of Fundy; Gulf of California; Gulf of Finland; Strait of Malacca; Bosphorus; Gulf of Guinea; Cape Cod Bay; Monterey Bay; Tampa Bay; Botany Bay; Halong Bay; Gulf of Saint Lawrence; Cook Strait; Bass Strait; Dardanelles; Strait of Messina
+
+canal | Name a famous canal or man-made waterway. | water, canal
+  Panama Canal; Suez Canal; Erie Canal; Grand Canal; Venice canals; Kiel Canal; Corinth Canal; Amsterdam canals; Rideau Canal; Welland Canal; Manchester Ship Canal; Caledonian Canal; Canal du Midi; Gota Canal; Chicago Sanitary Canal; Love Canal; Intracoastal Waterway; St. Lawrence Seaway; Cape Cod Canal; White Sea Canal
+
+ancientcity | Name an ancient city. | city, history, ancient
+  Rome; Athens; Troy; Babylon; Pompeii; Carthage; Sparta; Jerusalem; Alexandria; Memphis; Thebes; Constantinople =byzantium; Petra; Machu Picchu; Tenochtitlan; Ur; Nineveh; Persepolis; Jericho; Mohenjo-daro; Angkor; Teotihuacan; Damascus; Ephesus; Corinth; Delphi; Olympia; Knossos; Mycenae; Uruk; Timbuktu; Chichen Itza; Tikal; Herculaneum; Xi'an; Luxor
+
+worldwonders | Name one of the Seven Wonders of the World, old or new. | wonder, building, place
+  Great Wall of China; Pyramids of Giza =great pyramid =pyramids; Taj Mahal; Machu Picchu; Colosseum; Petra; Christ the Redeemer; Chichen Itza; Hanging Gardens of Babylon; Colossus of Rhodes; Lighthouse of Alexandria; Statue of Zeus; Temple of Artemis; Mausoleum at Halicarnassus
+
+tallbuilding | Name a famous tall building or tower. | building, tower, skyscraper
+  Empire State Building; Burj Khalifa; Eiffel Tower; Willis Tower =sears tower; CN Tower; One World Trade Center =freedom tower; Space Needle; Petronas Towers; Taipei 101; Shanghai Tower; Chrysler Building; Leaning Tower of Pisa; Big Ben; Burj Al Arab; Tokyo Skytree; Tokyo Tower; Shard; Gherkin; Stratosphere; Marina Bay Sands; John Hancock Center; Transamerica Pyramid; Sky Tower; Berlin TV Tower; Ostankino Tower; Seattle Space Needle; Rockefeller Center; Lotte World Tower; Jin Mao Tower
+
+flaganimal | Name a country with an animal on its flag. | country, flag, nation
+  Mexico; Albania; Sri Lanka; Bhutan; Uganda; Ecuador; Egypt; Zambia; Papua New Guinea; Dominica; Kazakhstan; Montenegro; Serbia; Spain; Fiji; Kiribati; Moldova; Zimbabwe; Wales; Bolivia; Guatemala
+
+flagcross | Name a country with a cross on its flag. | country, flag, nation
+  Switzerland; England; Denmark; Sweden; Norway; Finland; Iceland; Greece; United Kingdom; Scotland; Australia; New Zealand; Tonga; Georgia; Dominican Republic; Jamaica; Faroe Islands; Malta; Burundi; Fiji; Tuvalu
+
+flagsun | Name a country with a sun on its flag. | country, flag, nation
+  Japan; Argentina; Uruguay; Philippines; Kazakhstan; Kyrgyzstan; Bangladesh; Malawi; Rwanda; Namibia; Taiwan; Nepal; Antigua and Barbuda; Kiribati; Macedonia; Niger
+
+flagstar | Name a country with a star on its flag. | country, flag, nation
+  United States; China; Vietnam; Israel; Turkey; Australia; New Zealand; Brazil; Chile; Cuba; Pakistan; Morocco; North Korea; Ghana; Venezuela; Somalia; Panama; Syria; Singapore; Bosnia; Cameroon; Senegal; Ethiopia; Honduras; Puerto Rico; Algeria; Tunisia; Liberia; Burkina Faso; Djibouti; Myanmar; Jordan; Togo
+
+hemisphere | Name a country in the Southern Hemisphere. | country, nation
+  Australia; New Zealand; Argentina; Brazil; Chile; South Africa; Peru; Bolivia; Paraguay; Uruguay; Madagascar; Indonesia; Fiji; Zimbabwe; Zambia; Mozambique; Angola; Namibia; Botswana; Tanzania; Malawi; Lesotho; Mauritius; Papua New Guinea; Samoa; Tonga; Rwanda; Burundi; Ecuador; Kenya
+
+europeisland | Name an island in Europe. | island, europe
+  Ireland; Great Britain; Iceland; Sicily; Sardinia; Corsica; Crete; Malta; Cyprus; Mallorca; Ibiza; Santorini; Mykonos; Rhodes; Corfu; Capri; Isle of Man; Isle of Wight; Canary Islands; Tenerife; Madeira; Azores; Faroe Islands; Gotland; Jersey; Guernsey; Skye; Elba; Menorca; Gran Canaria; Lanzarote; Svalbard; Shetland; Orkney; Zakynthos
+
+caribbeanisland | Name an island in the Caribbean. | island, caribbean, beach
+  Jamaica; Cuba; Puerto Rico; Bahamas; Barbados; Aruba; Bermuda; Hispaniola; Trinidad; Tobago; St. Lucia; Grenada; Antigua; St. Thomas; St. John; St. Croix; Turks and Caicos; Cayman Islands =grand cayman; Curacao; Bonaire; Martinique; Guadeloupe; St. Barts; St. Martin; Dominica; Montserrat; Anguilla; St. Kitts; Nevis; Virgin Islands; Cozumel
+
+asiaisland | Name an island in Asia or the Pacific. | island, asia, pacific
+  Bali; Hawaii; Fiji; Tahiti; Japan; Taiwan; Borneo; Sumatra; Java; Phuket; Sri Lanka; Okinawa; Guam; Maldives; Philippines; Hong Kong; Singapore; Bora Bora; Samoa; Tonga; New Guinea; Hainan; Jeju; Palawan; Boracay; Langkawi; Penang; Koh Samui; Easter Island; Galapagos; Saipan; Palau; Hokkaido; Kyushu
+
+usisland | Name a famous island in the U.S. | island, america, usa
+  Hawaii =big island; Maui; Oahu; Kauai; Long Island; Manhattan; Staten Island; Alcatraz; Ellis Island; Key West; Martha's Vineyard; Nantucket; Catalina; Mackinac Island; Coney Island; Hilton Head; Padre Island; Kodiak; Molokai; Lanai; Galveston; Sanibel; Amelia Island; Block Island; Liberty Island; Roosevelt Island; Fire Island; Outer Banks; San Juan Islands; Marco Island; Kiawah; Tybee
+
+islandgroup | Name a group of islands. | islands, island, archipelago
+  Hawaii =hawaiian islands; Philippines; Caribbean; Bahamas; Galapagos; Canary Islands; Maldives; Fiji; Japan; Indonesia; Faroe Islands; Azores; Cayman Islands; Virgin Islands; Florida Keys =the keys; Aleutian Islands; Channel Islands; Falkland Islands; Seychelles; Cook Islands; Solomon Islands; Marshall Islands; Hebrides; Orkney Islands; Shetland Islands; Balearic Islands; Greek Islands; Thousand Islands; Outer Banks; San Juan Islands; Aeolian Islands; Andaman Islands; Svalbard
+
+countrycapitalsame | Name a country whose capital has the same or nearly the same name. | country, capital
+  Mexico; Singapore; Panama; Guatemala; Kuwait; Luxembourg; Brazil; Monaco; Djibouti; Vatican City; San Marino; Andorra; Algeria; Tunisia; Sao Tome and Principe; Guinea-Bissau
+
+citynickname | Name a city with a well-known nickname. | city, nickname, place
+  New York =big apple; Chicago =windy city; Paris =city of light; Las Vegas =sin city; Los Angeles =city of angels; New Orleans =big easy; Rome =eternal city; Philadelphia =city of brotherly love; San Francisco =golden gate city; Boston =beantown; Detroit =motor city; Nashville =music city; Venice =floating city; Seattle =emerald city; Denver =mile high city; Hollywood =tinseltown; Edinburgh =auld reekie; Kolkata =city of joy; Atlanta =hotlanta; Miami =magic city; Pittsburgh =steel city; Memphis =bluff city; Indianapolis =indy
+
+
+africasights | Name something found in Africa besides animals. | africa, continent, place
+  Sahara Desert; Nile River; Pyramids; Mount Kilimanjaro; Victoria Falls; Madagascar; Lake Victoria; Serengeti; Congo River; Cape of Good Hope; Table Mountain; Atlas Mountains; Sphinx; Okavango Delta; Ngorongoro Crater; Timbuktu; Zanzibar; Kalahari Desert; Great Rift Valley; Namib Desert; Suez Canal; Lake Tanganyika; Mount Kenya; Marrakech
+
+borderstate | Name a U.S. state that borders another country. | state, america, usa
+  Texas; California; Arizona; New Mexico; Washington; Montana; North Dakota; Minnesota; Michigan; New York; Vermont; New Hampshire; Maine; Idaho; Alaska; Ohio; Pennsylvania
+
+coaststate | Name a U.S. state on the Atlantic coast. | state, america, usa
+  Florida; New York; Maine; Massachusetts; New Jersey; North Carolina; South Carolina; Georgia; Virginia; Maryland; Delaware; Connecticut; New Hampshire; Pennsylvania
+
+rivercity | Name a famous city on a river. | city, river, place
+  London; Paris; New Orleans; Cairo; Budapest; Vienna; Prague; Rome; Cologne; Saint Louis; Memphis; Pittsburgh; Portland; Shanghai; Bangkok; Montreal; Florence; Seville; Lisbon; Dresden; Varanasi; Belgrade; Bratislava; Baghdad; Khartoum; Kinshasa; Manaus; Moscow; Washington, D.C.; Minneapolis; Cincinnati; Louisville; Kansas City; Austin; Phnom Penh
+
+southamericasights | Name something found in South America. | place, continent
+  Amazon rainforest =amazon; Andes; Machu Picchu; Galapagos Islands; Angel Falls; Iguazu Falls; Patagonia; Atacama Desert; Lake Titicaca; Christ the Redeemer; Rio de Janeiro; Easter Island; Amazon River; Salar de Uyuni; Torres del Paine; Aconcagua; Tierra del Fuego; Llamas; Pampas; Cape Horn; Copacabana; Orinoco River; Nazca Lines; Cusco

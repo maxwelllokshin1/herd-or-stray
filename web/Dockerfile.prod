@@ -1,0 +1,17 @@
+# Production web image: builds the game, then serves it with Caddy, which also
+# gets the HTTPS certificate and passes /api to the API container.
+# (web/Dockerfile is the development image with Vite's live reload.)
+
+FROM node:22-alpine AS build
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci
+COPY . .
+# the site address for link previews (og:image in index.html)
+ARG VITE_SITE_URL
+ENV VITE_SITE_URL=$VITE_SITE_URL
+RUN npm run build
+
+FROM caddy:2-alpine
+COPY --from=build /app/dist /srv
+COPY Caddyfile /etc/caddy/Caddyfile

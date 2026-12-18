@@ -112,8 +112,9 @@ export async function syncBank(client, bank) {
       )
       ids.set(a.name, rows[0].id)
     }
-    // spellings saved by the old AI referee are kept; the file wins where they clash
-    await client.query(`DELETE FROM answer_spellings WHERE prompt_id = $1 AND kind <> 'ai'`, [p.id])
+    // spellings learned from players (and from the old AI referee) are kept;
+    // the file wins where they clash
+    await client.query(`DELETE FROM answer_spellings WHERE prompt_id = $1 AND kind IN ('name', 'alias', 'typo')`, [p.id])
     const unique = new Map()
     for (const s of spellingsOf(p)) if (s.spelling && !unique.has(s.spelling)) unique.set(s.spelling, s)
     for (const s of unique.values()) {

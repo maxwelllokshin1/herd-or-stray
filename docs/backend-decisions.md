@@ -1,4 +1,4 @@
-# Herd or Strayed: backend walkthrough, decisions and the road to production
+# Herd or Stray: backend walkthrough, decisions and the road to production
 
 This guide goes with [backend.md](backend.md), which covers *what* each part
 does. This one covers the order things run in, *why* they were built this way,
@@ -279,6 +279,10 @@ herds. Consider **TypeScript** (and maybe tRPC) once the codebase grows.
 ## Part 4. Steps to make it a production game
 
 Roughly in order. Steps 1–6 are needed for any public launch.
+
+> **Chosen setup:** one DigitalOcean droplet with Caddy, the API and Postgres in
+> Docker, and a GoDaddy domain. Step-by-step instructions are in [deploy.md](deploy.md).
+> Steps 1, 3 and 4 below are already done in `compose.prod.yaml`.
 
 ### Must-do
 

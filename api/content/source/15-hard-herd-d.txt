@@ -1,0 +1,190 @@
+# Hard herd, part four.
+%herd hard
+
+fortune | Name something a fortune teller might use. | stuff, tools, magic
+  Crystal ball; Tarot cards =cards; Palm =palm reading; Tea leaves; Ouija board; Candles; Incense; Horoscope; Rune stones; Pendulum; Dice; Coins; Bones; Mirror
+
+hiccups | Name a cure people try for hiccups. | cure, remedy, stuff
+  Hold your breath =hold breath; Drink water =water; Get scared =scare =surprise; Drink upside down; Eat sugar =spoonful of sugar; Breathe into a bag =paper bag; Peanut butter; Pickle juice; Lemon; Vinegar; Stand on your head; Pull your tongue; Count backwards; Plug your ears
+
+headache | Name something that gives people a headache. | stuff, things, pain
+  Stress; Noise; Kids; Work; Bright lights =lights; Screens =computer; Hangover; Traffic; Dehydration; Lack of sleep; Hunger; Caffeine; Loud music; Spouse
+
+bossy | Name something a boss might say. | phrase, words, saying
+  You're fired; Good job; Get back to work; You're late; Meeting at nine =meeting; Overtime; We need to talk; My office; Deadline; Great work; Any questions; Let's circle back; Team player; Thank you
+
+police | Name something a police officer says. | phrase, words, saying
+  Freeze; License and registration; Put your hands up =hands up; You're under arrest; Stop; Pull over; Step out of the car; Do you know how fast you were going; Stay calm; Move along; Anything you say can be used against you; Police; Back up; Have a nice day
+
+teachersays | Name something a teacher always says. | phrase, words, saying
+  Be quiet =quiet; Sit down; Open your books; Pay attention; Do your homework =homework; Raise your hand; Any questions; Good job; No talking; Line up; Eyes on me; Turn in your work; Clean up; Show your work
+
+replace | Name something that people say needs replacing every few years. | stuff, things, item
+  Mattress; Toothbrush; Car; Phone; Shoes; Tires; Pillows; Computer; Glasses; Couch; Batteries; Roof; Smoke detector batteries; Contact lenses
+
+alien | Name something you'd expect an alien to look like. | alien, stuff
+  Green; Big head; Big eyes; Gray; Antennae; Tentacles; Skinny; Slimy; Small; Three eyes; Long fingers; Bald; Shiny; Glowing
+
+dream | Name something people dream about. | dream, stuff, things
+  Falling; Flying; Being chased; Teeth falling out; Ex; Work; Taking a test; Money; Death; Being late; Celebrities; Snakes; Water
+
+rollercoaster | Name something people do on a roller coaster. | stuff, things, ride
+  Scream; Throw hands up =hands up; Close eyes; Hold on; Laugh; Throw up; Cry; Pray; Hold breath; Grab a friend; Take a photo; Lose hat; Lose glasses; Smile
+
+sportssnack | Name a snack people eat while watching sports. | food, snack
+  Chips; Wings =chicken wings; Pizza; Nachos; Popcorn; Dip; Pretzels; Hot dogs; Burgers; Peanuts; Sliders; Cheese and crackers; Guacamole; Pigs in a blanket
+
+saysorry | Name something people apologize for. | stuff, things
+  Being late; Bumping into someone; Lying; Forgetting; Yelling; Cheating; Hurting feelings; Mistakes; Breaking something; Interrupting; Sneezing; Bad words; Being rude; Spilling
+
+sigh | Name a reason someone might sigh. | reason, feeling, stuff
+  Tired; Bored; Frustrated; Sad; Relieved; Annoyed; Stressed; Disappointed; In love; Waiting; Homework; Bills; Monday; Exhausted
+
+breakfastmenu | Name something people put in a smoothie. | food, fruit, ingredient
+  Banana; Strawberries; Blueberries; Yogurt; Milk; Spinach; Ice; Protein powder; Mango; Peanut butter; Honey; Kale; Pineapple; Oats
+
+pizzanight | Name something people order with pizza. | food, side, drink
+  Wings =chicken wings; Breadsticks; Soda; Garlic knots; Salad; Garlic bread; Cheesy bread; Dessert; Cinnamon sticks; Ranch; Extra cheese; Brownies; Mozzarella sticks; Fries
+
+onvacation | Name something people collect on vacation. | souvenir, stuff, things
+  Souvenirs; Shells; Magnets; Postcards; T-shirts; Photos; Rocks; Keychains; Shot glasses; Coins; Snow globes; Spoons; Stamps; Sand
+
+saladbar | Name something you'd find at a salad bar. | food, vegetable, topping
+  Lettuce; Tomatoes; Cucumbers; Croutons; Dressing; Carrots; Cheese; Onions; Olives; Eggs; Peppers; Bacon bits; Chickpeas; Sunflower seeds
+
+parade | Name something you'd see at a parade. | stuff, things, people
+  Floats; Marching band =band; Balloons; Clowns; Candy; Flags; Horses; Fire trucks; Cheerleaders; Crowds; Confetti; Costumes; Dancers; Santa
+
+redwhiteblue | Name something that's red, white and blue. | stuff, things, color
+  American flag =flag; Uncle Sam; Fireworks; Captain America; Patriotic clothes; Mailbox; Police lights; Pepsi; Union Jack; France flag; Rocket pop; Bunting; Superman; Barber pole
+
+orangeblack | Name something that's orange and black. | stuff, things, color
+  Halloween; Tiger; Monarch butterfly =butterfly; Pumpkins; Basketball; Jack-o'-lantern; Orioles; Bengals; Giants; Flyers; Ladybug; Clownfish; Traffic cone; Candy corn
+
+blackwhitething | Name something that's black and white that isn't an animal. | stuff, things
+  Piano keys =piano; Newspaper; Checkerboard =chessboard; Domino; Soccer ball; Oreo; Old movie; Tuxedo; Barcode; Referee shirt; Police car; Keyboard; Yin yang; Crossword
+
+
+
+
+shiny | Name something that's sparkly. | stuff, things
+  Glitter; Diamonds; Stars; Sequins; Jewelry; Snow; Christmas lights; Disco ball; Water; Tinsel; Fireworks; Eyes; Crown; Vampires
+
+
+bumpy | Name something that's bumpy. | stuff, things
+  Road; Ride; Toad; Pickle; Plane ride; Skin; Rock; Mountain; Basketball; Orange peel; Lego; Braille; Gravel road; Lizard
+
+
+
+loud | Name a place that's really loud. | place, location
+  Concert; Stadium; Airport; Daycare; Nightclub; Construction site; Factory; School cafeteria =cafeteria; Subway; Bar; Arcade; City; Race track; Party
+
+crowded | Name a place that's always crowded. | place, location
+  Mall; Theme park =disney; Times Square; Airport; Beach; Subway; Concert; Stadium; Grocery store; Costco; DMV; Restaurant; City; Bar
+
+dark | Name a place that's always dark. | place, location
+  Cave; Closet; Basement; Space; Movie theater; Ocean floor; Attic; Under the bed; Tunnel; Mine; Night club; Haunted house; Box; Pocket
+
+
+sunburnfix | Name something you'd put on a sunburn. | medicine, stuff, cream
+  Aloe vera =aloe; Lotion; Ice; Cold water; Sunscreen; Vinegar; Coconut oil; Yogurt; Vaseline; Cucumber; Milk; Honey; Tea bags; Baking soda
+
+frozenfood | Name a frozen food. | food, frozen
+  Pizza; Ice cream; Peas; Fish sticks; Waffles; French fries; Vegetables; Chicken nuggets; TV dinner; Popsicles; Burritos; Corn; Pot pie; Hot Pockets
+
+hotchocolate | Name something people dip in coffee. | food, snack
+  Donut; Biscotti; Cookie; Toast; Croissant; Bread; Muffin; Doughnut holes; Graham cracker; Churro; Pretzel; Bagel; Scone; Cake
+
+wrapgift | Name something you need to wrap a present. | stuff, supplies
+  Wrapping paper =paper; Tape; Scissors; Bow; Ribbon; Box; Gift tag =tag; Gift bag; Tissue paper; Card; Pen; Present; Patience; Newspaper
+
+bigmeal | Name something people eat on New Year's Eve. | food, dish
+  Champagne; Party food =snacks; Grapes; Pork; Black-eyed peas; Cake; Lentils; Shrimp; Cheese platter; Pizza; Ham; Noodles; Fondue; Cabbage
+
+hotel | Name something people complain about at a hotel. | stuff, things, problem
+  Noise; Dirty room; Bed =uncomfortable bed; Price; Small room; Wifi; Air conditioning; View; Shower; Room service; Check-in time; Bugs; Smell; Parking
+
+dinnerdate | Name a food you shouldn't eat on a date. | food, dish
+  Garlic; Spaghetti; Onions; Ribs; Wings; Corn on the cob; Beans; Lobster; Burger; Salad; Spinach; Tacos; Soup; Crab
+
+fightover | Name something people fight over. | stuff, things
+  TV remote =remote; Money; Last slice of pizza; Front seat; Bathroom; Toys; Blanket; Thermostat; Parking spot; Food; Phone charger; Bed; Inheritance
+
+leftover | Name a food that's better as leftovers. | food, dish
+  Pizza; Chili; Lasagna; Soup; Curry; Spaghetti; Stew; Fried rice; Mac and cheese; Turkey; Casserole; Enchiladas; Meatloaf; Chinese food
+
+grossjob | Name a dirty job. | job, work, career
+  Garbage collector; Plumber; Janitor; Sewer worker; Coal miner; Farmer; Mechanic; Septic tank cleaner; Pig farmer; Diaper changer; Exterminator; Roadkill collector; Crime scene cleaner; Dishwasher
+
+woods | Name something people do in the woods. | stuff, things, outdoors
+  Hike; Camp; Hunt; Fish; Bird watch; Build a fort; Pick berries; Get lost; Chop wood; Walk the dog; Take photos; Climb trees; Ride bikes; Have a picnic
+
+whisperwhen | Name a time when you should whisper. | time, stuff
+  In a library; At a funeral; During a test; In church; At the movies; When a baby is sleeping; Telling a secret; In a hospital; During a performance; At night; In class; At a museum; Hide and seek; In a meeting
+
+kitchenhurt | Name something people hurt themselves on in the kitchen. | stuff, things
+  Knife; Stove; Oven; Grater; Hot pan; Boiling water; Blender; Can lid; Broken glass; Cheese grater; Toaster; Mandoline; Corner of the counter; Peeler
+
+
+fridgeold | Name something that goes bad in the fridge. | food, stuff
+  Milk; Leftovers; Lettuce; Cheese; Eggs; Bread; Fruit; Vegetables; Yogurt; Meat; Strawberries; Sour cream; Avocado; Cilantro
+
+annoyingdriver | Name something bad drivers do. | stuff, driving
+  Speed; Text =use phone; Tailgate; Not use turn signals =no blinker; Cut people off; Run red lights; Drive slow in the fast lane; Swerve; Honk; Road rage; Brake suddenly; Park badly; Drink and drive; Forget headlights
+
+firstbirthday | Name something people bring to a baby's first birthday. | present, stuff, things
+  Toys; Clothes; Gift; Card; Books; Balloons; Money; Blocks; Stuffed animal; Cake; Teething toys; Bath toys; Board books; Sippy cup
+
+smallspace | Name something people do in an elevator. | stuff, things
+  Look at phone; Stare at the doors; Push buttons; Small talk; Stand quietly; Look at the floor; Watch numbers; Fix hair; Hold the door; Check mirror; Sing; Hum; Sneeze
+
+wakebaby | Name something that wakes up a baby. | noise, sound, stuff
+  Noise; Hunger; Dog barking; Doorbell; Wet diaper; Phone ringing; Siblings; Thunder; Light; Teething; Gas; Vacuum; Cold; Bad dream
+
+bookworm | Name a place people read. | place, location
+  Bed; Library; Couch; Bathroom; Beach; Park; Train; Plane; Coffee shop; Bathtub; Hammock; Classroom; Porch; Waiting room
+
+jogging | Name something people listen to while running. | stuff, sound
+  Music; Podcasts; Audiobooks; Their breathing; Nature; Traffic; Birds; Their feet; Coach; Heartbeat; Radio; Playlist; Rock music; Their thoughts
+
+everything | Name something you'd buy for someone who has everything. | gift, present, stuff
+  Gift card; Socks; Candle; Experience; Flowers; Chocolate; Wine; Photo frame; Book; Mug; Card; Charity donation; Spa day; Plant
+
+brag | Name something people show off on social media. | stuff, things
+  Vacation; Food; Kids; Pets; Car; Outfit; Body; Relationship; New house; Engagement ring; Workout; Concert; Graduation; Selfie
+
+hikinggear | Name something you'd bring on a hike. | gear, stuff, supplies
+  Water; Snacks; Backpack; Hiking boots =boots; Map; Sunscreen; Hat; Phone; First aid kit; Bug spray; Compass; Jacket; Walking stick; Camera
+
+cityvsfarm | Name something you'd find in the country but not in the city. | stuff, things
+  Farms; Cows; Fields; Barns; Tractors; Fresh air; Horses; Dirt roads; Quiet; Stars; Woods; Crops; Silos; Chickens
+
+subway | Name something you'd see on a subway. | stuff, things, train
+  People; Seats; Poles; Map; Ads; Rats; Performers; Musicians; Commuters; Graffiti; Doors; Tracks; Trash
+
+waterpark | Name something at a water park. | stuff, things, fun
+  Water slides =slides; Wave pool; Lazy river; Lifeguards; Pools; Inner tubes; Splash pad; Towels; Snack bar; Lockers; Sunscreen; Kids; Dump bucket; Tube slide
+
+vetvisit | Name a reason a pet might go to the vet. | reason, pet, sick
+  Checkup; Shots =vaccines; Sick; Injury; Fleas; Spay =neuter; Teeth cleaning; Ate something bad; Surgery; Ear infection; Limping; Vomiting; Nail trim; Microchip
+
+blackfriday | Name something people buy on Black Friday. | stuff, things, deal
+  TV; Clothes; Electronics; Toys; Video games; Laptop; Phone; Shoes; Gifts; Appliances; Furniture; Headphones; Tablet; Jewelry
+
+theater | Name something that happens at a play. | stuff, things, show
+  Acting; Singing; Intermission; Clapping =applause; Curtain call; Costumes; Lights dim; Dancing; Bowing; Scene change; Flowers; Standing ovation; Encore; Coughing
+
+pastimes | Name a hobby older people enjoy. | hobby, activity, fun
+  Gardening; Golf; Knitting; Reading; Fishing; Bingo; Crossword puzzles; Painting; Bird watching; Walking; Cooking; Card games; Traveling; Woodworking
+
+skilodge | Name something you'd do at a ski lodge. | stuff, things
+  Ski; Drink hot chocolate; Sit by the fire; Snowboard; Eat; Relax; Hot tub; Rent skis; Play games; Read; Drink; Watch the snow; Sleep; Take photos
+
+magazine | Name something people read in a magazine. | stuff, things, words
+  Articles; Ads; Recipes; Horoscopes; Gossip; Fashion tips; Interviews; Puzzles; Advice column; Reviews; Cover story; Quizzes; Comics; Letters to the editor
+
+worstgift | Name a gift nobody wants. | gift, present
+  Socks; Fruitcake; Ugly sweater; Coal; Underwear; Soap; Regifted gift; Cleaning supplies; Self-help book; Exercise equipment; Bathroom scale; Tie; Calendar; Gift card to a bad store
+
+buyonline | Name something people buy online. | stuff, things
+  Clothes; Shoes; Books; Electronics; Groceries; Toys; Makeup; Gifts; Furniture; Plane tickets; Movies; Pet supplies; Phone cases; Concert tickets

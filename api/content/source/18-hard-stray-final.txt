@@ -1,0 +1,106 @@
+# Hard stray, final part.
+%stray hard
+
+quword | Name a word that starts with "qu." | word, spelling, letters
+  Queen; Quiet; Quick; Quiz; Quilt; Quit; Quite; Quote; Quarter; Question; Quack; Quail; Quaint; Quake; Qualify; Quality; Quantity; Quarrel; Quarry; Quart; Quartz; Quaver; Quench; Query; Quest; Queue; Quibble; Quiche; Quicksand; Quill; Quince; Quinoa; Quirk; Quiver; Quota; Quarantine; Quadrant; Quadruple; Quaff; Quagmire; Qualm; Quantum; Quasar; Queasy; Quell; Quip; Quorum
+
+endx | Name a word that ends in X. | word, spelling, letters
+  Box; Fox; Six; Mix; Fix; Wax; Tax; Ax; Fax; Max; Ox; Sax; Lax; Flex; Index; Relax; Complex; Reflex; Climax; Syntax; Annex; Apex; Vortex; Larynx; Lynx; Jinx; Sphinx; Phoenix; Paradox; Detox; Inbox; Mailbox; Sandbox; Toolbox; Xerox; Prefix; Suffix; Remix; Crucifix; Matrix; Ibex; Latex; Kleenex; Tux; Flux; Crux; Hoax; Coax; Borax; Duplex; Triplex; Index; Vex; Hex; Rex; T-rex; Unix; Onyx; Helix
+
+
+latinphrase | Name a Latin phrase people still use. | phrase, latin, words
+  Carpe diem; Et cetera =etc; Vice versa; E pluribus unum; Ad hoc; Bona fide; Per se; Status quo; Quid pro quo; Alma mater; Veni vidi vici; In vitro; Ad nauseam; Alter ego; Pro bono; Mea culpa; Persona non grata; Per capita; Ad infinitum; Caveat emptor; De facto; Habeas corpus; In memoriam; Magnum opus; Modus operandi; Post mortem; Semper fi; Terra firma; Tabula rasa; Cogito ergo sum; Et tu, Brute; Requiescat in pace =rip; Summa cum laude; Exempli gratia =eg; Id est =ie; Non sequitur; Deus ex machina; Ante meridiem =am; Post meridiem =pm; Anno domini =ad; Curriculum vitae =cv
+
+frenchphrase | Name a French word or phrase used in English. | phrase, french, words
+  Bon voyage; Deja vu; Rendezvous; Faux pas; Bon appetit; Cafe; Encore; Entree; RSVP; Hors d'oeuvres; A la carte; Cul-de-sac; En route; Fiance; Joie de vivre; Laissez-faire; Avant-garde; Cliche; Cuisine; Debut; Genre; Ballet; Boutique; Bourgeois; Chic; Croissant; Souvenir; Voila; Touche; C'est la vie; Je ne sais quoi; Coup d'etat; Esprit de corps; Raison d'etre; Savoir-faire; Tete-a-tete; Vis-a-vis; Nouveau riche; Matinee; Petite; Silhouette; Sommelier; Mardi Gras; Bonjour; Merci; Au revoir; Oui; Mademoiselle; Monsieur; Chauffeur; Fiancee; Gourmet; Brunette; Beret
+
+spanishword | Name a Spanish word most English speakers know. | word, spanish, language
+  Hola; Adios; Gracias; Si; Amigo; Por favor; Fiesta; Siesta; Taco; Burrito; Salsa; Casa; Uno; Dos; Tres; Agua; Bueno; Mucho; Loco; Grande; Pronto; Nada; Senor; Senorita; Mi casa es su casa; Hasta la vista; Buenos dias; Buenas noches; Que pasa; Feliz Navidad; Feliz cumpleanos; Cerveza; Queso; Pollo; Tortilla; Nacho; Margarita; Sombrero; Piñata =pinata; Plaza; Patio; Rodeo; Mesa; Canyon; Bonanza; Macho; Mosquito; Tornado; Hurricane; Llama; Guerrilla; Chocolate; Tomato; Avocado
+
+japaneseword | Name a Japanese word used in English. | word, japanese, language
+  Sushi; Karate; Karaoke; Tsunami; Anime; Manga; Emoji; Origami; Ninja; Samurai; Kimono; Ramen; Tofu; Teriyaki; Sake; Sumo; Judo; Haiku; Bonsai; Futon; Tempura; Wasabi; Sashimi; Tycoon; Honcho; Typhoon; Umami; Zen; Geisha; Shogun; Kamikaze; Bento; Edamame; Matcha; Kawaii; Otaku; Pokemon; Sayonara; Arigato; Konnichiwa; Banzai; Rickshaw; Ikebana; Sensei; Dojo; Tatami; Katana; Kaiju; Tamagotchi; Sudoku; Anime
+
+germanword | Name a German word used in English. | word, german, language
+  Kindergarten; Wanderlust; Hamburger; Pretzel; Delicatessen =deli; Angst; Doppelganger; Schadenfreude; Zeitgeist; Gesundheit; Kitsch; Poltergeist; Rucksack; Sauerkraut; Strudel; Bratwurst; Wiener; Frankfurter; Diesel; Blitz; Fest; Glitz; Hinterland; Iceberg; Kaput; Lager; Nickel; Noodle; Pumpernickel; Quartz; Schnauzer; Dachshund; Rottweiler; Spiel; Uber; Verboten; Wunderkind; Ersatz; Leitmotif; Rathskeller; Schmaltz; Spritz; Waltz; Gestalt; Autobahn; Fahrenheit; Bauhaus; Glockenspiel; Hamster; Kohlrabi
+
+knot | Name a type of knot. | knot, rope, tie
+  Square knot; Granny knot; Bowline; Slip knot; Figure eight; Clove hitch; Half hitch; Sheepshank; Overhand knot; Double knot; Bow; Windsor knot; Half Windsor; Four-in-hand; Reef knot; Sheet bend; Taut-line hitch; Trucker's hitch; Cat's paw; Fisherman's knot; Palomar knot; Improved clinch knot; Surgeon's knot; Monkey's fist; Prusik; Timber hitch; Rolling hitch; Double fisherman's; Butterfly knot; Celtic knot
+
+skatetrick | Name a skateboard or snowboard trick. | trick, skateboard, move
+  Ollie; Kickflip; Heelflip; Grind; 360 =three sixty; Shove-it; Manual; Nose grind; Boardslide; Frontside; Backside; Tre flip; Varial; Impossible; Hardflip; Nollie; Fakie; Rock to fakie; Drop in; Air; McTwist; 540; 900; Indy grab; Method; Melon grab; Stalefish; Tail grab; Nose grab; Butter; Rodeo; Cork; Switch; Handplant; Smith grind; Feeble grind; 50-50; 5-0; Crooked grind; Tail slide; Nose slide; Kickturn; Pop shove-it; Caveman
+
+gymnastics | Name a gymnastics move or event. | gymnastics, sport, move
+  Cartwheel; Handstand; Back flip; Front flip; Somersault; Split; Round-off; Back handspring; Front handspring; Bridge; Balance beam; Vault; Uneven bars; Floor routine; Pommel horse; Rings; Parallel bars; High bar; Aerial; Walkover; Layout; Tuck; Pike; Twist; Kip; Giant swing; Yurchenko; Dismount; Scorpion; Back tuck; Full twist; Double back; Tsukahara; Amanar; Biles; Straddle; Pirouette; Leap; Turn; Headstand; Trampoline; Rhythmic gymnastics; Ribbon; Hoop; Clubs
+
+wrestling | Name a famous pro wrestler. | wrestler, wrestling, person
+  Hulk Hogan; The Rock =dwayne johnson; John Cena; Stone Cold Steve Austin; The Undertaker; Andre the Giant; Ric Flair; Macho Man Randy Savage; Shawn Michaels; Triple H; Bret Hart; Ultimate Warrior; Rey Mysterio; Roman Reigns; Kane; Big Show; Mankind; Edge; Randy Orton; Batista; Brock Lesnar; CM Punk; Chris Jericho; Kurt Angle; Trish Stratus; Ronda Rousey; Becky Lynch; Charlotte Flair; Jake the Snake; Rowdy Roddy Piper; Dusty Rhodes; Sgt. Slaughter; Bobby Heenan; Mick Foley; Goldberg; Sting; Kevin Nash; Scott Hall; Seth Rollins; Daniel Bryan; Hacksaw Jim Duggan; Junkyard Dog
+
+programming | Name a programming language. | language, code, computer
+  Python; Java; JavaScript; C; C++; C#; HTML; CSS; SQL; Ruby; PHP; Swift; Go; Rust; Kotlin; TypeScript; R; Perl; Scratch; BASIC; Visual Basic; Fortran; COBOL; Pascal; Lisp; Haskell; Scala; MATLAB; Assembly; Lua; Dart; Julia; Objective-C; Elixir; Erlang; Clojure; Prolog; Logo; Ada; Bash; PowerShell; Groovy; F#; Smalltalk; Zig; Solidity; Delphi
+
+keyboardkey | Name a key on a computer keyboard. | key, button, keyboard
+  Enter =return; Space bar =space; Shift; Escape =esc; Tab; Backspace; Delete; Control =ctrl; Alt =option; Caps lock; Command; Windows key; Home; End; Page up; Page down; Insert; Print screen; Function =fn; F1; F5; Arrow keys; Num lock; Scroll lock; Pause; Question mark; Comma; Period; Slash; Backslash; Semicolon; Asterisk; Hashtag; At sign; Ampersand; Dollar sign; Tilde; Plus; Minus; Equals
+
+punctuation | Name a punctuation mark or symbol. | symbol, punctuation, mark
+  Period; Comma; Question mark; Exclamation point =exclamation mark; Apostrophe; Quotation marks =quotes; Colon; Semicolon; Hyphen; Dash; Parentheses; Brackets; Ellipsis; Slash; Ampersand; At sign; Hashtag =pound sign; Asterisk; Dollar sign; Percent sign; Underscore; Tilde; Caret; Braces =curly brackets; Backslash; Bullet point; Plus sign; Equals sign; Copyright symbol; Interrobang; Pilcrow; Section sign; Degree sign; Vertical bar =pipe; Accent; Umlaut; Cedilla
+
+fontname | Name a font. | font, typeface, text
+  Times New Roman; Arial; Comic Sans; Helvetica; Calibri; Courier; Verdana; Georgia; Garamond; Futura; Papyrus; Impact; Tahoma; Trebuchet; Cambria; Baskerville; Bodoni; Gill Sans; Rockwell; Wingdings; Century Gothic; Franklin Gothic; Palatino; Lucida; Segoe; Roboto; Open Sans; Lato; Montserrat; Book Antiqua; Bookman; Copperplate; Didot; Optima; Avenir; Frutiger; Myriad; Minion; Courier New; Brush Script; Lobster; San Francisco; Inter
+
+pizzastyle | Name a style or kind of pizza. | pizza, food
+  Pepperoni; Margherita; Cheese; Hawaiian; Supreme; Meat lovers; Veggie; Deep dish; Chicago style; New York style; Neapolitan; Sicilian; Detroit style; Thin crust; Stuffed crust; BBQ chicken; Buffalo chicken; White pizza; Mushroom; Sausage; Four cheese =quattro formaggi; Calzone; Flatbread; Pan pizza; Grandma pie; Tavern style; Brick oven; Wood-fired; St. Louis style; California style; Breakfast pizza; Dessert pizza; Taco pizza; Philly cheesesteak; Pesto; Mac and cheese pizza; Bagel bites; French bread pizza; Personal pan; Marinara
+
+dumpling | Name a kind of dumpling or stuffed dough. | dumpling, food, dough
+  Potstickers; Gyoza; Wontons; Pierogi; Ravioli; Empanadas; Samosas; Dim sum; Bao; Xiaolongbao =soup dumplings; Momos; Mandu; Tortellini; Pelmeni; Knish; Calzone; Pasties; Kreplach; Shumai; Har gow; Matzo balls; Gnocchi; Spaetzle; Khinkali; Manti; Tamales; Egg rolls; Spring rolls; Crab rangoon; Pupusas; Arancini; Hot Pocket; Pop-Tart; Turnover; Strudel; Stromboli; Banitsa; Borek; Chinese dumplings; Chicken and dumplings
+
+candy2 | Name a candy that isn't chocolate. | candy, sweet, treat
+  Skittles; Starburst; Gummy bears; Jolly Ranchers; Sour Patch Kids; Twizzlers; Licorice; Lollipops; Jelly beans; Candy corn; Nerds; Airheads; Laffy Taffy; Swedish Fish; Life Savers; Warheads; Tootsie Pops; Pez; Smarties; Gobstoppers; Runts; Mike and Ike; Hot Tamales; Red Vines; Cotton candy; Rock candy; Candy canes; Peeps; Gumdrops; Sweethearts; Fun Dip; Ring Pop; Push Pop; Blow Pop; Atomic Fireball; Butterscotch; Caramels; Mints; Peppermints; Bubble gum; Saltwater taffy; Dum Dums; Bit-O-Honey; Circus peanuts; Pixy Stix; Trolli; Haribo; Twizzlers
+
+icecreamtreat | Name an ice cream treat sold in a store or truck. | ice cream, dessert, treat
+  Drumstick; Ice cream sandwich; Popsicle; Push pop; Fudgsicle; Creamsicle; Klondike bar; Choco taco; Bomb pop; Strawberry shortcake bar; Snow cone; Ice cream cone; Sundae; Banana split; Dippin' Dots; Mochi; Good Humor bar; Rocket pop; Screwball; Chipwich; Magnum; Fruit bar; Sorbet; Frozen yogurt; Soft serve; Blizzard; McFlurry; Milkshake; Spongebob popsicle; Twister; Snickers ice cream bar; Klondike; Nutty Buddy; Gelato; Italian ice; Shaved ice; Float
+
+breadworld | Name a sandwich or wrap from around the world. | sandwich, food
+  Banh mi; Gyro; Shawarma; Burrito; Cuban; Croque monsieur; Panini; Torta; Arepa; Doner kebab; Falafel wrap; Muffuletta; Po' boy; Reuben; Smorrebrod; Katsu sando; Bao; Chivito; Francesinha; Bocadillo; Vada pav; Kati roll; Choripan; Pita; Quesadilla; Club sandwich; BLT; Sloppy joe; Philly cheesesteak; Lobster roll; Chip butty; Bacon butty; Tramezzino; Sabich; Bunny chow; Bierock; Hot dog; Hamburger
+
+fruitexotic | Name a tropical or unusual fruit. | fruit, tropical
+  Mango; Pineapple; Papaya; Coconut; Banana; Passion fruit; Dragon fruit; Kiwi; Guava; Lychee; Star fruit; Jackfruit; Durian; Rambutan; Mangosteen; Persimmon; Pomegranate; Fig; Plantain; Tamarind; Breadfruit; Cherimoya; Soursop; Longan; Kumquat; Ackee; Acai; Feijoa; Jabuticaba; Sapodilla; Salak =snake fruit; Horned melon; Ugli fruit; Pawpaw; Loquat; Quince; Miracle fruit; Buddha's hand; Finger lime; Prickly pear
+
+vegexotic | Name a vegetable people don't eat very often. | vegetable, food
+  Kohlrabi; Rutabaga; Turnip; Parsnip; Okra; Artichoke; Jicama; Fennel; Leek; Bok choy; Eggplant; Radish; Brussels sprouts; Beets; Celeriac; Swiss chard; Collard greens; Kale; Endive; Radicchio; Daikon; Taro; Cassava; Lotus root; Burdock; Salsify; Sunchoke; Romanesco; Fiddleheads; Ramps; Watercress; Bitter melon; Chayote; Tomatillo; Rhubarb; Celtuce; Nopales; Yam; Arugula; Escarole
+
+restaurantchain | Name a famous restaurant chain. | restaurant, food, chain
+  McDonald's; Starbucks; Subway; Burger King; Wendy's; Taco Bell; KFC; Pizza Hut; Domino's; Chick-fil-A; Chipotle; Olive Garden; Applebee's; Denny's; IHOP; Panera; Red Lobster; Outback; Cheesecake Factory; Five Guys; In-N-Out; Dunkin'; Popeyes; Arby's; Sonic; Dairy Queen; Papa John's; Little Caesars; Buffalo Wild Wings; Chili's; TGI Fridays; Cracker Barrel; Texas Roadhouse; Waffle House; Panda Express; Jack in the Box; Shake Shack; Hardee's; Carl's Jr.; White Castle; Whataburger; Culver's; Jersey Mike's; Jimmy John's; Krispy Kreme; Red Robin; P.F. Chang's; Benihana; Nando's; Tim Hortons; Wingstop
+
+nickname | Name a famous person's nickname. | nickname, name, person
+  The King; The Boss; The Greatest; Air Jordan; The Great One; King of Pop; Queen of Soul; Material Girl; The Rock; Babe; Magic; Shaq; The Iron Lady; Honest Abe; Ike; JFK; FDR; Old Blue Eyes; Lady Bird; The Fridge; Sweetness; Joltin' Joe; The Bambino; The Mailman; Big Papi; The Answer; Black Mamba; King James; Tiger; Mr. October; Golden Bear; The Kid; Broadway Joe; Prime Time; The Bus; Megatron; Captain Clutch; Sugar Ray; Iron Mike; Hammerin' Hank; Stone Cold
+
+famouswoman | Name a famous female scientist, inventor or explorer. | woman, person, history
+  Marie Curie; Amelia Earhart; Ada Lovelace; Rosalind Franklin; Jane Goodall; Sally Ride; Rachel Carson; Grace Hopper; Katherine Johnson; Mae Jemison; Florence Nightingale; Hedy Lamarr; Dian Fossey; Valentina Tereshkova; Lise Meitner; Barbara McClintock; Chien-Shiung Wu; Dorothy Hodgkin; Elizabeth Blackwell; Clara Barton; Sacagawea; Mary Anning; Emmy Noether; Hypatia; Caroline Herschel; Annie Easley; Dorothy Vaughan; Mary Jackson; Temple Grandin; Jennifer Doudna; Sylvia Earle; Gertrude Elion; Rita Levi-Montalcini; Vera Rubin; Henrietta Lacks; Stephanie Kwolek; Madam C.J. Walker; Josephine Cochrane; Margaret Hamilton; Tu Youyou; Nellie Bly; Gertrude Bell; Isabella Bird
+
+festival | Name a famous festival. | festival, party, event
+  Mardi Gras; Oktoberfest; Coachella; Burning Man; Carnival =rio carnival; Holi; Diwali; Glastonbury; Lollapalooza; Woodstock; Running of the Bulls =san fermin; La Tomatina; Cannes Film Festival; Sundance; South by Southwest =sxsw; Day of the Dead; Chinese New Year; Lantern Festival; Songkran; Cherry Blossom Festival; Edinburgh Fringe; Venice Carnival; Albuquerque Balloon Fiesta; Bonnaroo; New Orleans Jazz Fest; Comic-Con; Tomorrowland; Burning Man; Notting Hill Carnival; St. Patrick's Day parade; Thanksgiving parade; Rose Parade; Harbin Ice Festival; Up Helly Aa; Kumbh Mela; Inti Raymi; Day of the Dead; Bastille Day; Hogmanay; Fete de la Musique
+
+fashionitem | Name an item of clothing. | clothes, clothing, outfit
+  Shirt; Pants; Dress; Skirt; Jacket; Coat; Sweater; Hoodie; Jeans; Shorts; Socks; Shoes; Hat; Scarf; Gloves; Tie; Belt; Vest; Blouse; Suit; Tuxedo; Leggings; Pajamas; Robe; Underwear; Bra; Tank top; Polo; Cardigan; Blazer; Overalls; Jumpsuit; Romper; Kilt; Sari; Kimono; Poncho; Cape; Tights; Swimsuit; Bikini; Sweatpants; Turtleneck; Parka; Mittens; Beanie; Sandals; Boots; Sneakers; Slippers; Apron; Corset; Toga
+
+wrist | Name something people wear on their wrist. | wrist, accessory, jewelry
+  Watch; Bracelet; Hair tie; Fitness tracker; Smartwatch; Rubber band; Wristband; Sweatband; Bangle; Charm bracelet; Friendship bracelet; Cuff; Hospital band; Medical alert bracelet; Corsage; Tattoo; Rosary; Beads; Slap bracelet; Livestrong band; Wrist brace; Cast; Glow stick; Concert wristband; Stopwatch; Compass
+
+roommates | Name a reason roommates fight. | reason, fight, stuff
+  Dishes; Rent; Cleaning; Noise; Food; Bathroom; Guests; Bills; Thermostat; Boyfriend; Girlfriend; Chores; Trash; Laundry; Parties; Borrowing clothes; Smell; Pets; TV; Wifi; Sleep schedule; Mess; Privacy; Parking; Groceries; Music; Shower time; Toilet paper; Stealing; Snoring; Locked out; Late nights
+
+animalsound2 | Name an animal that makes a funny noise. | animal, sound, noise
+  Donkey; Goat; Pig; Turkey; Duck; Goose; Peacock; Hyena; Camel; Seal; Sea lion; Elephant; Howler monkey; Frog; Kookaburra; Alpaca; Llama; Owl; Rooster; Fox; Koala; Moose; Emu; Kakapo; Lyrebird; Ostrich; Walrus; Cat; Parrot; Guinea pig; Hippo; Dolphin; Toad; Chicken; Loon; Whale; Bullfrog; Coyote
+
+islandfood | Name something you'd find on a deserted island. | island, stuff, things
+  Sand; Palm trees; Coconuts; Crabs; Shells; Fish; Water; Rocks; Seagulls; Bananas; Driftwood; Treasure; Message in a bottle; Shipwreck; Sun; Waves; Hut; Fire; Parrots; Volcano; Skeleton; Turtles; Seaweed; Hammock; Bamboo; Pirates; Raft; Footprints; Monkeys; Vines
+
+survival | Name something you'd bring to a deserted island. | stuff, things, item
+  Knife; Water; Food; Lighter =matches; Phone; Book; Rope; Tent; First aid kit; Sunscreen; Fishing pole; Flashlight; Blanket; Axe; Radio; Toilet paper; Water filter; Machete; Satellite phone; Boat; Friend; Dog; Guitar; Solar charger; Hat; Bible; Toothbrush; Pillow; Snacks; Volleyball; Compass; Map; Flare gun; Tarp; Hammock
+
+supermarket | Name a section of a supermarket. | section, aisle, store
+  Produce; Dairy; Bakery; Deli; Meat; Frozen foods; Snacks; Cereal; Canned goods; Beverages; Seafood; Pharmacy; Health and beauty; Cleaning supplies; Pet food; Baby; Paper goods; Bulk foods; International foods; Spices; Pasta; Breakfast; Condiments; Floral; Liquor; Checkout; Organic; Household; Candy; Coffee; Bread; Wine; Cheese; Pasta and sauce; Baking; Hot food; Salad bar
+
+
+chickendish | Name a dish made with chicken. | chicken, food, dish
+  Fried chicken; Chicken nuggets; Chicken noodle soup; Chicken parmesan; Buffalo wings; Chicken pot pie; Chicken salad; Chicken alfredo; Chicken tikka masala; Butter chicken; Orange chicken; General Tso's chicken; Kung pao chicken; Chicken fajitas; Chicken quesadilla; Chicken enchiladas; Chicken curry; Chicken teriyaki; Chicken satay; Chicken cordon bleu; Chicken Kiev; Chicken marsala; Chicken piccata; Coq au vin; Chicken and waffles; Chicken and dumplings; Chicken fried rice; Chicken caesar salad; Rotisserie chicken; Jerk chicken; Tandoori chicken; Chicken shawarma; Chicken tenders; Chicken sandwich; Chicken stir fry; Chicken casserole; Chicken biryani; Chicken adobo; Chicken katsu; Popcorn chicken; Chicken wrap; Chicken burrito; Chicken tacos

@@ -1,0 +1,147 @@
+# Medium stray: spelling and word play. No typos listed: spelling is the point.
+%stray medium
+
+silentw | Name a word with a silent W. | word, letter, spelling
+  Write; Wrong; Wrap; Wrist; Answer; Sword; Two; Who; Whole; Wreck; Wrestle; Wrinkle; Wren; Wreath; Wrench; Written; Wrote; Wry; Playwright; Whom; Whose
+
+silentb | Name a word with a silent B. | word, letter, spelling
+  Lamb; Thumb; Climb; Comb; Bomb; Debt; Doubt; Crumb; Numb; Plumber; Tomb; Limb; Subtle; Dumb; Succumb; Womb; Jamb; Plumb; Climber; Bombshell; Doubtful; Thumbnail; Honeycomb
+
+silentg | Name a word with a silent G. | word, letter, spelling
+  Gnome; Sign; Gnat; Gnaw; Design; Foreign; Reign; Campaign; Champagne; Light; Night; High; Through; Daughter; Align; Benign; Resign; Gnarly; Gnash; Feign; Cologne; Thought
+
+silenth | Name a word with a silent H. | word, letter, spelling
+  Hour; Honest; Honor; Heir; Ghost; Rhyme; Rhythm; Exhaust; Vehicle; Wheat; Echo; Chorus; School; Thomas; Shepherd; Rhubarb; Rhino; Herb; Khaki; Graham; Exhibit; Ghastly; Whether; Character
+
+silentl | Name a word with a silent L. | word, letter, spelling
+  Walk; Talk; Half; Calm; Palm; Could; Would; Should; Chalk; Salmon; Yolk; Folk; Calf; Stalk; Balm; Almond; Psalm; Behalf; Lincoln; Calves; Polka; Halves
+
+silentp | Name a word with a silent P. | word, letter, spelling
+  Psychology =psychologist; Pneumonia; Receipt; Cupboard; Raspberry; Psalm; Pseudo; Psychic; Corps; Pterodactyl; Coup; Psyche; Pneumatic; Ptomaine; Psoriasis; Campbell; Sapphire
+
+doubleo | Name a word with a double O. | word, spelling, letters
+  Book; Moon; Food; Cool; Door; Pool; School; Room; Look; Good; Foot; Wood; Zoo; Boot; Spoon; Floor; Cook; Tooth; Goose; Balloon; Noon; Too; Roof; Hook; Kangaroo; Tool; Broom; Blood; Raccoon; Cookie; Shampoo; Mood; Poodle; Loop; Bamboo; Moose; Igloo; Cartoon; Afternoon; Baboon
+
+doublee | Name a word with a double E. | word, spelling, letters
+  Bee; Tree; See; Feet; Sheep; Sleep; Green; Free; Coffee; Cheese; Three; Queen; Teeth; Week; Street; Sweet; Knee; Seed; Need; Deer; Beef; Keep; Meet; Peel; Wheel; Jeep; Screen; Agree; Speed; Cheek; Steel; Committee; Toffee; Employee; Referee; Coffee; Feeling; Between
+
+doublel | Name a word with a double L. | word, spelling, letters
+  Ball; Bell; Hello; Yellow; Hill; Doll; Wall; Fall; Tall; Pillow; Shell; Small; Spell; Silly; Balloon; Gorilla; Umbrella; Village; Dollar; Million; Smell; Jelly; Belly; Gallon; Allow; Tell; Well; Will; Bill; Full; Pull; Skull; Grill; Hollow; Vanilla; Parallel; Collect; Excellent; Follow; Mall
+
+ph | Name a word that starts with "ph." | word, spelling, letters
+  Phone; Photo =photograph; Phrase; Pharmacy; Phase; Physics; Phantom; Pheasant; Philosophy; Phobia; Physical; Phenomenon; Phoenix; Phew; Philadelphia; Phonics; Physician; Phosphorus; Pharaoh; Philip; Phlegm; Phylum; Photosynthesis; Phonograph; Phishing
+
+
+wr | Name a word that starts with "wr." | word, spelling, letters
+  Write; Wrong; Wrap; Wrist; Wreck; Wrestle; Wrinkle; Wrench; Wren; Wreath; Wrote; Written; Writer; Wriggle; Wrath; Wring; Wrangle; Wrapper; Wrought; Wry; Wrongful; Wristwatch
+
+ough | Name a word spelled with "ough." | word, spelling, letters
+  Through; Though; Tough; Rough; Enough; Cough; Dough; Thought; Bought; Brought; Fought; Ought; Bough; Trough; Thorough; Borough; Sought; Drought; Doughnut; Although; Throughout; Slough; Nought; Hiccough
+
+ght | Name a word that ends in "ght." | word, spelling, letters
+  Night; Light; Right; Fight; Bright; Might; Sight; Tight; Flight; Knight; Weight; Eight; Height; Straight; Thought; Taught; Caught; Bought; Brought; Fought; Daughter; Freight; Slight; Plight; Fright; Midnight; Delight; Sunlight; Tonight; Naught
+
+rhymeday | Name a word that rhymes with "day." | word, rhyme
+  Play; Say; May; Way; Hay; Pay; Stay; Gray =grey; Bay; Ray; Clay; Pray; Tray; Spray; Okay; Away; Today; Sway; Stray; Weigh; Sleigh; Obey; Neigh; They; Prey; Display; Delay; Hooray; Ballet; Buffet; Bouquet; Holiday; Birthday; Monday; Subway; Highway; Decay; Betray; Bouquet; Cafe
+
+rhymelight | Name a word that rhymes with "light." | word, rhyme
+  Night; Bright; Kite; Fight; Right; Sight; Might; Bite; White; Write; Tight; Flight; Height; Knight; Quite; Spite; Site; Bite; Delight; Polite; Tonight; Invite; Ignite; Excite; Midnight; Dynamite; Termite; Recite; Unite; Satellite; Appetite; Byte; Lite; Plight; Slight; Fright; Trite; Mite; Rite
+
+rhymebear | Name a word that rhymes with "bear." | word, rhyme
+  Hair; Chair; Care; Pair; Pear; Air; Fair; Stair; Hare; Wear; Where; There; Their; Share; Dare; Rare; Square; Stare; Glare; Flare; Spare; Mare; Prayer; Repair; Aware; Beware; Declare; Despair; Compare; Prepare; Affair; Millionaire; Nightmare; Software; Wheelchair; Upstairs
+
+rhymecake | Name a word that rhymes with "cake." | word, rhyme
+  Lake; Make; Bake; Take; Snake; Rake; Shake; Wake; Fake; Brake; Break; Steak; Flake; Stake; Quake; Mistake; Awake; Pancake; Cupcake; Earthquake; Snowflake; Handshake; Milkshake; Opaque; Forsake; Ache; Drake; Sake
+
+rhymemoon | Name a word that rhymes with "moon." | word, rhyme
+  Soon; Spoon; Noon; June; Tune; Balloon; Raccoon; Cartoon; Baboon; Loon; Dune; Prune; Tycoon; Monsoon; Lagoon; Cocoon; Harpoon; Saloon; Bassoon; Macaroon; Platoon; Typhoon; Afternoon; Honeymoon; Croon; Swoon; Goon; Boon; Immune
+
+rhymering | Name a word that rhymes with "ring." | word, rhyme
+  King; Sing; Thing; Wing; Spring; Swing; Bring; String; Sting; Fling; Cling; Ping; Ding; Zing; Sling; Wring; Bling; Anything; Everything; Something; Nothing; Offspring; Earring; Bring; Beijing
+
+rhymeblue | Name a word that rhymes with "blue." | word, rhyme
+  Shoe; True; Glue; Zoo; Two; Too; You; Do; Who; New; Few; Flew; Crew; Chew; Grew; Threw; Through; Clue; Moo; Boo; Goo; Stew; Dew; View; Sue; Due; Knew; Kangaroo; Shampoo; Igloo; Canoe; Tattoo; Bamboo; Cuckoo; Taboo; Undo; Review; Achoo; Breakthrough; Avenue; Barbecue; Rescue; Statue; Interview
+
+rhymego | Name a word that rhymes with "go." | word, rhyme
+  No; Snow; Show; Slow; Toe; Bow; Low; Row; Throw; Grow; Know; Flow; Glow; Crow; Blow; So; Sew; Though; Dough; Hello; Below; Ago; Banjo; Hippo; Tornado; Radio; Potato; Tomato; Piano; Video; Rainbow; Elbow; Arrow; Window; Pillow; Shadow; Yellow; Oreo; Mow; Owe; Joe; Woe; Foe; Pro
+
+rhymebee | Name a word that rhymes with "bee." | word, rhyme
+  Tree; Sea; See; Me; Free; Key; Knee; Tea; Three; We; He; She; Pea; Flea; Ski; Glee; Plea; Agree; Degree; Guarantee; Referee; Jubilee; Chimpanzee; Spree; Fee; Thee; Debris; Marquee; Sightsee; Disagree; Settee; Lessee
+
+rhymecook | Name a word that rhymes with "book." | word, rhyme
+  Look; Cook; Hook; Took; Shook; Nook; Brook; Crook; Rook; Notebook; Cookbook; Overlook; Mistook; Outlook; Unhook; Chinook; Facebook; Yearbook; Storybook; Textbook; Handbook
+
+rhymetime | Name a word that rhymes with "time." | word, words, sound
+  Lime; Dime; Climb; Rhyme; Crime; Chime; Prime; Slime; Mime; Grime; Thyme; Sublime; Paradigm; Overtime; Bedtime; Lifetime; Sometime; Daytime; Nighttime; Halftime; Pantomime; Maritime; Anytime; Springtime
+
+rhymecar | Name a word that rhymes with "car." | word, rhyme
+  Star; Far; Jar; Bar; Tar; Guitar; Scar; Spar; Char; Are; Czar; Bazaar; Cigar; Afar; Ajar; Radar; Sonar; Caviar; Jaguar; Memoir; Seminar; Superstar; Avatar; Boulevard; Lodestar; Sitar; Par; Mar
+
+beforefly | Name a word that goes before "fly." | word, compound
+  Butterfly; Dragonfly; Firefly; Housefly; Horsefly; Fruit fly; Blowfly; Mayfly; Gadfly; Sandfly; Greenfly; Crane fly; Black fly; Bar fly; Shoofly; Botfly; Damselfly; Stonefly; Whitefly; Deer fly
+
+afterfire | Name a word that goes after "fire." | word, compound
+  Fireplace; Firefighter =fireman; Firework =fireworks; Firefly; Fire truck =fire engine; Fire alarm; Fire drill; Fire hydrant; Fire station; Fire escape; Firewood; Fireball; Fire ant; Firearm; Fireproof; Firepit; Fire exit; Firecracker; Fireside; Firestorm; Firewall; Fire extinguisher; Fire department; Fire pit; Firehouse; Fire hose; Firelight
+
+afterwater | Name a word that goes after "water." | word, compound
+  Watermelon; Waterfall; Water bottle; Water park; Water slide; Water gun; Waterproof; Water balloon; Water polo; Water ski =waterskiing; Water lily; Watercolor; Waterfront; Water fountain; Water heater; Water tower; Waterbed; Water buffalo; Water main; Waterline; Water level; Watermark; Water wings; Water skin; Watershed; Watercress; Water table; Water vapor; Water cooler
+
+afterbook | Name a word that goes after "book." | word, compound
+  Bookshelf; Bookcase; Bookmark; Bookworm; Bookstore; Book club; Book report; Bookend; Bookkeeper; Book bag; Book fair; Booklet; Book cover; Book sale; Book shop; Bookmobile; Bookbinder; Bookmaker; Book review; Book signing; Book drive; Book tour; Book lover
+
+aftersnow | Name a word that goes after "snow." | word, compound
+  Snowman; Snowball; Snowflake; Snowboard; Snowstorm; Snow angel; Snowplow; Snowmobile; Snow day; Snowshoe; Snowfall; Snowdrift; Snow globe; Snow cone; Snow tires; Snow cap; Snowdrop; Snow leopard; Snow pea; Snow owl; Snow White; Snow fort; Snow blower; Snow boots; Snowbird; Snow crab
+
+beforehouse | Name a word that goes before "house." | word, compound
+  Greenhouse; Lighthouse; Treehouse; Dollhouse; Farmhouse; Firehouse; Clubhouse; Doghouse; Warehouse; Penthouse; Courthouse; Bathhouse; Outhouse; Playhouse; Schoolhouse; Guesthouse; Boathouse; Henhouse; Powerhouse; Townhouse; Steakhouse; Coffeehouse; Glasshouse; Icehouse; Funhouse; Roundhouse; Statehouse; Bunkhouse; Gingerbread house; White House; Haunted house; Opera house; Pancake house
+
+beforeman | Name a word that goes before "man." | word, compound
+  Snowman; Fireman; Mailman; Policeman; Superman; Spider-Man =spiderman; Batman; Fisherman; Caveman; Businessman; Gentleman; Salesman; Doorman; Milkman; Garbageman; Handyman; Iron Man; Pac-Man; Boogeyman; Weatherman; Cameraman; Chairman; Congressman; Postman; Repairman; Sandman; Strawman; Madman; Frontman; Middleman; Craftsman; Horseman; Gingerbread man; Ant-Man; Aquaman
+
+beforeboard | Name a word that goes before "board." | word, compound
+  Skateboard; Snowboard; Surfboard; Keyboard; Whiteboard; Chalkboard; Cupboard; Dashboard; Clipboard; Cardboard; Billboard; Blackboard; Headboard; Scoreboard; Ironing board; Cutting board; Diving board; Bulletin board; Dartboard; Checkerboard; Chessboard; Breadboard; Motherboard; Overboard; Switchboard; Storyboard; Paddleboard; Floorboard; Sideboard; Wakeboard; Shuffleboard; Kickboard
+
+beforecake | Name a word that goes before "cake." | word, compound
+  Cupcake; Pancake; Cheesecake; Birthday cake; Wedding cake; Chocolate cake; Carrot cake; Fruitcake; Shortcake; Crab cake; Sponge cake; Pound cake; Coffee cake; Angel food cake; Fish cake; Rice cake; Layer cake; Ice cream cake; Bundt cake; Lava cake; Funnel cake; Johnnycake; Oatcake; Teacake; Mooncake; Griddle cake
+
+afterhead | Name a word that goes after "head." | word, compound
+  Headache; Headband; Headphones; Headlight; Headline; Headquarters; Headstand; Headboard; Headrest; Headstone; Headset; Headlock; Headmaster; Headfirst; Head start; Head coach; Headwind; Headway; Headdress; Head count; Headbutt; Headliner; Headlamp; Headscarf; Headstrong; Head chef; Head lice
+
+aftersea | Name a word that goes after "sea." | word, compound
+  Seashell; Seahorse; Seaweed; Seagull; Seafood; Sea lion; Sea turtle; Seashore; Seaside; Sea star; Sea urchin; Sea otter; Sea level; Seasick; Seaport; Sea salt; Seaplane; Sea breeze; Sea monster; Sea cucumber; Sea anemone; Seawater; Sea glass; Sea captain; Seabed; Seaboard
+
+palindrome | Name a word that's spelled the same backward. | word, palindrome
+  Racecar; Level; Mom; Dad; Kayak; Noon; Civic; Radar; Wow; Madam; Refer; Rotor; Eye; Pop; Peep; Deed; Solos; Stats; Tenet; Sees; Pup; Bob; Anna; Hannah; Otto; Gag; Did; Nun; Tot; Toot; Redder; Repaper; Rotator; Reviver; Deified; Malayalam; Minim; Sagas; Racecars; Ewe; Gig; Sis; Bib; Pip; Ere; Hah; Huh; Aha
+
+nounverb | Name a word that's both a noun and a verb. | word, grammar, noun
+  Run; Walk; Jump; Fish; Play; Swim; Dance; Cook; Watch; Book; Drink; Call; Paint; Love; Dream; Kiss; Hug; Smile; Laugh; Cry; Cut; Rain; Snow; Fly; Talk; Plant; Kick; Climb; Sleep; Ring; Text; Email; Show; Step; Hope; Help; Work; Brush; Iron; Comb; Bike; Ski; Skate; Wave; Hammer; Saw; Drill; Mail; Water; Garden; Duck; Bear; Park; Bowl; Box; Fight
+
+onomatopoeia | Name a word that sounds like the noise it describes. | word, sound, noise
+  Buzz; Boom; Bang; Pop; Splash; Sizzle; Crash; Hiss; Moo; Meow; Woof; Oink; Quack; Tick tock; Ding dong; Zap; Whoosh; Thud; Click; Crunch; Snap; Crackle; Beep; Honk; Ring; Achoo; Hiccup; Gulp; Slurp; Thump; Knock; Clang; Clap; Whack; Boing; Kaboom; Vroom; Zoom; Chirp; Tweet; Cuckoo; Purr; Growl; Roar; Squeak; Plop; Drip; Fizz; Murmur; Rumble; Grunt
+
+tionword | Name a word that ends in "tion." | word, spelling, suffix
+  Nation; Station; Vacation; Education; Question; Action; Lotion; Motion; Information; Location; Fiction; Attention; Celebration; Competition; Direction; Emotion; Imagination; Invitation; Position; Tradition; Solution; Pollution; Population; Addition; Subtraction; Multiplication; Section; Definition; Relation; Situation; Condition; Mention; Creation; Ambition; Caution; Potion; Ration; Election; Collection; Fraction; Friction; Nutrition; Reaction; Revolution; Transportation; Construction; Decoration; Exception; Generation
+
+unword | Name a word that starts with "un." | word, prefix, spelling
+  Under; Unhappy; Undo; Unfair; Unicorn; Uniform; Universe; Unusual; Unless; Until; Unlock; Unkind; Unicycle; Unknown; Unlucky; Uncle; Unique; Unite; Unit; University; Unable; Unbelievable; Uncover; Undress; Unpack; Unplug; Untie; Unwrap; Unreal; Unsafe; Unsure; Untidy; Unwell; Unfold; Unload; Unfriendly; Unseen; Unclear; Uncommon; Ungrateful
+
+happyword | Name a word that means "happy." | word, feeling, synonym
+  Joyful; Glad; Cheerful; Content; Delighted; Ecstatic; Elated; Jolly; Merry; Pleased; Thrilled; Upbeat; Overjoyed; Jovial; Blissful; Chipper; Sunny; Excited; Giddy; Satisfied; Euphoric; Gleeful; Radiant; Smiley; Buoyant; Carefree; Lighthearted; Peppy; Tickled; Grateful; Contented; Jubilant
+
+bigword | Name a word that means "big." | word, size, synonym
+  Large; Huge; Giant; Enormous; Massive; Gigantic; Immense; Tall; Vast; Colossal; Jumbo; Mammoth; Great; Humongous; Monstrous; Titanic; Hefty; Bulky; Mighty; Tremendous; Gargantuan; Grand; Hulking; Oversized; Substantial; Ginormous; Whopping; Monumental; Epic; Mega
+
+smallword | Name a word that means "small." | word, size, synonym
+  Tiny; Little; Mini; Petite; Teeny; Minuscule; Microscopic; Wee; Short; Compact; Miniature; Itty-bitty; Pocket-sized; Slight; Puny; Dinky; Bitty; Minute; Diminutive; Baby; Modest; Pint-sized; Small-scale; Teeny-weeny; Toy; Narrow; Meager; Measly
+
+sadword | Name a word that means "sad." | word, feeling, synonym
+  Unhappy; Upset; Depressed; Gloomy; Blue; Miserable; Down; Heartbroken; Sorrowful; Glum; Mournful; Melancholy; Dejected; Crushed; Downcast; Somber; Tearful; Hopeless; Lonely; Low; Grieving; Woeful; Despondent; Forlorn; Bummed; Moody; Disappointed; Distraught; Crestfallen; Sullen
+
+fastword | Name a word that means "fast." | word, speed, synonym
+  Quick; Speedy; Rapid; Swift; Hasty; Zippy; Brisk; Fleet; Nimble; Snappy; Express; Lightning; Breakneck; Hurried; Prompt; Supersonic; Turbo; Accelerated; Agile; Expeditious; Whirlwind; Instant; Lively; Racing; Zoom
+
+angryword | Name a word that means "angry." | word, feeling, synonym
+  Mad; Furious; Upset; Annoyed; Irritated; Livid; Enraged; Irate; Cross; Fuming; Outraged; Heated; Grumpy; Frustrated; Infuriated; Seething; Bitter; Hostile; Agitated; Peeved; Ticked off; Steamed; Raging; Huffy; Indignant; Sore; Riled; Wrathful; Incensed; Grouchy
+
+goodword | Name a word that means "very good." | word, praise, synonym
+  Great; Excellent; Awesome; Amazing; Fantastic; Wonderful; Terrific; Superb; Outstanding; Incredible; Fabulous; Marvelous; Brilliant; Splendid; Magnificent; Stellar; Exceptional; Phenomenal; Perfect; Super; Cool; Epic; Top-notch; First-rate; Sensational; Spectacular; Remarkable; Tremendous; Stupendous; Exquisite; Divine; Ace; Dope; Rad; Primo; Peachy

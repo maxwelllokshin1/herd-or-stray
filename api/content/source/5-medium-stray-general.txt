@@ -1,0 +1,194 @@
+# Medium stray: general knowledge with long answer lists.
+%stray medium
+
+catbreed | Name a breed of cat. | cat, kitten, breed
+  Siamese; Persian; Maine Coon; Bengal; Sphynx; Ragdoll; British Shorthair; Scottish Fold; Russian Blue; Abyssinian; Tabby; Calico; Siberian; Birman; Burmese; Himalayan; Norwegian Forest Cat; Exotic Shorthair; American Shorthair; Devon Rex; Cornish Rex; Savannah; Manx; Tonkinese; Turkish Angora; Egyptian Mau; Ocicat; Bombay; Somali; Balinese; Munchkin; Chartreux; Snowshoe; Toyger
+
+fish | Name a fish people eat. | fish, seafood, food
+  Salmon; Tuna; Cod; Tilapia; Trout; Halibut; Catfish; Mahi mahi; Swordfish; Sardines; Anchovies; Mackerel; Bass =sea bass; Snapper =red snapper; Haddock; Flounder; Sole; Perch; Herring; Grouper; Pollock; Carp; Walleye; Monkfish; Sea bream; Pike; Eel; Orange roughy; Barramundi; Branzino; Whitefish; Arctic char; Shad; Turbot
+
+snake | Name a type of snake. | snake, reptile, serpent
+  Rattlesnake; Cobra =king cobra; Python; Boa constrictor =boa; Anaconda; Garter snake; Black mamba =mamba; Viper; Copperhead; Cottonmouth =water moccasin; Corn snake; King snake; Coral snake; Sea snake; Milk snake; Rat snake; Taipan; Adder; Asp; Green mamba; Ball python; Gopher snake; Hognose; Bushmaster; Sidewinder; Tree snake; Grass snake
+
+monkey | Name a monkey or ape. | monkey, ape, primate
+  Gorilla; Chimpanzee =chimp; Orangutan; Baboon; Gibbon; Capuchin; Spider monkey; Howler monkey; Macaque; Mandrill; Bonobo; Lemur; Marmoset; Tamarin; Proboscis monkey; Squirrel monkey; Rhesus monkey; Snow monkey; Colobus; Golden lion tamarin; Langur; Vervet; Titi; Uakari; Tarsier; Loris
+
+bigcat | Name a wild cat. | cat, animal, feline
+  Lion; Tiger; Leopard; Cheetah; Jaguar; Panther =black panther; Cougar =mountain lion =puma; Lynx; Bobcat; Snow leopard; Ocelot; Caracal; Serval; Clouded leopard; Wildcat; Margay; Sand cat; Fishing cat; Pallas's cat =manul; Jaguarundi
+
+babyanimal | Name a baby animal. | baby, animal, young
+  Puppy; Kitten; Cub; Calf; Foal; Chick; Lamb; Duckling; Piglet; Kid; Joey; Fawn; Bunny =kit; Tadpole; Cygnet; Gosling; Owlet; Eaglet; Hatchling; Pup; Colt; Filly; Larva; Caterpillar; Calf; Fry; Squab; Spiderling; Leveret; Puggle; Kitten; Infant
+
+nut | Name a type of nut. | nut, seed, snack
+  Peanut; Almond; Cashew; Walnut; Pecan; Pistachio; Hazelnut =filbert; Macadamia; Brazil nut; Pine nut; Chestnut; Coconut; Acorn; Hickory nut; Beechnut; Butternut; Candlenut; Kola nut; Tiger nut
+
+berry | Name a berry. | berry, fruit
+  Strawberry; Blueberry; Raspberry; Blackberry; Cranberry; Gooseberry; Boysenberry; Elderberry; Mulberry; Huckleberry; Acai; Goji; Lingonberry; Cloudberry; Currant; Loganberry; Juniper berry; Salmonberry; Marionberry; Bilberry; Dewberry; Barberry; Grape; Tomato; Banana; Chokeberry; Serviceberry
+
+bread | Name a type of bread. | bread, food, baked goods
+  White bread =white; Wheat bread =wheat =whole wheat; Sourdough; Rye; Baguette; Bagel; Croissant; Ciabatta; Focaccia; Pita; Naan; Brioche; Challah; Pumpernickel; Cornbread; Banana bread; Tortilla; English muffin; Rolls; Biscuit; Multigrain; Garlic bread; Flatbread; Soda bread; Zucchini bread; Monkey bread; Matzo; Lavash; Injera; Pretzel; Texas toast; Hamburger bun; Hot dog bun; Pandesal
+
+candybar | Name a candy bar. | candy, chocolate, sweet
+  Snickers; Kit Kat; Twix; Milky Way; Hershey's =hershey bar; Reese's =reeses =peanut butter cups; 3 Musketeers =three musketeers; Butterfinger; Baby Ruth; Almond Joy; Mounds; Crunch; Mr. Goodbar; PayDay; Heath; Toblerone; Mars; Bounty; Twix; 100 Grand; Whatchamacallit; Zero; Take 5; Snickers Almond; Aero; Cadbury; Caramello; Rolo; Krackel; Charleston Chew; Abba-Zaba; Clark Bar; Oh Henry; Kinder Bueno
+
+carbrand | Name a car brand. | car, brand, vehicle
+  Toyota; Ford; Honda; Chevrolet =chevy; BMW; Mercedes =mercedes benz; Tesla; Nissan; Audi; Volkswagen =vw; Jeep; Hyundai; Kia; Subaru; Mazda; Lexus; Porsche; Ferrari; Lamborghini; Dodge; Cadillac; Buick; GMC; Chrysler; Volvo; Jaguar; Land Rover; Mitsubishi; Acura; Infiniti; Lincoln; Fiat; Bentley; Rolls-Royce; Maserati; Aston Martin; Bugatti; Mini; Alfa Romeo; Peugeot; Renault; Ram; Genesis; Rivian; Suzuki; Saab; Pontiac
+
+shoe | Name a type of shoe. | shoe, footwear, shoes
+  Sneakers =tennis shoes =trainers; Boots; Sandals; Flip flops; Heels =high heels; Loafers; Slippers; Flats; Clogs; Cowboy boots; Crocs; Oxfords; Moccasins; Wedges; Pumps; Stilettos; Cleats; Ballet flats; Espadrilles; Mules; Platforms; Boat shoes; Hiking boots; Rain boots; Combat boots; Converse; Uggs; Slip-ons; Running shoes; Tap shoes; Ice skates; Clown shoes; Brogues; Chelsea boots; Wingtips; Mary Janes
+
+jewelry | Name a piece of jewelry. | jewelry, accessory, gold
+  Ring; Necklace; Earrings; Bracelet; Watch; Anklet; Brooch =pin; Pendant; Locket; Charm bracelet; Tiara; Crown; Cufflinks; Choker; Bangle; Nose ring; Toe ring; Chain; Engagement ring; Wedding band; Pearls; Belly button ring; Hair clip; Tie clip; Medallion; Armlet; Signet ring; Body chain
+
+makeup | Name a makeup product. | makeup, cosmetics, beauty
+  Lipstick; Mascara; Foundation; Eyeliner; Blush; Eyeshadow; Concealer; Lip gloss; Powder; Bronzer; Highlighter; Primer; Lip liner; Setting spray; False eyelashes =lashes; Brow pencil; Contour; Tinted moisturizer; BB cream; Lip balm; Nail polish; Glitter; Rouge; Lip stain; Color corrector
+
+hairstyle | Name a hairstyle. | hair, style, haircut
+  Ponytail; Braid; Bun; Mohawk; Afro; Bob; Pixie cut; Buzz cut; Mullet; Pigtails; Dreadlocks =locs; Cornrows; Bangs =fringe; Crew cut; Fade; Updo; Top knot; Undercut; French braid; Fishtail braid; Beehive; Perm; Shag; Comb over; Pompadour; Faux hawk; Space buns; Half up; Lob; Bowl cut; Flat top; Quiff; Man bun; Box braids; Ringlets
+
+fabric | Name a type of fabric. | fabric, material, cloth
+  Cotton; Silk; Wool; Polyester; Denim; Leather; Linen; Velvet; Satin; Nylon; Spandex =lycra; Flannel; Fleece; Cashmere; Lace; Corduroy; Suede; Chiffon; Tweed; Jersey; Rayon; Tulle; Muslin; Canvas; Felt; Burlap; Chenille; Gingham; Seersucker; Taffeta; Organza; Mohair; Alpaca; Microfiber; Terry cloth; Chambray; Poplin
+
+bodypart | Name a body part. | body, part, organ
+  Arm; Leg; Head; Hand; Foot; Eye; Nose; Mouth; Ear; Finger; Toe; Knee; Elbow; Shoulder; Neck; Back; Stomach =belly; Heart; Hair; Chin; Cheek; Lips; Teeth; Tongue; Wrist; Ankle; Hip; Thumb; Forehead; Eyebrow; Chest; Thigh; Calf; Shin; Heel; Palm; Knuckle; Navel =belly button; Armpit; Brain; Lungs; Liver; Skin; Nails
+
+organ | Name an organ in the human body. | organ, body, part
+  Heart; Brain; Lungs; Liver; Kidneys; Stomach; Skin; Intestines =small intestine =large intestine =colon; Pancreas; Spleen; Gallbladder; Bladder; Appendix; Thyroid; Esophagus; Eyes; Tongue; Uterus; Ovaries; Prostate; Adrenal glands; Thymus; Tonsils; Diaphragm; Larynx; Trachea; Spinal cord
+
+emotion | Name an emotion. | emotion, feeling, mood
+  Happy =happiness; Sad =sadness; Angry =anger; Scared =fear; Surprised =surprise; Love; Jealous =jealousy; Excited =excitement; Nervous; Bored =boredom; Disgusted =disgust; Lonely =loneliness; Proud =pride; Embarrassed =embarrassment; Anxious =anxiety; Hopeful =hope; Grateful =gratitude; Guilty =guilt; Shy; Confused =confusion; Calm; Frustrated; Content; Joy; Envy; Shame; Grief; Awe; Nostalgia; Relief; Hatred; Compassion
+
+weather | Name a type of weather. | weather, climate, sky
+  Rain; Snow; Sunny =sunshine; Cloudy; Windy; Thunderstorm =storm; Hail; Fog; Sleet; Tornado; Hurricane; Blizzard; Drizzle; Lightning; Thunder; Humid; Freezing rain; Heat wave; Monsoon; Overcast; Mist; Frost; Dust storm; Typhoon; Cyclone; Breezy; Partly cloudy; Showers; Ice storm; Rainbow; Muggy; Haze; Smog; Squall; Flurries
+
+disaster | Name a natural disaster. | disaster, weather, nature
+  Earthquake; Tornado; Hurricane; Tsunami; Flood; Volcano =volcanic eruption =eruption; Wildfire =forest fire =fire; Blizzard; Drought; Avalanche; Landslide =mudslide; Typhoon; Cyclone; Hailstorm; Heat wave; Sinkhole; Dust storm; Famine; Ice storm; Lightning; Monsoon; Plague; Meteor; Thunderstorm; Sandstorm; Locusts; Rockslide; Pandemic
+
+tool | Name a hand tool. | tool, tools, hardware
+  Hammer; Screwdriver; Wrench; Pliers; Saw; Tape measure; Level; Chisel; Mallet; File; Clamp; Utility knife; Allen key =allen wrench; Crowbar; Socket wrench; Hacksaw; Vise; Axe; Hatchet; Trowel; Wire cutters; Staple gun; Sandpaper; Putty knife; Awl; Plane; Square; Pickaxe; Sledgehammer; Shovel; Rake; Pry bar; Tin snips; Caulk gun
+
+gardentool | Name something you'd use in a garden. | tool, tools, gardening
+  Shovel; Rake; Hoe; Hose; Watering can; Trowel; Gloves; Wheelbarrow; Pruning shears =shears =pruners; Lawn mower; Spade; Pitchfork; Leaf blower; Sprinkler; Seeds; Fertilizer; Compost; Hedge trimmer; Weed whacker; Pots; Kneeling pad; Cultivator; Loppers; Shed; Mulch; Stakes; Scarecrow; Gnome; Bird bath; Soil
+
+vehicle | Name a vehicle. | vehicle, transport, ride
+  Car; Truck; Bus; Motorcycle; Bicycle =bike; Train; Airplane =plane; Boat; Helicopter; Van; Taxi; Subway; Scooter; Tractor; Ambulance; Fire truck; Police car; SUV; Jeep; Tank; Submarine; Ship; Skateboard; Golf cart; Limousine =limo; Tram; Trolley; Rocket; Hot air balloon; Snowmobile; Jet ski; Bulldozer; Forklift; Moped; Segway; RV =camper; Canoe; Sled; Cable car; Blimp
+
+toy | Name a classic toy. | toy, game, kids
+  Yo-yo; Slinky; Teddy bear; Lego =legos; Barbie; Rubik's Cube; Etch A Sketch; Jack-in-the-box; Kite; Marbles; Jump rope; Hula hoop; Frisbee; Spinning top =top; Rocking horse; Dollhouse; Play-Doh; Toy soldiers; Lincoln Logs; Mr. Potato Head; Hot Wheels; Tinker Toys; Silly Putty; View-Master; Magic 8 Ball; Lite-Brite; Furby; Tamagotchi; Cabbage Patch Kids; G.I. Joe; Tonka truck; Spirograph; Pogo stick; Kaleidoscope; Jacks; Paddle ball; Raggedy Ann; Erector set; Operation; Simon
+
+cardgame | Name a card game. | card, cards, game
+  Poker; Go Fish; Uno; Solitaire; Blackjack; War; Rummy; Crazy Eights; Old Maid; Spades; Hearts; Bridge; Gin rummy; Slapjack; Spoons; Euchre; Cribbage; Canasta; Speed; Snap; Baccarat; Pinochle; Texas Hold'em; Concentration =memory; Egyptian Ratscrew; Kings in the Corner; President; Skip-Bo; Phase 10; Pitch; Whist; Cheat; Oh Hell; Spit; Pyramid
+
+videogame | Name a video game. | game, video game, console
+  Mario =super mario; Minecraft; Tetris; Pac-Man; Zelda =legend of zelda; Pokemon; Fortnite; Call of Duty; Grand Theft Auto =gta; Sonic; Halo; Roblox; FIFA; Madden; Animal Crossing; Mario Kart; The Sims; Space Invaders; Donkey Kong; Street Fighter; Mortal Kombat; Overwatch; World of Warcraft; League of Legends; Among Us; Angry Birds; Candy Crush; Pong; Galaga; Frogger; Guitar Hero; Wii Sports; Super Smash Bros; Metroid; Kirby; Final Fantasy; Skyrim; Doom; Fallout; Red Dead Redemption; Assassin's Creed; Portal; Rocket League; Splatoon
+
+cartoon | Name a cartoon character. | cartoon, character, animation
+  Mickey Mouse; Bugs Bunny; SpongeBob; Homer Simpson; Scooby-Doo; Tom and Jerry =tom =jerry; Garfield; Snoopy; Donald Duck; Bart Simpson; Daffy Duck; Popeye; Fred Flintstone; Tweety; Patrick Star; Pikachu; Goofy; Winnie the Pooh; Charlie Brown; Road Runner; Wile E. Coyote; Porky Pig; Shaggy; Dora; Peppa Pig; Minnie Mouse; Pluto; Elmer Fudd; Yogi Bear; Woody Woodpecker; Betty Boop; Pink Panther; George Jetson; Johnny Bravo; Bluey; Rugrats; Stewie Griffin; Cartman; Sylvester; Speedy Gonzales; Felix the Cat; Casper
+
+superhero | Name a superhero. | hero, superhero, comic
+  Superman; Batman; Spider-Man; Wonder Woman; Iron Man; Hulk; Captain America; Thor; The Flash =flash; Black Panther; Wolverine; Aquaman; Green Lantern; Black Widow; Deadpool; Captain Marvel; Doctor Strange; Ant-Man; Hawkeye; Cyborg; Robin; Batgirl; Supergirl; Storm; Daredevil; Green Arrow; Shazam; Silver Surfer; Cyclops; Jean Grey; Rogue; Professor X; Thing; Human Torch; Invisible Woman; Mister Fantastic; Vision; Scarlet Witch; Falcon; Hellboy; Catwoman; Martian Manhunter; Ms. Marvel; Star-Lord; Groot; Rocket; Gambit; Nightcrawler
+
+villain | Name a famous movie villain. | villain, bad guy, movie
+  Darth Vader; The Joker =joker; Voldemort; Hannibal Lecter; Thanos; Freddy Krueger; Darth Sidious =palpatine =emperor; Scar; Ursula; Maleficent; Jafar; Cruella de Vil; Captain Hook; Gollum; Sauron; Loki; Lex Luthor; Magneto; Green Goblin; The Wicked Witch =wicked witch of the west; Michael Myers; Jason Voorhees; Norman Bates; Pennywise; Chucky; Hans Gruber; Bane; Agent Smith; Terminator; Dracula; Gaston; Hades; Shere Khan; Dr. Evil; Biff; The Grinch; Venom; Ultron; Kylo Ren; Annie Wilkes
+
+fairytale | Name a fairy tale. | story, tale, book
+  Cinderella; Snow White; Little Red Riding Hood; Sleeping Beauty; Hansel and Gretel; Goldilocks =goldilocks and the three bears; The Three Little Pigs; Jack and the Beanstalk; Rapunzel; Beauty and the Beast; Rumpelstiltskin; The Little Mermaid; Pinocchio; The Frog Prince; Puss in Boots; The Ugly Duckling; The Princess and the Pea; The Gingerbread Man; Thumbelina; The Snow Queen; The Emperor's New Clothes; The Elves and the Shoemaker; Aladdin; Peter Pan; Alice in Wonderland; The Pied Piper; The Little Match Girl; Tom Thumb; The Golden Goose; The Twelve Dancing Princesses; Bluebeard; Chicken Little; The Tortoise and the Hare; The Boy Who Cried Wolf
+
+nurseryrhyme | Name a nursery rhyme. | song, rhyme, poem
+  Twinkle Twinkle Little Star; Humpty Dumpty; Mary Had a Little Lamb; Jack and Jill; Baa Baa Black Sheep; Hickory Dickory Dock; Itsy Bitsy Spider =incy wincy spider; Old MacDonald; Hey Diddle Diddle; Little Miss Muffet; Row Row Row Your Boat; London Bridge; Three Blind Mice; Little Bo Peep; Rock-a-bye Baby; Pat-a-cake; Ring Around the Rosie; Little Jack Horner; Jack Be Nimble; The Wheels on the Bus; Old Mother Hubbard; Hot Cross Buns; Pop Goes the Weasel; Sing a Song of Sixpence; Mary Mary Quite Contrary; Peter Piper; Little Boy Blue; One Two Buckle My Shoe; This Little Piggy; Georgie Porgie; Rain Rain Go Away; Five Little Monkeys; The Muffin Man; Yankee Doodle; Polly Put the Kettle On
+
+disneymovie | Name a Disney animated movie. | movie, film, cartoon
+  The Lion King; Frozen; Aladdin; The Little Mermaid; Beauty and the Beast; Cinderella; Snow White; Moana; Tangled; Mulan; Pocahontas; Bambi; Dumbo; Peter Pan; Pinocchio; The Jungle Book; Sleeping Beauty; Lady and the Tramp; 101 Dalmatians; Alice in Wonderland; Hercules; Tarzan; Encanto; Zootopia; Big Hero 6; Wreck-It Ralph; Lilo and Stitch; The Princess and the Frog; Fantasia; Robin Hood; The Aristocats; The Fox and the Hound; Bolt; Raya and the Last Dragon; Wish; Brother Bear; Atlantis; Treasure Planet; Oliver and Company; The Emperor's New Groove; Chicken Little; Meet the Robinsons; The Rescuers; Winnie the Pooh; The Hunchback of Notre Dame
+
+pixar | Name a Pixar movie. | movie, film, cartoon
+  Toy Story; Finding Nemo; The Incredibles =incredibles; Up; Cars; Monsters, Inc. =monsters inc; Inside Out; Coco; WALL-E =wall e; Ratatouille; A Bug's Life; Finding Dory; Brave; Onward; Soul; Luca; Turning Red; Elemental; Lightyear; The Good Dinosaur; Monsters University; Toy Story 2; Toy Story 3; Toy Story 4; Cars 2; Cars 3; Incredibles 2; Inside Out 2; Elio
+
+christmassong | Name a Christmas song. | song, carol, music
+  Jingle Bells; Silent Night; Rudolph the Red-Nosed Reindeer =rudolph; White Christmas; Frosty the Snowman; Deck the Halls; We Wish You a Merry Christmas; All I Want for Christmas Is You; Joy to the World; O Holy Night; Santa Claus Is Coming to Town; Feliz Navidad; Jingle Bell Rock; Let It Snow; The Twelve Days of Christmas; Little Drummer Boy; Rockin' Around the Christmas Tree; Last Christmas; Hark the Herald Angels Sing; O Come All Ye Faithful; Away in a Manger; Silver Bells; Winter Wonderland; Have Yourself a Merry Little Christmas; Blue Christmas; Here Comes Santa Claus; Sleigh Ride; It's Beginning to Look a Lot Like Christmas; O Christmas Tree; The First Noel; Carol of the Bells; Mele Kalikimaka; Holly Jolly Christmas; Do You Hear What I Hear; Grandma Got Run Over by a Reindeer; God Rest Ye Merry Gentlemen; Up on the Housetop
+
+christmasmovie | Name a Christmas movie. | movie, film, holiday
+  Home Alone; Elf; The Grinch =how the grinch stole christmas; A Christmas Story; The Polar Express; It's a Wonderful Life; Miracle on 34th Street; The Santa Clause; Christmas Vacation =national lampoon's christmas vacation; Love Actually; The Nightmare Before Christmas; A Christmas Carol; Scrooged; Die Hard; Jingle All the Way; Rudolph; Frosty the Snowman; Arthur Christmas; Klaus; The Holiday; Fred Claus; Four Christmases; Last Christmas; Deck the Halls; Krampus; White Christmas; Gremlins; Home Alone 2; The Muppet Christmas Carol; Noelle; Jack Frost; Surviving Christmas; Christmas with the Kranks
+
+scientist | Name a famous scientist. | scientist, science, inventor
+  Albert Einstein =einstein; Isaac Newton =newton; Marie Curie =curie; Charles Darwin =darwin; Galileo; Nikola Tesla =tesla; Stephen Hawking =hawking; Thomas Edison =edison; Louis Pasteur =pasteur; Aristotle; Copernicus; Johannes Kepler =kepler; Gregor Mendel =mendel; Alexander Fleming; Rosalind Franklin; Niels Bohr; Max Planck; Michael Faraday; Carl Sagan; Jane Goodall; Neil deGrasse Tyson; Richard Feynman; Ada Lovelace; Alan Turing; Archimedes; Pythagoras; Leonardo da Vinci; Benjamin Franklin; Robert Oppenheimer; Edwin Hubble; Dmitri Mendeleev; Rachel Carson; George Washington Carver; Bill Nye; Enrico Fermi; Erwin Schrodinger; James Watson; Francis Crick; Antoine Lavoisier; Euclid; Hippocrates; Werner Heisenberg; Robert Hooke
+
+author | Name a famous author. | writer, author, book
+  William Shakespeare =shakespeare; Mark Twain; J.K. Rowling =jk rowling =rowling; Stephen King; Charles Dickens =dickens; Jane Austen; Ernest Hemingway =hemingway; Dr. Seuss; Edgar Allan Poe =poe; J.R.R. Tolkien =tolkien; George Orwell =orwell; Agatha Christie; Roald Dahl; F. Scott Fitzgerald =fitzgerald; Leo Tolstoy =tolstoy; Harper Lee; John Steinbeck =steinbeck; Maya Angelou; Toni Morrison; Oscar Wilde; Virginia Woolf; Emily Dickinson; Homer; Dante; Victor Hugo; Herman Melville; C.S. Lewis; Dan Brown; James Patterson; John Grisham; Judy Blume; Beverly Cleary; Fyodor Dostoevsky; Charlotte Bronte; Emily Bronte; Mary Shelley; Bram Stoker; Lewis Carroll; Louisa May Alcott; Robert Frost; Shel Silverstein; Rick Riordan; Suzanne Collins; Margaret Atwood; Kurt Vonnegut; Jules Verne; Arthur Conan Doyle; H.G. Wells; Ray Bradbury
+
+greekletter | Name a letter of the Greek alphabet. | letter, greek, alphabet
+  Alpha; Beta; Gamma; Delta; Epsilon; Zeta; Eta; Theta; Iota; Kappa; Lambda; Mu; Nu; Xi; Omicron; Pi; Rho; Sigma; Tau; Upsilon; Phi; Chi; Psi; Omega
+
+zodiac | Name a sign of the zodiac. | sign, star sign, horoscope
+  Aries; Taurus; Gemini; Cancer; Leo; Virgo; Libra; Scorpio; Sagittarius; Capricorn; Aquarius; Pisces; Ophiuchus
+
+chinesezodiac | Name an animal of the Chinese zodiac. | animal, zodiac, sign
+  Dragon; Tiger; Rat; Ox; Rabbit; Snake; Horse; Goat =sheep =ram; Monkey; Rooster =chicken; Dog; Pig =boar
+
+martialart | Name a martial art. | martial art, fighting, sport
+  Karate; Kung fu; Judo; Taekwondo; Jiu-jitsu =jujitsu =brazilian jiu jitsu =bjj; Boxing; Kickboxing; Muay Thai; Aikido; Krav Maga; Wrestling; Capoeira; Tai chi; Sumo; Fencing; Kendo; MMA =mixed martial arts; Wing Chun; Hapkido; Savate; Sambo; Jeet Kune Do; Ninjutsu; Silat; Escrima =kali; Kenpo; Sanda; Shaolin
+
+olympicsport | Name a Summer Olympic sport. | sport, olympics, event
+  Swimming; Gymnastics; Track and field =athletics =running; Basketball; Soccer; Volleyball; Tennis; Boxing; Wrestling; Cycling; Diving; Rowing; Fencing; Archery; Weightlifting; Judo; Taekwondo; Table tennis; Badminton; Equestrian; Sailing; Canoeing =kayaking; Shooting; Triathlon; Water polo; Handball; Field hockey; Golf; Rugby; Skateboarding; Surfing; Sport climbing =climbing; Modern pentathlon; Beach volleyball; Synchronized swimming =artistic swimming; Trampoline; BMX; Breakdancing =breaking; Marathon
+
+watersport | Name a water sport. | sport, water, swimming
+  Swimming; Surfing; Water skiing; Wakeboarding; Kayaking; Canoeing; Rowing; Sailing; Scuba diving; Snorkeling; Water polo; Diving; Paddleboarding; Windsurfing; Kitesurfing; Jet skiing; Rafting =white water rafting; Bodyboarding =boogie boarding; Synchronized swimming; Fishing; Parasailing; Tubing; Cliff diving; Free diving; Dragon boat racing; Kneeboarding; Spearfishing; Underwater hockey; Wakesurfing
+
+musicgenre | Name a genre of music. | music, genre, song
+  Rock; Pop; Hip hop =rap; Country; Jazz; Classical; Blues; R&B =rnb; Reggae; Metal =heavy metal; Punk; Electronic =edm; Folk; Gospel; Soul; Funk; Disco; Techno; Indie; Alternative; Latin; Salsa; K-pop; Opera; Grunge; Ska; House; Dubstep; Bluegrass; Reggaeton; Swing; Motown; Emo; Trap; Lo-fi; Polka; Mariachi; Bossa nova; Afrobeat; Trance; Ambient; Doo-wop; New wave
+
+stringinstrument | Name an instrument with strings. | instrument, strings, music
+  Guitar; Violin; Cello; Harp; Bass =bass guitar; Ukulele; Banjo; Viola; Double bass =upright bass; Mandolin; Piano; Sitar; Lute; Electric guitar; Harpsichord; Zither; Dulcimer; Lyre; Fiddle; Balalaika; Koto; Bouzouki; Shamisen; Pipa; Erhu; Oud; Autoharp; Steel guitar; Charango
+
+percussion | Name a percussion instrument. | instrument, drum, music
+  Drums =drum set; Snare drum; Bass drum; Cymbals; Xylophone; Tambourine; Triangle; Maracas; Bongos; Timpani =kettle drum; Cowbell; Congas; Marimba; Glockenspiel; Castanets; Gong; Tabla; Cajon; Djembe; Steel drum; Vibraphone; Woodblock; Chimes =tubular bells; Shaker; Washboard; Claves; Guiro; Tom-tom; Hi-hat; Piano; Spoons; Bodhran; Taiko
+
+condiment | Name a condiment. | sauce, condiment, topping
+  Ketchup; Mustard; Mayonnaise =mayo; Relish; Hot sauce; Soy sauce; BBQ sauce =barbecue sauce; Ranch; Salsa; Sriracha; Horseradish; Tartar sauce; Worcestershire sauce; Hummus; Pesto; Aioli; Vinegar; Honey mustard; Chutney; Tzatziki; Guacamole; Salad dressing; Steak sauce =a1; Cocktail sauce; Teriyaki; Wasabi; Gochujang; Chimichurri; Harissa; Sweet chili sauce; Fish sauce; Hoisin; Thousand Island; Buffalo sauce; Sour cream
+
+mexicanfood | Name a Mexican dish. | food, dish, mexican
+  Tacos; Burritos; Enchiladas; Quesadillas; Nachos; Guacamole; Tamales; Fajitas; Chimichangas; Salsa; Churros; Tostadas; Pozole; Mole; Carnitas; Chiles rellenos; Elote; Tortilla soup; Flautas; Taquitos; Sopes; Huevos rancheros; Chilaquiles; Menudo; Birria; Barbacoa; Al pastor; Ceviche; Refried beans; Mexican rice; Tres leches; Flan; Horchata; Gorditas; Empanadas; Queso; Carne asada; Pico de gallo
+
+italianfood | Name an Italian dish. | food, dish, italian
+  Pizza; Spaghetti; Lasagna; Risotto; Ravioli; Fettuccine Alfredo =alfredo; Gnocchi; Tiramisu; Lasagna; Carbonara; Bruschetta; Calzone; Cannoli; Gelato; Minestrone; Osso buco; Chicken parmesan =chicken parm; Eggplant parmesan; Panna cotta; Focaccia; Pesto; Polenta; Prosciutto; Caprese salad; Arancini; Tortellini; Penne alla vodka; Meatballs; Spaghetti bolognese =bolognese; Biscotti; Stromboli; Antipasto; Saltimbocca; Cacio e pepe; Manicotti; Baked ziti
+
+chinesefood | Name a dish you'd order at a Chinese restaurant. | food, dish, takeout
+  Fried rice; Lo mein; Egg rolls; Orange chicken; General Tso's chicken; Sweet and sour chicken; Dumplings =potstickers; Wonton soup; Chow mein; Kung pao chicken; Spring rolls; Beef and broccoli; Peking duck; Dim sum; Hot and sour soup; Mapo tofu; Crab rangoon; Sesame chicken; Egg drop soup; Char siu =bbq pork; Bao =steamed buns; Mongolian beef; Cashew chicken; Moo shu pork; Chop suey; Egg foo young; Fortune cookies; Lemon chicken; Szechuan beef; Scallion pancakes; Xiaolongbao =soup dumplings; Walnut shrimp
+
+japanesefood | Name a Japanese food. | food, dish, japanese
+  Sushi; Ramen; Tempura; Teriyaki; Sashimi; Miso soup; Udon; Edamame; Gyoza; Tonkatsu; Mochi; Onigiri =rice ball; Yakitori; Soba; Bento; Takoyaki; Okonomiyaki; Katsu curry; Wasabi; Matcha; Donburi; Sukiyaki; Shabu-shabu; Tamagoyaki; Natto; Dorayaki; Unagi; California roll; Karaage; Wagyu; Taiyaki; Nori; Tofu; Pocky
+
+indianfood | Name an Indian dish. | food, dish, indian
+  Butter chicken; Chicken tikka masala =tikka masala; Naan; Samosa; Biryani; Curry; Tandoori chicken; Dal =daal =lentils; Palak paneer =saag paneer; Paneer; Chana masala; Vindaloo; Korma; Pakora; Dosa; Roti; Chapati; Gulab jamun; Lassi =mango lassi; Aloo gobi; Rogan josh; Idli; Chai; Raita; Pani puri; Vada pav; Kheer; Jalebi; Paratha; Chutney; Bhaji; Malai kofta; Tandoori; Masala dosa; Basmati rice
+
+seafood | Name a seafood other than fish. | seafood, food, shellfish
+  Shrimp; Lobster; Crab; Oysters; Clams; Mussels; Scallops; Squid =calamari; Octopus; Crawfish =crayfish; Prawns; Sea urchin =uni; Seaweed; Snow crab; King crab; Langoustine; Abalone; Conch; Sea cucumber; Cockles; Periwinkles; Whelks; Krill; Roe =caviar; Soft-shell crab; Geoduck; Barnacles; Jellyfish
+
+tea | Name a type of tea. | tea, drink, beverage
+  Green tea; Black tea; Chamomile; Earl Grey; Peppermint =mint tea; Chai; Oolong; White tea; Jasmine; Matcha; English breakfast; Herbal tea; Rooibos; Hibiscus; Sweet tea; Iced tea; Lemon tea; Ginger tea; Bubble tea =boba; Darjeeling; Assam; Pu-erh; Yerba mate; Lavender; Masala chai; Sencha; Genmaicha; Thai tea; Milk tea; Hojicha; Lemongrass; Dandelion; Echinacea; Kombucha; Arnold Palmer
+
+coffeedrink | Name a coffee drink. | coffee, drink, beverage
+  Latte; Cappuccino; Espresso; Americano; Mocha; Macchiato; Frappuccino =frappe; Iced coffee; Cold brew; Flat white; Black coffee; Cortado; Affogato; Irish coffee; Red eye; Turkish coffee; Cafe au lait; Pumpkin spice latte; Caramel macchiato; Vanilla latte; Nitro cold brew; Ristretto; Lungo; Doppio; Breve; Dalgona coffee; Vietnamese coffee; Cuban coffee =cafecito; Decaf; Drip coffee; Pour over; French press; Iced latte; Chai latte; Dirty chai
+
+sandwich2 | Name a type of sandwich. | sandwich, lunch, food
+  Grilled cheese; BLT; Peanut butter and jelly =pb and j =pbj; Club sandwich =club; Reuben; Ham and cheese; Turkey sandwich =turkey; Tuna melt =tuna; Philly cheesesteak =cheesesteak; Sub =hoagie =hero; Panini; Cuban; Meatball sub; French dip; Egg salad; Chicken salad; Sloppy Joe; Pulled pork; Banh mi; Gyro; Monte Cristo; Po' boy; Muffuletta; Patty melt; Croque monsieur; Italian sub; Cucumber sandwich; Egg and cheese; Fluffernutter; Caprese; Chicken sandwich; Fish sandwich; Lobster roll; Wrap; Hot dog; Burger
+
+soup | Name a type of soup. | soup, food, bowl
+  Chicken noodle; Tomato; Vegetable; Minestrone; Clam chowder =chowder; Potato; Broccoli cheddar; French onion; Split pea; Mushroom; Lentil; Pho; Ramen; Miso; Gazpacho; Wonton; Butternut squash; Chicken tortilla; Beef stew =stew; Chili; Gumbo; Bisque =lobster bisque; Borscht; Matzo ball; Egg drop; Hot and sour; Corn chowder; Bean soup; Cream of chicken; Pozole; Tom yum; Mulligatawny; Italian wedding; Avgolemono; Goulash; Bouillabaisse; Vichyssoise; Ham and bean; Leek and potato; Udon; Menudo
+
+pie2 | Name a kind of pie. | pie, dessert, pastry
+  Apple; Pumpkin; Cherry; Pecan; Blueberry; Key lime; Lemon meringue; Peach; Banana cream; Strawberry rhubarb; Chocolate cream; Sweet potato; Coconut cream; Blackberry; Mince; Boston cream; Shoofly; Chess; Rhubarb; Mud pie; Pot pie; Shepherd's pie; Cottage pie; Meat pie; Pork pie; Grasshopper; Buttermilk; Mississippi mud; French silk; Peanut butter; Raspberry; Custard; Mango; Pear; Cranberry; Apple crumb =dutch apple
+
+cakeflavor | Name a kind of cake. | cake, dessert, frosting
+  Chocolate; Vanilla; Red velvet; Carrot; Lemon; Strawberry; Funfetti =confetti; Cheesecake; Coconut; Marble; Angel food; Pound cake; Tres leches; Black forest; German chocolate; Ice cream cake; Upside-down cake =pineapple upside down; Coffee cake; Fruitcake; Sponge cake; Bundt cake; Lava cake; Tiramisu; Opera cake; Battenberg; Devil's food; Banana; Spice cake; Hummingbird; Boston cream; Lemon drizzle; Victoria sponge; Chiffon; Bundt; Baked Alaska; Yule log; Mud cake; Birthday cake; Cupcake
+
+unitmeasure | Name a unit of measurement. | unit, measure, measurement
+  Inch; Foot; Yard; Mile; Meter; Centimeter; Millimeter; Kilometer; Pound; Ounce; Gram; Kilogram; Ton; Gallon; Quart; Pint; Cup; Liter; Milliliter; Teaspoon; Tablespoon; Second; Minute; Hour; Degree; Acre; Hectare; Watt; Volt; Amp; Calorie; Joule; Newton; Kelvin; Fahrenheit; Celsius; Knot; Light year; Fathom; Furlong; Stone; Byte; Decibel; Hertz; Mph; Carat; Pinch; Dash; Hand
+
+landform | Name a type of landform. | land, nature, geography
+  Mountain; Hill; Valley; Canyon; Plateau; Island; Peninsula; Desert; Plain; Cliff; Volcano; Glacier; Beach; Cave; Delta; Mesa; Butte; Fjord; Gorge; Ridge; Dune; Bay; Cape; Isthmus; Lagoon; Archipelago; Atoll; Basin; Tundra; Marsh; Swamp; Prairie; Waterfall; Bluff; Crater; Sinkhole; Oasis; Gulf; Strait; Reef; Hoodoo; Moraine; Esker; Knoll; Ravine
+
+computerpart | Name a part of a computer. | computer, part, hardware
+  Keyboard; Mouse; Monitor =screen; CPU =processor; Hard drive; Motherboard; RAM =memory; Graphics card =gpu =video card; Power supply; Fan; USB port; Speakers; Webcam; Trackpad =touchpad; SSD; Battery; Case; Heat sink; Microphone; Network card; Sound card; Disk drive =cd drive; Cables; Charger; Router; Printer; Hinge; BIOS; Chip; Ports; Headphone jack; Cooling system
+
+kitchenappliance | Name a kitchen appliance. | appliance, kitchen, machine
+  Refrigerator =fridge; Microwave; Oven; Stove; Toaster; Blender; Dishwasher; Coffee maker; Air fryer; Toaster oven; Slow cooker =crock pot; Mixer =stand mixer; Food processor; Rice cooker; Kettle =electric kettle; Pressure cooker =instant pot; Waffle iron; Juicer; Freezer; Garbage disposal; Espresso machine; Ice maker; Bread maker; Deep fryer; Popcorn maker; Panini press; Griddle; Hand mixer; Immersion blender; Range hood; Wine fridge; Dehydrator; Sous vide; Ice cream maker; Soda maker; Grill

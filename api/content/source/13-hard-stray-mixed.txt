@@ -1,0 +1,119 @@
+# Hard stray: narrow everyday categories, plus more letters and places.
+%stray hard
+
+fruitletter | Name a fruit that starts with P. | fruit, food
+  Peach; Pear; Pineapple; Plum; Papaya; Passion fruit; Pomegranate; Persimmon; Prune; Pomelo; Plantain; Pitaya; Pawpaw; Physalis; Peppino; Pluot; Prickly pear; Pumpkin; Pequi; Pitanga; Pulasan
+
+vegletter | Name a vegetable that starts with C. | vegetable, food
+  Carrot; Corn; Cabbage; Cauliflower; Celery; Cucumber; Collard greens; Chard; Chickpea; Chives; Courgette; Cassava; Celeriac; Chayote; Chili pepper; Cherry tomato; Chicory; Cress; Capers; Cilantro; Cardoon; Crookneck squash
+
+foodletter | Name a food that starts with S. | food, dish
+  Spaghetti; Sushi; Salad; Sandwich; Soup; Steak; Salmon; Shrimp; Strawberry; Sausage; Spinach; Salsa; Smoothie; Scrambled eggs; Stew; Sorbet; S'mores; Samosa; Sauerkraut; Scones; Sardines; Shepherd's pie; Sloppy joe; Spring rolls; Squash; Stuffing; Sweet potato; Swiss cheese; Sourdough; Shortcake; Souffle; Stir fry; Sashimi; Satay; Shakshuka; Schnitzel; Sundae; Sprinkles; Spam
+
+animalletterc | Name an animal that starts with C. | animal, creature
+  Cat; Cow; Cheetah; Camel; Chicken; Crocodile; Chimpanzee; Cobra; Crab; Coyote; Cougar; Chameleon; Caterpillar; Cardinal; Crow; Clam; Capybara; Chipmunk; Chinchilla; Condor; Cricket; Caribou; Catfish; Cockroach; Cockatoo; Cod; Coral; Crane; Cuttlefish; Cassowary; Centipede; Chihuahua; Collie; Canary; Caracal; Coati; Cicada; Colt; Calf; Cub
+
+animalletterm | Name an animal that starts with M. | animal, creature
+  Monkey; Mouse; Moose; Mole; Mule; Meerkat; Manatee; Macaw; Mosquito; Moth; Mongoose; Marmot; Mink; Mandrill; Mammoth; Magpie; Mallard; Manta ray; Marlin; Mackerel; Mantis; Millipede; Mockingbird; Mountain lion; Musk ox; Mustang; Macaque; Marmoset; Mastiff; Muskrat; Mussel; Minnow; Mare; Moray eel; Megalodon; Mallard
+
+animallettert | Name an animal that starts with T. | animal, creature
+  Tiger; Turtle; Toad; Turkey; Tortoise; Toucan; Tarantula; Tapir; Termite; Tuna; Trout; Tadpole; Tasmanian devil; Terrier; Tick; Tarsier; Tamarin; Tern; Thrush; Tilapia; Tuatara; Tamandua; Teal; Tit; Tiger shark; Tree frog; T. rex; Triceratops; Tortoiseshell cat
+
+animallettere | Name an animal that starts with E. | animal, creature
+  Elephant; Eagle; Eel; Emu; Elk; Echidna; Egret; Earthworm; Earwig; Ermine; Eland; Emperor penguin; Electric eel; Elephant seal; Eider; Emerald tree boa; Egyptian mau; English bulldog; Ewe; Elephant shrew; Eft
+
+animalletterh | Name an animal that starts with H. | animal, creature
+  Horse; Hippo; Hamster; Hawk; Hedgehog; Hyena; Hummingbird; Heron; Hare; Hen; Hornet; Hermit crab; Husky; Hound; Hammerhead shark; Halibut; Harp seal; Hoopoe; Herring; Hog; Howler monkey; Humpback whale; Honey badger; Honeybee; Hornbill; Horseshoe crab; Housefly; Hippogriff; Harrier
+
+countryenda | Name a country that ends with the letter A. | country, nation
+  China; India; Canada; America; Russia; Argentina; Colombia; Cuba; Kenya; Jamaica; Uganda; Nigeria; Ghana; Australia; Austria; Bolivia; Venezuela; Guatemala; Panama; Costa Rica; Nicaragua; Malta; Korea; Tanzania; Zambia; Somalia; Ethiopia; Libya; Algeria; Tunisia; Croatia; Serbia; Bulgaria; Romania; Slovakia; Slovenia; Estonia; Latvia; Lithuania; Georgia; Armenia; Mongolia; Malaysia; Indonesia; Cambodia; Saudi Arabia; Namibia; Botswana; Rwanda; Eritrea; Angola; Liberia; Guinea; Samoa; Tonga; Grenada; Dominica
+
+citybyletter | Name a world city that starts with B. | city, place
+  Boston; Berlin; Barcelona; Beijing; Bangkok; Brussels; Budapest; Buenos Aires; Baltimore; Birmingham; Bristol; Bogota; Brisbane; Bordeaux; Bologna; Bonn; Bern; Belfast; Belgrade; Bucharest; Bratislava; Baghdad; Beirut; Bangalore; Busan; Bali; Bath; Brighton; Buffalo; Boise; Birmingham; Baton Rouge; Bilbao; Bremen; Bruges; Brasilia; Bergen; Bristol; Brooklyn; Burbank; Bakersfield
+
+statem | Name a U.S. state that starts with M. | state, america, usa
+  Maine; Maryland; Massachusetts; Michigan; Minnesota; Mississippi; Missouri; Montana
+
+staten | Name a U.S. state that starts with N. | state, america, usa
+  Nebraska; Nevada; New Hampshire; New Jersey; New Mexico; New York; North Carolina; North Dakota
+
+tvfamily | Name a famous TV family. | tv, family, show
+  The Simpsons; The Brady Bunch; The Addams Family; The Flintstones; The Jetsons; The Griffins =family guy; The Munsters; The Partridge Family; The Cosbys; The Tanners =full house; The Bundys; The Bluths =arrested development; The Kardashians; The Sopranos; The Pritchetts =modern family; The Bunkers; The Huxtables; The Belchers =bob's burgers; The Hills =king of the hill; The Conners =roseanne; The Cleavers =leave it to beaver; The Waltons; The Ingalls =little house on the prairie; The Bradys; The Robinsons; The Byers; The Pearsons =this is us; The Dunphys; The Bravermans; The Gilmores =gilmore girls; The Forman family =that 70s show; The Lannisters; The Starks; The Crawleys =downton abbey; The Roys =succession; The Bridgertons
+
+sitcom | Name a TV sitcom. | show, tv, comedy
+  Friends; Seinfeld; The Office; Cheers; I Love Lucy; Modern Family; The Big Bang Theory; Parks and Recreation; How I Met Your Mother; Frasier; Full House; Brooklyn Nine-Nine; Everybody Loves Raymond; Arrested Development; The Fresh Prince of Bel-Air; Family Matters; Home Improvement; Happy Days; M*A*S*H =mash; The Golden Girls; Two and a Half Men; New Girl; Scrubs; 30 Rock; It's Always Sunny in Philadelphia; Curb Your Enthusiasm; Community; The Simpsons; Saved by the Bell; Boy Meets World; Malcolm in the Middle; That '70s Show; The Andy Griffith Show; Gilligan's Island; The Jeffersons; Taxi; Roseanne; Abbott Elementary; Ted Lasso; Superstore; The King of Queens; The Brady Bunch; Silicon Valley; Veep; Black-ish; Fawlty Towers; Mr. Bean; Bewitched; Mork and Mindy
+
+gameshowtv | Name a TV game show. | show, tv, game
+  Jeopardy; Wheel of Fortune; The Price Is Right; Family Feud; Who Wants to Be a Millionaire; Deal or No Deal; Let's Make a Deal; The Newlywed Game; Hollywood Squares; Match Game; Password; Press Your Luck; Wipeout; Fear Factor; The Weakest Link; Minute to Win It; Are You Smarter Than a 5th Grader; Card Sharks; The Dating Game; Double Dare; Supermarket Sweep; Name That Tune; Pyramid; Chain Reaction; The Chase; Lingo; Survivor; The Wall; Cash Cab; American Gladiators; Win Ben Stein's Money; Legends of the Hidden Temple; Concentration; Catchphrase; Who Wants to Marry a Millionaire
+
+harrypotter | Name a Harry Potter character. | character, wizard, book
+  Harry Potter =harry; Hermione Granger =hermione; Ron Weasley =ron; Dumbledore; Voldemort; Snape; Hagrid; Draco Malfoy =draco =malfoy; Sirius Black =sirius; McGonagall; Dobby; Ginny Weasley =ginny; Neville Longbottom =neville; Luna Lovegood =luna; Fred Weasley =fred; George Weasley =george; Bellatrix Lestrange =bellatrix; Lupin; Hedwig; Dudley; Cedric Diggory =cedric; Cho Chang; Dolores Umbridge =umbridge; Peter Pettigrew =wormtail; Lucius Malfoy; Mad-Eye Moody; Tonks; Kreacher; Filch; Hufflepuff; Gilderoy Lockhart; Molly Weasley; Arthur Weasley; Percy Weasley; Bill Weasley; Charlie Weasley; Fleur Delacour; Viktor Krum; Myrtle =moaning myrtle; Nagini; Fawkes; Buckbeak; Trelawney; Slughorn; Quirrell; Aragog; Grawp; Dursley; Petunia; Vernon; Fluffy; Crookshanks; Scabbers; Lily Potter; James Potter
+
+starwars | Name a Star Wars character. | character, star wars, movie
+  Darth Vader =vader; Luke Skywalker =luke; Han Solo =han; Princess Leia =leia; Yoda; Chewbacca =chewie; R2-D2 =r2d2; C-3PO =c3po; Obi-Wan Kenobi =obi wan; Anakin Skywalker =anakin; Darth Maul; Emperor Palpatine =palpatine; Boba Fett; Jabba the Hutt =jabba; Rey; Kylo Ren; Finn; Poe Dameron; BB-8; Lando Calrissian =lando; Padme; Mace Windu; Qui-Gon Jinn; Jar Jar Binks; Count Dooku; General Grievous; Ahsoka; Grogu =baby yoda; The Mandalorian =mando; Stormtrooper; Ewok; Wicket; Admiral Ackbar; Greedo; Jyn Erso; K-2SO; Cassian Andor; Captain Phasma; Snoke; Rose Tico; Din Djarin; Cad Bane; Jango Fett; Watto; Sebulba; Bossk; Wedge Antilles; Grand Moff Tarkin
+
+disneyprincess | Name a Disney princess or heroine. | princess, character, disney
+  Cinderella; Snow White; Ariel; Belle; Jasmine; Aurora =sleeping beauty; Mulan; Pocahontas; Rapunzel; Tiana; Moana; Elsa; Anna; Merida; Raya; Mirabel; Asha; Esmeralda; Megara =meg; Jane; Alice; Wendy; Tinker Bell; Kida; Giselle; Vanellope; Nala; Lilo; Nani; Pearl; Eilonwy; Maid Marian; Isabela; Judy Hopps; Joy; Merida
+
+pixarchar | Name a Pixar character. | character, pixar, cartoon
+  Woody; Buzz Lightyear =buzz; Nemo; Dory; Lightning McQueen =mcqueen; Mater; Sully; Mike Wazowski =mike; Boo; Remy; WALL-E; EVE; Carl Fredricksen =carl; Russell; Dug; Mr. Incredible; Elastigirl; Dash; Violet; Jack-Jack; Frozone; Edna Mode =edna; Joy; Sadness; Anger; Fear; Disgust; Bing Bong; Miguel; Hector; Merida; Jessie; Bullseye; Rex; Hamm; Slinky; Mr. Potato Head; Bo Peep; Forky; Marlin; Crush; Squirt; Flik; Hopper; Luca; Alberto; Mei; Ember; Wade; Joe Gardner; Kevin; Anxiety
+
+marvel | Name a Marvel character. | character, marvel, comic
+  Spider-Man; Iron Man; Captain America; Thor; Hulk; Black Widow; Hawkeye; Thanos; Loki; Black Panther; Doctor Strange; Wolverine; Deadpool; Captain Marvel; Ant-Man; Wasp; Scarlet Witch; Vision; Groot; Rocket; Star-Lord; Gamora; Drax; Nebula; Falcon; Winter Soldier =bucky; Nick Fury; Venom; Magneto; Professor X; Storm; Cyclops; Jean Grey; Rogue; Gambit; Daredevil; Punisher; Ghost Rider; Silver Surfer; Galactus; Ultron; Mystique; Green Goblin; Doctor Octopus; Moon Knight; Ms. Marvel; Shang-Chi; She-Hulk; Okoye; Shuri; Wanda; Thing
+
+animatedmovie | Name an animated movie that isn't from Disney or Pixar. | movie, film, cartoon
+  Shrek; Despicable Me; Kung Fu Panda; Madagascar; Ice Age; How to Train Your Dragon; Minions; The Lego Movie; Spirited Away; My Neighbor Totoro; The Iron Giant; Spider-Man: Into the Spider-Verse =spiderverse; The Secret Life of Pets; Sing; Rio; Happy Feet; Megamind; Cloudy with a Chance of Meatballs; Hotel Transylvania; The Land Before Time; An American Tail; All Dogs Go to Heaven; The Prince of Egypt; Chicken Run; Wallace and Gromit; Coraline; The Nightmare Before Christmas; Corpse Bride; Fantastic Mr. Fox; Anastasia; The Polar Express; Rango; Trolls; The Croods; Puss in Boots; Bee Movie; Over the Hedge; Shark Tale; Antz; Boss Baby; Howl's Moving Castle; Kiki's Delivery Service; Princess Mononoke; Ponyo; Your Name; The Simpsons Movie; SpongeBob Movie; The Wild Robot; The Super Mario Bros. Movie; The Mitchells vs. the Machines; Klaus; The Bad Guys; Kubo and the Two Strings; Paddington
+
+classicmovie | Name a movie made before 1980. | movie, film, classic
+  The Wizard of Oz; Gone with the Wind; Casablanca; The Godfather; Star Wars; Jaws; Psycho; Citizen Kane; It's a Wonderful Life; Singin' in the Rain; Rocky; Grease; The Sound of Music; Mary Poppins; Snow White; Ben-Hur; Lawrence of Arabia; Vertigo; Rear Window; North by Northwest; 2001: A Space Odyssey; A Clockwork Orange; The Exorcist; Taxi Driver; Annie Hall; Breakfast at Tiffany's; Some Like It Hot; Dr. Strangelove; The Great Escape; West Side Story; My Fair Lady; Bonnie and Clyde; The Graduate; Planet of the Apes; Chinatown; Apocalypse Now; Alien; Halloween; Close Encounters of the Third Kind; Superman; The Sting; Butch Cassidy and the Sundance Kid; King Kong; Frankenstein; Dracula; Bambi; Cinderella; Peter Pan; Dumbo; Willy Wonka; The Ten Commandments; 12 Angry Men; Rebel Without a Cause; The Birds; Jailhouse Rock
+
+moviesequel | Name a movie that has a sequel. | movie, film
+  Toy Story; Shrek; Home Alone; Star Wars; Jurassic Park; Harry Potter; The Godfather; Rocky; Back to the Future; Indiana Jones; Frozen; Finding Nemo; The Incredibles; Spider-Man; Iron Man; Terminator; Alien; Jaws; Die Hard; Lethal Weapon; Mission: Impossible; The Matrix; Pirates of the Caribbean; Despicable Me; Ghostbusters; Top Gun; Mad Max; Avatar; Inside Out; The Hangover; Night at the Museum; Cars; Monsters, Inc.; Kung Fu Panda; Madagascar; Ice Age; The Lion King; Mean Girls; Legally Blonde; Pitch Perfect; John Wick; Fast and Furious; Gladiator; Dune; Beetlejuice; Mamma Mia; Paddington; Sonic; The Avengers; Star Trek
+
+booksseries | Name a famous book series. | book, series, novel
+  Harry Potter; The Lord of the Rings; The Hunger Games; Twilight; Percy Jackson; The Chronicles of Narnia =narnia; Diary of a Wimpy Kid; A Song of Ice and Fire =game of thrones; Goosebumps; Nancy Drew; The Hardy Boys; The Baby-Sitters Club; Magic Tree House; Captain Underpants; Dune; Divergent; The Maze Runner; A Series of Unfortunate Events; Little House on the Prairie; Anne of Green Gables; Sherlock Holmes; The Hitchhiker's Guide to the Galaxy; Discworld; The Wheel of Time; His Dark Materials; The Witcher; Twilight Saga; Dog Man; Junie B. Jones; Ramona; Berenstain Bears; Clifford; Curious George; Amelia Bedelia; Encyclopedia Brown; Warriors; Wings of Fire; Artemis Fowl; Eragon; The Giver; Outlander; Jack Reacher; Alex Cross; Bridgerton; The Expanse; Foundation; Redwall; Animorphs; Boxcar Children; Geronimo Stilton; Dork Diaries
+
+classicbook | Name a classic novel. | book, novel, story
+  To Kill a Mockingbird; 1984; Pride and Prejudice; The Great Gatsby; Moby-Dick; The Catcher in the Rye; Little Women; Of Mice and Men; Frankenstein; Dracula; Jane Eyre; Wuthering Heights; War and Peace; Crime and Punishment; Don Quixote; Great Expectations; A Tale of Two Cities; Oliver Twist; The Odyssey; The Iliad; Les Miserables; The Count of Monte Cristo; Brave New World; Animal Farm; Lord of the Flies; Fahrenheit 451; The Grapes of Wrath; The Scarlet Letter; Huckleberry Finn; Tom Sawyer; Treasure Island; Robinson Crusoe; Gulliver's Travels; Alice in Wonderland; The Hobbit; Anna Karenina; Madame Bovary; The Picture of Dorian Gray; Heart of Darkness; Catch-22; Slaughterhouse-Five; Beloved; One Hundred Years of Solitude; The Old Man and the Sea; Of Human Bondage; Rebecca; Sense and Sensibility; Emma; Middlemarch; The Sun Also Rises; The Outsiders; The Call of the Wild
+
+childrenbook | Name a famous children's book. | book, story, kids
+  The Very Hungry Caterpillar; Goodnight Moon; Green Eggs and Ham; The Cat in the Hat; Where the Wild Things Are; Charlotte's Web; Corduroy; Curious George; The Giving Tree; Brown Bear, Brown Bear; Harold and the Purple Crayon; If You Give a Mouse a Cookie; Chicka Chicka Boom Boom; The Polar Express; Matilda; Charlie and the Chocolate Factory; James and the Giant Peach; The BFG; Winnie-the-Pooh; Peter Rabbit; The Little Engine That Could; Guess How Much I Love You; Llama Llama Red Pajama; The Snowy Day; Madeline; Clifford the Big Red Dog; Pete the Cat; The Gruffalo; Love You Forever; Oh, the Places You'll Go; The Lorax; Horton Hears a Who; One Fish Two Fish; Stellaluna; Strega Nona; The Rainbow Fish; Frog and Toad; Amelia Bedelia; The Velveteen Rabbit; Stuart Little; Paddington; Where's Waldo; Don't Let the Pigeon Drive the Bus; Click, Clack, Moo; Make Way for Ducklings; The Tale of Despereaux; Wonder; Hatchet; Holes; Bridge to Terabithia
+
+poet | Name a famous poet. | poet, writer, poem
+  William Shakespeare; Robert Frost; Emily Dickinson; Edgar Allan Poe; Maya Angelou; Langston Hughes; Walt Whitman; Shel Silverstein; Dr. Seuss; William Wordsworth; John Keats; Lord Byron; Percy Shelley; Homer; Dante; Rumi; Pablo Neruda; Sylvia Plath; T.S. Eliot; E.E. Cummings; William Blake; Robert Burns; Alfred Tennyson; Geoffrey Chaucer; John Milton; Edgar Lee Masters; Amanda Gorman; Rupi Kaur; Dylan Thomas; W.B. Yeats; Oscar Wilde; Allen Ginsberg; Charles Bukowski; Elizabeth Barrett Browning; Henry Wadsworth Longfellow; Carl Sandburg; Mary Oliver; Billy Collins; Virgil; Ovid; Sappho; Basho; Rabindranath Tagore; Robert Louis Stevenson; Lewis Carroll
+
+philosopher | Name a famous philosopher or thinker. | philosopher, thinker, person
+  Socrates; Plato; Aristotle; Confucius; Nietzsche; Descartes; Kant; Karl Marx; John Locke; Thomas Hobbes; Jean-Jacques Rousseau; Voltaire; Machiavelli; Sun Tzu; Lao Tzu; Buddha; Sartre; Simone de Beauvoir; Kierkegaard; Hegel; David Hume; Adam Smith; John Stuart Mill; Spinoza; Pythagoras; Epicurus; Seneca; Marcus Aurelius; Thomas Aquinas; Augustine; Wittgenstein; Bertrand Russell; Hannah Arendt; Noam Chomsky; Albert Camus; Michel Foucault; Diogenes; Heraclitus; Zeno; Ayn Rand; Freud; Carl Jung; Thoreau; Emerson; Leibniz; Francis Bacon
+
+worldleader | Name a famous world leader from history. | leader, history, person
+  Abraham Lincoln; George Washington; Winston Churchill; Napoleon; Julius Caesar; Nelson Mandela; Gandhi; Alexander the Great; Queen Victoria; Cleopatra; Charlemagne; Genghis Khan; Franklin Roosevelt; John F. Kennedy; Martin Luther King Jr.; Margaret Thatcher; Mao Zedong; Lenin; Peter the Great; Catherine the Great; Elizabeth I; Simon Bolivar; Fidel Castro; Ronald Reagan; Mikhail Gorbachev; Charles de Gaulle; Otto von Bismarck; Indira Gandhi; Golda Meir; Ataturk; Augustus; Hannibal; Attila the Hun; Saladin; Suleiman the Magnificent; Kublai Khan; Akbar; Ramses II; Hammurabi; Cyrus the Great; Pericles; Theodore Roosevelt; Thomas Jefferson; Benjamin Franklin; Nehru; Ho Chi Minh; Haile Selassie; Angela Merkel
+
+dogjob | Name a job that a dog can do. | job, dog, work
+  Guide dog =seeing eye dog; Police dog =k9; Search and rescue; Herding =sheepdog; Therapy dog; Guard dog; Sniffer dog =drug dog =bomb sniffing; Sled dog; Hunting dog; Service dog; Hearing dog; Watchdog; Cadaver dog; Truffle hunting; Fire dog; Military dog; Seizure alert dog; Water rescue; Diabetic alert dog; Retriever; Pointer; Cattle dog; Emotional support; Actor; Mascot; Pet; Bed bug detection; Avalanche rescue; Tracking; Carting
+
+jobtitle | Name a job with "engineer" or "manager" in its title. | job, title, career
+  Software engineer; Civil engineer; Mechanical engineer; Electrical engineer; Chemical engineer; Aerospace engineer; Sound engineer; Project manager; Product manager; Office manager; General manager; Store manager; Marketing manager; Sales manager; Account manager; Operations manager; HR manager; Restaurant manager; Stage manager; Social media manager; Hotel manager; Property manager; Bank manager; Biomedical engineer; Network engineer; Data engineer; Nuclear engineer; Structural engineer; Environmental engineer; Industrial engineer; Petroleum engineer; Team manager; Talent manager; Brand manager; Event manager; Facilities manager; Branch manager; Case manager
+
+doctorjob | Name a type of doctor. | doctor, medical, job
+  Pediatrician; Surgeon; Dentist; Cardiologist; Dermatologist; Neurologist; Psychiatrist; Oncologist; Orthopedist; Optometrist =eye doctor; Ophthalmologist; Gynecologist; Obstetrician; Radiologist; Anesthesiologist; Family doctor =general practitioner =gp; Podiatrist; Chiropractor; Veterinarian =vet; Allergist; Endocrinologist; Gastroenterologist; Urologist; Pulmonologist; Nephrologist; Rheumatologist; Hematologist; Pathologist; Plastic surgeon; ENT =ear nose and throat; Orthodontist; Internist; Neurosurgeon; Psychologist; Geriatrician; Immunologist; Emergency doctor =er doctor; Sports medicine; Osteopath; Midwife
+
+firefightergear | Name something a firefighter uses. | gear, equipment, tools
+  Hose; Fire truck; Ladder; Helmet; Axe; Fire extinguisher; Oxygen tank =air tank; Boots; Jacket =turnout gear; Gloves; Hydrant; Siren; Radio; Mask; Pole; Jaws of life; Thermal camera; Halligan bar; Hook; Rope; Flashlight; Water; Foam; Dalmatian; First aid kit; Chainsaw; Pike pole; Bolt cutters; Fire blanket
+
+policegear | Name something a police officer carries. | gear, equipment, tools
+  Badge; Gun; Handcuffs; Radio; Baton; Flashlight; Taser; Pepper spray; Notepad; Pen; Body camera; Ticket book; Whistle; Keys; Belt; Bulletproof vest; Phone; Gloves; First aid kit; Hat; Pocketknife; Breathalyzer; ID card; Spare magazine; Zip ties
+
+hospitaltool | Name something a nurse uses. | tool, medical, equipment
+  Stethoscope; Thermometer; Syringe =needle; Gloves; Blood pressure cuff; Bandages; Scissors; IV; Clipboard; Gauze; Tape; Pen; Mask; Penlight; Pulse oximeter; Watch; Scrubs; Wheelchair; Bedpan; Catheter; Alcohol swabs; Tongue depressor; Computer; Medication cart; Badge; Scale; Hand sanitizer; Defibrillator; Crash cart; Comfortable shoes
+
+musicterm | Name a word used in music. | music, word, term
+  Tempo; Rhythm; Melody; Harmony; Chord; Note; Beat; Key; Scale; Pitch; Treble; Bass; Forte; Piano; Crescendo; Staccato; Legato; Allegro; Adagio; Andante; Sharp; Flat; Octave; Measure =bar; Rest; Clef; Staff; Chorus; Verse; Bridge; Solo; Duet; Trio; Quartet; Symphony; Concerto; Sonata; Opera; Aria; Encore; Fortissimo; Pianissimo; Fermata; Coda; Interval; Arpeggio; Vibrato; Syncopation; Tremolo; Riff; Lyric; Refrain; Overture; Cadence; Timbre
+
+sportterm | Name a word used in tennis or golf. | sport, word, term
+  Ace; Love; Deuce; Serve; Volley; Lob; Smash; Backhand; Forehand; Set; Match; Racket; Net; Fault; Double fault; Tiebreak; Advantage; Grand slam; Birdie; Eagle; Bogey; Par; Hole in one; Fore; Putt; Drive; Tee; Fairway; Green; Bunker =sand trap; Caddie; Chip; Iron; Wood; Putter; Albatross; Mulligan; Slice; Hook; Rough; Divot; Handicap; Wedge; Clubhouse; Baseline; Rally; Let; Break point
+
+chessterm | Name a board game piece or term. | game, board game, piece
+  King; Queen; Rook =castle; Bishop; Knight; Pawn; Checkmate; Check; Castling; Stalemate; Dice; Checker; Token; Card; Spinner; Hotel; House; Go to jail; Get out of jail free card; Boardwalk; Park Place; Free Parking; Scrabble tile; Triple word score; Timer; Hourglass; Meeple; Game board; Banker; Thimble; Top hat; Racecar; Battleship; Peg; Marble; En passant; Gambit; Opening; Draw; Promotion
+
+carpart | Name a part of a car. | car, part, vehicle
+  Engine; Tire; Steering wheel; Brakes; Wheel; Door; Windshield; Seat; Battery; Hood; Trunk; Bumper; Headlights; Mirror; Exhaust =muffler; Radiator; Transmission; Gas tank; Seatbelt; Horn; Windshield wipers; Spark plug; Alternator; Axle; Clutch; Gear shift; Dashboard; Airbag; Glove box; Taillight; Fender; Grille; Hubcap; Odometer; Speedometer; Carburetor; Piston; Fan belt; Oil filter; Shock absorbers; Catalytic converter; Sunroof; Turn signal; License plate; Cup holder; Antenna; Distributor; Brake pads; Rearview mirror; Spare tire

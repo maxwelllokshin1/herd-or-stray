@@ -1,4 +1,4 @@
-# Herd or Strayed: how the backend works
+# Herd or Stray: how the backend works
 
 This guide is for maintaining the backend and explaining it. Every section
 links to the code. Line numbers can drift, but function names stay the same.
@@ -45,6 +45,7 @@ Vite dev server ── proxies /api ──► Express API (:3000 in Docker, :300
 | [api/src/daily/service.js](../api/src/daily/service.js) | The daily game: `tick` (publish/close), `state`, `start`, `open`, `answer`. |
 | [api/src/daily/unlimited.js](../api/src/daily/unlimited.js) | Unlimited mode: `newRound`, `unlimitedState`, `unlimitedOpen`, `unlimitedAnswer`. |
 | [api/src/daily/text.js](../api/src/daily/text.js) | **Answer checking**: `normalize`, `singular`, `makeMatcher`, `kindOf`, `closest`, `distance`, `slack`. Pure functions, no database. |
+| [api/src/daily/learn.js](../api/src/daily/learn.js) | **Learns new answers** from what players type (hourly). |
 | [api/src/daily/guess.js](../api/src/daily/guess.js) | Loads a prompt's spellings and broad terms from the DB and runs the matcher. |
 | [api/src/daily/scoring.js](../api/src/daily/scoring.js) | `score()` (1–100 points) and `outcome()` (which animation plays). |
 | [api/src/daily/content.js](../api/src/daily/content.js) | Reads the prompt bank, checks it, syncs it to the DB, picks each day's 5 prompts. |
@@ -120,10 +121,10 @@ Defined in [api/src/schema.sql](../api/src/schema.sql).
 | Table | Holds |
 | --- | --- |
 | `plays` | One per player per day: `player_id`, `player_name`, `preview`, `question_order`. |
-| `play_answers` | Each daily question: `opened_at`, `locked_at`, `answer_id`, raw `input`, `share`, `points`, `timed_out`. |
+| `play_answers` | Each daily question: `opened_at`, `locked_at`, `answer_id`, raw `input`, `share`, `points`, `timed_out`, and **`tries`**: every guess typed on it (up to 20). |
 | `misses` | Every guess that wasn't accepted (`not_listed` or `too_broad`), with the raw and normalized text. **This is how you find answers to add.** |
 | `unlimited_rounds` | One per Unlimited round: `player_id`, `time_limit_ms`. |
-| `unlimited_questions` | The 5 questions of a round, same columns as `play_answers`. |
+| `unlimited_questions` | The 5 questions of a round, same columns as `play_answers` (including `tries`). |
 | `feedback` | Messages from the form: `kind`, `message`, `status` (`pending` → `sent`, or `held` / `spam`), `reason`, `player_id` (never sent on). |
 | `judgements` | Left over from the removed AI referee; empty. |
 
@@ -265,6 +266,30 @@ confirms it.
   [daily.test.js](../api/test/daily.test.js). Run `docker compose exec -T api npm test`.
 
 ---
+
+## 6.7 Learning new answers — learn.js
+
+Each guess is appended to that question's `tries` array (in `answer()` and
+`unlimitedAnswer()`). Every hour, `learnAnswers()`:
+
+1. Collects all tries from the last 90 days (excluding preview plays) and runs each through the matcher.
+2. Keeps only `not_listed` guesses, cleaned with `normalize()` + `singular()`, and skips anything over 4 words or containing a blocked word.
+3. **Fixes the spelling by grouping:** `clusterGuesses()` sorts the spellings by how many players typed them. Each spelling joins a more popular one if it's within `slack()` edits and starts with the same letter (the matcher's own rules). "pengiun" joins "penguin"; short words like "owl" and "own" never merge.
+4. **Weights it like the current system:** a group tried by `LEARN.minPlayers` (3) different players becomes a new answer with `count = players × LEARN.tryWeight` (1). That's the same as if each had locked it in, so it scores and grows like any other answer.
+5. The most common spelling is the name (`displayName()`). It's saved as kind `learned`; the other spellings become `learned_typo` and get "Did you mean …?".
+
+It's tunable in `LEARN` at the top of learn.js. Run it now, or preview it:
+`docker compose exec -T api npm run daily -- learn --dry` (or without `--dry` to add).
+
+Review and undo:
+```sql
+SELECT prompt_id, name, count FROM answers WHERE source = 'learned' ORDER BY id DESC;
+-- to remove one nobody has locked in yet (spellings go with it):
+DELETE FROM answers WHERE id = … AND source = 'learned';
+```
+To keep a learned answer permanently, add it to `prompts.json`. It becomes a bank answer and keeps its count.
+
+**Risk:** player IDs are free to make, so a script could teach the game a junk answer. The blocked-word list and the 3-player minimum help. Raise `minPlayers` once traffic grows.
 
 ## 7. Scoring — `score()` in scoring.js
 

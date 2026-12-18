@@ -1,0 +1,147 @@
+# Herd questions whose answer was too obvious (one answer everyone says, or
+# almost anything counts). They work better as stray, so they moved here with
+# longer answer lists. Ids are unchanged.
+%stray medium
+
+lefthand | Name something people do with their hands. | stuff, things, action
+  Write; Wave; Eat; Clap; Type; Hold things =hold; Draw; Cook; Point; Shake hands; Play piano; Hug; Text; Paint; Knit; Sew; Juggle; Snap; Scratch; Pray; Count; Throw; Catch; Grab; Punch; Tickle; Massage; Sign; Dig; Knead; Pet a dog; Brush hair; Button; Tie shoes; High five; Thumbs up; Wring; Pinch; Squeeze
+
+feet | Name something you do with your feet. | stuff, things, action
+  Walk; Run; Kick; Dance; Jump; Stand; Tap; Swim; Hop; Skip; Drive; March; Balance; Stomp; Climb; Tiptoe; Skate; Ski; Pedal a bike; Paddle; Stretch; Wiggle toes; Tickle; Squish grapes; Kick a ball; Shuffle; Moonwalk; Sprint; Jog; Limp; Trip; Pace; Stand on tiptoes; Point toes; Play footsie; Play foosball; Step
+
+mouth | Name something you do with your mouth. | stuff, things, action
+  Eat; Talk; Kiss; Smile; Drink; Sing; Breathe; Chew; Yawn; Laugh; Whistle; Blow; Bite; Lick; Shout; Whisper; Hum; Burp; Spit; Swallow; Frown; Gargle; Pout; Sip; Slurp; Taste; Blow bubbles; Brush teeth; Floss; Sneeze; Cough; Pray; Speak; Smirk; Grin; Gasp; Sigh; Snore
+
+eyes | Name something you do with your eyes. | stuff, things, action
+  See =look; Blink; Wink; Cry; Read; Watch; Close them; Roll them; Stare; Squint; Sleep; Glare; Cross them; Search; Peek; Glance; Gaze; Peer; Flirt; Focus; Scan; Spot; Notice; Observe; Water; Twitch; Bat eyelashes; Daydream; Stargaze; Aim; Judge; Admire; Smile; Weep; Ogle; Rub; Dilate
+
+made | Name something made of wood. | material, stuff, things
+  Table; Chair; House; Pencil; Door; Furniture; Fence; Floor; Desk; Baseball bat =bat; Boat; Spoon; Toothpick; Guitar; Cabin; Deck; Bookshelf; Cutting board; Picture frame; Chopsticks; Popsicle stick; Barrel; Canoe; Violin; Drum; Ladder; Crate; Bench; Treehouse; Clothespin; Ruler; Paddle; Totem pole; Log cabin; Broom handle; Rolling pin; Chess pieces; Xylophone; Pallet; Coffin; Cuckoo clock; Rocking chair; Matches; Paper; Jenga blocks
+
+glass | Name something made of glass. | material, stuff, things
+  Window; Cup =drinking glass; Mirror; Bottle; Vase; Light bulb; Glasses =eyeglasses; Jar; Phone screen =screen; Table; Ornament; Marbles; Windshield; Fish tank =aquarium; Lens; Hourglass; Snow globe; Wine glass; Test tube; Beaker; Measuring cup; Lamp; Stained glass; Chandelier; Paperweight; Microscope slide; Telescope; Sliding door; Shower door; Candle holder; Crystal ball; Bowl; Bead; Award; Skyscraper; Greenhouse; Glass slipper; Thermometer; Oven door; Picture frame
+
+paper | Name something made of paper. | material, stuff, things
+  Book; Money; Newspaper; Notebook; Napkin; Cardboard box =box; Paper towel; Envelope; Bag; Magazine; Toilet paper; Cards; Map; Paper plane; Receipt; Ticket; Poster; Calendar; Wrapping paper; Origami; Tissue; Coffee filter; Paper plate; Cup; Lantern; Kite; Confetti; Stamp; Post-it note =sticky note; Label; Paper doll; Fan; Mache; Comic book; Menu; Passport; Diploma; Wallpaper; Straw; Fortune cookie fortune; Party hat; Snowflake; Playing cards
+
+metal | Name something made of metal. | material, stuff, things
+  Car; Spoon =fork; Can; Keys; Coins; Knife; Pan =pot; Nail; Ring; Door handle; Bike; Jewelry; Scissors; Fence; Paper clip; Screw; Tools; Hammer; Bell; Trophy; Medal; Sword; Armor; Train tracks; Bridge; Skyscraper; Airplane; Ship; Faucet; Zipper; Safety pin; Lock; Chain; Anchor; Trumpet; Tuba; Spring; Wire; Pipe; Mailbox; Statue; Horseshoe; Thimble; Robot; Staple; Tin foil; Cage
+
+plastic | Name something made of plastic. | material, stuff, things
+  Bottle =water bottle; Bag; Toys; Cups; Straw; Container =tupperware; Phone case; Lego; Credit card; Comb; Fork; Chairs; Toothbrush; Pen; Hanger; Bucket; Laundry basket; Trash can; Cooler; Lunchbox; Sunglasses; Keyboard; Remote; Action figure; Doll; Frisbee; Hula hoop; Kayak; Water gun; Ruler; Clipboard; Spatula; Cutting board; Shower curtain; Wrap; Bubble wrap; Lid; Car bumper; Pipe; Garden hose; Flower pot; Helmet
+
+rubber | Name something made of rubber. | material, stuff, things
+  Tires; Ball; Rubber band; Eraser; Boots; Gloves; Duck =rubber duck; Balloons; Shoes; Hose; Bands; Mat; Pacifier; Spatula; Wetsuit; Flip flops; Bouncy ball; Hot water bottle; Swim cap; Snorkel; Mouthguard; Doorstop; Stamp; Chicken =rubber chicken; Bath plug; Raincoat; Galoshes; Tubing; Gasket; Grip; Plunger; Seal; Bumper; Pencil grip; Dog toy; Waders; Gummy worm; Mask; Wiper blade; Bike tube
+
+sweet | Name something that's sweet. | food, candy, treat
+  Candy; Sugar; Honey; Chocolate; Cake; Ice cream; Cookies; Fruit; Syrup; Cotton candy; Soda; Donuts; Lollipop; Grandma; Pie; Brownies; Jam; Marshmallow; Caramel; Fudge; Frosting; Maple syrup; Lemonade; Sweet tea; Watermelon; Mango; Grapes; Pineapple; Sweet potato; Corn; Agave; Molasses; Baby; Puppy; Valentine; Smile; Dessert; Juice; Milkshake; Pastry; Toffee; Peppermint; Gum; Jelly beans; Sugar cane
+
+bridge | Name something that has a lid. | container, stuff, things
+  Jar; Pot; Box; Trash can; Toilet; Cup; Eye =eyelid; Piano; Laptop; Coffin; Bottle; Cooler; Suitcase; Tupperware; Pan; Kettle; Teapot; Thermos; Paint can; Treasure chest; Toy box; Hamper; Cookie jar; Sugar bowl; Washing machine; Grill; Hot tub; Slow cooker; Butter dish; Lunchbox; Coffee cup; Mailbox; Bin; Urn; Can; Pill bottle; Jewelry box; Sandbox; Well; Manhole; Mason jar; Pen; Blender
+
+bridgeplay | Name something that comes in pairs. | stuff, things, pair
+  Socks; Shoes; Earrings; Gloves; Eyes; Ears; Twins; Dice; Pants; Chopsticks; Hands; Glasses; Skis; Salt and pepper; Boots; Mittens; Lungs; Kidneys; Feet; Legs; Arms; Knees; Elbows; Cymbals; Drumsticks; Oars; Wings; Headphones; Earbuds; Contact lenses; Skates; Flip flops; Slippers; Bookends; Scissors blades; Antlers; Horns; Nostrils; Lips; Eyebrows; Parents; Grandparents; Swans; Cufflinks; Jeans; Shorts; Tongs
+
+ladder | Name something you climb. | stuff, things
+  Ladder; Stairs; Tree; Mountain; Rope; Rock wall; Hill; Fence; Corporate ladder; Jungle gym; Wall; Rocks; Pole; Escalator; Monkey bars; Bunk bed; Cliff; Volcano; Tower; Lighthouse; Pyramid; Statue; Roof; Bleachers; Ranks; Charts; Sand dune; Ice wall; Waterfall; Telephone pole; Rope ladder; Stepladder; Stool; Counter; Trellis; Billboard; Ship's mast; Ferris wheel; Cargo net; Treehouse ladder; Social ladder; Stairmaster; Hiking trail
+
+crunch | Name a food that's crunchy. | food, snack, crunchy
+  Chips; Carrots; Apples; Crackers; Celery; Pretzels; Popcorn; Nuts; Cereal; Toast; Granola; Cookies; Pickles; Tortilla chips; Croutons; Bacon; Fried chicken; Taco shells; Rice cakes; Almonds; Peanuts; Walnuts; Cucumbers; Radishes; Bell peppers; Snap peas; Lettuce; Onion rings; French fries; Biscotti; Graham crackers; Cheetos; Pork rinds; Corn nuts; Wafers; Brittle; Hard candy; Ice; Waffle cone; Sunflower seeds; Jicama; Water chestnuts; Kale chips
+
+teamsport | Name a team sport. | sport, team, game
+  Soccer; Basketball; Football; Baseball; Hockey; Volleyball; Softball; Rugby; Lacrosse; Water polo; Cricket; Field hockey; Handball; Ultimate frisbee; Polo; Curling; Bobsled; Rowing; Dodgeball; Kickball; Netball; Hurling; Gaelic football; Bandy; Korfball; Kabaddi; Sepak takraw; Roller derby; Quidditch; Ringette; Synchronized swimming; Beach volleyball; Sailing; Relay race; Tug of war; Paintball; Esports; Cheerleading; Dragon boat racing; Australian rules football; Floorball; Broomball
+
+greeting | Name a way to say hello. | word, phrase, saying
+  Hi; Hey; Hello; What's up =sup; Howdy; Good morning; Yo; Hola; Greetings; How are you; Hiya; Bonjour; Aloha; G'day; Ahoy; Salutations; Hey there; Hi there; Good afternoon; Good evening; Ciao; Namaste; Shalom; Salaam; Konnichiwa; Ni hao; Guten Tag; Ola; Hallo; Wassup; Howdy partner; Long time no see; What's good; How's it going; How do you do; Nice to meet you; Top of the morning; Well hello; Heya; Sup dude; Peace; Yo yo; Annyeong; Sawubona; Jambo
+
+goodbye | Name a way to say goodbye. | word, phrase, saying
+  Bye; See you later =see ya; Goodbye; Later; Take care; Adios; Ciao; Farewell; Peace out; See you soon; Catch you later; Have a good day; So long; Cheers; Bye bye; Toodles; Ta-ta; Au revoir; Sayonara; Auf Wiedersehen; Arrivederci; Hasta la vista; Hasta luego; Until next time; Godspeed; Bon voyage; Later gator; See you around; Take it easy; Be safe; Good night; Have a good one; Peace; Ttyl; Gotta go; I'm off; Over and out; Smell you later; Toodle-oo; Cheerio; Ciao for now; Adieu; Aloha; Shalom; Namaste
+
+%stray hard
+
+boxin | Name something that comes in a box. | stuff, things, package
+  Pizza; Cereal; Shoes; Gifts =presents; Chocolates =candy; Crayons; Tissues; Toys; Cake; Phone; Matches; Donuts; Packages; Puzzle; Board games; Crackers; Mac and cheese; Cookies; Tea bags; Juice; Wine; Laundry detergent; Baking soda; Raisins; Pasta; Cake mix; Granola bars; Cards; Paper clips; Staples; Jewelry; Lunch; Takeout; Chinese food; Kitten; Jack-in-the-box; Furniture; TV; Computer; Light bulbs; Batteries; Cotton swabs; Bandages; Popsicles; Ice cream; Animal crackers; Fortune cookies
+
+bag | Name something that comes in a bag. | stuff, things, package
+  Chips; Groceries; Candy; Popcorn; Bread; Flour; Sugar; Rice; Ice; Lunch; Dog food; Coffee beans; Pretzels; Tea; Potatoes; Apples; Oranges; Onions; Carrots; Salad; Frozen vegetables; Marshmallows; Chocolate chips; Nuts; Trail mix; Cat litter; Soil; Mulch; Charcoal; Sand; Cement; Cotton balls; Goldfish; Takeout; Bagels; Tortillas; Shredded cheese; Cereal; Pasta; Beans; Croutons; Jerky; Gummy bears; Pet treats; Laundry; Sleeping bag
+
+can | Name something that comes in a can, besides food. | stuff, things, package
+  Soda; Paint; Hairspray; Whipped cream; Spray paint; Tennis balls; Air freshener; Deodorant; Shaving cream; Oil; Bug spray; Gas; Energy drinks; Sparkling water; Iced tea; Coffee; Cat food; Dog food; Silly string; Compressed air; Spray cheese; Cooking spray; Paint thinner; WD-40; Primer; Varnish; Stain; Glue; Formula; Wax; Sunscreen spray; Febreze; Dry shampoo; Mousse; Fire extinguisher; Popcorn tin; Tea tin; Mints; Worms; Film
+
+jar | Name something that comes in a jar. | food, stuff, things
+  Peanut butter; Jelly =jam; Pickles; Honey; Salsa; Pasta sauce =spaghetti sauce; Mayonnaise =mayo; Olives; Baby food; Mustard; Nutella; Candles; Applesauce; Cookies; Cherries; Peppers; Jalapenos; Capers; Artichokes; Garlic; Sauerkraut; Kimchi; Pesto; Alfredo sauce; Marshmallow fluff; Coconut oil; Sun-dried tomatoes; Salad dressing; Relish; Horseradish; Apple butter; Lemon curd; Spices; Coffee; Vitamins; Face cream; Vaseline; Fireflies; Coins; Buttons; Tips; Fireflies; Sourdough starter; Pimentos; Anchovies; Herring
+
+tube | Name something that comes in a tube. | stuff, things, package
+  Toothpaste; Lotion; Lip balm =chapstick; Glue; Sunscreen; Paint; Caulk; Frosting; Ointment; Lipstick; Mascara; Tennis balls; Hand cream; Cookie dough; Pringles; Biscuit dough; Crescent rolls; Tomato paste; Anchovy paste; Wasabi; Mustard; Mayonnaise; Superglue; Hair gel; Face wash; Concealer; Foundation; Tube socks; Posters; Blueprints; Diplomas; Tennis balls; Squeezable cheese; Yogurt; Go-Gurt; Freeze pops; Candy; Mentos; Rolos; Diaper cream; Acne cream; Grease
+
+roll | Name something that comes in a roll. | stuff, things, package
+  Toilet paper; Paper towels; Tape; Aluminum foil =foil; Plastic wrap; Wrapping paper; Sushi; Cinnamon rolls; Quarters; Film; Stamps; Carpet; Lifesavers; Bandages; Tickets; Toilet paper; Sod; Wallpaper; Fabric; Ribbon; Bubble wrap; Parchment paper; Wax paper; Trash bags; Receipt paper; Stickers; Coins; Money; Hay bales; Egg rolls; Spring rolls; Fruit by the Foot; Fruit roll-up; Tootsie Rolls; Necco wafers; Smarties; Dough; Rugs; Yoga mat; Sleeping bag; Duct tape; Masking tape; Lint roller; Cable; Wire; Hose; Turf
+
+stack | Name something you'd stack. | stuff, things, pile
+  Plates; Books; Blocks; Pancakes; Chairs; Cups; Boxes; Papers; Coins; Cards; Wood; Rocks; Towels; Chips; Jenga; Legos; Hay; Tires; Bricks; Cans; Pillows; Bowls; Dishes; Magazines; Mattresses; Crates; Pallets; Hats; Rings; Poker chips; Cookies; Burgers; Sandwiches; Dominoes; Folders; Shoes; Clothes; Laundry; Sweaters; Firewood; Bricks; Cones; Coasters; Records; DVDs; Pans
+
+hang | Name something you hang on a wall. | decoration, stuff, things
+  Pictures =photos; Paintings =art; Mirror; Clock; Calendar; Posters; Shelves; TV; Diplomas; Coats; Keys; Hats; Wreath; Plants; Tapestry; Flag; Sign; Map; Jersey; Guitar; Antlers; Mounted fish; Certificates; Kids' drawings; Quilt; Plates; Medals; Masks; Banner; Whiteboard; Bulletin board; String lights; Curtains; Towel; Bike; Tools; Broom; Coat rack; Dartboard; Crucifix; Garland; Calendar
+
+fold | Name something you fold. | stuff, things
+  Clothes =laundry; Towels; Paper; Napkins; Sheets; Blanket; Letters; Maps; Hands; Arms; Cards; Chairs; Origami; Money; Table; Umbrella; Tent; Paper airplane; Fitted sheet; Flag; Tortilla; Omelet; Crepe; Dough; Egg whites; Cheese into batter; Wallet; Laptop; Phone; Stroller; Futon; Ironing board; Fan; Poker hand; Shirt; Pants; Socks; Envelope; Program; Brochure; Sleeping bag; Cardboard box; Wings; Legs
+
+pour | Name something you pour. | liquid, stuff, drink
+  Water; Milk; Juice; Coffee; Cereal; Wine; Soda; Syrup; Tea; Sugar; Concrete; Batter; Paint; Gravy; Champagne; Sauce; Oil; Vinegar; Dressing; Soup; Broth; Cream; Melted chocolate; Wax; Sand; Rice; Salt; Detergent; Bleach; Gasoline; Lemonade; Smoothie; Milkshake; Ketchup; Honey; Pancake batter; Glue; Resin; Mold; Bath water; Your heart out; Rain
+
+squeeze | Name something you squeeze. | stuff, things
+  Lemon; Toothpaste; Orange; Hand; Ketchup; Stress ball; Sponge; Hug; Lime; Tube; Juice; Pimple; Trigger; Mustard; Lotion; Mayonnaise; Honey bear; Frosting bag; Accordion; Bagpipes; Ball; Grapefruit; Rag; Towel; Mop; Teddy bear; Pillow; Cheeks; Avocado; Garlic press; Water balloon; Juice box; Shampoo bottle; Hand grip; Horn; Bike brake; Clothespin; Nose; Tennis ball
+
+peel | Name something you peel. | stuff, things, food
+  Banana; Orange; Potato; Apple; Sticker; Carrot; Onion; Egg; Paint; Sunburn; Label; Kiwi; Garlic; Shrimp; Cucumber; Mango; Grapefruit; Avocado; Tangerine; Clementine; Lemon; Lime; Pear; Peach; Ginger; Beet; Turnip; Squash; Zucchini; Eggplant; Corn husk; Tape; Bandage; Wallpaper; Nail polish; Face mask; Skin; Crayon wrapper; String cheese; Tomato; Plum; Wax; Tree bark; Lychee; Pomelo
+
+spin | Name something that spins. | stuff, things, motion
+  Top; Wheel; Fan; Earth; Merry go round; Washing machine; Ferris wheel; Ballerina; Record; Fidget spinner; Windmill; Tornado; Propeller; Clock hands; Dreidel; Basketball; Globe; Tire; Helicopter blades; Roulette wheel; Lazy Susan; Pinwheel; Blender; Drill; Salad spinner; Carousel; Teacups; Turbine; Hurricane; Planet; Galaxy; Figure skater; Disco ball; Yo-yo; Spinning wheel; Office chair; Revolving door; Bike pedal; Ceiling fan; Dryer; Cotton candy machine; Football; Frisbee; Gyroscope; DJ
+
+shine | Name something that shines. | stuff, things, light
+  Sun; Stars; Diamond; Moon; Shoes; Gold; Light; Car; Silver; Teeth; Mirror; Glitter; Jewelry; Floor; Flashlight; Lighthouse; Candle; Lamp; Headlights; Disco ball; Sequins; Crystal; Water; Ice; Chrome; Coins; Trophy; Medal; Bald head; Pearl; Polished wood; Firefly; Lightning; Neon sign; Christmas lights; Eyes; Smile; Lip gloss; Nail polish; Glass; Snow; Dew; Crown; Armor; Stainless steel
+
+flat | Name something that's flat. | stuff, things, shape
+  Paper; Table; Pancake; Floor; Pizza; Road; Screen; Tire; Field; Map; Coin; Board; Plate; Ice; Desert; Prairie; Kansas; Lake; Tortilla; Crepe; Cookie; Card; Book cover; Envelope; Ruler; Pan; Surfboard; Skateboard; Rug; Mat; Wall; Ceiling; Door; Mirror; Window; Sheet; Flounder; Stingray; Soda; Hair; Note; Tabletop; Iron; Tile; Pita; Flatbread; Earth
+
+burn | Name something you can burn. | stuff, things, fire
+  Wood; Paper; Candle; Toast; Food; Skin; Calories; Fingers; CD; Bridges; Leaves; Coal; Money; Rubber; Incense; Sage; Charcoal; Logs; Matches; Gas; Oil; Fuel; Popcorn; Marshmallow; Bacon; Rice; Tongue; Tires; Trash; Letters; Photos; Ships; Daylight; Time; Energy; Fat; Rope burn; Sunburn; Fireworks; Kindling; Pine cones; Hay; Brush; Steak; Cookies
+
+open | Name something you open every day. | stuff, things
+  Door; Fridge; Eyes; Mouth; Phone; Email; Windows; Mail; Laptop; Curtains; Car door; Drawers; Bag; Cabinets; Blinds; Garage door; Mailbox; Locker; Wallet; Purse; Backpack; Lunchbox; Book; Newspaper; App; Apps; Browser; Text messages; Jar; Bottle; Can; Tap; Faucet; Shower; Toothpaste; Medicine; Dishwasher; Oven; Microwave; Gate; Store; Business; Heart; Mind; Umbrella
+
+lock | Name something you lock. | stuff, things, security
+  Door; Car; Phone; Bike; Locker; Safe; Window; Diary; Computer; House; Gate; Suitcase; Mailbox; Jewelry box; Garage; Shed; Front door; Back door; Filing cabinet; Desk drawer; Medicine cabinet; Gun safe; Trunk; Padlock; Storage unit; Office; Bathroom door; Bedroom door; Laptop; Tablet; Bank account; Password; Screen; Fence; Chest; Cash register; Briefcase; Glove box; Cell; Vault; Steering wheel; Knees; Eyes
+
+pop | Name something that pops. | stuff, things, sound
+  Balloon; Popcorn; Bubble; Bubble wrap; Corn; Champagne cork =cork; Pimple; Soda can; Gum; Knuckles; Ears; Firecracker; Toaster; Tire; Pop Rocks; Popsicle; Jack-in-the-box; Lid; Button; Joints; Back; Neck; Cap gun; Confetti popper; Party popper; Bubble gum; Weasel; Question; Eyes; Corn kernels; Light bulb; Zit; Fireworks; Seed pod; Jar seal; Pop-up book; Pop-up ad; Pop quiz; Microwave popcorn; Dough can; Grease
+
+drip | Name something that drips. | stuff, water, liquid
+  Faucet =sink; Rain; Ice cream; Nose; Coffee maker =coffee; Icicle; Paint; Candle wax; Sweat; Shower; Roof; Pipe; Honey; Melting ice; Popsicle; IV; Air conditioner; Gutter; Leaves; Snow; Wet clothes; Umbrella; Hair; Syrup; Sauce; Gravy; Juice; Tree sap; Cave ceiling =stalactite; Hose; Water heater; Fridge; Ceiling; Drool; Eaves; Oil; Engine; Glue; Faucet in the tub; Watering can; Teapot; Blood
+
+crack | Name something that cracks. | stuff, things
+  Egg; Knuckles; Ice; Glass; Phone screen; Whip; Voice; Nuts; Sidewalk; Windshield; Lips; Mirror; Joke; Back; Code; Safe; Case; Smile; Window; Plate; Bowl; Mug; Wall; Ceiling; Foundation; Road; Tooth; Skin; Heels; Paint; Leather; Dry mud; Earthquake ground; Liberty Bell; Bones; Neck; Book spine; Whip; Pistachio; Crab; Lobster claw; Walnut; Coconut; Ice cube; Thunder; Bat; Clay
+
+ring | Name something that rings. | sound, noise, stuff
+  Phone; Doorbell; Bell; Alarm clock; Church bell; School bell; Ears; Timer; Wedding bell; Cash register; Telephone; Wind chime; Bike bell; Boxing bell; Dinner bell; Cowbell; Sleigh bells; Jingle bells; Ice cream truck; Liberty Bell; Hand bell; Kitchen timer; Microwave; Oven timer; Fire alarm; Smoke detector; Triangle; Gong; Glass; Tuning fork; Bicycle; Desk bell; Service bell; Front desk bell; Hotel bell; Elevator; Game show buzzer; Slot machine; Tinnitus; Wine glass; Tambourine; Chimes; Big Ben
+
+gold | Name something that's gold. | stuff, things, color
+  Gold medal =medal; Ring; Coin; Crown; Trophy; Jewelry; Necklace; Goldfish; Treasure; Watch; Gold bar; Oscar statue; Retriever; Sunflower; Gold tooth; Chain; Earrings; Bracelet; Doubloon; Nugget; Leaf; Frame; Star; Sticker; Record; Card; Ticket; Golden egg; Golden goose; Golden snitch; Golden Gate Bridge; Pot of gold; Wedding band; Faucet; Trim; Halo; Harp; Chalice; Pharaoh's mask; Sand; Hay; Wheat; Honey; Autumn leaves; Lion; Sunset
+
+silver | Name something that's silver. | stuff, things, color
+  Spoon =silverware; Coins; Silver medal; Car; Jewelry; Foil; Fork; Knife; Moon; Mirror; Necklace; Trophy; Toaster; Hair; Ring; Bracelet; Earrings; Watch; Key; Chain; Tinsel; Glitter; Balloon; Airplane; Rocket; Robot; Armor; Sword; Faucet; Kettle; Teapot; Tray; Platter; Candlestick; Bullet; Dime; Quarter; Nickel; Tin can; Fish scales; Silver lining; Stars; Spacesuit; Sink; Fridge; Laptop; Paper clip; Mercury
+
+clear | Name something that's see-through. | stuff, things
+  Glass; Window; Water; Plastic wrap; Jellyfish; Ghost; Ice; Bubble; Air; Cellophane; Glasses; Diamond; Tape; Raindrop; Crystal; Lens; Contact lens; Bottle; Jar; Fish tank; Shower curtain; Umbrella; Plastic bag; Ziploc bag; Window film; Sheer curtains; Veil; Tights; Nightgown; Snow globe; Marble; Gel; Jello; Lip gloss; Nail polish; Sprite; Broth; Glass frog; Tulle; Lace; Wings; Skin of a shrimp; Plexiglass; Phone screen
+
+squishy | Name something that's squishy. | stuff, things
+  Stress ball; Marshmallow; Pillow; Jello; Mud; Sponge; Slime; Play-Doh; Banana; Belly; Water balloon; Tomato; Bean bag; Jellyfish; Squishmallow; Memory foam; Mattress; Couch cushion; Teddy bear; Grapes; Peach; Avocado; Gummy bears; Dough; Bread; Cheeks; Baby; Puppy; Worm; Slug; Octopus; Squid; Clay; Silly Putty; Shaving cream; Wet sand; Snow; Moss; Waterbed; Foam; Rotten fruit; Mashed potatoes; Pudding; Tofu
+
+prickly | Name something that's prickly. | stuff, things
+  Cactus; Porcupine; Hedgehog; Rose; Pine needles; Thorns; Beard =stubble; Pineapple; Sea urchin; Holly; Thistle; Chestnut; Burr; Sweater; Blackberry bush; Raspberry bush; Pinecone; Durian; Jackfruit; Artichoke; Prickly pear; Bramble; Barbed wire; Velcro; Hairbrush; Scrub brush; Toilet brush; Doormat; Sandpaper; Wool; Hay; Straw; Pufferfish; Echidna; Starfish; Lobster; Crab; Nettles; Legs after shaving; Cat's tongue; Personality; Chin; Christmas tree
+
+smooth | Name something that's smooth. | stuff, things
+  Glass; Silk; Baby's skin =baby; Ice; Marble; Butter; Mirror; Stone; Peanut butter; Satin; Paper; Table; Jazz; Legs; Pebble; River rock; Countertop; Floor; Bowling ball; Billiard ball; Egg; Pearl; Plastic; Phone screen; Car paint; Leather; Velvet; Yogurt; Pudding; Ice cream; Smoothie; Milkshake; Sauce; Soup; Chocolate; Frosting; Bald head; Dolphin; Snake; Lotion; Highway; Talk; Operator; Ride; Landing
+
+wet | Name something that's always wet. | stuff, things
+  Water; Ocean; Fish; Tongue; Rain; Pool; Frog; Dog's nose; Sponge; Shower; Eyes; Swamp; Seaweed; Bathroom floor; River; Lake; Waterfall; Puddle; Dew; Mouth; Saliva; Sink; Bathtub; Mop; Dishrag; Swimsuit; Snail; Slug; Octopus; Whale; Dolphin; Seal; Jellyfish; Rainforest; Bog; Marsh; Fountain; Aquarium; Ice rink; Car wash; Water park; Sweat; Tears; Moss; Cave; Basement; Washcloth; Lips

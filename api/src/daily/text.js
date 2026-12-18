@@ -45,10 +45,12 @@ export function makeMatcher(spellings, broad = []) {
   const plural = new Map()
   const typo = new Map()
   for (const s of spellings) {
-    if (s.kind === 'typo' || s.kind === 'ai') {
-      ;(s.kind === 'typo' ? typo : ai).set(s.spelling, s.answerId)
+    // misspellings (from the bank, or grouped with a learned answer): "Did you mean ...?"
+    if (s.kind === 'typo' || s.kind === 'learned_typo' || s.kind === 'ai') {
+      ;(s.kind === 'ai' ? ai : typo).set(s.spelling, s.answerId)
       continue
     }
+    // a learned answer's own spelling counts like another name for it
     ;(s.kind === 'name' ? exact : alias).set(s.spelling, s.answerId)
     plural.set(singular(s.spelling), s.answerId)
   }

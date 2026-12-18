@@ -1,0 +1,75 @@
+# Medium stray, part three: rhymes, compound words and places.
+%stray medium
+
+rhymefun | Name a word that rhymes with "fun." | word, rhyme
+  Sun; Run; Bun; Done; One; Gun; Ton; Won; None; Son; Nun; Spun; Stun; Pun; Shun; Begun; Outrun; Someone; Everyone; Anyone; Homerun; Undone; Overdone; Rerun; Hon
+
+rhymedog | Name a word that rhymes with "dog." | word, rhyme
+  Log; Frog; Fog; Hog; Jog; Bog; Clog; Smog; Blog; Cog; Slog; Flog; Grog; Hedgehog; Catalog; Dialog; Bullfrog; Leapfrog; Eggnog; Analog; Prolog; Backlog; Warthog; Groundhog; Agog; Synagogue; Monologue; Epilogue
+
+rhymered | Name a word that rhymes with "red." | word, rhyme
+  Bed; Head; Bread; Fed; Led; Said; Shed; Sled; Wed; Ted; Dead; Thread; Spread; Instead; Ahead; Dread; Shred; Tread; Fled; Sped; Bled; Pled; Bobsled; Gingerbread; Forehead; Overhead; Unsaid; Widespread; Infrared; Misled; Bunk bed; Flatbed; Homestead
+
+rhymepie | Name a word that rhymes with "pie." | word, rhyme
+  Sky; Fly; Eye; Tie; Lie; Die; Cry; Dry; Why; Buy; Bye; By; My; Hi; High; Fry; Guy; Shy; Spy; Try; Sigh; Thigh; Rye; Dye; Apply; Deny; Goodbye; July; Reply; Supply; Butterfly; Lullaby; Alibi; Firefly; Magpie; Necktie; Rely; Defy; Comply; Imply; Nearby; Standby; Samurai; Bonsai; Sci-fi; Wi-fi
+
+rhymerain | Name a word that rhymes with "rain." | word, rhyme
+  Train; Plane; Brain; Chain; Main; Pain; Lane; Cane; Gain; Stain; Drain; Grain; Plain; Vain; Sane; Crane; Mane; Spain; Maine; Again; Explain; Complain; Remain; Contain; Obtain; Airplane; Hurricane; Champagne; Campaign; Domain; Insane; Terrain; Sustain; Refrain; Migraine; Novocaine; Lorraine; Germaine; Jane; Wayne; Shane; Rein; Reign; Vein; Feign
+
+rhymenose | Name a word that rhymes with "nose." | word, rhyme
+  Rose; Toes; Goes; Hose; Close; Clothes; Pose; Those; Flows; Grows; Knows; Shows; Throws; Blows; Glows; Crows; Rows; Bows; Doze; Froze; Chose; Prose; Owes; Oppose; Suppose; Expose; Compose; Propose; Repose; Dispose; Tiptoes; Tomatoes; Potatoes; Buffaloes; Volcanoes; Elbows; Arrows; Rainbows; Windows; Shadows; Pillows; Heroes; Echoes; Rodeos
+
+rhymebell | Name a word that rhymes with "bell." | word, rhyme
+  Shell; Well; Tell; Sell; Smell; Spell; Yell; Fell; Dwell; Cell; Hotel; Gel; Swell; Motel; Farewell; Excel; Expel; Repel; Compel; Propel; Rebel; Dell; Nell; Quell; Caramel; Carousel; Personnel; Parallel; Mademoiselle; Doorbell; Seashell; Bombshell; Eggshell; Nutshell; Bluebell; Cowbell; Dumbbell; Wishing well
+
+rhymeboat | Name a word that rhymes with "boat." | word, rhyme
+  Coat; Goat; Note; Vote; Wrote; Float; Throat; Moat; Quote; Remote; Tote; Bloat; Gloat; Dote; Rote; Smote; Devote; Promote; Denote; Raincoat; Overcoat; Petticoat; Turncoat; Footnote; Keynote; Antidote; Anecdote; Billy goat; Sailboat; Steamboat; Gravy boat; Lifeboat; Speedboat; Riverboat; Showboat; Sugarcoat
+
+rhymemouse | Name a word that rhymes with "mouse." | word, rhyme
+  House; Blouse; Spouse; Louse; Grouse; Douse; Souse; Treehouse; Greenhouse; Lighthouse; Dollhouse; Farmhouse; Birdhouse; Doghouse; Warehouse; Penthouse; Outhouse; Clubhouse; Courthouse; Firehouse; Playhouse; Boathouse; Townhouse; Powerhouse; Schoolhouse; Madhouse; Henhouse; Mickey Mouse; Minnie Mouse
+
+rhymecheese | Name a word that rhymes with "cheese." | word, rhyme
+  Please; Peas; Bees; Keys; Knees; Trees; Breeze; Freeze; Sneeze; Squeeze; Tease; Ease; Seas; Fleas; Skis; Teas; Sees; Fees; Disease; Degrees; Chimpanzees; Overseas; Trapeze; Japanese; Chinese; Portuguese; Vietnamese; Burmese; Siamese; Journalese; Legalese; Refugees; Referees; Employees; Guarantees; Antifreeze; Wheeze; Seize; Appease; Expertise; Valise; Louise
+
+afterpop | Name a word that goes after "pop." | word, compound
+  Popcorn; Popsicle; Pop star; Pop music; Pop quiz; Pop-up; Pop art; Pop culture; Pop Rocks; Pop Tart; Popover; Pop fly; Pop song; Pop gun; Pop can; Pop bottle; Popeye; Popgun; Pop band; Pop singer; Pop idol; Popinjay; Poppy; Pop punk; Pop up book
+
+afterout | Name a word that starts with "out." | word, compound, prefix
+  Outside; Outfit; Outlet; Outdoors; Outline; Outlaw; Outcome; Outer; Outgoing; Outlook; Outpost; Output; Outrage; Outrun; Outsmart; Outsider; Outstanding; Outspoken; Outhouse; Outfield; Outbreak; Outburst; Outcast; Outdo; Outgrow; Outing; Outnumber; Outshine; Outskirts; Outweigh; Outwit; Outback; Outbox; Outlast; Outlive; Outpace; Outplay; Outreach; Outright; Outset; Outsource; Outstretched; Outward
+
+afterover | Name a word that starts with "over." | word, compound, prefix
+  Overalls; Overboard; Overcast; Overcoat; Overcome; Overdo; Overdue; Overflow; Overhead; Overhear; Overjoyed; Overlap; Overload; Overlook; Overnight; Overpass; Overpay; Overpower; Overrated; Override; Overrun; Overseas; Oversee; Oversize; Oversleep; Overtake; Overthrow; Overtime; Overturn; Overweight; Overwhelm; Overwork; Overact; Overbite; Overcook; Overdose; Overeat; Overgrown; Overkill; Overreact; Overshoot; Overspend
+
+afterunder | Name a word that starts with "under." | word, compound, prefix
+  Underwear; Underground; Underwater; Understand; Underline; Underdog; Underneath; Underpants; Undercover; Undercut; Underestimate; Undergo; Undergraduate; Undergrowth; Underhand; Underlying; Undermine; Underpass; Underpay; Underrated; Undersea; Undershirt; Underside; Understudy; Undertake; Undertaker; Undertow; Underworld; Underage; Underarm; Underbelly; Undercooked; Underdressed; Underfoot; Underlie; Undersized; Underwhelm; Underweight; Underway
+
+aftertooth | Name a word that goes after "tooth." | word, compound
+  Toothbrush; Toothpaste; Toothpick; Tooth fairy; Toothache; Toothless; Toothy; Tooth decay; Tooth enamel; Toothsome; Tooth powder; Tooth gel; Tooth floss; Tooth whitening; Tooth extraction; Tooth root; Tooth chart; Tooth pillow
+
+afterbirthday | Name a word that goes after "birthday." | word, compound
+  Birthday cake; Birthday party; Birthday card; Birthday present =birthday gift; Birthday candles; Birthday wish; Birthday girl; Birthday boy; Birthday song; Birthday hat; Birthday balloon; Birthday dinner; Birthday celebration; Birthday surprise; Birthday banner; Birthday cupcake; Birthday bash; Birthday week; Birthday month; Birthday twin; Birthday breakfast
+
+cakecreampie | Name a word that goes before "cake," "cream" or "pie." | word, compound
+  Cupcake; Pancake; Cheesecake; Ice cream; Sour cream; Whipped cream; Apple pie; Pumpkin pie; Cherry pie; Pecan pie; Pot pie; Mud pie; Shepherd's pie; Sweetie pie; Cutie pie; Moon pie; Shortcake; Fruitcake; Shaving cream; Hand cream; Face cream; Ice cream cake; Coffee cake; Sponge cake; Funnel cake; Crab cake; Rice cake; Clotted cream; Heavy cream; Cold cream; Boston cream pie; Key lime pie; Pork pie; Meat pie; Humble pie
+
+worldfamous | Name a famous person from history. | person, history, famous
+  George Washington; Abraham Lincoln; Albert Einstein; Cleopatra; Napoleon; Julius Caesar; Leonardo da Vinci; Shakespeare; Martin Luther King Jr.; Gandhi; Queen Elizabeth; Christopher Columbus; Joan of Arc; Mozart; Beethoven; Isaac Newton; Galileo; Benjamin Franklin; Marie Curie; Nelson Mandela; Winston Churchill; Thomas Edison; Rosa Parks; Harriet Tubman; Frida Kahlo; Charles Darwin; Socrates; Alexander the Great; Genghis Khan; Marco Polo; King Tut; Michelangelo; Picasso; Van Gogh; Amelia Earhart; Helen Keller; Anne Frank; Walt Disney; Elvis Presley; Neil Armstrong; Florence Nightingale; Sacagawea; Confucius; Buddha; Muhammad Ali; Babe Ruth
+
+californiacity | Name a famous city in California. | city, california, state
+  Los Angeles; San Francisco; San Diego; Sacramento; San Jose; Oakland; Hollywood; Malibu; Santa Barbara; Palm Springs; Fresno; Long Beach; Anaheim; Beverly Hills; Pasadena; Santa Monica; Berkeley; Napa; Monterey; Santa Cruz; Bakersfield; Irvine; Burbank; Riverside; Carmel; Palo Alto; Huntington Beach; Lake Tahoe; Sonoma; Venice; Big Sur; Redding; Stockton; Modesto; San Bernardino; Cupertino; Laguna Beach; Newport Beach
+
+texascity | Name a city in Texas or Florida. | city, state, place
+  Houston; Dallas; Austin; San Antonio; El Paso; Fort Worth; Corpus Christi; Galveston; Lubbock; Amarillo; Waco; Plano; Arlington; Miami; Orlando; Tampa; Jacksonville; Tallahassee; Key West; Fort Lauderdale; Naples; Sarasota; St. Petersburg; Daytona Beach; Palm Beach; Gainesville; Pensacola; Destin; Boca Raton; Clearwater; Fort Myers; Panama City; Kissimmee; Laredo; McAllen; Brownsville; Midland; Odessa; Beaumont
+
+
+worship | Name a famous church, temple or mosque. | building, church, place
+  Notre Dame; Sagrada Familia; St. Peter's Basilica; Sistine Chapel; Westminster Abbey; St. Paul's Cathedral; Hagia Sophia; Blue Mosque; Taj Mahal; Angkor Wat; Golden Temple; Temple Mount; Western Wall; Dome of the Rock; Mecca =kaaba; Milan Cathedral; Cologne Cathedral; St. Basil's Cathedral; Washington National Cathedral; St. Patrick's Cathedral; Chartres Cathedral; Canterbury Cathedral; Sacre-Coeur; Duomo; Borobudur; Kinkaku-ji =golden pavilion; Parthenon; Pantheon; Abu Simbel; Shwedagon Pagoda; Lotus Temple; Mormon Tabernacle; Hallgrimskirkja; Sheikh Zayed Mosque; Wat Arun; Temple of Heaven; Christ Church
+
+museumfamous | Name a famous museum. | museum, art, place
+  Louvre; Smithsonian; Metropolitan Museum of Art =the met; British Museum; Museum of Modern Art =moma; Uffizi; Prado; Guggenheim; Vatican Museums; Rijksmuseum; Van Gogh Museum; Natural History Museum; Getty; Hermitage; Art Institute of Chicago; National Gallery; Tate Modern; Musee d'Orsay; Field Museum; Air and Space Museum; Holocaust Museum; Acropolis Museum; Egyptian Museum; Anne Frank House; Pompidou Center; Rock and Roll Hall of Fame; Baseball Hall of Fame; Louvre Abu Dhabi; Museum of Science and Industry; Exploratorium; Franklin Institute; Madame Tussauds; Victoria and Albert Museum; Field Museum
+
+themepark | Name a famous theme park. | park, rides, amusement
+  Disneyland; Disney World =walt disney world; Universal Studios; Six Flags; Cedar Point; SeaWorld; Busch Gardens; Legoland; Knott's Berry Farm; Dollywood; Kings Island; Hersheypark; Epcot; Magic Kingdom; Animal Kingdom; Hollywood Studios; Islands of Adventure; Disneyland Paris; Tokyo Disneyland; Europa-Park; Alton Towers; Tivoli Gardens; Coney Island; Silver Dollar City; Kennywood; Carowinds; Great Wolf Lodge; Typhoon Lagoon; Blizzard Beach; Holiday World; Port Aventura; Efteling; Ocean Park; Lotte World; Everland; Gardaland; Liseberg; Blackpool Pleasure Beach; Wonderland
+
+stadium | Name a famous sports stadium or arena. | stadium, arena, place
+  Yankee Stadium; Wembley; Fenway Park; Madison Square Garden; Wrigley Field; Rose Bowl; Camp Nou; Santiago Bernabeu; Maracana; Old Trafford; Anfield; Dodger Stadium; Lambeau Field; Soldier Field; Staples Center; AT&T Stadium; MetLife Stadium; Augusta National; Daytona Speedway; Indianapolis Motor Speedway; Allianz Arena; Colosseum; Olympic Stadium; Bird's Nest; Melbourne Cricket Ground; Lord's; Wimbledon; Michigan Stadium; Superdome; Arrowhead; Oracle Park; TD Garden; United Center; Lincoln Financial Field; Azteca; San Siro; Croke Park

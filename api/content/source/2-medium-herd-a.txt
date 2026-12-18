@@ -1,0 +1,38 @@
+# Survey-style questions moved up from the first draft.
+%herd medium
+
+sour | Name something that tastes sour. | food, candy, fruit
+  Lemon =lemons ~lemmon; Lime; Sour candy =warheads =sour patch kids; Pickles =pickle; Grapefruit; Vinegar; Green apple =granny smith; Sour cream; Cranberries; Yogurt; Sauerkraut; Kiwi; Sourdough; Spoiled milk =sour milk =bad milk
+
+classroomrule | Name a rule in most classrooms. | rule, rules, behavior
+  Raise your hand =raise hand; No talking =be quiet =quiet; No running; No phones; Be respectful =respect others; Be nice =be kind; No gum =no chewing gum; Listen to the teacher =listen; No eating; Clean up =clean up after yourself; Be on time; Keep hands to yourself; Share; No cheating
+
+morningtrouble | Name something people do when they're running late. | stuff, things, morning
+  Run =rush =hurry; Skip breakfast; Speed =drive fast; Text an excuse =call =text; Get dressed fast =dress fast; Skip shower; Grab coffee =coffee; Forget something =forget keys; Panic =stress; Yell; Eat in the car; Brush teeth fast; Put on makeup in car =makeup; Take a taxi =taxi =uber
+
+pizzaplace | Name an occasion you'd order pizza for. | party, event, occasion
+  Birthday party =birthday =party; Movie night =movie; Game night; Sleepover; Football game =super bowl =game day; Office party =work =office; Lunch; Dinner; Study session =study; Late night =midnight; Picnic; Family night; Class party; Holiday
+
+plant | Name something a plant needs to grow. | nature, stuff, things
+  Water; Sunlight =sun =light; Soil =dirt; Air =carbon dioxide; Fertilizer =plant food; Nutrients; Love =care; Seeds; Pot; Space; Warmth; Time; Rain; Bees
+
+fireplace | Name something that's warm and cozy. | feeling, thing, stuff
+  Blanket; Fireplace =fire; Hot chocolate =cocoa; Sweater; Bed; Socks =fuzzy socks; Cat; Bath; Hug; Soup; Slippers; Tea; Pajamas =pjs; Quilt; Hoodie
+
+morningsound | Name something that wakes you up. | noise, sound, thing
+  Alarm clock =alarm; Sun =sunlight; Dog =barking; Kids =children; Phone; Noise; Coffee; Bathroom; Rooster; Cat; Garbage truck; Thunder; Snoring; Neighbors
+
+babything | Name something a baby needs. | stuff, things, items
+  Diapers; Bottle; Milk =formula; Love; Pacifier =binky =dummy; Crib; Blanket; Stroller; Clothes =onesie; Wipes; Car seat; Toys; Sleep; Bib
+
+newhouse | Name something you need when you move into a new house. | stuff, things, items
+  Furniture; Boxes; Bed; Moving truck =truck; Keys; Couch; Food; Curtains; Internet =wifi; Toilet paper; Cleaning supplies; Lamps; Rug; Friends to help =help
+
+mom | Name something moms always say. | phrase, saying, words
+  I love you =love you; Clean your room; Be careful; Because I said so; Eat your vegetables; Do your homework; Wear a jacket; Go to bed; Brush your teeth; Turn that down; Ask your father =ask your dad; We'll see; Don't make me come up there; Close the door
+
+morningtv | Name something people do while watching TV. | stuff, things, activity
+  Eat =snack; Sleep =fall asleep; Scroll on phone =phone; Talk; Fold laundry =laundry; Knit; Drink; Cuddle; Exercise; Iron; Text; Homework; Paint nails; Yell at the TV
+
+handyman | Name something you'd fix with duct tape. | stuff, things, repair
+  Pipe =leak; Shoes; Box; Hose; Car bumper =bumper; Glasses; Book; Backpack; Tent; Window; Chair; Wallet; Phone case; Jeans =ripped jeans

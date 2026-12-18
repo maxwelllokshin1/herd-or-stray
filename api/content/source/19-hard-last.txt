@@ -1,0 +1,149 @@
+# Last batch: hard herd and hard stray.
+%herd hard
+
+kidsquestion | Name a question kids ask all the time. | question, words
+  Why; Are we there yet; Can I have a snack; What's for dinner; Can I play; Where do babies come from; Can I have it; Is it my turn; What's that; Can we go to the park; Why is the sky blue; Can I stay up late; How come; Where are we going
+
+dadjoke | Name something dads are known for. | stuff, things, dad
+  Dad jokes =bad jokes; Grilling; Falling asleep on the couch; Fixing things; Mowing the lawn; Remote control; Socks with sandals; Watching sports; Thermostat rules; Lectures; Naps; Golf; Snoring; Car talk
+
+grandpa | Name something grandpas are known for. | stuff, things, family
+  Stories; Naps; Fishing; Wisdom; Pocket candy =candy; Jokes; Golf; Cardigans; Bad driving; Woodworking; Hearing aids; Reading the paper; Whistling; Suspenders
+
+teenager | Name something teenagers are known for. | stuff, things
+  Attitude; Phones; Sleeping in; Eye rolling; Messy rooms; Moodiness; Video games; Eating a lot; Slang; Social media; Acne; Driving; Rebellion; Being on their phone
+
+nightmarejob | Name something people hate about their job. | stuff, things, work
+  Boss; Pay =money; Coworkers; Hours; Commute; Meetings; Stress; Customers; Paperwork; Waking up early; Emails; Overtime; Office politics; Deadlines
+
+carsticker | Name something people put on the back of their car. | stuff, things, sticker
+  Bumper sticker; License plate; Stick figure family; Bike rack; College sticker; Honor student sticker; Baby on board; Dealer sign; Political sticker; Spare tire; Fish symbol; Hitch; Just married sign; Hockey sticker
+
+sleephabit | Name something people do in their sleep. | stuff, things
+  Snore; Dream; Talk; Sleepwalk; Toss and turn; Drool; Grind teeth; Kick; Steal blankets; Laugh; Cuddle; Sweat; Breathe; Twitch
+
+familyboardgame | Name a board game families play together. | game, board game
+  Monopoly; Scrabble; Clue; Sorry; Candy Land; Chutes and Ladders; Life =game of life; Trouble; Uno; Connect Four; Checkers; Chess; Yahtzee; Battleship
+
+minivan | Name something you'd find in a minivan. | stuff, things
+  Car seats; Crumbs; Toys; Snacks; Kids; Juice boxes; Wipes; DVD player; Sports equipment; Trash; Blankets; Diapers; Sippy cups; Stroller
+
+morningrush | Name a reason people get up early. | reason, stuff
+  Work; School; Exercise =gym; Flight; Kids; Dog; Appointment; Fishing; Sunrise; Coffee; Commute; Quiet time; Breakfast; Hunting
+
+hearthome | Name something that makes a house a home. | stuff, things, feeling
+  Family; Love; Pets; Photos; Furniture; Food; Memories; Kids; Warmth; Decorations; Comfort; Plants; Laughter; Blankets
+
+rainyweekend | Name something people do on a rainy weekend. | stuff, things
+  Watch movies; Sleep; Read; Play board games; Bake; Clean; Nap; Binge TV; Cook; Go to the mall; Puzzles; Video games; Play cards; Drink hot chocolate
+
+onhold | Name something people do while on hold. | stuff, things
+  Listen to music; Wait; Check email; Clean; Scroll on phone; Complain; Hang up; Pace; Doodle; Eat; Put on speaker; Do dishes; Sigh; Yell
+
+meetingdistract | Name something people do in a meeting instead of listening. | stuff, things
+  Check phone; Doodle; Daydream; Check email; Text; Sleep; Eat; Stare; Watch the clock; Nod; Take fake notes; Plan dinner; Online shop; Yawn
+
+trickortreat | Name a candy you'd get trick-or-treating. | candy, treat, sweet
+  Snickers; Kit Kat; Reese's; M&M's; Candy corn; Skittles; Twix; Starburst; Tootsie Rolls; Milky Way; Smarties; Lollipops; Hershey's; Butterfinger
+
+treetopper | Name something people put on top of a Christmas tree. | decoration, stuff
+  Star; Angel; Bow; Santa hat; Snowflake; Ribbon; Lights; Cross; Bird; Snowman; Tinsel; Crown; Elf; Candle
+
+underbed | Name something you'd find under a bed. | stuff, things
+  Dust bunnies =dust; Shoes; Boxes; Monsters; Toys; Socks; Storage bins; Clothes; Books; Cat; Magazines; Suitcase; Snacks; Wrappers
+
+kitchenfail | Name something that can go wrong at Thanksgiving. | stuff, things, problem
+  Burn the turkey; Family fights; Undercooked turkey; Oven breaks; Forget to thaw the turkey; Spill gravy; Drop the pie; Too many guests; Run out of food; Food poisoning; Late guests; Politics; Overeating; Dog eats food
+
+farmsound | Name something you'd hear on a farm. | sound, noise, animal
+  Rooster; Cows mooing; Pigs oinking; Tractor; Chickens; Sheep; Horses; Dogs barking; Ducks; Goats; Roosters crowing; Wind; Birds; Bells
+
+phonecall | Name a reason someone might call 911. | reason, emergency
+  Fire; Car accident; Heart attack; Robbery; Break-in; Injury; Someone fainted; Medical emergency; Choking; Missing child; Fight; Overdose; Drowning; Gas leak
+
+ramp | Name something that has a ramp. | stuff, things
+  Skate park; Parking garage; Wheelchair access; Loading dock; Highway; Truck; Boat launch; Stadium; Hospital; Bridge; Airplane; Bus; Water slide; Building entrance
+
+partyfavor | Name something in a goody bag. | party, stuff, things
+  Candy; Stickers; Bubbles; Toys; Pencils; Balloons; Whistles; Bracelets; Bouncy balls; Gum; Tattoos; Lollipops; Slinkys; Glow sticks
+
+kindergarten | Name something you'd find in a kindergarten classroom. | stuff, things, school
+  Crayons; Blocks; Alphabet chart; Toys; Books; Nap mats; Glue; Cubbies; Paint; Rug; Calendar; Puzzles; Play kitchen; Scissors
+
+hardtodo | Name something that's hard to do with your eyes closed. | stuff, things
+  Walk; Drive; Read; Write; Cook; Find things; Text; Draw; Put on makeup; Catch a ball; Get dressed; Pour a drink; Ride a bike; Thread a needle
+
+drivingeat | Name something people eat while driving. | food, snack
+  Fries; Burger; Chips; Sandwich; Candy; Donut; Granola bar; Coffee; Breakfast sandwich; Nuggets; Fruit; Crackers; Gum; Muffin
+
+partyfood | Name something people serve at a Super Bowl party. | food, snack
+  Wings; Chips and dip; Pizza; Nachos; Sliders; Chili; Guacamole; Pigs in a blanket; Seven-layer dip; Meatballs; Queso; Veggie tray; Ribs; Brownies
+
+foodtruck | Name a food you'd buy from a food truck. | food, dish
+  Tacos; Burgers; Hot dogs; Pizza; Grilled cheese; Ice cream; Burritos; Fries; Barbecue; Lobster rolls; Gyros; Funnel cake; Crepes; Dumplings
+
+statefair | Name something that gets fried at a fair. | food, fried
+  Oreos; Twinkies; Corn dogs; Funnel cake; Butter; Candy bars; Pickles; Cheese curds; Onion rings; Chicken; Ice cream; Turkey legs; Snickers; Kool-Aid
+
+grandmahouse | Name something you'd find at grandma's house. | stuff, things
+  Cookies; Candy dish; Photos; Knitting; Quilts; Old furniture; Plastic-covered couch; Doilies; Cat; Board games; China cabinet; Grandfather clock; Hard candy; Afghan blanket
+
+doctorvisit | Name something a doctor checks at a checkup. | stuff, health
+  Blood pressure; Heart =heartbeat; Temperature; Weight; Height; Ears; Throat; Eyes; Reflexes; Lungs =breathing; Pulse; Blood; Teeth; Skin
+
+roofcar | Name something people tie to the roof of their car. | stuff, things
+  Christmas tree; Luggage; Canoe; Kayak; Surfboard; Mattress; Bikes; Skis; Furniture; Ladder; Snowboard; Lumber; Paddle board; Roof box
+
+%stray hard
+
+firstnamesinger | Name a famous singer known by their first name. | singer, name, music
+  Beyonce; Madonna; Adele; Rihanna; Cher; Prince; Elvis; Shakira; Britney; Taylor; Whitney; Mariah; Celine; Dolly; Elton; Bruno; Selena; Usher; Drake; Sting; Bono; Lizzo; Pink; Seal; Enya; Sade; Bjork; Lorde; Ariana; Gaga; Miley; Justin; Aretha; Janet; Kylie; Shania; Reba; Garth; Ringo; Paul; Barbra; Liza; Diana; Tina; Mick
+
+uspresident | Name any U.S. president. | president, leader, person
+  George Washington; John Adams; Thomas Jefferson; James Madison; James Monroe; John Quincy Adams; Andrew Jackson; Martin Van Buren; William Henry Harrison; John Tyler; James K. Polk; Zachary Taylor; Millard Fillmore; Franklin Pierce; James Buchanan; Abraham Lincoln; Andrew Johnson; Ulysses S. Grant; Rutherford B. Hayes; James Garfield; Chester Arthur; Grover Cleveland; Benjamin Harrison; William McKinley; Theodore Roosevelt; William Howard Taft; Woodrow Wilson; Warren Harding; Calvin Coolidge; Herbert Hoover; Franklin D. Roosevelt; Harry Truman; Dwight Eisenhower; John F. Kennedy; Lyndon B. Johnson; Richard Nixon; Gerald Ford; Jimmy Carter; Ronald Reagan; George H. W. Bush; Bill Clinton; George W. Bush; Barack Obama; Donald Trump; Joe Biden
+
+colorshade | Name a shade of red or pink. | color, red, pink
+  Crimson; Scarlet; Maroon; Burgundy; Cherry; Ruby; Rose; Magenta; Fuchsia; Coral; Salmon; Blush; Hot pink; Bubblegum; Brick red; Wine; Cardinal; Carmine; Vermilion; Raspberry; Cerise; Rust; Blood red; Fire engine red; Candy apple red; Mauve; Watermelon; Flamingo; Peach; Pastel pink; Millennial pink; Dusty rose; Oxblood; Garnet; Claret; Strawberry; Tomato; Apple red; Pink lemonade
+
+greenshade | Name a shade of green. | color, green
+  Lime; Forest green; Olive; Mint; Emerald; Sage; Kelly green; Teal; Jade; Hunter green; Chartreuse; Sea green; Pea green; Avocado; Pistachio; Seafoam; Moss; Neon green; Army green; Bottle green; Grass green; Shamrock; Pine; Fern; Jungle green; Apple green; Spring green; Celadon; Viridian; Khaki; Lettuce; Kiwi; Basil; Juniper
+
+colorname | Name a color that's also something you can eat. | color, food
+  Orange; Peach; Lemon; Lime; Chocolate; Cherry; Plum; Raspberry; Mint; Olive; Mustard; Cream; Caramel; Coffee; Butter; Honey; Tomato; Salmon; Eggplant; Apricot; Avocado; Pistachio; Tangerine; Grape; Blueberry; Strawberry; Watermelon; Mango; Banana; Lavender; Wine; Cinnamon; Ginger; Mocha; Vanilla; Cranberry; Pumpkin; Wheat; Cocoa; Toffee; Licorice; Bubblegum; Cotton candy; Egg yolk
+
+
+spotsstripes | Name something that has spots or stripes. | stuff, things, pattern
+  Zebra; Tiger; Leopard; Cheetah; Dalmatian; Ladybug; Giraffe; Skunk; Bee; Candy cane; Barber pole; Flag; Referee shirt; Prison uniform; Polka dot dress; Dice; Domino; Mushroom; Raccoon tail; Chipmunk; Okapi; Clownfish; Tabby cat; Bass; Zebra crossing; Crosswalk; Beach towel; Pajamas; Watermelon; Strawberry; Banana; Pinstripe suit; Sailor shirt; Bumblebee
+
+fictionalcity | Name a fictional place. | place, fiction
+  Hogwarts; Narnia; Neverland; Wonderland; Oz; Middle-earth; Atlantis; Gotham City; Metropolis; Springfield; Bikini Bottom; Westeros; Mordor; The Shire; Hundred Acre Wood; Asgard; Wakanda; Tatooine; Hill Valley; Bedrock; Pawnee; Stars Hollow; Hawkins; Agrabah; Arendelle; Atlantis; El Dorado; Shangri-La; Camelot; Lilliput; Pandora; Jurassic Park; Willy Wonka's factory; Whoville; Pride Rock; Emerald City; Hogsmeade; Rivendell; Smallville; Riverdale; Sunnydale; South Park; Quahog; Duloc; Far Far Away; Candy Land; Neverwhere; Mushroom Kingdom; Hyrule; Rapture; Panem; District 12
+
+fictionaldog | Name a famous fictional dog. | dog, character
+  Scooby-Doo; Snoopy; Lassie; Clifford; Pluto; Goofy; Odie; Beethoven; Marley; Old Yeller; Lady; Tramp; Toto; Brian Griffin; Santa's Little Helper; Bolt; Dug; Slinky; Blue; Bluey; Bingo; Chase; Courage; Underdog; Gromit; Rin Tin Tin; Hachiko; Benji; Air Bud; Fang; Nana; Pongo; Perdita; Max; Copper; Spike; Astro; Krypto; Sparky; Wishbone; Einstein; Gnasher; K-9; Toby; Ace; Snowy; Dino; Muttley; Droopy
+
+fictionalcat | Name a famous fictional cat. | cat, character
+  Garfield; Tom; Sylvester; Cheshire Cat; Puss in Boots; Hello Kitty; Felix; Grumpy Cat; Cat in the Hat; Salem; Crookshanks; Mrs. Norris; Duchess; Figaro; Lucifer; Pete the Cat; Simba; Nala; Scar; Mufasa; Tigger; Hobbes; Heathcliff; Snowball; Top Cat; Azrael; Jess; Mr. Bigglesworth; Pink Panther; Catbus; Jiji; Luna; Artemis; Stimpy; Meowth; Snagglepuss; Scratchy; Dinah; Marie; Toulouse; Berlioz; Thomas O'Malley; Rajah; Shere Khan; Bagheera; Cringer; Garfield
+
+famoushorse | Name a famous horse, real or fictional. | horse, animal
+  Secretariat; Seabiscuit; Black Beauty; Mister Ed; Silver; Trigger; Pegasus; Spirit; Maximus; Bullseye; Shadowfax; Black Stallion; Phar Lap; War Admiral; Man o' War; Seattle Slew; American Pharoah; Affirmed; Citation; Joey; Boxer; Binky; Buttercup; Khan; Philippe; Samson; Artax; Hidalgo; Comanche; Marengo; Bucephalus; Traveller; Tornado; Scout; Champion; Topper; Flicka; Misty; Stormy; Smarty Jones; Barbaro; Zenyatta; Rachel Alexandra; Justify; Shergar; Red Rum
+
+beforebear | Name a word that goes before "bear." | word, compound
+  Teddy bear; Polar bear; Grizzly bear; Black bear; Brown bear; Panda bear; Koala bear; Gummy bear; Care Bear; Pooh Bear; Sun bear; Sloth bear; Spectacled bear; Kodiak bear; Moon bear; Honey bear; Water bear; Bugbear; Forbear; Overbear; Smokey Bear; Paddington Bear; Yogi Bear; Big Bear; Little Bear; Mama bear; Papa bear; Baby bear; Cave bear; Short-faced bear; Spirit bear; Kermode bear; Fozzie Bear; Berenstain Bears; Build-A-Bear; Chicago Bears; Great Bear
+
+afterhot | Name a word that goes after "hot." | word, compound
+  Hot dog; Hot sauce; Hot chocolate; Hot tub; Hot air balloon; Hot spot; Hot pink; Hot rod; Hot potato; Hot cakes; Hot wings; Hot springs; Hot water; Hot seat; Hot plate; Hot pocket; Hot dish; Hot pot; Hot head =hothead; Hot shot =hotshot; Hot line =hotline; Hot sauce; Hot cross buns; Hot fudge; Hot wheels; Hot toddy; Hot flash; Hot topic; Hot pepper; Hot dog stand; Hot mess; Hot streak; Hot box; Hot glue; Hot tea; Hot coffee; Hot day; Hot summer; Hot bath; Hot weather
+
+aftercheese | Name a word that goes after "cheese." | word, compound
+  Cheeseburger; Cheesecake; Cheese puffs; Cheese fries; Cheese sticks; Cheese grater; Cheesecloth; Cheese board; Cheese plate; Cheese pizza; Cheese sauce; Cheese dip; Cheese curds; Cheese ball; Cheese knife; Cheese wheel; Cheese platter; Cheese danish; Cheese straws; Cheesesteak; Cheese slicer; Cheese shop; Cheese course; Cheese fondue; Cheese omelet; Cheese toastie; Cheese and crackers; Cheese wedge; Cheese spread; Cheese log
+
+aftergold | Name a word that goes after "gold." | word, compound
+  Goldfish; Gold medal; Gold mine; Gold rush; Goldilocks; Gold coin; Goldsmith; Gold bar; Gold star; Gold card; Gold chain; Gold leaf; Goldfinch; Golden; Gold record; Gold standard; Gold Coast; Gold dust; Gold nugget; Gold plated; Gold tooth; Gold watch; Gold ring; Gold foil; Gold Glove; Goldenrod; Gold fever; Gold miner; Gold medalist
+
+ingword | Name a word that ends in "ing" but isn't a verb. | word, spelling, letters
+  King; Ring; Thing; Wing; Spring; String; Ceiling; Morning; Evening; Pudding; Wedding; Building; Earring; Viking; Sibling; Duckling; Darling; Herring; Lightning; Icing; Stuffing; Dumpling; Pudding; Clothing; Awning; Bedding; Ending; Painting; Meeting; Feeling; Beijing; Sterling; Shilling; Farthing; Sapling; Seedling; Inkling; Something; Nothing; Anything; Everything; Fling; Sling; Sting; Bling; Lemming; Gosling; Weakling; Offspring; Shoestring
+
+threeletter | Name a word with exactly three letters. | word, spelling, letters
+  Cat; Dog; Sun; Hat; Car; Bat; Cup; Pen; Run; Red; Big; Yes; Fun; Box; Fox; Egg; Ant; Bee; Cow; Pig; Owl; Ice; Joy; Key; Map; Net; Oak; Pie; Sky; Toy; Van; Web; Zoo; Arm; Ear; Eye; Leg; Lip; Toe; Hip; Jaw; Gum; Rib; Sad; Mad; Bad; Hot; Wet; Dry; New; Old; Odd; Ill; Shy; Sly; Spy; Tea; Jam; Ham; Yam; Pea; Nut; Bun; Fig
+
+palindrometwo | Name a word that becomes a new word when spelled backward. | word, spelling
+  Stressed; Desserts; Drawer; Reward; Live; Evil; Star; Rats; Stop; Pots; Diaper; Repaid; Smart; Spot; Tops; Time; Pals; Slap; Part; Trap; Pool; Loop; Ten; Net; Dog; God; Won; Now; Tub; But; Lager; Regal; Deliver; Strap; Parts; Snug; Nap; Pan; Keep; Peek; Rail; Liar; Wolf; Flow; Bard; Draw; Ward; Doom; Mood; Sleek; Stink

@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import GearButton from './components/GearButton'
+import VersionTag from './components/VersionTag'
 import PixelTitle from './components/PixelTitle'
 import DailyScreen from './daily/DailyScreen'
 import Tutorial, { TutorialButton } from './tutorial/Tutorial'
@@ -44,7 +45,7 @@ function TitleScreen({ name, onNameChange, onSelect }) {
   return (
     <main className="screen">
       <GearButton onClick={() => onSelect('settings')} />
-      <PixelTitle text="Herd or Strayed" />
+      <PixelTitle text="Herd or Stray" />
 
       <section className="title-panel">
         <label className="title-panel__name" htmlFor="player-name">
@@ -141,6 +142,7 @@ function App() {
       )}
       {tutorial && <Tutorial onClose={() => setTutorial(false)} />}
       <PrivacyLink onOpen={() => setPrivacy(true)} />
+      <VersionTag />
       {privacy && <PrivacyNotice onClose={() => setPrivacy(false)} onFeedback={() => setFeedback(true)} />}
       {feedback && <Feedback onClose={() => setFeedback(false)} />}
     </>

@@ -74,7 +74,7 @@ async function forward(id) {
       accept: 'application/vnd.github+json',
       authorization: `Bearer ${process.env.GITHUB_FEEDBACK_TOKEN}`,
       'x-github-api-version': '2022-11-28',
-      'user-agent': 'herd-or-strayed-feedback',
+      'user-agent': 'herd-or-stray-feedback',
     },
     body: JSON.stringify({
       event_type: 'feedback',
@@ -83,7 +83,14 @@ async function forward(id) {
     signal: AbortSignal.timeout(10_000),
   })
   if (res.status !== 204) {
-    console.error(`[feedback] GitHub said ${res.status} for #${row.id}`) // never log the message itself
+    // 401/403/404 mean the token or repo setting is wrong, not this message:
+    // give the try back so it's sent once the setup is fixed
+    const setup = [401, 403, 404].includes(res.status)
+    if (setup) await pool.query('UPDATE feedback SET attempts = attempts - 1 WHERE id = $1', [row.id])
+    console.error(
+      `[feedback] GitHub said ${res.status} for #${row.id}` + // never log the message itself
+        (setup ? ': check GITHUB_FEEDBACK_REPO and that the token has access to it (Contents: read and write)' : ''),
+    )
     return false
   }
   await pool.query(`UPDATE feedback SET status = 'sent', sent_at = now() WHERE id = $1`, [row.id])

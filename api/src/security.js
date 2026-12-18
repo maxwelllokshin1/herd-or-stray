@@ -2,6 +2,7 @@
 // "Security"). index.js puts these in front of the routes.
 import helmet from 'helmet'
 import { rateLimit } from 'express-rate-limit'
+import { requestFailed } from './ops/errors.js'
 
 /**
  * How many proxies sit in front of the API and add their own entry to
@@ -54,8 +55,8 @@ export function notFound(_req, res) {
  * Express's own handler would send the stack trace when NODE_ENV isn't set.
  */
 // eslint-disable-next-line no-unused-vars
-export function errors(err, _req, res, _next) {
+export function errors(err, req, res, _next) {
   const status = Number.isInteger(err.status) && err.status >= 400 && err.status < 500 ? err.status : 500
-  if (status === 500) console.error(err)
+  if (status === 500) requestFailed(req, err)
   res.status(status).json({ error: status === 500 ? 'Something went wrong' : 'Bad request' })
 }

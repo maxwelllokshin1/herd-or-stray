@@ -5,8 +5,19 @@
     <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Herd or Strayed</title>
+    <meta name="theme-color" content="#fff6d8" />
+    <title>Herd or Stray</title>
+    <meta name="description" content="A daily word game: guess what everyone else would say to grow your flock, or stray from the herd and feed the wolf." />
+    <!-- link previews in Messages, Discord, X and so on. %VITE_SITE_URL% is
+         filled in at build time (compose.prod.yaml sets it from SITE_URL). -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Herd or Stray" />
+    <meta property="og:description" content="Guess what the flock would say, or stray from the herd. 5 new questions every day." />
+    <meta property="og:url" content="%VITE_SITE_URL%/" />
+    <meta property="og:image" content="%VITE_SITE_URL%/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
     <div id="root"></div>

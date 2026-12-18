@@ -1,0 +1,6500 @@
+{
+  "prompts": [
+    {
+      "id": "thanksgivingside",
+      "label": "herd",
+      "level": "hard",
+      "text": "Name a food you'd find at a Thanksgiving dinner besides turkey.",
+      "broad": [
+        "food",
+        "dish"
+      ],
+      "answers": [
+        {
+          "name": "Stuffing",
+          "count": 37
+        },
+        {
+          "name": "Mashed potatoes",
+          "count": 23
+        },
+        {
+          "name": "Pumpkin pie",
+          "count": 14
+        },
+        {
+          "name": "Cranberry sauce",
+          "count": 8
+        },
+        {
+          "name": "Gravy",
+          "count": 5
+        },
+        {
+          "name": "Green beans",
+          "count": 3
+        },
+        {
+          "name": "Sweet potatoes",
+          "count": 2
+        },
+        {
+          "name": "Rolls",
+          "count": 1
+        },
+        {
+          "name": "Corn",
+          "count": 1
+        },
+        {
+          "name": "Pecan pie",
+          "count": 1
+        },
+        {
+          "name": "Mac and cheese",
+          "count": 1
+        },
+        {
+          "name": "Ham",
+          "count": 1
+        },
+        {
+          "name": "Salad",
+          "count": 1
+        },
+        {
+          "name": "Deviled eggs",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "restroom",
+      "label": "herd",
+      "level": "hard",
+      "text": "Name something you find in a public restroom.",
+      "broad": [
+        "stuff",
+        "things"
+      ],
+      "answers": [
+        {
+          "name": "Toilet",
+          "count": 47
+        },
+        {
+          "name": "Sink",
+          "count": 31
+        },
+        {
+          "name": "Soap",
+          "count": 20
+        },
+        {
+          "name": "Paper towels",
+          "count": 13
+        },
+        {
+          "name": "Hand dryer",
+          "count": 8
+        },
+        {
+          "name": "Toilet paper",
+          "count": 5
+        },
+        {
+          "name": "Mirror",
+          "count": 4
+        },
+        {
+          "name": "Trash can",
+          "count": 2
+        },
+        {
+          "name": "Stalls",
+          "count": 1
+        },
+        {
+          "name": "Urinal",
+          "count": 1
+        },
+        {
+          "name": "Graffiti",
+          "count": 1
+        },
+        {
+          "name": "Baby changing table",
+          "count": 1
+        },
+        {
+          "name": "Air freshener",
+          "count": 1
+        },
+        {
+          "name": "Lock",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "middleeast",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country in the Middle East.",
+      "broad": [
+        "country",
+        "asia",
+        "desert"
+      ],
+      "answers": [
+        {
+          "name": "Saudi Arabia",
+          "count": 18
+        },
+        {
+          "name": "Israel",
+          "count": 15
+        },
+        {
+          "name": "Iran",
+          "count": 13
+        },
+        {
+          "name": "Iraq",
+          "count": 11
+        },
+        {
+          "name": "Egypt",
+          "count": 10
+        },
+        {
+          "name": "Jordan",
+          "count": 8
+        },
+        {
+          "name": "Syria",
+          "count": 7
+        },
+        {
+          "name": "Lebanon",
+          "count": 6
+        },
+        {
+          "name": "Turkey",
+          "count": 5
+        },
+        {
+          "name": "Kuwait",
+          "count": 5
+        },
+        {
+          "name": "Qatar",
+          "count": 4
+        },
+        {
+          "name": "United Arab Emirates",
+          "count": 3,
+          "aliases": [
+            "uae"
+          ]
+        },
+        {
+          "name": "Oman",
+          "count": 3
+        },
+        {
+          "name": "Yemen",
+          "count": 3
+        },
+        {
+          "name": "Bahrain",
+          "count": 2
+        },
+        {
+          "name": "Palestine",
+          "count": 2
+        },
+        {
+          "name": "Cyprus",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "centralamerica",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country in Central America or the Caribbean.",
+      "broad": [
+        "country",
+        "island",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "Mexico",
+          "count": 19
+        },
+        {
+          "name": "Costa Rica",
+          "count": 17
+        },
+        {
+          "name": "Panama",
+          "count": 14
+        },
+        {
+          "name": "Guatemala",
+          "count": 13
+        },
+        {
+          "name": "Honduras",
+          "count": 11
+        },
+        {
+          "name": "Nicaragua",
+          "count": 9
+        },
+        {
+          "name": "El Salvador",
+          "count": 8
+        },
+        {
+          "name": "Belize",
+          "count": 7
+        },
+        {
+          "name": "Cuba",
+          "count": 6
+        },
+        {
+          "name": "Jamaica",
+          "count": 5
+        },
+        {
+          "name": "Haiti",
+          "count": 5
+        },
+        {
+          "name": "Dominican Republic",
+          "count": 4
+        },
+        {
+          "name": "Bahamas",
+          "count": 4
+        },
+        {
+          "name": "Barbados",
+          "count": 3
+        },
+        {
+          "name": "Trinidad and Tobago",
+          "count": 3
+        },
+        {
+          "name": "Puerto Rico",
+          "count": 2
+        },
+        {
+          "name": "Grenada",
+          "count": 2
+        },
+        {
+          "name": "Saint Lucia",
+          "count": 2
+        },
+        {
+          "name": "Antigua and Barbuda",
+          "count": 2
+        },
+        {
+          "name": "Dominica",
+          "count": 1
+        },
+        {
+          "name": "Saint Kitts and Nevis",
+          "count": 1
+        },
+        {
+          "name": "Saint Vincent",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "spanishspeaking",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country where Spanish is the main language.",
+      "broad": [
+        "country",
+        "nation",
+        "language"
+      ],
+      "answers": [
+        {
+          "name": "Spain",
+          "count": 22
+        },
+        {
+          "name": "Mexico",
+          "count": 20
+        },
+        {
+          "name": "Argentina",
+          "count": 17
+        },
+        {
+          "name": "Colombia",
+          "count": 16
+        },
+        {
+          "name": "Peru",
+          "count": 14
+        },
+        {
+          "name": "Chile",
+          "count": 12
+        },
+        {
+          "name": "Venezuela",
+          "count": 11
+        },
+        {
+          "name": "Cuba",
+          "count": 10
+        },
+        {
+          "name": "Ecuador",
+          "count": 9
+        },
+        {
+          "name": "Bolivia",
+          "count": 8
+        },
+        {
+          "name": "Guatemala",
+          "count": 7
+        },
+        {
+          "name": "Honduras",
+          "count": 6
+        },
+        {
+          "name": "Uruguay",
+          "count": 5
+        },
+        {
+          "name": "Paraguay",
+          "count": 5
+        },
+        {
+          "name": "Costa Rica",
+          "count": 4
+        },
+        {
+          "name": "Panama",
+          "count": 4
+        },
+        {
+          "name": "Nicaragua",
+          "count": 3
+        },
+        {
+          "name": "El Salvador",
+          "count": 3
+        },
+        {
+          "name": "Dominican Republic",
+          "count": 3
+        },
+        {
+          "name": "Puerto Rico",
+          "count": 2
+        },
+        {
+          "name": "Equatorial Guinea",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "frenchspeaking",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country where French is an official language.",
+      "broad": [
+        "country",
+        "nation",
+        "language"
+      ],
+      "answers": [
+        {
+          "name": "France",
+          "count": 22
+        },
+        {
+          "name": "Canada",
+          "count": 20
+        },
+        {
+          "name": "Belgium",
+          "count": 17
+        },
+        {
+          "name": "Switzerland",
+          "count": 16
+        },
+        {
+          "name": "Haiti",
+          "count": 14
+        },
+        {
+          "name": "Monaco",
+          "count": 12
+        },
+        {
+          "name": "Luxembourg",
+          "count": 11
+        },
+        {
+          "name": "Senegal",
+          "count": 10
+        },
+        {
+          "name": "Ivory Coast",
+          "count": 9,
+          "aliases": [
+            "cote d'ivoire"
+          ]
+        },
+        {
+          "name": "Madagascar",
+          "count": 8
+        },
+        {
+          "name": "Cameroon",
+          "count": 7
+        },
+        {
+          "name": "Congo",
+          "count": 6
+        },
+        {
+          "name": "Mali",
+          "count": 5
+        },
+        {
+          "name": "Niger",
+          "count": 5
+        },
+        {
+          "name": "Chad",
+          "count": 4
+        },
+        {
+          "name": "Rwanda",
+          "count": 4
+        },
+        {
+          "name": "Burundi",
+          "count": 3
+        },
+        {
+          "name": "Benin",
+          "count": 3
+        },
+        {
+          "name": "Togo",
+          "count": 3
+        },
+        {
+          "name": "Gabon",
+          "count": 2
+        },
+        {
+          "name": "Guinea",
+          "count": 2
+        },
+        {
+          "name": "Burkina Faso",
+          "count": 2
+        },
+        {
+          "name": "Djibouti",
+          "count": 2
+        },
+        {
+          "name": "Seychelles",
+          "count": 2
+        },
+        {
+          "name": "Vanuatu",
+          "count": 1
+        },
+        {
+          "name": "Comoros",
+          "count": 1
+        },
+        {
+          "name": "Central African Republic",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "portuguese",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country where Portuguese is spoken.",
+      "broad": [
+        "country",
+        "nation",
+        "language"
+      ],
+      "answers": [
+        {
+          "name": "Brazil",
+          "count": 21
+        },
+        {
+          "name": "Portugal",
+          "count": 19
+        },
+        {
+          "name": "Angola",
+          "count": 17
+        },
+        {
+          "name": "Mozambique",
+          "count": 15
+        },
+        {
+          "name": "Cape Verde",
+          "count": 14
+        },
+        {
+          "name": "Guinea-Bissau",
+          "count": 12
+        },
+        {
+          "name": "East Timor",
+          "count": 11,
+          "aliases": [
+            "timor-leste"
+          ]
+        },
+        {
+          "name": "Sao Tome and Principe",
+          "count": 10
+        },
+        {
+          "name": "Macau",
+          "count": 9
+        },
+        {
+          "name": "Equatorial Guinea",
+          "count": 8
+        },
+        {
+          "name": "Goa",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": "englishcountry",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country where English is an official language.",
+      "broad": [
+        "country",
+        "nation",
+        "language"
+      ],
+      "answers": [
+        {
+          "name": "United States",
+          "count": 17,
+          "aliases": [
+            "usa",
+            "america"
+          ]
+        },
+        {
+          "name": "United Kingdom",
+          "count": 15,
+          "aliases": [
+            "uk",
+            "england"
+          ]
+        },
+        {
+          "name": "Canada",
+          "count": 13
+        },
+        {
+          "name": "Australia",
+          "count": 11
+        },
+        {
+          "name": "New Zealand",
+          "count": 9
+        },
+        {
+          "name": "Ireland",
+          "count": 8
+        },
+        {
+          "name": "India",
+          "count": 7
+        },
+        {
+          "name": "South Africa",
+          "count": 6
+        },
+        {
+          "name": "Nigeria",
+          "count": 5
+        },
+        {
+          "name": "Jamaica",
+          "count": 4
+        },
+        {
+          "name": "Philippines",
+          "count": 4
+        },
+        {
+          "name": "Singapore",
+          "count": 3
+        },
+        {
+          "name": "Kenya",
+          "count": 3
+        },
+        {
+          "name": "Ghana",
+          "count": 2
+        },
+        {
+          "name": "Pakistan",
+          "count": 2
+        },
+        {
+          "name": "Malta",
+          "count": 2
+        },
+        {
+          "name": "Bahamas",
+          "count": 2
+        },
+        {
+          "name": "Barbados",
+          "count": 1
+        },
+        {
+          "name": "Uganda",
+          "count": 1
+        },
+        {
+          "name": "Zimbabwe",
+          "count": 1
+        },
+        {
+          "name": "Botswana",
+          "count": 1
+        },
+        {
+          "name": "Fiji",
+          "count": 1
+        },
+        {
+          "name": "Belize",
+          "count": 1
+        },
+        {
+          "name": "Liberia",
+          "count": 1
+        },
+        {
+          "name": "Sierra Leone",
+          "count": 1
+        },
+        {
+          "name": "Cameroon",
+          "count": 1
+        },
+        {
+          "name": "Rwanda",
+          "count": 1
+        },
+        {
+          "name": "Zambia",
+          "count": 1
+        },
+        {
+          "name": "Trinidad and Tobago",
+          "count": 1
+        },
+        {
+          "name": "Guyana",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "borderchina",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country that borders China.",
+      "broad": [
+        "country",
+        "asia",
+        "neighbor"
+      ],
+      "answers": [
+        {
+          "name": "Russia",
+          "count": 19
+        },
+        {
+          "name": "India",
+          "count": 17
+        },
+        {
+          "name": "Mongolia",
+          "count": 15
+        },
+        {
+          "name": "North Korea",
+          "count": 13
+        },
+        {
+          "name": "Vietnam",
+          "count": 12
+        },
+        {
+          "name": "Nepal",
+          "count": 11
+        },
+        {
+          "name": "Pakistan",
+          "count": 9
+        },
+        {
+          "name": "Kazakhstan",
+          "count": 8
+        },
+        {
+          "name": "Laos",
+          "count": 7
+        },
+        {
+          "name": "Myanmar",
+          "count": 7,
+          "aliases": [
+            "burma"
+          ]
+        },
+        {
+          "name": "Bhutan",
+          "count": 6
+        },
+        {
+          "name": "Afghanistan",
+          "count": 5
+        },
+        {
+          "name": "Kyrgyzstan",
+          "count": 5
+        },
+        {
+          "name": "Tajikistan",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "borderrussia",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country that borders Russia.",
+      "broad": [
+        "country",
+        "neighbor",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "China",
+          "count": 14
+        },
+        {
+          "name": "Ukraine",
+          "count": 12
+        },
+        {
+          "name": "Finland",
+          "count": 11
+        },
+        {
+          "name": "Kazakhstan",
+          "count": 10
+        },
+        {
+          "name": "Mongolia",
+          "count": 9
+        },
+        {
+          "name": "Norway",
+          "count": 8
+        },
+        {
+          "name": "Estonia",
+          "count": 7
+        },
+        {
+          "name": "Latvia",
+          "count": 6
+        },
+        {
+          "name": "Lithuania",
+          "count": 6
+        },
+        {
+          "name": "Poland",
+          "count": 5
+        },
+        {
+          "name": "Belarus",
+          "count": 4
+        },
+        {
+          "name": "Georgia",
+          "count": 4
+        },
+        {
+          "name": "Azerbaijan",
+          "count": 3
+        },
+        {
+          "name": "North Korea",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "equator",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country the equator passes through.",
+      "broad": [
+        "country",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "Brazil",
+          "count": 24
+        },
+        {
+          "name": "Ecuador",
+          "count": 21
+        },
+        {
+          "name": "Colombia",
+          "count": 19
+        },
+        {
+          "name": "Kenya",
+          "count": 16
+        },
+        {
+          "name": "Indonesia",
+          "count": 14
+        },
+        {
+          "name": "Uganda",
+          "count": 13
+        },
+        {
+          "name": "Somalia",
+          "count": 11
+        },
+        {
+          "name": "Gabon",
+          "count": 10
+        },
+        {
+          "name": "Congo",
+          "count": 9,
+          "aliases": [
+            "republic of the congo"
+          ]
+        },
+        {
+          "name": "Democratic Republic of the Congo",
+          "count": 8,
+          "aliases": [
+            "drc"
+          ]
+        },
+        {
+          "name": "Sao Tome and Principe",
+          "count": 7
+        },
+        {
+          "name": "Kiribati",
+          "count": 6
+        },
+        {
+          "name": "Maldives",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "iacountry",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country whose name ends in \"ia.\"",
+      "broad": [
+        "country",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "Australia",
+          "count": 15
+        },
+        {
+          "name": "India",
+          "count": 13
+        },
+        {
+          "name": "Russia",
+          "count": 11
+        },
+        {
+          "name": "Colombia",
+          "count": 10
+        },
+        {
+          "name": "Nigeria",
+          "count": 9
+        },
+        {
+          "name": "Indonesia",
+          "count": 7
+        },
+        {
+          "name": "Saudi Arabia",
+          "count": 7
+        },
+        {
+          "name": "Ethiopia",
+          "count": 6
+        },
+        {
+          "name": "Bolivia",
+          "count": 5
+        },
+        {
+          "name": "Croatia",
+          "count": 4
+        },
+        {
+          "name": "Serbia",
+          "count": 4
+        },
+        {
+          "name": "Romania",
+          "count": 3
+        },
+        {
+          "name": "Bulgaria",
+          "count": 3
+        },
+        {
+          "name": "Austria",
+          "count": 2
+        },
+        {
+          "name": "Tunisia",
+          "count": 2
+        },
+        {
+          "name": "Algeria",
+          "count": 2
+        },
+        {
+          "name": "Zambia",
+          "count": 2
+        },
+        {
+          "name": "Tanzania",
+          "count": 1
+        },
+        {
+          "name": "Slovenia",
+          "count": 1
+        },
+        {
+          "name": "Slovakia",
+          "count": 1
+        },
+        {
+          "name": "Albania",
+          "count": 1
+        },
+        {
+          "name": "Estonia",
+          "count": 1
+        },
+        {
+          "name": "Latvia",
+          "count": 1
+        },
+        {
+          "name": "Lithuania",
+          "count": 1
+        },
+        {
+          "name": "Georgia",
+          "count": 1
+        },
+        {
+          "name": "Armenia",
+          "count": 1
+        },
+        {
+          "name": "Mongolia",
+          "count": 1
+        },
+        {
+          "name": "Malaysia",
+          "count": 1
+        },
+        {
+          "name": "Cambodia",
+          "count": 1
+        },
+        {
+          "name": "Somalia",
+          "count": 1
+        },
+        {
+          "name": "Namibia",
+          "count": 1
+        },
+        {
+          "name": "Gambia",
+          "count": 1
+        },
+        {
+          "name": "Liberia",
+          "count": 1
+        },
+        {
+          "name": "Mauritania",
+          "count": 1
+        },
+        {
+          "name": "Macedonia",
+          "count": 1
+        },
+        {
+          "name": "Micronesia",
+          "count": 1
+        },
+        {
+          "name": "Saint Lucia",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "acountry",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country that starts with A.",
+      "broad": [
+        "country",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "Australia",
+          "count": 24
+        },
+        {
+          "name": "Argentina",
+          "count": 21
+        },
+        {
+          "name": "Austria",
+          "count": 19
+        },
+        {
+          "name": "Afghanistan",
+          "count": 16
+        },
+        {
+          "name": "Albania",
+          "count": 14
+        },
+        {
+          "name": "Algeria",
+          "count": 13
+        },
+        {
+          "name": "Andorra",
+          "count": 11
+        },
+        {
+          "name": "Angola",
+          "count": 10
+        },
+        {
+          "name": "Armenia",
+          "count": 9
+        },
+        {
+          "name": "Azerbaijan",
+          "count": 8
+        },
+        {
+          "name": "Antigua and Barbuda",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": "ncountry",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country that starts with N.",
+      "broad": [
+        "country",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "Norway",
+          "count": 18
+        },
+        {
+          "name": "Netherlands",
+          "count": 15
+        },
+        {
+          "name": "New Zealand",
+          "count": 13
+        },
+        {
+          "name": "Nepal",
+          "count": 11
+        },
+        {
+          "name": "Nigeria",
+          "count": 10
+        },
+        {
+          "name": "Nicaragua",
+          "count": 8
+        },
+        {
+          "name": "Niger",
+          "count": 7
+        },
+        {
+          "name": "North Korea",
+          "count": 6
+        },
+        {
+          "name": "Namibia",
+          "count": 5
+        },
+        {
+          "name": "Nauru",
+          "count": 5
+        },
+        {
+          "name": "North Macedonia",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "pcountry",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country that starts with P.",
+      "broad": [
+        "country",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "Peru",
+          "count": 23
+        },
+        {
+          "name": "Poland",
+          "count": 21
+        },
+        {
+          "name": "Portugal",
+          "count": 19
+        },
+        {
+          "name": "Pakistan",
+          "count": 17
+        },
+        {
+          "name": "Panama",
+          "count": 15
+        },
+        {
+          "name": "Philippines",
+          "count": 14
+        },
+        {
+          "name": "Paraguay",
+          "count": 12
+        },
+        {
+          "name": "Papua New Guinea",
+          "count": 11
+        },
+        {
+          "name": "Palau",
+          "count": 10
+        },
+        {
+          "name": "Palestine",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "id": "gcountry",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country that starts with G.",
+      "broad": [
+        "country",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "Germany",
+          "count": 17
+        },
+        {
+          "name": "Greece",
+          "count": 15
+        },
+        {
+          "name": "Ghana",
+          "count": 13
+        },
+        {
+          "name": "Guatemala",
+          "count": 12
+        },
+        {
+          "name": "Georgia",
+          "count": 11
+        },
+        {
+          "name": "Guinea",
+          "count": 9
+        },
+        {
+          "name": "Guyana",
+          "count": 8
+        },
+        {
+          "name": "Gabon",
+          "count": 8
+        },
+        {
+          "name": "Gambia",
+          "count": 7
+        },
+        {
+          "name": "Grenada",
+          "count": 6
+        },
+        {
+          "name": "Greenland",
+          "count": 5
+        },
+        {
+          "name": "Guinea-Bissau",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "tcountry",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country that starts with T.",
+      "broad": [
+        "country",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "Thailand",
+          "count": 18
+        },
+        {
+          "name": "Turkey",
+          "count": 16
+        },
+        {
+          "name": "Taiwan",
+          "count": 14
+        },
+        {
+          "name": "Tanzania",
+          "count": 12
+        },
+        {
+          "name": "Tunisia",
+          "count": 10
+        },
+        {
+          "name": "Togo",
+          "count": 9
+        },
+        {
+          "name": "Tonga",
+          "count": 8
+        },
+        {
+          "name": "Trinidad and Tobago",
+          "count": 7
+        },
+        {
+          "name": "Tajikistan",
+          "count": 6
+        },
+        {
+          "name": "Turkmenistan",
+          "count": 5
+        },
+        {
+          "name": "Tuvalu",
+          "count": 4
+        },
+        {
+          "name": "Tibet",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "icountry",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country that starts with I.",
+      "broad": [
+        "country",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "India",
+          "count": 16
+        },
+        {
+          "name": "Italy",
+          "count": 14
+        },
+        {
+          "name": "Ireland",
+          "count": 12
+        },
+        {
+          "name": "Iceland",
+          "count": 11
+        },
+        {
+          "name": "Indonesia",
+          "count": 10
+        },
+        {
+          "name": "Iran",
+          "count": 8
+        },
+        {
+          "name": "Iraq",
+          "count": 7
+        },
+        {
+          "name": "Israel",
+          "count": 7
+        },
+        {
+          "name": "Ivory Coast",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "worldcup",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country that has won the men's World Cup.",
+      "broad": [
+        "country",
+        "soccer",
+        "football"
+      ],
+      "answers": [
+        {
+          "name": "Brazil",
+          "count": 21
+        },
+        {
+          "name": "Germany",
+          "count": 18
+        },
+        {
+          "name": "Italy",
+          "count": 16
+        },
+        {
+          "name": "Argentina",
+          "count": 14
+        },
+        {
+          "name": "France",
+          "count": 12
+        },
+        {
+          "name": "Uruguay",
+          "count": 10
+        },
+        {
+          "name": "England",
+          "count": 9
+        },
+        {
+          "name": "Spain",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "monarchy",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country that has a king or queen.",
+      "broad": [
+        "country",
+        "nation",
+        "royal"
+      ],
+      "answers": [
+        {
+          "name": "United Kingdom",
+          "count": 20,
+          "aliases": [
+            "england",
+            "britain"
+          ]
+        },
+        {
+          "name": "Spain",
+          "count": 17
+        },
+        {
+          "name": "Sweden",
+          "count": 15
+        },
+        {
+          "name": "Norway",
+          "count": 13
+        },
+        {
+          "name": "Denmark",
+          "count": 11
+        },
+        {
+          "name": "Netherlands",
+          "count": 10
+        },
+        {
+          "name": "Belgium",
+          "count": 9
+        },
+        {
+          "name": "Japan",
+          "count": 8
+        },
+        {
+          "name": "Thailand",
+          "count": 7
+        },
+        {
+          "name": "Saudi Arabia",
+          "count": 6
+        },
+        {
+          "name": "Morocco",
+          "count": 5
+        },
+        {
+          "name": "Jordan",
+          "count": 4
+        },
+        {
+          "name": "Bhutan",
+          "count": 4
+        },
+        {
+          "name": "Monaco",
+          "count": 3
+        },
+        {
+          "name": "Liechtenstein",
+          "count": 3
+        },
+        {
+          "name": "Luxembourg",
+          "count": 2
+        },
+        {
+          "name": "Brunei",
+          "count": 2
+        },
+        {
+          "name": "Oman",
+          "count": 2
+        },
+        {
+          "name": "Kuwait",
+          "count": 2
+        },
+        {
+          "name": "Qatar",
+          "count": 1
+        },
+        {
+          "name": "Bahrain",
+          "count": 1
+        },
+        {
+          "name": "Tonga",
+          "count": 1
+        },
+        {
+          "name": "Eswatini",
+          "count": 1,
+          "aliases": [
+            "swaziland"
+          ]
+        },
+        {
+          "name": "Lesotho",
+          "count": 1
+        },
+        {
+          "name": "Cambodia",
+          "count": 1
+        },
+        {
+          "name": "Malaysia",
+          "count": 1
+        },
+        {
+          "name": "Canada",
+          "count": 1
+        },
+        {
+          "name": "Australia",
+          "count": 1
+        },
+        {
+          "name": "New Zealand",
+          "count": 1
+        },
+        {
+          "name": "Jamaica",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "olympics",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a city that has hosted the Olympics.",
+      "broad": [
+        "city",
+        "olympics",
+        "place"
+      ],
+      "answers": [
+        {
+          "name": "Los Angeles",
+          "count": 22
+        },
+        {
+          "name": "London",
+          "count": 20
+        },
+        {
+          "name": "Paris",
+          "count": 17
+        },
+        {
+          "name": "Beijing",
+          "count": 16
+        },
+        {
+          "name": "Tokyo",
+          "count": 14
+        },
+        {
+          "name": "Athens",
+          "count": 12
+        },
+        {
+          "name": "Sydney",
+          "count": 11
+        },
+        {
+          "name": "Atlanta",
+          "count": 10
+        },
+        {
+          "name": "Barcelona",
+          "count": 9
+        },
+        {
+          "name": "Rio de Janeiro",
+          "count": 8
+        },
+        {
+          "name": "Moscow",
+          "count": 7
+        },
+        {
+          "name": "Montreal",
+          "count": 6
+        },
+        {
+          "name": "Munich",
+          "count": 5
+        },
+        {
+          "name": "Seoul",
+          "count": 5
+        },
+        {
+          "name": "Mexico City",
+          "count": 4
+        },
+        {
+          "name": "Rome",
+          "count": 4
+        },
+        {
+          "name": "Berlin",
+          "count": 3
+        },
+        {
+          "name": "Amsterdam",
+          "count": 3
+        },
+        {
+          "name": "Stockholm",
+          "count": 3
+        },
+        {
+          "name": "Helsinki",
+          "count": 2
+        },
+        {
+          "name": "Melbourne",
+          "count": 2
+        },
+        {
+          "name": "Antwerp",
+          "count": 2
+        },
+        {
+          "name": "St. Louis",
+          "count": 2
+        },
+        {
+          "name": "Salt Lake City",
+          "count": 2
+        },
+        {
+          "name": "Lake Placid",
+          "count": 1
+        },
+        {
+          "name": "Sochi",
+          "count": 1
+        },
+        {
+          "name": "Vancouver",
+          "count": 1
+        },
+        {
+          "name": "Calgary",
+          "count": 1
+        },
+        {
+          "name": "Turin",
+          "count": 1
+        },
+        {
+          "name": "Nagano",
+          "count": 1
+        },
+        {
+          "name": "Lillehammer",
+          "count": 1
+        },
+        {
+          "name": "Sarajevo",
+          "count": 1
+        },
+        {
+          "name": "Innsbruck",
+          "count": 1
+        },
+        {
+          "name": "Squaw Valley",
+          "count": 1
+        },
+        {
+          "name": "Pyeongchang",
+          "count": 1
+        },
+        {
+          "name": "Albertville",
+          "count": 1
+        },
+        {
+          "name": "Grenoble",
+          "count": 1
+        },
+        {
+          "name": "Sapporo",
+          "count": 1
+        },
+        {
+          "name": "Oslo",
+          "count": 1
+        },
+        {
+          "name": "Cortina d'Ampezzo",
+          "count": 1
+        },
+        {
+          "name": "St. Moritz",
+          "count": 1
+        },
+        {
+          "name": "Chamonix",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "africacapital",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a capital city in Africa.",
+      "broad": [
+        "city",
+        "capital",
+        "africa"
+      ],
+      "answers": [
+        {
+          "name": "Cairo",
+          "count": 17
+        },
+        {
+          "name": "Nairobi",
+          "count": 15
+        },
+        {
+          "name": "Lagos",
+          "count": 13
+        },
+        {
+          "name": "Abuja",
+          "count": 11
+        },
+        {
+          "name": "Pretoria",
+          "count": 10
+        },
+        {
+          "name": "Cape Town",
+          "count": 8
+        },
+        {
+          "name": "Addis Ababa",
+          "count": 7
+        },
+        {
+          "name": "Accra",
+          "count": 6
+        },
+        {
+          "name": "Dakar",
+          "count": 6
+        },
+        {
+          "name": "Rabat",
+          "count": 5
+        },
+        {
+          "name": "Tunis",
+          "count": 4
+        },
+        {
+          "name": "Algiers",
+          "count": 4
+        },
+        {
+          "name": "Kinshasa",
+          "count": 3
+        },
+        {
+          "name": "Khartoum",
+          "count": 3
+        },
+        {
+          "name": "Kampala",
+          "count": 2
+        },
+        {
+          "name": "Dar es Salaam",
+          "count": 2
+        },
+        {
+          "name": "Dodoma",
+          "count": 2
+        },
+        {
+          "name": "Harare",
+          "count": 2
+        },
+        {
+          "name": "Lusaka",
+          "count": 1
+        },
+        {
+          "name": "Luanda",
+          "count": 1
+        },
+        {
+          "name": "Maputo",
+          "count": 1
+        },
+        {
+          "name": "Windhoek",
+          "count": 1
+        },
+        {
+          "name": "Gaborone",
+          "count": 1
+        },
+        {
+          "name": "Antananarivo",
+          "count": 1
+        },
+        {
+          "name": "Kigali",
+          "count": 1
+        },
+        {
+          "name": "Mogadishu",
+          "count": 1
+        },
+        {
+          "name": "Tripoli",
+          "count": 1
+        },
+        {
+          "name": "Bamako",
+          "count": 1
+        },
+        {
+          "name": "Niamey",
+          "count": 1
+        },
+        {
+          "name": "Freetown",
+          "count": 1
+        },
+        {
+          "name": "Monrovia",
+          "count": 1
+        },
+        {
+          "name": "Yaounde",
+          "count": 1
+        },
+        {
+          "name": "Libreville",
+          "count": 1
+        },
+        {
+          "name": "Asmara",
+          "count": 1
+        },
+        {
+          "name": "Djibouti",
+          "count": 1
+        },
+        {
+          "name": "Lilongwe",
+          "count": 1
+        },
+        {
+          "name": "Ouagadougou",
+          "count": 1
+        },
+        {
+          "name": "Conakry",
+          "count": 1
+        },
+        {
+          "name": "Banjul",
+          "count": 1
+        },
+        {
+          "name": "Bujumbura",
+          "count": 1
+        },
+        {
+          "name": "Maseru",
+          "count": 1
+        },
+        {
+          "name": "Mbabane",
+          "count": 1
+        },
+        {
+          "name": "Port Louis",
+          "count": 1
+        },
+        {
+          "name": "Victoria",
+          "count": 1
+        },
+        {
+          "name": "Juba",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "southamericacapital",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a capital city in Latin America or the Caribbean.",
+      "broad": [
+        "city",
+        "capital"
+      ],
+      "answers": [
+        {
+          "name": "Buenos Aires",
+          "count": 22
+        },
+        {
+          "name": "Lima",
+          "count": 19
+        },
+        {
+          "name": "Bogota",
+          "count": 16
+        },
+        {
+          "name": "Santiago",
+          "count": 14
+        },
+        {
+          "name": "Caracas",
+          "count": 12
+        },
+        {
+          "name": "Quito",
+          "count": 10
+        },
+        {
+          "name": "Brasilia",
+          "count": 9
+        },
+        {
+          "name": "Montevideo",
+          "count": 8
+        },
+        {
+          "name": "La Paz",
+          "count": 7
+        },
+        {
+          "name": "Asuncion",
+          "count": 6
+        },
+        {
+          "name": "Sucre",
+          "count": 5
+        },
+        {
+          "name": "Georgetown",
+          "count": 4
+        },
+        {
+          "name": "Paramaribo",
+          "count": 4
+        },
+        {
+          "name": "Panama City",
+          "count": 3
+        },
+        {
+          "name": "San Jose",
+          "count": 3
+        },
+        {
+          "name": "Managua",
+          "count": 2
+        },
+        {
+          "name": "Tegucigalpa",
+          "count": 2
+        },
+        {
+          "name": "San Salvador",
+          "count": 2
+        },
+        {
+          "name": "Guatemala City",
+          "count": 1
+        },
+        {
+          "name": "Belmopan",
+          "count": 1
+        },
+        {
+          "name": "Mexico City",
+          "count": 1
+        },
+        {
+          "name": "Havana",
+          "count": 1
+        },
+        {
+          "name": "Kingston",
+          "count": 1
+        },
+        {
+          "name": "Santo Domingo",
+          "count": 1
+        },
+        {
+          "name": "Port-au-Prince",
+          "count": 1
+        },
+        {
+          "name": "Nassau",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "asiacapital",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a capital city in Asia.",
+      "broad": [
+        "city",
+        "capital",
+        "asia"
+      ],
+      "answers": [
+        {
+          "name": "Tokyo",
+          "count": 18
+        },
+        {
+          "name": "Beijing",
+          "count": 16
+        },
+        {
+          "name": "Seoul",
+          "count": 14
+        },
+        {
+          "name": "Bangkok",
+          "count": 13
+        },
+        {
+          "name": "New Delhi",
+          "count": 11
+        },
+        {
+          "name": "Manila",
+          "count": 10
+        },
+        {
+          "name": "Jakarta",
+          "count": 9
+        },
+        {
+          "name": "Kuala Lumpur",
+          "count": 8
+        },
+        {
+          "name": "Hanoi",
+          "count": 7
+        },
+        {
+          "name": "Singapore",
+          "count": 6
+        },
+        {
+          "name": "Taipei",
+          "count": 6
+        },
+        {
+          "name": "Kathmandu",
+          "count": 5
+        },
+        {
+          "name": "Islamabad",
+          "count": 4
+        },
+        {
+          "name": "Dhaka",
+          "count": 4
+        },
+        {
+          "name": "Kabul",
+          "count": 4
+        },
+        {
+          "name": "Tehran",
+          "count": 3
+        },
+        {
+          "name": "Baghdad",
+          "count": 3
+        },
+        {
+          "name": "Riyadh",
+          "count": 2
+        },
+        {
+          "name": "Doha",
+          "count": 2
+        },
+        {
+          "name": "Abu Dhabi",
+          "count": 2
+        },
+        {
+          "name": "Muscat",
+          "count": 2
+        },
+        {
+          "name": "Ulaanbaatar",
+          "count": 2
+        },
+        {
+          "name": "Phnom Penh",
+          "count": 1
+        },
+        {
+          "name": "Vientiane",
+          "count": 1
+        },
+        {
+          "name": "Naypyidaw",
+          "count": 1
+        },
+        {
+          "name": "Thimphu",
+          "count": 1
+        },
+        {
+          "name": "Colombo",
+          "count": 1
+        },
+        {
+          "name": "Male",
+          "count": 1
+        },
+        {
+          "name": "Pyongyang",
+          "count": 1
+        },
+        {
+          "name": "Astana",
+          "count": 1
+        },
+        {
+          "name": "Tashkent",
+          "count": 1
+        },
+        {
+          "name": "Bishkek",
+          "count": 1
+        },
+        {
+          "name": "Dushanbe",
+          "count": 1
+        },
+        {
+          "name": "Ashgabat",
+          "count": 1
+        },
+        {
+          "name": "Damascus",
+          "count": 1
+        },
+        {
+          "name": "Beirut",
+          "count": 1
+        },
+        {
+          "name": "Amman",
+          "count": 1
+        },
+        {
+          "name": "Jerusalem",
+          "count": 1
+        },
+        {
+          "name": "Kuwait City",
+          "count": 1
+        },
+        {
+          "name": "Manama",
+          "count": 1
+        },
+        {
+          "name": "Sanaa",
+          "count": 1
+        },
+        {
+          "name": "Dili",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "europecapital",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a capital city in Europe.",
+      "broad": [
+        "city",
+        "capital",
+        "europe"
+      ],
+      "answers": [
+        {
+          "name": "London",
+          "count": 15
+        },
+        {
+          "name": "Paris",
+          "count": 14
+        },
+        {
+          "name": "Rome",
+          "count": 12
+        },
+        {
+          "name": "Berlin",
+          "count": 11
+        },
+        {
+          "name": "Madrid",
+          "count": 10
+        },
+        {
+          "name": "Lisbon",
+          "count": 9
+        },
+        {
+          "name": "Dublin",
+          "count": 8
+        },
+        {
+          "name": "Amsterdam",
+          "count": 7
+        },
+        {
+          "name": "Brussels",
+          "count": 6
+        },
+        {
+          "name": "Vienna",
+          "count": 6
+        },
+        {
+          "name": "Prague",
+          "count": 5
+        },
+        {
+          "name": "Warsaw",
+          "count": 5
+        },
+        {
+          "name": "Budapest",
+          "count": 4
+        },
+        {
+          "name": "Athens",
+          "count": 4
+        },
+        {
+          "name": "Stockholm",
+          "count": 3
+        },
+        {
+          "name": "Oslo",
+          "count": 3
+        },
+        {
+          "name": "Copenhagen",
+          "count": 3
+        },
+        {
+          "name": "Helsinki",
+          "count": 3
+        },
+        {
+          "name": "Reykjavik",
+          "count": 2
+        },
+        {
+          "name": "Bern",
+          "count": 2
+        },
+        {
+          "name": "Moscow",
+          "count": 2
+        },
+        {
+          "name": "Kyiv",
+          "count": 2
+        },
+        {
+          "name": "Bucharest",
+          "count": 1
+        },
+        {
+          "name": "Sofia",
+          "count": 1
+        },
+        {
+          "name": "Belgrade",
+          "count": 1
+        },
+        {
+          "name": "Zagreb",
+          "count": 1
+        },
+        {
+          "name": "Ljubljana",
+          "count": 1
+        },
+        {
+          "name": "Bratislava",
+          "count": 1
+        },
+        {
+          "name": "Tallinn",
+          "count": 1
+        },
+        {
+          "name": "Riga",
+          "count": 1
+        },
+        {
+          "name": "Vilnius",
+          "count": 1
+        },
+        {
+          "name": "Minsk",
+          "count": 1
+        },
+        {
+          "name": "Chisinau",
+          "count": 1
+        },
+        {
+          "name": "Tirana",
+          "count": 1
+        },
+        {
+          "name": "Skopje",
+          "count": 1
+        },
+        {
+          "name": "Sarajevo",
+          "count": 1
+        },
+        {
+          "name": "Podgorica",
+          "count": 1
+        },
+        {
+          "name": "Valletta",
+          "count": 1
+        },
+        {
+          "name": "Luxembourg",
+          "count": 1
+        },
+        {
+          "name": "Monaco",
+          "count": 1
+        },
+        {
+          "name": "Vaduz",
+          "count": 1
+        },
+        {
+          "name": "Andorra la Vella",
+          "count": 1
+        },
+        {
+          "name": "San Marino",
+          "count": 1
+        },
+        {
+          "name": "Vatican City",
+          "count": 1
+        },
+        {
+          "name": "Edinburgh",
+          "count": 1
+        },
+        {
+          "name": "Cardiff",
+          "count": 1
+        },
+        {
+          "name": "Belfast",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "chinacity",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a city in China.",
+      "broad": [
+        "city",
+        "china",
+        "asia"
+      ],
+      "answers": [
+        {
+          "name": "Beijing",
+          "count": 20
+        },
+        {
+          "name": "Shanghai",
+          "count": 17
+        },
+        {
+          "name": "Hong Kong",
+          "count": 15
+        },
+        {
+          "name": "Shenzhen",
+          "count": 13
+        },
+        {
+          "name": "Guangzhou",
+          "count": 11
+        },
+        {
+          "name": "Chengdu",
+          "count": 10
+        },
+        {
+          "name": "Wuhan",
+          "count": 9
+        },
+        {
+          "name": "Xi'an",
+          "count": 8
+        },
+        {
+          "name": "Chongqing",
+          "count": 7
+        },
+        {
+          "name": "Tianjin",
+          "count": 6
+        },
+        {
+          "name": "Hangzhou",
+          "count": 5
+        },
+        {
+          "name": "Nanjing",
+          "count": 4
+        },
+        {
+          "name": "Macau",
+          "count": 4
+        },
+        {
+          "name": "Suzhou",
+          "count": 3
+        },
+        {
+          "name": "Harbin",
+          "count": 3
+        },
+        {
+          "name": "Qingdao",
+          "count": 2
+        },
+        {
+          "name": "Dalian",
+          "count": 2
+        },
+        {
+          "name": "Kunming",
+          "count": 2
+        },
+        {
+          "name": "Xiamen",
+          "count": 2
+        },
+        {
+          "name": "Shenyang",
+          "count": 1
+        },
+        {
+          "name": "Lhasa",
+          "count": 1
+        },
+        {
+          "name": "Guilin",
+          "count": 1
+        },
+        {
+          "name": "Changsha",
+          "count": 1
+        },
+        {
+          "name": "Zhengzhou",
+          "count": 1
+        },
+        {
+          "name": "Jinan",
+          "count": 1
+        },
+        {
+          "name": "Hefei",
+          "count": 1
+        },
+        {
+          "name": "Fuzhou",
+          "count": 1
+        },
+        {
+          "name": "Urumqi",
+          "count": 1
+        },
+        {
+          "name": "Lanzhou",
+          "count": 1
+        },
+        {
+          "name": "Sanya",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "indiacity",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a city in India.",
+      "broad": [
+        "city",
+        "india",
+        "asia"
+      ],
+      "answers": [
+        {
+          "name": "Mumbai",
+          "count": 24,
+          "aliases": [
+            "bombay"
+          ]
+        },
+        {
+          "name": "Delhi",
+          "count": 21,
+          "aliases": [
+            "new delhi"
+          ]
+        },
+        {
+          "name": "Bangalore",
+          "count": 18,
+          "aliases": [
+            "bengaluru"
+          ]
+        },
+        {
+          "name": "Kolkata",
+          "count": 15,
+          "aliases": [
+            "calcutta"
+          ]
+        },
+        {
+          "name": "Chennai",
+          "count": 13,
+          "aliases": [
+            "madras"
+          ]
+        },
+        {
+          "name": "Hyderabad",
+          "count": 11
+        },
+        {
+          "name": "Jaipur",
+          "count": 10
+        },
+        {
+          "name": "Agra",
+          "count": 8
+        },
+        {
+          "name": "Pune",
+          "count": 7
+        },
+        {
+          "name": "Ahmedabad",
+          "count": 6
+        },
+        {
+          "name": "Goa",
+          "count": 5
+        },
+        {
+          "name": "Varanasi",
+          "count": 5
+        },
+        {
+          "name": "Lucknow",
+          "count": 4
+        },
+        {
+          "name": "Kochi",
+          "count": 3
+        },
+        {
+          "name": "Udaipur",
+          "count": 3
+        },
+        {
+          "name": "Amritsar",
+          "count": 2
+        },
+        {
+          "name": "Chandigarh",
+          "count": 2
+        },
+        {
+          "name": "Surat",
+          "count": 2
+        },
+        {
+          "name": "Kanpur",
+          "count": 2
+        },
+        {
+          "name": "Nagpur",
+          "count": 1
+        },
+        {
+          "name": "Indore",
+          "count": 1
+        },
+        {
+          "name": "Bhopal",
+          "count": 1
+        },
+        {
+          "name": "Mysore",
+          "count": 1
+        },
+        {
+          "name": "Jodhpur",
+          "count": 1
+        },
+        {
+          "name": "Darjeeling",
+          "count": 1
+        },
+        {
+          "name": "Shimla",
+          "count": 1
+        },
+        {
+          "name": "Rishikesh",
+          "count": 1
+        },
+        {
+          "name": "Patna",
+          "count": 1
+        },
+        {
+          "name": "Coimbatore",
+          "count": 1
+        },
+        {
+          "name": "Visakhapatnam",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "brazilcity",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a city in Brazil.",
+      "broad": [
+        "city",
+        "brazil",
+        "south america"
+      ],
+      "answers": [
+        {
+          "name": "Rio de Janeiro",
+          "count": 24,
+          "aliases": [
+            "rio"
+          ]
+        },
+        {
+          "name": "Sao Paulo",
+          "count": 21
+        },
+        {
+          "name": "Brasilia",
+          "count": 18
+        },
+        {
+          "name": "Salvador",
+          "count": 15
+        },
+        {
+          "name": "Fortaleza",
+          "count": 13
+        },
+        {
+          "name": "Belo Horizonte",
+          "count": 11
+        },
+        {
+          "name": "Manaus",
+          "count": 10
+        },
+        {
+          "name": "Recife",
+          "count": 8
+        },
+        {
+          "name": "Curitiba",
+          "count": 7
+        },
+        {
+          "name": "Porto Alegre",
+          "count": 6
+        },
+        {
+          "name": "Belem",
+          "count": 5
+        },
+        {
+          "name": "Florianopolis",
+          "count": 5
+        },
+        {
+          "name": "Natal",
+          "count": 4
+        },
+        {
+          "name": "Goiania",
+          "count": 3
+        },
+        {
+          "name": "Campinas",
+          "count": 3
+        },
+        {
+          "name": "Santos",
+          "count": 2
+        },
+        {
+          "name": "Foz do Iguacu",
+          "count": 2
+        },
+        {
+          "name": "Maceio",
+          "count": 2
+        },
+        {
+          "name": "Joao Pessoa",
+          "count": 2
+        },
+        {
+          "name": "Cuiaba",
+          "count": 1
+        },
+        {
+          "name": "Paraty",
+          "count": 1
+        },
+        {
+          "name": "Ouro Preto",
+          "count": 1
+        },
+        {
+          "name": "Buzios",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "russiacity",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a city in Russia.",
+      "broad": [
+        "city",
+        "russia",
+        "europe"
+      ],
+      "answers": [
+        {
+          "name": "Moscow",
+          "count": 19
+        },
+        {
+          "name": "St. Petersburg",
+          "count": 17,
+          "aliases": [
+            "saint petersburg",
+            "leningrad"
+          ]
+        },
+        {
+          "name": "Sochi",
+          "count": 15
+        },
+        {
+          "name": "Vladivostok",
+          "count": 14
+        },
+        {
+          "name": "Kazan",
+          "count": 12
+        },
+        {
+          "name": "Novosibirsk",
+          "count": 11
+        },
+        {
+          "name": "Yekaterinburg",
+          "count": 10
+        },
+        {
+          "name": "Volgograd",
+          "count": 9,
+          "aliases": [
+            "stalingrad"
+          ]
+        },
+        {
+          "name": "Murmansk",
+          "count": 8
+        },
+        {
+          "name": "Kaliningrad",
+          "count": 7
+        },
+        {
+          "name": "Omsk",
+          "count": 7
+        },
+        {
+          "name": "Samara",
+          "count": 6
+        },
+        {
+          "name": "Nizhny Novgorod",
+          "count": 5
+        },
+        {
+          "name": "Irkutsk",
+          "count": 5
+        },
+        {
+          "name": "Krasnoyarsk",
+          "count": 4
+        },
+        {
+          "name": "Rostov",
+          "count": 4
+        },
+        {
+          "name": "Ufa",
+          "count": 4
+        },
+        {
+          "name": "Perm",
+          "count": 3
+        },
+        {
+          "name": "Yakutsk",
+          "count": 3
+        },
+        {
+          "name": "Sevastopol",
+          "count": 3
+        },
+        {
+          "name": "Smolensk",
+          "count": 2
+        },
+        {
+          "name": "Novgorod",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "greecesites",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a Greek island or city.",
+      "broad": [
+        "city",
+        "greece",
+        "island"
+      ],
+      "answers": [
+        {
+          "name": "Athens",
+          "count": 14
+        },
+        {
+          "name": "Santorini",
+          "count": 12
+        },
+        {
+          "name": "Mykonos",
+          "count": 11
+        },
+        {
+          "name": "Crete",
+          "count": 10
+        },
+        {
+          "name": "Rhodes",
+          "count": 9
+        },
+        {
+          "name": "Corfu",
+          "count": 8
+        },
+        {
+          "name": "Thessaloniki",
+          "count": 7
+        },
+        {
+          "name": "Sparta",
+          "count": 6
+        },
+        {
+          "name": "Olympia",
+          "count": 6
+        },
+        {
+          "name": "Delphi",
+          "count": 5
+        },
+        {
+          "name": "Corinth",
+          "count": 4
+        },
+        {
+          "name": "Zakynthos",
+          "count": 4
+        },
+        {
+          "name": "Naxos",
+          "count": 3
+        },
+        {
+          "name": "Paros",
+          "count": 3
+        },
+        {
+          "name": "Kos",
+          "count": 3
+        },
+        {
+          "name": "Patmos",
+          "count": 2
+        },
+        {
+          "name": "Ithaca",
+          "count": 2
+        },
+        {
+          "name": "Lesbos",
+          "count": 2
+        },
+        {
+          "name": "Hydra",
+          "count": 2
+        },
+        {
+          "name": "Kefalonia",
+          "count": 2
+        },
+        {
+          "name": "Thebes",
+          "count": 1
+        },
+        {
+          "name": "Marathon",
+          "count": 1
+        },
+        {
+          "name": "Piraeus",
+          "count": 1
+        },
+        {
+          "name": "Heraklion",
+          "count": 1
+        },
+        {
+          "name": "Patras",
+          "count": 1
+        },
+        {
+          "name": "Meteora",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "scandinaviacity",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a city in Scandinavia.",
+      "broad": [
+        "city",
+        "scandinavia",
+        "europe"
+      ],
+      "answers": [
+        {
+          "name": "Stockholm",
+          "count": 14
+        },
+        {
+          "name": "Oslo",
+          "count": 12
+        },
+        {
+          "name": "Copenhagen",
+          "count": 11
+        },
+        {
+          "name": "Helsinki",
+          "count": 10
+        },
+        {
+          "name": "Bergen",
+          "count": 9
+        },
+        {
+          "name": "Gothenburg",
+          "count": 8
+        },
+        {
+          "name": "Malmo",
+          "count": 7
+        },
+        {
+          "name": "Aarhus",
+          "count": 6
+        },
+        {
+          "name": "Reykjavik",
+          "count": 6
+        },
+        {
+          "name": "Uppsala",
+          "count": 5
+        },
+        {
+          "name": "Trondheim",
+          "count": 4
+        },
+        {
+          "name": "Stavanger",
+          "count": 4
+        },
+        {
+          "name": "Odense",
+          "count": 3
+        },
+        {
+          "name": "Tromso",
+          "count": 3
+        },
+        {
+          "name": "Turku",
+          "count": 3
+        },
+        {
+          "name": "Kiruna",
+          "count": 3
+        },
+        {
+          "name": "Tampere",
+          "count": 2
+        },
+        {
+          "name": "Aalborg",
+          "count": 2
+        },
+        {
+          "name": "Lillehammer",
+          "count": 2
+        },
+        {
+          "name": "Billund",
+          "count": 2
+        },
+        {
+          "name": "Rovaniemi",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "statecapital",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a U.S. state capital.",
+      "broad": [
+        "city",
+        "capital",
+        "state"
+      ],
+      "answers": [
+        {
+          "name": "Sacramento",
+          "count": 14
+        },
+        {
+          "name": "Austin",
+          "count": 12
+        },
+        {
+          "name": "Albany",
+          "count": 11
+        },
+        {
+          "name": "Tallahassee",
+          "count": 9
+        },
+        {
+          "name": "Boston",
+          "count": 8
+        },
+        {
+          "name": "Denver",
+          "count": 7
+        },
+        {
+          "name": "Atlanta",
+          "count": 6
+        },
+        {
+          "name": "Phoenix",
+          "count": 5
+        },
+        {
+          "name": "Nashville",
+          "count": 5
+        },
+        {
+          "name": "Honolulu",
+          "count": 4
+        },
+        {
+          "name": "Juneau",
+          "count": 3
+        },
+        {
+          "name": "Salt Lake City",
+          "count": 3
+        },
+        {
+          "name": "Boise",
+          "count": 3
+        },
+        {
+          "name": "Olympia",
+          "count": 2
+        },
+        {
+          "name": "Springfield",
+          "count": 2
+        },
+        {
+          "name": "Columbus",
+          "count": 2
+        },
+        {
+          "name": "Indianapolis",
+          "count": 2
+        },
+        {
+          "name": "Lansing",
+          "count": 1
+        },
+        {
+          "name": "Madison",
+          "count": 1
+        },
+        {
+          "name": "Saint Paul",
+          "count": 1,
+          "aliases": [
+            "st paul"
+          ]
+        },
+        {
+          "name": "Des Moines",
+          "count": 1
+        },
+        {
+          "name": "Lincoln",
+          "count": 1
+        },
+        {
+          "name": "Topeka",
+          "count": 1
+        },
+        {
+          "name": "Oklahoma City",
+          "count": 1
+        },
+        {
+          "name": "Little Rock",
+          "count": 1
+        },
+        {
+          "name": "Baton Rouge",
+          "count": 1
+        },
+        {
+          "name": "Jackson",
+          "count": 1
+        },
+        {
+          "name": "Montgomery",
+          "count": 1
+        },
+        {
+          "name": "Raleigh",
+          "count": 1
+        },
+        {
+          "name": "Columbia",
+          "count": 1
+        },
+        {
+          "name": "Richmond",
+          "count": 1
+        },
+        {
+          "name": "Annapolis",
+          "count": 1
+        },
+        {
+          "name": "Dover",
+          "count": 1
+        },
+        {
+          "name": "Trenton",
+          "count": 1
+        },
+        {
+          "name": "Harrisburg",
+          "count": 1
+        },
+        {
+          "name": "Hartford",
+          "count": 1
+        },
+        {
+          "name": "Providence",
+          "count": 1
+        },
+        {
+          "name": "Montpelier",
+          "count": 1
+        },
+        {
+          "name": "Concord",
+          "count": 1
+        },
+        {
+          "name": "Augusta",
+          "count": 1
+        },
+        {
+          "name": "Charleston",
+          "count": 1
+        },
+        {
+          "name": "Frankfort",
+          "count": 1
+        },
+        {
+          "name": "Jefferson City",
+          "count": 1
+        },
+        {
+          "name": "Cheyenne",
+          "count": 1
+        },
+        {
+          "name": "Helena",
+          "count": 1
+        },
+        {
+          "name": "Bismarck",
+          "count": 1
+        },
+        {
+          "name": "Pierre",
+          "count": 1
+        },
+        {
+          "name": "Santa Fe",
+          "count": 1
+        },
+        {
+          "name": "Carson City",
+          "count": 1
+        },
+        {
+          "name": "Salem",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "mountainrange",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a mountain range.",
+      "broad": [
+        "mountain",
+        "mountains",
+        "range"
+      ],
+      "answers": [
+        {
+          "name": "Rocky Mountains",
+          "count": 20,
+          "aliases": [
+            "rockies"
+          ]
+        },
+        {
+          "name": "Himalayas",
+          "count": 17
+        },
+        {
+          "name": "Andes",
+          "count": 15
+        },
+        {
+          "name": "Alps",
+          "count": 13
+        },
+        {
+          "name": "Appalachians",
+          "count": 11,
+          "aliases": [
+            "appalachian mountains"
+          ]
+        },
+        {
+          "name": "Sierra Nevada",
+          "count": 10
+        },
+        {
+          "name": "Pyrenees",
+          "count": 9
+        },
+        {
+          "name": "Urals",
+          "count": 8
+        },
+        {
+          "name": "Atlas Mountains",
+          "count": 7
+        },
+        {
+          "name": "Cascades",
+          "count": 6
+        },
+        {
+          "name": "Smoky Mountains",
+          "count": 5
+        },
+        {
+          "name": "Carpathians",
+          "count": 4
+        },
+        {
+          "name": "Apennines",
+          "count": 4
+        },
+        {
+          "name": "Dolomites",
+          "count": 3
+        },
+        {
+          "name": "Karakoram",
+          "count": 3
+        },
+        {
+          "name": "Hindu Kush",
+          "count": 2
+        },
+        {
+          "name": "Tian Shan",
+          "count": 2
+        },
+        {
+          "name": "Altai",
+          "count": 2
+        },
+        {
+          "name": "Caucasus",
+          "count": 2
+        },
+        {
+          "name": "Great Dividing Range",
+          "count": 1
+        },
+        {
+          "name": "Drakensberg",
+          "count": 1
+        },
+        {
+          "name": "Ozarks",
+          "count": 1
+        },
+        {
+          "name": "Adirondacks",
+          "count": 1
+        },
+        {
+          "name": "Blue Ridge",
+          "count": 1
+        },
+        {
+          "name": "Teton Range",
+          "count": 1
+        },
+        {
+          "name": "Brooks Range",
+          "count": 1
+        },
+        {
+          "name": "Alaska Range",
+          "count": 1
+        },
+        {
+          "name": "Sierra Madre",
+          "count": 1
+        },
+        {
+          "name": "Coast Mountains",
+          "count": 1
+        },
+        {
+          "name": "White Mountains",
+          "count": 1
+        },
+        {
+          "name": "Black Hills",
+          "count": 1
+        },
+        {
+          "name": "Catskills",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "europeriver",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a river in Europe.",
+      "broad": [
+        "river",
+        "europe",
+        "water"
+      ],
+      "answers": [
+        {
+          "name": "Thames",
+          "count": 14
+        },
+        {
+          "name": "Danube",
+          "count": 12
+        },
+        {
+          "name": "Rhine",
+          "count": 11
+        },
+        {
+          "name": "Seine",
+          "count": 10
+        },
+        {
+          "name": "Volga",
+          "count": 8
+        },
+        {
+          "name": "Elbe",
+          "count": 7
+        },
+        {
+          "name": "Loire",
+          "count": 7
+        },
+        {
+          "name": "Po",
+          "count": 6
+        },
+        {
+          "name": "Tiber",
+          "count": 5
+        },
+        {
+          "name": "Rhone",
+          "count": 4
+        },
+        {
+          "name": "Oder",
+          "count": 4
+        },
+        {
+          "name": "Vistula",
+          "count": 3
+        },
+        {
+          "name": "Dnieper",
+          "count": 3
+        },
+        {
+          "name": "Don",
+          "count": 3
+        },
+        {
+          "name": "Ebro",
+          "count": 2
+        },
+        {
+          "name": "Tagus",
+          "count": 2
+        },
+        {
+          "name": "Douro",
+          "count": 2
+        },
+        {
+          "name": "Shannon",
+          "count": 2
+        },
+        {
+          "name": "Severn",
+          "count": 1
+        },
+        {
+          "name": "Meuse",
+          "count": 1
+        },
+        {
+          "name": "Moselle",
+          "count": 1
+        },
+        {
+          "name": "Main",
+          "count": 1
+        },
+        {
+          "name": "Arno",
+          "count": 1
+        },
+        {
+          "name": "Garonne",
+          "count": 1
+        },
+        {
+          "name": "Neva",
+          "count": 1
+        },
+        {
+          "name": "Guadalquivir",
+          "count": 1
+        },
+        {
+          "name": "Mersey",
+          "count": 1
+        },
+        {
+          "name": "Tyne",
+          "count": 1
+        },
+        {
+          "name": "Clyde",
+          "count": 1
+        },
+        {
+          "name": "Liffey",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "usriver",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a river in North America.",
+      "broad": [
+        "river",
+        "water"
+      ],
+      "answers": [
+        {
+          "name": "Mississippi",
+          "count": 22
+        },
+        {
+          "name": "Missouri",
+          "count": 22
+        },
+        {
+          "name": "Colorado",
+          "count": 18
+        },
+        {
+          "name": "Hudson",
+          "count": 16
+        },
+        {
+          "name": "Ohio",
+          "count": 14
+        },
+        {
+          "name": "Rio Grande",
+          "count": 13
+        },
+        {
+          "name": "Columbia",
+          "count": 12
+        },
+        {
+          "name": "Yukon",
+          "count": 11
+        },
+        {
+          "name": "St. Lawrence",
+          "count": 9
+        },
+        {
+          "name": "Snake",
+          "count": 9
+        },
+        {
+          "name": "Potomac",
+          "count": 8
+        },
+        {
+          "name": "Delaware",
+          "count": 7
+        },
+        {
+          "name": "Tennessee",
+          "count": 6
+        },
+        {
+          "name": "Arkansas",
+          "count": 6
+        },
+        {
+          "name": "Red River",
+          "count": 5
+        },
+        {
+          "name": "Mackenzie",
+          "count": 5
+        },
+        {
+          "name": "Platte",
+          "count": 4
+        },
+        {
+          "name": "Sacramento",
+          "count": 4
+        },
+        {
+          "name": "Susquehanna",
+          "count": 3
+        },
+        {
+          "name": "Charles",
+          "count": 3
+        },
+        {
+          "name": "Chicago",
+          "count": 3
+        },
+        {
+          "name": "Niagara",
+          "count": 2
+        },
+        {
+          "name": "Fraser",
+          "count": 2
+        },
+        {
+          "name": "James",
+          "count": 2
+        },
+        {
+          "name": "Savannah",
+          "count": 2
+        },
+        {
+          "name": "Connecticut",
+          "count": 1
+        },
+        {
+          "name": "Brazos",
+          "count": 1
+        },
+        {
+          "name": "Willamette",
+          "count": 1
+        },
+        {
+          "name": "Allegheny",
+          "count": 1
+        },
+        {
+          "name": "Monongahela",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "gulfstrait",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a gulf, bay or strait.",
+      "broad": [
+        "water",
+        "sea",
+        "ocean"
+      ],
+      "answers": [
+        {
+          "name": "Gulf of Mexico",
+          "count": 21
+        },
+        {
+          "name": "Persian Gulf",
+          "count": 18
+        },
+        {
+          "name": "Bay of Bengal",
+          "count": 16
+        },
+        {
+          "name": "Hudson Bay",
+          "count": 14
+        },
+        {
+          "name": "Strait of Gibraltar",
+          "count": 13
+        },
+        {
+          "name": "Bering Strait",
+          "count": 11
+        },
+        {
+          "name": "Gulf of Aden",
+          "count": 10
+        },
+        {
+          "name": "Bay of Biscay",
+          "count": 9
+        },
+        {
+          "name": "Chesapeake Bay",
+          "count": 8
+        },
+        {
+          "name": "San Francisco Bay",
+          "count": 7
+        },
+        {
+          "name": "Gulf of Alaska",
+          "count": 6
+        },
+        {
+          "name": "Gulf of Thailand",
+          "count": 5
+        },
+        {
+          "name": "English Channel",
+          "count": 5
+        },
+        {
+          "name": "Strait of Hormuz",
+          "count": 4
+        },
+        {
+          "name": "Strait of Magellan",
+          "count": 4
+        },
+        {
+          "name": "Bay of Fundy",
+          "count": 3
+        },
+        {
+          "name": "Gulf of California",
+          "count": 3
+        },
+        {
+          "name": "Gulf of Finland",
+          "count": 2
+        },
+        {
+          "name": "Strait of Malacca",
+          "count": 2
+        },
+        {
+          "name": "Bosphorus",
+          "count": 2
+        },
+        {
+          "name": "Gulf of Guinea",
+          "count": 2
+        },
+        {
+          "name": "Cape Cod Bay",
+          "count": 1
+        },
+        {
+          "name": "Monterey Bay",
+          "count": 1
+        },
+        {
+          "name": "Tampa Bay",
+          "count": 1
+        },
+        {
+          "name": "Botany Bay",
+          "count": 1
+        },
+        {
+          "name": "Halong Bay",
+          "count": 1
+        },
+        {
+          "name": "Gulf of Saint Lawrence",
+          "count": 1
+        },
+        {
+          "name": "Cook Strait",
+          "count": 1
+        },
+        {
+          "name": "Bass Strait",
+          "count": 1
+        },
+        {
+          "name": "Dardanelles",
+          "count": 1
+        },
+        {
+          "name": "Strait of Messina",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "canal",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a famous canal or man-made waterway.",
+      "broad": [
+        "water",
+        "canal"
+      ],
+      "answers": [
+        {
+          "name": "Panama Canal",
+          "count": 18
+        },
+        {
+          "name": "Suez Canal",
+          "count": 15
+        },
+        {
+          "name": "Erie Canal",
+          "count": 13
+        },
+        {
+          "name": "Grand Canal",
+          "count": 11
+        },
+        {
+          "name": "Venice canals",
+          "count": 10
+        },
+        {
+          "name": "Kiel Canal",
+          "count": 8
+        },
+        {
+          "name": "Corinth Canal",
+          "count": 7
+        },
+        {
+          "name": "Amsterdam canals",
+          "count": 6
+        },
+        {
+          "name": "Rideau Canal",
+          "count": 5
+        },
+        {
+          "name": "Welland Canal",
+          "count": 5
+        },
+        {
+          "name": "Manchester Ship Canal",
+          "count": 4
+        },
+        {
+          "name": "Caledonian Canal",
+          "count": 3
+        },
+        {
+          "name": "Canal du Midi",
+          "count": 3
+        },
+        {
+          "name": "Gota Canal",
+          "count": 3
+        },
+        {
+          "name": "Chicago Sanitary Canal",
+          "count": 2
+        },
+        {
+          "name": "Love Canal",
+          "count": 2
+        },
+        {
+          "name": "Intracoastal Waterway",
+          "count": 2
+        },
+        {
+          "name": "St. Lawrence Seaway",
+          "count": 1
+        },
+        {
+          "name": "Cape Cod Canal",
+          "count": 1
+        },
+        {
+          "name": "White Sea Canal",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "ancientcity",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name an ancient city.",
+      "broad": [
+        "city",
+        "history",
+        "ancient"
+      ],
+      "answers": [
+        {
+          "name": "Rome",
+          "count": 18
+        },
+        {
+          "name": "Athens",
+          "count": 15
+        },
+        {
+          "name": "Troy",
+          "count": 13
+        },
+        {
+          "name": "Babylon",
+          "count": 11
+        },
+        {
+          "name": "Pompeii",
+          "count": 10
+        },
+        {
+          "name": "Carthage",
+          "count": 8
+        },
+        {
+          "name": "Sparta",
+          "count": 7
+        },
+        {
+          "name": "Jerusalem",
+          "count": 6
+        },
+        {
+          "name": "Alexandria",
+          "count": 5
+        },
+        {
+          "name": "Memphis",
+          "count": 5
+        },
+        {
+          "name": "Thebes",
+          "count": 4
+        },
+        {
+          "name": "Constantinople",
+          "count": 3,
+          "aliases": [
+            "byzantium"
+          ]
+        },
+        {
+          "name": "Petra",
+          "count": 3
+        },
+        {
+          "name": "Machu Picchu",
+          "count": 3
+        },
+        {
+          "name": "Tenochtitlan",
+          "count": 2
+        },
+        {
+          "name": "Ur",
+          "count": 2
+        },
+        {
+          "name": "Nineveh",
+          "count": 2
+        },
+        {
+          "name": "Persepolis",
+          "count": 1
+        },
+        {
+          "name": "Jericho",
+          "count": 1
+        },
+        {
+          "name": "Mohenjo-daro",
+          "count": 1
+        },
+        {
+          "name": "Angkor",
+          "count": 1
+        },
+        {
+          "name": "Teotihuacan",
+          "count": 1
+        },
+        {
+          "name": "Damascus",
+          "count": 1
+        },
+        {
+          "name": "Ephesus",
+          "count": 1
+        },
+        {
+          "name": "Corinth",
+          "count": 1
+        },
+        {
+          "name": "Delphi",
+          "count": 1
+        },
+        {
+          "name": "Olympia",
+          "count": 1
+        },
+        {
+          "name": "Knossos",
+          "count": 1
+        },
+        {
+          "name": "Mycenae",
+          "count": 1
+        },
+        {
+          "name": "Uruk",
+          "count": 1
+        },
+        {
+          "name": "Timbuktu",
+          "count": 1
+        },
+        {
+          "name": "Chichen Itza",
+          "count": 1
+        },
+        {
+          "name": "Tikal",
+          "count": 1
+        },
+        {
+          "name": "Herculaneum",
+          "count": 1
+        },
+        {
+          "name": "Xi'an",
+          "count": 1
+        },
+        {
+          "name": "Luxor",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "worldwonders",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name one of the Seven Wonders of the World, old or new.",
+      "broad": [
+        "wonder",
+        "building",
+        "place"
+      ],
+      "answers": [
+        {
+          "name": "Great Wall of China",
+          "count": 22
+        },
+        {
+          "name": "Pyramids of Giza",
+          "count": 20,
+          "aliases": [
+            "great pyramid",
+            "pyramids"
+          ]
+        },
+        {
+          "name": "Taj Mahal",
+          "count": 17
+        },
+        {
+          "name": "Machu Picchu",
+          "count": 16
+        },
+        {
+          "name": "Colosseum",
+          "count": 14
+        },
+        {
+          "name": "Petra",
+          "count": 12
+        },
+        {
+          "name": "Christ the Redeemer",
+          "count": 11
+        },
+        {
+          "name": "Chichen Itza",
+          "count": 10
+        },
+        {
+          "name": "Hanging Gardens of Babylon",
+          "count": 9
+        },
+        {
+          "name": "Colossus of Rhodes",
+          "count": 8
+        },
+        {
+          "name": "Lighthouse of Alexandria",
+          "count": 7
+        },
+        {
+          "name": "Statue of Zeus",
+          "count": 6
+        },
+        {
+          "name": "Temple of Artemis",
+          "count": 5
+        },
+        {
+          "name": "Mausoleum at Halicarnassus",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "tallbuilding",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a famous tall building or tower.",
+      "broad": [
+        "building",
+        "tower",
+        "skyscraper"
+      ],
+      "answers": [
+        {
+          "name": "Empire State Building",
+          "count": 22
+        },
+        {
+          "name": "Burj Khalifa",
+          "count": 19
+        },
+        {
+          "name": "Eiffel Tower",
+          "count": 17
+        },
+        {
+          "name": "Willis Tower",
+          "count": 15,
+          "aliases": [
+            "sears tower"
+          ]
+        },
+        {
+          "name": "CN Tower",
+          "count": 13
+        },
+        {
+          "name": "One World Trade Center",
+          "count": 12,
+          "aliases": [
+            "freedom tower"
+          ]
+        },
+        {
+          "name": "Space Needle",
+          "count": 10
+        },
+        {
+          "name": "Petronas Towers",
+          "count": 9
+        },
+        {
+          "name": "Taipei 101",
+          "count": 8
+        },
+        {
+          "name": "Shanghai Tower",
+          "count": 7
+        },
+        {
+          "name": "Chrysler Building",
+          "count": 6
+        },
+        {
+          "name": "Leaning Tower of Pisa",
+          "count": 5
+        },
+        {
+          "name": "Big Ben",
+          "count": 5
+        },
+        {
+          "name": "Burj Al Arab",
+          "count": 4
+        },
+        {
+          "name": "Tokyo Skytree",
+          "count": 4
+        },
+        {
+          "name": "Tokyo Tower",
+          "count": 3
+        },
+        {
+          "name": "Shard",
+          "count": 3
+        },
+        {
+          "name": "Gherkin",
+          "count": 3
+        },
+        {
+          "name": "Stratosphere",
+          "count": 2
+        },
+        {
+          "name": "Marina Bay Sands",
+          "count": 2
+        },
+        {
+          "name": "John Hancock Center",
+          "count": 2
+        },
+        {
+          "name": "Transamerica Pyramid",
+          "count": 2
+        },
+        {
+          "name": "Sky Tower",
+          "count": 1
+        },
+        {
+          "name": "Berlin TV Tower",
+          "count": 1
+        },
+        {
+          "name": "Ostankino Tower",
+          "count": 1
+        },
+        {
+          "name": "Seattle Space Needle",
+          "count": 1
+        },
+        {
+          "name": "Rockefeller Center",
+          "count": 1
+        },
+        {
+          "name": "Lotte World Tower",
+          "count": 1
+        },
+        {
+          "name": "Jin Mao Tower",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "flaganimal",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country with an animal on its flag.",
+      "broad": [
+        "country",
+        "flag",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "Mexico",
+          "count": 18
+        },
+        {
+          "name": "Albania",
+          "count": 16
+        },
+        {
+          "name": "Sri Lanka",
+          "count": 14
+        },
+        {
+          "name": "Bhutan",
+          "count": 13
+        },
+        {
+          "name": "Uganda",
+          "count": 11
+        },
+        {
+          "name": "Ecuador",
+          "count": 10
+        },
+        {
+          "name": "Egypt",
+          "count": 9
+        },
+        {
+          "name": "Zambia",
+          "count": 8
+        },
+        {
+          "name": "Papua New Guinea",
+          "count": 7
+        },
+        {
+          "name": "Dominica",
+          "count": 6
+        },
+        {
+          "name": "Kazakhstan",
+          "count": 6
+        },
+        {
+          "name": "Montenegro",
+          "count": 5
+        },
+        {
+          "name": "Serbia",
+          "count": 4
+        },
+        {
+          "name": "Spain",
+          "count": 4
+        },
+        {
+          "name": "Fiji",
+          "count": 4
+        },
+        {
+          "name": "Kiribati",
+          "count": 3
+        },
+        {
+          "name": "Moldova",
+          "count": 3
+        },
+        {
+          "name": "Zimbabwe",
+          "count": 2
+        },
+        {
+          "name": "Wales",
+          "count": 2
+        },
+        {
+          "name": "Bolivia",
+          "count": 2
+        },
+        {
+          "name": "Guatemala",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "flagcross",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country with a cross on its flag.",
+      "broad": [
+        "country",
+        "flag",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "Switzerland",
+          "count": 24
+        },
+        {
+          "name": "England",
+          "count": 21
+        },
+        {
+          "name": "Denmark",
+          "count": 19
+        },
+        {
+          "name": "Sweden",
+          "count": 17
+        },
+        {
+          "name": "Norway",
+          "count": 15
+        },
+        {
+          "name": "Finland",
+          "count": 13
+        },
+        {
+          "name": "Iceland",
+          "count": 12
+        },
+        {
+          "name": "Greece",
+          "count": 11
+        },
+        {
+          "name": "United Kingdom",
+          "count": 9
+        },
+        {
+          "name": "Scotland",
+          "count": 8
+        },
+        {
+          "name": "Australia",
+          "count": 7
+        },
+        {
+          "name": "New Zealand",
+          "count": 7
+        },
+        {
+          "name": "Tonga",
+          "count": 6
+        },
+        {
+          "name": "Georgia",
+          "count": 5
+        },
+        {
+          "name": "Dominican Republic",
+          "count": 5
+        },
+        {
+          "name": "Jamaica",
+          "count": 4
+        },
+        {
+          "name": "Faroe Islands",
+          "count": 4
+        },
+        {
+          "name": "Malta",
+          "count": 3
+        },
+        {
+          "name": "Burundi",
+          "count": 3
+        },
+        {
+          "name": "Fiji",
+          "count": 3
+        },
+        {
+          "name": "Tuvalu",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "flagsun",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country with a sun on its flag.",
+      "broad": [
+        "country",
+        "flag",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "Japan",
+          "count": 19
+        },
+        {
+          "name": "Argentina",
+          "count": 17
+        },
+        {
+          "name": "Uruguay",
+          "count": 14
+        },
+        {
+          "name": "Philippines",
+          "count": 13
+        },
+        {
+          "name": "Kazakhstan",
+          "count": 11
+        },
+        {
+          "name": "Kyrgyzstan",
+          "count": 9
+        },
+        {
+          "name": "Bangladesh",
+          "count": 8
+        },
+        {
+          "name": "Malawi",
+          "count": 7
+        },
+        {
+          "name": "Rwanda",
+          "count": 6
+        },
+        {
+          "name": "Namibia",
+          "count": 5
+        },
+        {
+          "name": "Taiwan",
+          "count": 5
+        },
+        {
+          "name": "Nepal",
+          "count": 4
+        },
+        {
+          "name": "Antigua and Barbuda",
+          "count": 4
+        },
+        {
+          "name": "Kiribati",
+          "count": 3
+        },
+        {
+          "name": "Macedonia",
+          "count": 3
+        },
+        {
+          "name": "Niger",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "flagstar",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country with a star on its flag.",
+      "broad": [
+        "country",
+        "flag",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "United States",
+          "count": 22
+        },
+        {
+          "name": "China",
+          "count": 20
+        },
+        {
+          "name": "Vietnam",
+          "count": 18
+        },
+        {
+          "name": "Israel",
+          "count": 16
+        },
+        {
+          "name": "Turkey",
+          "count": 14
+        },
+        {
+          "name": "Australia",
+          "count": 13
+        },
+        {
+          "name": "New Zealand",
+          "count": 12
+        },
+        {
+          "name": "Brazil",
+          "count": 11
+        },
+        {
+          "name": "Chile",
+          "count": 9
+        },
+        {
+          "name": "Cuba",
+          "count": 9
+        },
+        {
+          "name": "Pakistan",
+          "count": 8
+        },
+        {
+          "name": "Morocco",
+          "count": 7
+        },
+        {
+          "name": "North Korea",
+          "count": 6
+        },
+        {
+          "name": "Ghana",
+          "count": 6
+        },
+        {
+          "name": "Venezuela",
+          "count": 5
+        },
+        {
+          "name": "Somalia",
+          "count": 5
+        },
+        {
+          "name": "Panama",
+          "count": 4
+        },
+        {
+          "name": "Syria",
+          "count": 4
+        },
+        {
+          "name": "Singapore",
+          "count": 3
+        },
+        {
+          "name": "Bosnia",
+          "count": 3
+        },
+        {
+          "name": "Cameroon",
+          "count": 3
+        },
+        {
+          "name": "Senegal",
+          "count": 2
+        },
+        {
+          "name": "Ethiopia",
+          "count": 2
+        },
+        {
+          "name": "Honduras",
+          "count": 2
+        },
+        {
+          "name": "Puerto Rico",
+          "count": 2
+        },
+        {
+          "name": "Algeria",
+          "count": 2
+        },
+        {
+          "name": "Tunisia",
+          "count": 1
+        },
+        {
+          "name": "Liberia",
+          "count": 1
+        },
+        {
+          "name": "Burkina Faso",
+          "count": 1
+        },
+        {
+          "name": "Djibouti",
+          "count": 1
+        },
+        {
+          "name": "Myanmar",
+          "count": 1
+        },
+        {
+          "name": "Jordan",
+          "count": 1
+        },
+        {
+          "name": "Togo",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "hemisphere",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country in the Southern Hemisphere.",
+      "broad": [
+        "country",
+        "nation"
+      ],
+      "answers": [
+        {
+          "name": "Australia",
+          "count": 24
+        },
+        {
+          "name": "New Zealand",
+          "count": 21
+        },
+        {
+          "name": "Argentina",
+          "count": 19
+        },
+        {
+          "name": "Brazil",
+          "count": 16
+        },
+        {
+          "name": "Chile",
+          "count": 14
+        },
+        {
+          "name": "South Africa",
+          "count": 13
+        },
+        {
+          "name": "Peru",
+          "count": 11
+        },
+        {
+          "name": "Bolivia",
+          "count": 10
+        },
+        {
+          "name": "Paraguay",
+          "count": 9
+        },
+        {
+          "name": "Uruguay",
+          "count": 8
+        },
+        {
+          "name": "Madagascar",
+          "count": 7
+        },
+        {
+          "name": "Indonesia",
+          "count": 6
+        },
+        {
+          "name": "Fiji",
+          "count": 5
+        },
+        {
+          "name": "Zimbabwe",
+          "count": 5
+        },
+        {
+          "name": "Zambia",
+          "count": 4
+        },
+        {
+          "name": "Mozambique",
+          "count": 4
+        },
+        {
+          "name": "Angola",
+          "count": 3
+        },
+        {
+          "name": "Namibia",
+          "count": 3
+        },
+        {
+          "name": "Botswana",
+          "count": 2
+        },
+        {
+          "name": "Tanzania",
+          "count": 2
+        },
+        {
+          "name": "Malawi",
+          "count": 2
+        },
+        {
+          "name": "Lesotho",
+          "count": 2
+        },
+        {
+          "name": "Mauritius",
+          "count": 1
+        },
+        {
+          "name": "Papua New Guinea",
+          "count": 1
+        },
+        {
+          "name": "Samoa",
+          "count": 1
+        },
+        {
+          "name": "Tonga",
+          "count": 1
+        },
+        {
+          "name": "Rwanda",
+          "count": 1
+        },
+        {
+          "name": "Burundi",
+          "count": 1
+        },
+        {
+          "name": "Ecuador",
+          "count": 1
+        },
+        {
+          "name": "Kenya",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "europeisland",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name an island in Europe.",
+      "broad": [
+        "island",
+        "europe"
+      ],
+      "answers": [
+        {
+          "name": "Ireland",
+          "count": 18
+        },
+        {
+          "name": "Great Britain",
+          "count": 16
+        },
+        {
+          "name": "Iceland",
+          "count": 14
+        },
+        {
+          "name": "Sicily",
+          "count": 13
+        },
+        {
+          "name": "Sardinia",
+          "count": 11
+        },
+        {
+          "name": "Corsica",
+          "count": 10
+        },
+        {
+          "name": "Crete",
+          "count": 9
+        },
+        {
+          "name": "Malta",
+          "count": 8
+        },
+        {
+          "name": "Cyprus",
+          "count": 7
+        },
+        {
+          "name": "Mallorca",
+          "count": 6
+        },
+        {
+          "name": "Ibiza",
+          "count": 6
+        },
+        {
+          "name": "Santorini",
+          "count": 5
+        },
+        {
+          "name": "Mykonos",
+          "count": 4
+        },
+        {
+          "name": "Rhodes",
+          "count": 4
+        },
+        {
+          "name": "Corfu",
+          "count": 4
+        },
+        {
+          "name": "Capri",
+          "count": 3
+        },
+        {
+          "name": "Isle of Man",
+          "count": 3
+        },
+        {
+          "name": "Isle of Wight",
+          "count": 2
+        },
+        {
+          "name": "Canary Islands",
+          "count": 2
+        },
+        {
+          "name": "Tenerife",
+          "count": 2
+        },
+        {
+          "name": "Madeira",
+          "count": 2
+        },
+        {
+          "name": "Azores",
+          "count": 2
+        },
+        {
+          "name": "Faroe Islands",
+          "count": 1
+        },
+        {
+          "name": "Gotland",
+          "count": 1
+        },
+        {
+          "name": "Jersey",
+          "count": 1
+        },
+        {
+          "name": "Guernsey",
+          "count": 1
+        },
+        {
+          "name": "Skye",
+          "count": 1
+        },
+        {
+          "name": "Elba",
+          "count": 1
+        },
+        {
+          "name": "Menorca",
+          "count": 1
+        },
+        {
+          "name": "Gran Canaria",
+          "count": 1
+        },
+        {
+          "name": "Lanzarote",
+          "count": 1
+        },
+        {
+          "name": "Svalbard",
+          "count": 1
+        },
+        {
+          "name": "Shetland",
+          "count": 1
+        },
+        {
+          "name": "Orkney",
+          "count": 1
+        },
+        {
+          "name": "Zakynthos",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "caribbeanisland",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name an island in the Caribbean.",
+      "broad": [
+        "island",
+        "caribbean",
+        "beach"
+      ],
+      "answers": [
+        {
+          "name": "Jamaica",
+          "count": 24
+        },
+        {
+          "name": "Cuba",
+          "count": 22
+        },
+        {
+          "name": "Puerto Rico",
+          "count": 19
+        },
+        {
+          "name": "Bahamas",
+          "count": 17
+        },
+        {
+          "name": "Barbados",
+          "count": 16
+        },
+        {
+          "name": "Aruba",
+          "count": 14
+        },
+        {
+          "name": "Bermuda",
+          "count": 13
+        },
+        {
+          "name": "Hispaniola",
+          "count": 11
+        },
+        {
+          "name": "Trinidad",
+          "count": 10
+        },
+        {
+          "name": "Tobago",
+          "count": 9
+        },
+        {
+          "name": "St. Lucia",
+          "count": 8
+        },
+        {
+          "name": "Grenada",
+          "count": 8
+        },
+        {
+          "name": "Antigua",
+          "count": 7
+        },
+        {
+          "name": "St. Thomas",
+          "count": 6
+        },
+        {
+          "name": "St. John",
+          "count": 5
+        },
+        {
+          "name": "St. Croix",
+          "count": 5
+        },
+        {
+          "name": "Turks and Caicos",
+          "count": 4
+        },
+        {
+          "name": "Cayman Islands",
+          "count": 4,
+          "aliases": [
+            "grand cayman"
+          ]
+        },
+        {
+          "name": "Curacao",
+          "count": 4
+        },
+        {
+          "name": "Bonaire",
+          "count": 3
+        },
+        {
+          "name": "Martinique",
+          "count": 3
+        },
+        {
+          "name": "Guadeloupe",
+          "count": 3
+        },
+        {
+          "name": "St. Barts",
+          "count": 2
+        },
+        {
+          "name": "St. Martin",
+          "count": 2
+        },
+        {
+          "name": "Dominica",
+          "count": 2
+        },
+        {
+          "name": "Montserrat",
+          "count": 2
+        },
+        {
+          "name": "Anguilla",
+          "count": 2
+        },
+        {
+          "name": "St. Kitts",
+          "count": 1
+        },
+        {
+          "name": "Nevis",
+          "count": 1
+        },
+        {
+          "name": "Virgin Islands",
+          "count": 1
+        },
+        {
+          "name": "Cozumel",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "asiaisland",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name an island in Asia or the Pacific.",
+      "broad": [
+        "island",
+        "asia",
+        "pacific"
+      ],
+      "answers": [
+        {
+          "name": "Bali",
+          "count": 18
+        },
+        {
+          "name": "Hawaii",
+          "count": 16
+        },
+        {
+          "name": "Fiji",
+          "count": 14
+        },
+        {
+          "name": "Tahiti",
+          "count": 12
+        },
+        {
+          "name": "Japan",
+          "count": 10
+        },
+        {
+          "name": "Taiwan",
+          "count": 9
+        },
+        {
+          "name": "Borneo",
+          "count": 8
+        },
+        {
+          "name": "Sumatra",
+          "count": 7
+        },
+        {
+          "name": "Java",
+          "count": 6
+        },
+        {
+          "name": "Phuket",
+          "count": 5
+        },
+        {
+          "name": "Sri Lanka",
+          "count": 4
+        },
+        {
+          "name": "Okinawa",
+          "count": 4
+        },
+        {
+          "name": "Guam",
+          "count": 3
+        },
+        {
+          "name": "Maldives",
+          "count": 3
+        },
+        {
+          "name": "Philippines",
+          "count": 3
+        },
+        {
+          "name": "Hong Kong",
+          "count": 2
+        },
+        {
+          "name": "Singapore",
+          "count": 2
+        },
+        {
+          "name": "Bora Bora",
+          "count": 2
+        },
+        {
+          "name": "Samoa",
+          "count": 1
+        },
+        {
+          "name": "Tonga",
+          "count": 1
+        },
+        {
+          "name": "New Guinea",
+          "count": 1
+        },
+        {
+          "name": "Hainan",
+          "count": 1
+        },
+        {
+          "name": "Jeju",
+          "count": 1
+        },
+        {
+          "name": "Palawan",
+          "count": 1
+        },
+        {
+          "name": "Boracay",
+          "count": 1
+        },
+        {
+          "name": "Langkawi",
+          "count": 1
+        },
+        {
+          "name": "Penang",
+          "count": 1
+        },
+        {
+          "name": "Koh Samui",
+          "count": 1
+        },
+        {
+          "name": "Easter Island",
+          "count": 1
+        },
+        {
+          "name": "Galapagos",
+          "count": 1
+        },
+        {
+          "name": "Saipan",
+          "count": 1
+        },
+        {
+          "name": "Palau",
+          "count": 1
+        },
+        {
+          "name": "Hokkaido",
+          "count": 1
+        },
+        {
+          "name": "Kyushu",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "usisland",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a famous island in the U.S.",
+      "broad": [
+        "island",
+        "america",
+        "usa"
+      ],
+      "answers": [
+        {
+          "name": "Hawaii",
+          "count": 23,
+          "aliases": [
+            "big island"
+          ]
+        },
+        {
+          "name": "Maui",
+          "count": 21
+        },
+        {
+          "name": "Oahu",
+          "count": 19
+        },
+        {
+          "name": "Kauai",
+          "count": 17
+        },
+        {
+          "name": "Long Island",
+          "count": 15
+        },
+        {
+          "name": "Manhattan",
+          "count": 14
+        },
+        {
+          "name": "Staten Island",
+          "count": 12
+        },
+        {
+          "name": "Alcatraz",
+          "count": 11
+        },
+        {
+          "name": "Ellis Island",
+          "count": 10
+        },
+        {
+          "name": "Key West",
+          "count": 9
+        },
+        {
+          "name": "Martha's Vineyard",
+          "count": 8
+        },
+        {
+          "name": "Nantucket",
+          "count": 7
+        },
+        {
+          "name": "Catalina",
+          "count": 6
+        },
+        {
+          "name": "Mackinac Island",
+          "count": 6
+        },
+        {
+          "name": "Coney Island",
+          "count": 5
+        },
+        {
+          "name": "Hilton Head",
+          "count": 5
+        },
+        {
+          "name": "Padre Island",
+          "count": 4
+        },
+        {
+          "name": "Kodiak",
+          "count": 4
+        },
+        {
+          "name": "Molokai",
+          "count": 3
+        },
+        {
+          "name": "Lanai",
+          "count": 3
+        },
+        {
+          "name": "Galveston",
+          "count": 3
+        },
+        {
+          "name": "Sanibel",
+          "count": 3
+        },
+        {
+          "name": "Amelia Island",
+          "count": 2
+        },
+        {
+          "name": "Block Island",
+          "count": 2
+        },
+        {
+          "name": "Liberty Island",
+          "count": 2
+        },
+        {
+          "name": "Roosevelt Island",
+          "count": 2
+        },
+        {
+          "name": "Fire Island",
+          "count": 1
+        },
+        {
+          "name": "Outer Banks",
+          "count": 1
+        },
+        {
+          "name": "San Juan Islands",
+          "count": 1
+        },
+        {
+          "name": "Marco Island",
+          "count": 1
+        },
+        {
+          "name": "Kiawah",
+          "count": 1
+        },
+        {
+          "name": "Tybee",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "islandgroup",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a group of islands.",
+      "broad": [
+        "islands",
+        "island",
+        "archipelago"
+      ],
+      "answers": [
+        {
+          "name": "Hawaii",
+          "count": 24,
+          "aliases": [
+            "hawaiian islands"
+          ]
+        },
+        {
+          "name": "Philippines",
+          "count": 22
+        },
+        {
+          "name": "Caribbean",
+          "count": 19
+        },
+        {
+          "name": "Bahamas",
+          "count": 17
+        },
+        {
+          "name": "Galapagos",
+          "count": 16
+        },
+        {
+          "name": "Canary Islands",
+          "count": 14
+        },
+        {
+          "name": "Maldives",
+          "count": 13
+        },
+        {
+          "name": "Fiji",
+          "count": 11
+        },
+        {
+          "name": "Japan",
+          "count": 10
+        },
+        {
+          "name": "Indonesia",
+          "count": 9
+        },
+        {
+          "name": "Faroe Islands",
+          "count": 8
+        },
+        {
+          "name": "Azores",
+          "count": 8
+        },
+        {
+          "name": "Cayman Islands",
+          "count": 7
+        },
+        {
+          "name": "Virgin Islands",
+          "count": 6
+        },
+        {
+          "name": "Florida Keys",
+          "count": 5,
+          "aliases": [
+            "the keys"
+          ]
+        },
+        {
+          "name": "Aleutian Islands",
+          "count": 5
+        },
+        {
+          "name": "Channel Islands",
+          "count": 4
+        },
+        {
+          "name": "Falkland Islands",
+          "count": 4
+        },
+        {
+          "name": "Seychelles",
+          "count": 4
+        },
+        {
+          "name": "Cook Islands",
+          "count": 3
+        },
+        {
+          "name": "Solomon Islands",
+          "count": 3
+        },
+        {
+          "name": "Marshall Islands",
+          "count": 3
+        },
+        {
+          "name": "Hebrides",
+          "count": 2
+        },
+        {
+          "name": "Orkney Islands",
+          "count": 2
+        },
+        {
+          "name": "Shetland Islands",
+          "count": 2
+        },
+        {
+          "name": "Balearic Islands",
+          "count": 2
+        },
+        {
+          "name": "Greek Islands",
+          "count": 2
+        },
+        {
+          "name": "Thousand Islands",
+          "count": 1
+        },
+        {
+          "name": "Outer Banks",
+          "count": 1
+        },
+        {
+          "name": "San Juan Islands",
+          "count": 1
+        },
+        {
+          "name": "Aeolian Islands",
+          "count": 1
+        },
+        {
+          "name": "Andaman Islands",
+          "count": 1
+        },
+        {
+          "name": "Svalbard",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "countrycapitalsame",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a country whose capital has the same or nearly the same name.",
+      "broad": [
+        "country",
+        "capital"
+      ],
+      "answers": [
+        {
+          "name": "Mexico",
+          "count": 16
+        },
+        {
+          "name": "Singapore",
+          "count": 14
+        },
+        {
+          "name": "Panama",
+          "count": 13
+        },
+        {
+          "name": "Guatemala",
+          "count": 11
+        },
+        {
+          "name": "Kuwait",
+          "count": 10
+        },
+        {
+          "name": "Luxembourg",
+          "count": 9
+        },
+        {
+          "name": "Brazil",
+          "count": 8
+        },
+        {
+          "name": "Monaco",
+          "count": 7
+        },
+        {
+          "name": "Djibouti",
+          "count": 6
+        },
+        {
+          "name": "Vatican City",
+          "count": 6
+        },
+        {
+          "name": "San Marino",
+          "count": 5
+        },
+        {
+          "name": "Andorra",
+          "count": 4
+        },
+        {
+          "name": "Algeria",
+          "count": 4
+        },
+        {
+          "name": "Tunisia",
+          "count": 4
+        },
+        {
+          "name": "Sao Tome and Principe",
+          "count": 3
+        },
+        {
+          "name": "Guinea-Bissau",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "citynickname",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a city with a well-known nickname.",
+      "broad": [
+        "city",
+        "nickname",
+        "place"
+      ],
+      "answers": [
+        {
+          "name": "New York",
+          "count": 17,
+          "aliases": [
+            "big apple"
+          ]
+        },
+        {
+          "name": "Chicago",
+          "count": 15,
+          "aliases": [
+            "windy city"
+          ]
+        },
+        {
+          "name": "Paris",
+          "count": 13,
+          "aliases": [
+            "city of light"
+          ]
+        },
+        {
+          "name": "Las Vegas",
+          "count": 11,
+          "aliases": [
+            "sin city"
+          ]
+        },
+        {
+          "name": "Los Angeles",
+          "count": 10,
+          "aliases": [
+            "city of angels"
+          ]
+        },
+        {
+          "name": "New Orleans",
+          "count": 8,
+          "aliases": [
+            "big easy"
+          ]
+        },
+        {
+          "name": "Rome",
+          "count": 7,
+          "aliases": [
+            "eternal city"
+          ]
+        },
+        {
+          "name": "Philadelphia",
+          "count": 6,
+          "aliases": [
+            "city of brotherly love"
+          ]
+        },
+        {
+          "name": "San Francisco",
+          "count": 6,
+          "aliases": [
+            "golden gate city"
+          ]
+        },
+        {
+          "name": "Boston",
+          "count": 5,
+          "aliases": [
+            "beantown"
+          ]
+        },
+        {
+          "name": "Detroit",
+          "count": 4,
+          "aliases": [
+            "motor city"
+          ]
+        },
+        {
+          "name": "Nashville",
+          "count": 4,
+          "aliases": [
+            "music city"
+          ]
+        },
+        {
+          "name": "Venice",
+          "count": 3,
+          "aliases": [
+            "floating city"
+          ]
+        },
+        {
+          "name": "Seattle",
+          "count": 3,
+          "aliases": [
+            "emerald city"
+          ]
+        },
+        {
+          "name": "Denver",
+          "count": 2,
+          "aliases": [
+            "mile high city"
+          ]
+        },
+        {
+          "name": "Hollywood",
+          "count": 2,
+          "aliases": [
+            "tinseltown"
+          ]
+        },
+        {
+          "name": "Edinburgh",
+          "count": 2,
+          "aliases": [
+            "auld reekie"
+          ]
+        },
+        {
+          "name": "Kolkata",
+          "count": 2,
+          "aliases": [
+            "city of joy"
+          ]
+        },
+        {
+          "name": "Atlanta",
+          "count": 1,
+          "aliases": [
+            "hotlanta"
+          ]
+        },
+        {
+          "name": "Miami",
+          "count": 1,
+          "aliases": [
+            "magic city"
+          ]
+        },
+        {
+          "name": "Pittsburgh",
+          "count": 1,
+          "aliases": [
+            "steel city"
+          ]
+        },
+        {
+          "name": "Memphis",
+          "count": 1,
+          "aliases": [
+            "bluff city"
+          ]
+        },
+        {
+          "name": "Indianapolis",
+          "count": 1,
+          "aliases": [
+            "indy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "africasights",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name something found in Africa besides animals.",
+      "broad": [
+        "africa",
+        "continent",
+        "place"
+      ],
+      "answers": [
+        {
+          "name": "Sahara Desert",
+          "count": 24
+        },
+        {
+          "name": "Nile River",
+          "count": 21
+        },
+        {
+          "name": "Pyramids",
+          "count": 19
+        },
+        {
+          "name": "Mount Kilimanjaro",
+          "count": 16
+        },
+        {
+          "name": "Victoria Falls",
+          "count": 14
+        },
+        {
+          "name": "Madagascar",
+          "count": 13
+        },
+        {
+          "name": "Lake Victoria",
+          "count": 11
+        },
+        {
+          "name": "Serengeti",
+          "count": 10
+        },
+        {
+          "name": "Congo River",
+          "count": 9
+        },
+        {
+          "name": "Cape of Good Hope",
+          "count": 8
+        },
+        {
+          "name": "Table Mountain",
+          "count": 7
+        },
+        {
+          "name": "Atlas Mountains",
+          "count": 6
+        },
+        {
+          "name": "Sphinx",
+          "count": 5
+        },
+        {
+          "name": "Okavango Delta",
+          "count": 5
+        },
+        {
+          "name": "Ngorongoro Crater",
+          "count": 4
+        },
+        {
+          "name": "Timbuktu",
+          "count": 4
+        },
+        {
+          "name": "Zanzibar",
+          "count": 3
+        },
+        {
+          "name": "Kalahari Desert",
+          "count": 3
+        },
+        {
+          "name": "Great Rift Valley",
+          "count": 2
+        },
+        {
+          "name": "Namib Desert",
+          "count": 2
+        },
+        {
+          "name": "Suez Canal",
+          "count": 2
+        },
+        {
+          "name": "Lake Tanganyika",
+          "count": 2
+        },
+        {
+          "name": "Mount Kenya",
+          "count": 1
+        },
+        {
+          "name": "Marrakech",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "borderstate",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a U.S. state that borders another country.",
+      "broad": [
+        "state",
+        "america",
+        "usa"
+      ],
+      "answers": [
+        {
+          "name": "Texas",
+          "count": 21
+        },
+        {
+          "name": "California",
+          "count": 19
+        },
+        {
+          "name": "Arizona",
+          "count": 17
+        },
+        {
+          "name": "New Mexico",
+          "count": 15
+        },
+        {
+          "name": "Washington",
+          "count": 13
+        },
+        {
+          "name": "Montana",
+          "count": 12
+        },
+        {
+          "name": "North Dakota",
+          "count": 10
+        },
+        {
+          "name": "Minnesota",
+          "count": 9
+        },
+        {
+          "name": "Michigan",
+          "count": 8
+        },
+        {
+          "name": "New York",
+          "count": 7
+        },
+        {
+          "name": "Vermont",
+          "count": 7
+        },
+        {
+          "name": "New Hampshire",
+          "count": 6
+        },
+        {
+          "name": "Maine",
+          "count": 5
+        },
+        {
+          "name": "Idaho",
+          "count": 5
+        },
+        {
+          "name": "Alaska",
+          "count": 4
+        },
+        {
+          "name": "Ohio",
+          "count": 4
+        },
+        {
+          "name": "Pennsylvania",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "coaststate",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a U.S. state on the Atlantic coast.",
+      "broad": [
+        "state",
+        "america",
+        "usa"
+      ],
+      "answers": [
+        {
+          "name": "Florida",
+          "count": 21
+        },
+        {
+          "name": "New York",
+          "count": 18
+        },
+        {
+          "name": "Maine",
+          "count": 16
+        },
+        {
+          "name": "Massachusetts",
+          "count": 13
+        },
+        {
+          "name": "New Jersey",
+          "count": 11
+        },
+        {
+          "name": "North Carolina",
+          "count": 10
+        },
+        {
+          "name": "South Carolina",
+          "count": 8
+        },
+        {
+          "name": "Georgia",
+          "count": 7
+        },
+        {
+          "name": "Virginia",
+          "count": 6
+        },
+        {
+          "name": "Maryland",
+          "count": 5
+        },
+        {
+          "name": "Delaware",
+          "count": 5
+        },
+        {
+          "name": "Connecticut",
+          "count": 4
+        },
+        {
+          "name": "New Hampshire",
+          "count": 3
+        },
+        {
+          "name": "Pennsylvania",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "rivercity",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name a famous city on a river.",
+      "broad": [
+        "city",
+        "river",
+        "place"
+      ],
+      "answers": [
+        {
+          "name": "London",
+          "count": 16
+        },
+        {
+          "name": "Paris",
+          "count": 14
+        },
+        {
+          "name": "New Orleans",
+          "count": 12
+        },
+        {
+          "name": "Cairo",
+          "count": 11
+        },
+        {
+          "name": "Budapest",
+          "count": 10
+        },
+        {
+          "name": "Vienna",
+          "count": 8
+        },
+        {
+          "name": "Prague",
+          "count": 7
+        },
+        {
+          "name": "Rome",
+          "count": 7
+        },
+        {
+          "name": "Cologne",
+          "count": 6
+        },
+        {
+          "name": "Saint Louis",
+          "count": 5
+        },
+        {
+          "name": "Memphis",
+          "count": 4
+        },
+        {
+          "name": "Pittsburgh",
+          "count": 4
+        },
+        {
+          "name": "Portland",
+          "count": 3
+        },
+        {
+          "name": "Shanghai",
+          "count": 3
+        },
+        {
+          "name": "Bangkok",
+          "count": 3
+        },
+        {
+          "name": "Montreal",
+          "count": 2
+        },
+        {
+          "name": "Florence",
+          "count": 2
+        },
+        {
+          "name": "Seville",
+          "count": 2
+        },
+        {
+          "name": "Lisbon",
+          "count": 2
+        },
+        {
+          "name": "Dresden",
+          "count": 1
+        },
+        {
+          "name": "Varanasi",
+          "count": 1
+        },
+        {
+          "name": "Belgrade",
+          "count": 1
+        },
+        {
+          "name": "Bratislava",
+          "count": 1
+        },
+        {
+          "name": "Baghdad",
+          "count": 1
+        },
+        {
+          "name": "Khartoum",
+          "count": 1
+        },
+        {
+          "name": "Kinshasa",
+          "count": 1
+        },
+        {
+          "name": "Manaus",
+          "count": 1
+        },
+        {
+          "name": "Moscow",
+          "count": 1
+        },
+        {
+          "name": "Washington, D.C.",
+          "count": 1
+        },
+        {
+          "name": "Minneapolis",
+          "count": 1
+        },
+        {
+          "name": "Cincinnati",
+          "count": 1
+        },
+        {
+          "name": "Louisville",
+          "count": 1
+        },
+        {
+          "name": "Kansas City",
+          "count": 1
+        },
+        {
+          "name": "Austin",
+          "count": 1
+        },
+        {
+          "name": "Phnom Penh",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "southamericasights",
+      "label": "stray",
+      "level": "hard",
+      "text": "Name something found in South America.",
+      "broad": [
+        "place",
+        "continent"
+      ],
+      "answers": [
+        {
+          "name": "Amazon rainforest",
+          "count": 14,
+          "aliases": [
+            "amazon"
+          ]
+        },
+        {
+          "name": "Andes",
+          "count": 13
+        },
+        {
+          "name": "Machu Picchu",
+          "count": 11
+        },
+        {
+          "name": "Galapagos Islands",
+          "count": 10
+        },
+        {
+          "name": "Angel Falls",
+          "count": 9
+        },
+        {
+          "name": "Iguazu Falls",
+          "count": 8
+        },
+        {
+          "name": "Patagonia",
+          "count": 7
+        },
+        {
+          "name": "Atacama Desert",
+          "count": 7
+        },
+        {
+          "name": "Lake Titicaca",
+          "count": 6
+        },
+        {
+          "name": "Christ the Redeemer",
+          "count": 5
+        },
+        {
+          "name": "Rio de Janeiro",
+          "count": 5
+        },
+        {
+          "name": "Easter Island",
+          "count": 4
+        },
+        {
+          "name": "Amazon River",
+          "count": 4
+        },
+        {
+          "name": "Salar de Uyuni",
+          "count": 4
+        },
+        {
+          "name": "Torres del Paine",
+          "count": 3
+        },
+        {
+          "name": "Aconcagua",
+          "count": 3
+        },
+        {
+          "name": "Tierra del Fuego",
+          "count": 3
+        },
+        {
+          "name": "Llamas",
+          "count": 2
+        },
+        {
+          "name": "Pampas",
+          "count": 2
+        },
+        {
+          "name": "Cape Horn",
+          "count": 2
+        },
+        {
+          "name": "Copacabana",
+          "count": 2
+        },
+        {
+          "name": "Orinoco River",
+          "count": 2
+        },
+        {
+          "name": "Nazca Lines",
+          "count": 1
+        },
+        {
+          "name": "Cusco",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

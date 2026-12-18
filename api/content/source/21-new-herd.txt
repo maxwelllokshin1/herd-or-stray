@@ -1,0 +1,146 @@
+# New herd questions, replacing the ones that moved to stray. Each has a
+# favorite most people land on, but you have to think about which one it is.
+%herd medium
+
+housefire | Name the first thing you'd grab if your house was on fire. | stuff, things, item
+  Pets =dog =cat; Kids =children =family; Phone; Photos =family photos; Wallet; Laptop; Purse; Important papers =documents; Jewelry; Keys; Money; Passport; Medicine; Teddy bear
+
+sneakmovie | Name something people sneak into a movie theater. | food, snack, stuff
+  Candy; Snacks; Soda =drinks; Popcorn; Chips; Water bottle; Fast food =burger; Chocolate; Pizza; Gum; Cookies; Sandwich; Fruit; Wine
+
+soupfind | Name something you'd hate to find in your food at a restaurant. | stuff, things, gross
+  Hair; Bug =fly =cockroach; Fingernail =nail; Bandage =band-aid; Plastic; Glass; Rock; Mouse; Worm; Mold; Gum; Toothpick; Bone; Eyelash
+
+leaveparty | Name a reason you'd leave a party early. | reason, excuse, stuff
+  Tired; Bored; Feeling sick =sick; Work in the morning =early morning; Babysitter =kids; Too loud; Drunk people; Don't know anyone; Ex is there; Fight; Bad music; Cops showed up; Ride is leaving; Curfew
+
+airplaneannoy | Name the most annoying thing on an airplane. | stuff, things, flight
+  Crying baby =baby; Seat kicker =kicking the seat; Small seats =no legroom; Turbulence; Armrest hog; Loud talker; Reclining seat; Bathroom line; Bad food; Snoring; Smelly passenger; Delays; Window shade fights; Middle seat
+
+morningfirst | Name the first thing you do when you get home from work. | stuff, things
+  Take off shoes =shoes off; Change clothes =get comfortable; Eat =snack; Sit down =relax; Check the mail =mail; Use the bathroom; Pet the dog =dog; Shower; Hug the kids; Get a drink; Turn on the TV; Lie down; Start dinner; Check fridge
+
+lazysick | Name something people do when they can't find their phone. | stuff, things
+  Call it =call my phone; Panic; Check pockets; Retrace steps; Check the couch; Ask someone; Use find my phone =find my iphone; Check the car; Yell; Search the house; Check bag; Look under the bed; Give up; Check the fridge
+
+carsing | Name a song people sing in the car. | song, music
+  Bohemian Rhapsody; Don't Stop Believin'; Sweet Caroline; Life Is a Highway; Shake It Off; I Want It That Way; Livin' on a Prayer; Mr. Brightside; Let It Go; Wannabe; Africa; Take Me Home, Country Roads; Shallow; Hey Ya
+
+worstword | Name a word people hate hearing at the dentist. | word, words
+  Cavity; Drill; Root canal; Braces; Floss =flossing; Needle =shot; Extraction =pull; Gum disease; Wisdom teeth; Crown; Filling; Bill; Open wider; Gingivitis
+
+hotelbest | Name the best part of staying in a hotel. | stuff, things
+  Pool; Free breakfast =breakfast; Room service; Clean sheets =made bed; Big bed; Housekeeping =someone else cleans; Hot tub; Little soaps; Mini fridge; View; Quiet; Robe; Gym; Late checkout
+
+breakfastfave | Name the best thing to eat for breakfast on a weekend. | food, breakfast
+  Pancakes; Waffles; Bacon; Eggs; French toast; Omelet; Biscuits and gravy; Breakfast burrito; Cinnamon rolls; Donuts; Bagel; Hash browns; Eggs Benedict; Avocado toast
+
+firstmorning | Name the first thing people check on their phone in the morning. | stuff, app
+  Texts =messages; Time =clock; Email; Weather; Instagram =social media; News; Notifications; Alarm; Calendar; Facebook; TikTok; Bank account; Missed calls; Snapchat
+
+foodcomfort | Name a comfort food. | food, dish
+  Mac and cheese; Pizza; Ice cream; Mashed potatoes; Chicken soup; Grilled cheese; Chocolate; Fried chicken; Meatloaf; Lasagna; Pot pie; Spaghetti; Cookies; Ramen
+
+bestsmell | Name the best smell in the world. | smell, scent
+  Fresh baked cookies =cookies; Coffee; Bread =fresh bread; Rain; Fresh cut grass =grass; Bacon; Flowers =roses; Clean laundry; Baby; Ocean; Popcorn; Christmas tree; Vanilla; Campfire
+
+grossfood | Name a food that kids think is gross but adults love. | food, things, stuff
+  Brussels sprouts; Coffee; Olives; Blue cheese; Mushrooms; Spinach; Asparagus; Liver; Beets; Anchovies; Oysters; Sushi; Spicy food; Black licorice
+
+bucketitem | Name something people do to celebrate a big win. | stuff, things, celebrate
+  Party; Scream =cheer; Dance; Hug; Go out to eat =dinner; High five; Cry; Jump up and down =jump; Pop champagne; Call family; Buy something; Post on social media; Take a picture; Fist pump
+
+sundayplan | Name something people do on a lazy Sunday. | stuff, things
+  Sleep in =sleep; Watch TV =netflix; Nap; Read; Watch football =sports; Go to church; Brunch; Stay in pajamas; Cook; Laundry; Order takeout; Go for a walk; Play video games; Meal prep
+
+bodyache | Name a body part that hurts after a long day. | body, part
+  Feet; Back; Head; Legs; Neck; Shoulders; Knees; Eyes; Hands; Hips; Lower back; Ankles; Wrists; Arms
+
+%herd hard
+
+firstapartment | Name something people forget to buy for their first apartment. | stuff, things, item
+  Toilet paper; Shower curtain; Trash can; Plunger; Cleaning supplies; Can opener; Towels; Light bulbs; Toilet brush; Silverware; Curtains; Salt and pepper; Hangers; Furniture
+
+hospitalwait | Name something people do in a hospital waiting room. | stuff, things, wait
+  Wait; Check phone; Read magazines; Watch TV; Pace; Worry; Pray; Sleep; Get coffee; Cry; Call family; Fill out forms; Talk; Eat vending machine food
+
+cantlivewithout | Name something people say they can't live without. | stuff, things
+  Phone; Coffee; Family; Water; Food; Love; Internet =wifi; Music; Friends; Chocolate; Car; Pets; Air conditioning; Sleep
+
+liar | Name something kids lie about. | stuff, things
+  Brushing teeth; Homework =doing homework; Breaking something; Eating vegetables; Cleaning their room; Where they were; Being sick; Eating candy; Hitting a sibling; Grades; Washing hands; Being tired; Who started it; Going to bed
+
+tooold | Name something you're never too old for. | stuff, things
+  Love; Hugs; Ice cream; Cartoons; Toys; Disney; Birthday cake; Learning; Halloween; Naps; Video games; Adventure; Christmas; Fun
+
+warnlabel | Name something people ignore. | stuff, things
+  Warning labels =warnings; Instructions; Check engine light; Speed limits; Terms and conditions; Doctor's advice; Calls from unknown numbers; Their parents; Alarms; Signs; Emails; Ads; Bills; Spam
+
+firstdatewear | Name something people do to get ready for a first date. | stuff, things, prep
+  Shower; Pick an outfit =get dressed; Do hair; Put on makeup; Shave; Put on perfume =cologne; Brush teeth; Clean the car; Look in the mirror; Practice talking; Get a haircut; Paint nails; Text a friend; Clean the house
+
+worstpacked | Name the worst thing to forget on a camping trip. | stuff, things, gear
+  Tent; Sleeping bag; Food; Water; Matches =lighter; Flashlight; Bug spray; Toilet paper; First aid kit; Map; Pillow; Jacket; Can opener; Sunscreen
+
+scarysound | Name a sound that scares people at night. | sound, noise
+  Creaking floor =creak; Footsteps; Knock at the door =knocking; Scream; Howling; Thunder; Glass breaking; Scratching; Door slamming; Owl hoot; Whispering; Dog barking; Phone ringing; Car alarm
+
+carfirst | Name the first thing people do when they get in a car. | stuff, things, driving
+  Buckle seatbelt =seatbelt; Start the car; Adjust mirrors; Turn on music =radio; Adjust the seat; Lock doors; Plug in phone; Put on sunglasses; Check phone; Set GPS; Turn on AC; Put the key in; Drink coffee; Check gas
+
+vacationback | Name the first thing you do when you get back from vacation. | stuff, things
+  Unpack; Laundry; Sleep; Check the mail =mail; Shower; Pet the dog =pick up pets; Go grocery shopping; Water plants; Eat; Clean the house; Look at photos; Check email; Go back to work; Relax
+
+teenroom | Name something a teenager says to their parents. | phrase, words, saying
+  Whatever; I hate you; You don't understand; Can I have money =money; Leave me alone; I'm not hungry; Can I borrow the car; I'm going out; I'm bored; Fine; It's not fair; Everyone else is going; Nothing; I know
+
+gymexcuse | Name an excuse for skipping the gym. | excuse, reason
+  Too tired =tired; No time =busy; Sore; Weather; Sick; Lazy; Forgot gym clothes; Work; Kids; Hungry; It's too crowded; I'll go tomorrow; Injury; Rest day
+
+partyhost | Name something people do right before guests arrive. | stuff, things
+  Clean; Vacuum; Light candles; Cook; Get dressed; Set the table; Put out snacks; Hide clutter; Take out the trash; Clean the bathroom; Put on music; Shower; Panic; Do hair
+
+wishyouknew | Name something people wish they had learned in school. | stuff, things, subject
+  Taxes; Money management =budgeting; Cooking; How to change a tire; A second language =spanish; Investing; How to do laundry; Credit scores; How to buy a house; First aid; Typing; Coding; How to negotiate; Sign language
+
+bigdaynerves | Name something that can go wrong at a wedding. | stuff, things, problem
+  Rain =bad weather; Someone objects; Bride runs away =runaway bride; Forgotten rings =lost rings; Wardrobe malfunction; Drunk guests; Cake falls; Fight; Someone trips; Late arrival; Groom doesn't show; Bad speech; DJ cancels; Food poisoning
+
+roomclean | Name something people clean only when guests are coming. | stuff, things, chores
+  Bathroom; Guest room; Windows; Floors; Fridge; Couch; Kitchen; Dusting; Carpet; Baseboards; Porch; Car; Mirrors; Closet
+
+bigpurchase2 | Name a reason someone would buy a new phone. | reason, things, stuff
+  Old one broke =cracked screen =broken; New model came out =upgrade; Battery dies fast =battery; Lost it; Too slow; Water damage; Better camera; Out of storage; Contract ended; Stolen; Bored of it; Discount; Dropped it; Gift
+
+trafficstop | Name a reason a police officer might pull someone over. | reason, things, stuff
+  Speeding; Running a red light; Broken taillight; Not wearing a seatbelt; Texting while driving; Expired tags; Rolling a stop sign; Swerving; No headlights; Illegal U-turn; Tailgating; Loud music; Tinted windows; Drunk driving
+
+stayhome | Name a reason someone might cancel plans. | reason, excuse
+  Sick; Tired; Work; Weather; Kids; Car trouble; Forgot; Money; Family emergency; Better plans; Anxiety; Babysitter canceled; Not in the mood; Overslept
+
+worstweather | Name the worst weather for a wedding. | weather, bad weather, storm
+  Rain; Thunderstorm; Snow; Wind; Heat =too hot; Hurricane; Tornado; Hail; Fog; Cold; Humidity; Blizzard; Lightning; Drizzle
+
+grocerysample | Name a free sample you'd get at a warehouse store. | food, sample
+  Cheese; Pizza; Chicken; Sausage; Crackers; Cookies; Juice; Chips; Dip; Coffee; Meatballs; Yogurt; Bread; Ice cream
+
+thermostat | Name something couples fight about in the car. | stuff, things
+  Directions =getting lost; Driving speed =speeding; Music =radio; Temperature =ac; Being late; Parking; Backseat driving; Stopping for food; Bathroom breaks; Gas; Phone use; Kids; Window up or down; Seat position
+
+thanksgivingtalk | Name a topic families argue about at dinner. | topic, stuff
+  Politics; Money; Religion; Sports; Chores; Who's hosting; Grades; Jobs; Relationships; Cooking; Kids; Old grudges; Inheritance; Phones at the table
+
+moviefall | Name something that always happens in a horror movie. | stuff, things
+  Someone splits up =splitting up; Phone won't work =no signal; Car won't start; Jump scare; Someone goes into the basement =basement; Lights go out; Someone trips while running =trip; Killer comes back; Creepy kid; Mirror scare; Door creaks; Someone says I'll be right back; Storm; Nobody believes them
+
+breakup2 | Name something people do after a breakup. | stuff, things
+  Cry; Eat ice cream =ice cream; Watch sad movies; Get a haircut =new haircut; Delete photos; Call friends; Go out; Work out; Block them; Listen to sad songs; Sleep; Move on; Go shopping; Text the ex
+
+firstpay | Name something people splurge on. | stuff, things, purchase
+  Shoes; Clothes; Vacation =travel; Food =eating out; Coffee; Electronics; Jewelry; Purses; Cars; Concert tickets; Spa day; Makeup; Video games; Home decor
+
+offlimits | Name something you'd never lend to a friend. | stuff, things
+  Toothbrush; Money; Car; Underwear; Phone; Credit card; Clothes; House keys; Razor; Shoes; Laptop; Passwords; Retainer
+
+morningwake | Name the worst way to wake up. | stuff, things
+  Alarm clock =alarm; Being late =oversleeping; Cold water; Loud noise; Kids jumping on you; Dog licking you; Phone call; Bad news; Nightmare; Being sick; Smoke alarm; Thunder; Someone yelling; Sun in your eyes

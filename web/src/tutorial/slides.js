@@ -14,7 +14,7 @@
 export const SLIDES = [
   {
     picture: 'welcome.png',
-    title: 'Welcome to Herd or Strayed',
+    title: 'Welcome to Herd or Stray',
     text: "You're a wolf hiding in a sheep's clothes.\n\nEvery day there are 5 new questions. Your answers decide what happens in the meadow.",
   },
   {

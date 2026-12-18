@@ -1,0 +1,224 @@
+# Hard herd, part two.
+%herd hard
+
+worstchore | Name the worst household chore. | chore, chores, housework
+  Cleaning the bathroom =bathroom =toilet; Dishes; Laundry; Vacuuming; Mopping; Dusting; Taking out the trash =trash; Ironing; Cleaning the oven; Folding clothes; Mowing the lawn; Cleaning windows; Cleaning gutters; Making the bed
+
+favchore | Name a chore kids are given. | chore, chores, housework
+  Clean your room =clean room; Make your bed =make bed; Dishes; Take out the trash =trash; Feed the dog =feed pets; Set the table; Laundry; Vacuum; Walk the dog; Dust; Sweep; Fold laundry; Water plants; Rake leaves
+
+sewingkit | Name something you'd find in a sewing kit. | stuff, supplies, things
+  Needle; Thread; Buttons; Scissors; Pins; Thimble; Tape measure; Safety pins; Pin cushion; Seam ripper; Fabric; Chalk; Velcro; Zippers
+
+beforesleep | Name something people check before going to sleep. | stuff, things, night
+  Phone; Alarm =alarm clock; Doors =locks; Lights; Stove; Kids; Windows; Email; Under the bed; Weather; Pets; Social media; Oven; Thermostat
+
+pregame | Name something athletes do before a big game. | stuff, things, sports
+  Stretch; Warm up; Eat; Pray; Listen to music; Sleep; Practice; Drink water; Pep talk; Tape up; Meditate; Visualize; Superstitions; Get dressed
+
+concert | Name something people do at a concert. | stuff, fun, things
+  Sing =sing along; Dance; Scream =cheer; Take videos =record; Take pictures; Drink; Clap; Wave hands; Buy merch =buy shirts; Mosh; Jump; Light up phones; Cry; Crowd surf
+
+bdaycake | Name something written on a birthday cake. | words, writing, text
+  Happy Birthday; Name; Age; Over the hill; Love you; Congratulations; Sweet sixteen; Happy 21st; Best Mom; Best Dad; Cheers; Let's party; Old; Make a wish
+
+knowfirst | Name something you notice first about a person. | stuff, things
+  Smile; Eyes; Hair; Clothes =outfit; Teeth; Height; Voice; Shoes; Face; Body; Smell; Posture; Hands; Attitude
+
+sleepwear | Name something people sleep with. | stuff, things, bed
+  Pillow; Blanket; Teddy bear =stuffed animal; Phone; Spouse =partner; Dog; Cat; Fan; Night light; Socks; Earplugs; Sleep mask; Body pillow; Glass of water
+
+hatewait | Name something people hate waiting for. | stuff, things, wait
+  Food; Doctor; Bus; Traffic light =red light; Package =delivery; Paycheck; Test results; Train; Elevator; Plane; Text back; Download; Coffee; Weekend
+
+lotto | Name something people do to try to get lucky. | luck, stuff, things
+  Rabbit's foot; Cross fingers; Four-leaf clover; Knock on wood; Lucky charm; Wish on a star; Throw a penny in a fountain =penny; Pray; Lucky number; Horseshoe; Wear lucky socks; Blow on dice; Make a wish; Break a wishbone
+
+superstition | Name a superstition. | superstition, luck, belief
+  Black cat; Walking under a ladder =ladder; Breaking a mirror =broken mirror; Friday the 13th =13; Knock on wood; Spilling salt =salt; Opening umbrella inside =umbrella; Four-leaf clover; Step on a crack; Lucky penny; Rabbit's foot; Horseshoe; Wishbone; Bless you
+
+whereparty | Name something people bring to a potluck. | food, dish, stuff
+  Casserole; Salad; Dessert =cookies; Chips and dip =chips; Pasta salad; Deviled eggs; Mac and cheese; Brownies; Potato salad; Chili; Bread =rolls; Fruit salad; Lasagna; Drinks
+
+summercamp | Name something you do at summer camp. | stuff, fun, activity
+  Swim; Canoe; Campfire; Hike; Arts and crafts; Archery; Make friends; Sing songs; Roast marshmallows; Sleep in cabins; Play games; Fish; Write letters home; Horseback riding
+
+shoplift | Name something that gets stolen a lot. | stuff, things, item
+  Car; Phone; Bike; Wallet; Purse; Packages; Identity; Money; Jewelry; Laptop; Pens; Catalytic converter; Lunch; Heart
+
+shower | Name something people do in the shower. | stuff, things
+  Sing; Wash hair; Think; Shave; Cry; Wash body; Brush teeth; Plan their day; Relax; Exfoliate; Listen to music; Talk to themselves; Clean the shower
+
+cartroubles | Name something that goes wrong with a car. | problem, stuff, things
+  Flat tire; Dead battery; Engine trouble; Overheating; Brakes; Out of gas; Check engine light; Alternator; Transmission; Oil leak; Lost keys; Locked out; Broken headlight; Air conditioning
+
+phonebreak | Name a way people break their phone. | stuff, things, accident
+  Drop it; Water =drop in water =toilet; Sit on it; Crack the screen; Throw it; Run it over; Kid breaks it; Dog chews it; Overcharge; Drop in pool; Step on it; Pocket in wash; Hit by ball; Heat
+
+rewards | Name something kids get for good grades. | reward, prize, stuff
+  Money; Ice cream; Toys; Candy; Praise =hugs; Video games; Pizza party; Stickers; Later bedtime; Phone; Trip; Gift card; Dinner out; Honor roll
+
+reasons | Name a reason a kid might get sent to the principal's office. | reason, trouble, stuff
+  Fighting; Talking back =disrespect; Cheating; Bullying; Swearing; Skipping class; Throwing things; Not listening; Running in halls; Stealing; Lying; Chewing gum; Pranks; Phone in class
+
+nervousspeech | Name something people do when giving a speech. | stuff, things
+  Sweat; Shake; Read notes =notes; Make eye contact; Tell a joke; Stutter; Pause; Use hand gestures; Pace; Drink water; Thank people; Clear throat; Forget lines; Say um
+
+mostpopularpet | Name a pet that's easy to take care of. | pet, animal
+  Fish =goldfish; Cat; Hamster; Turtle; Hermit crab; Guinea pig; Rabbit; Snake; Lizard; Bird; Dog; Ant farm; Rock; Snail
+
+bigpet | Name an unusual pet. | pet, animal
+  Snake; Tarantula =spider; Pig; Lizard =iguana; Ferret; Hedgehog; Monkey; Chicken; Goat; Scorpion; Tiger; Axolotl; Sugar glider; Alligator
+
+uniformjob | Name a job that requires working nights. | job, work, career
+  Nurse; Police officer =cop; Security guard; Doctor; Firefighter; Bartender; Truck driver; Baker; Janitor; DJ; Pilot; Taxi driver; Hotel clerk; Emergency dispatcher
+
+jobhands | Name a job where you work with your hands. | job, work, career
+  Carpenter; Mechanic; Plumber; Electrician; Chef =cook; Surgeon; Artist; Construction worker; Hairdresser; Farmer; Massage therapist; Potter; Seamstress; Painter
+
+jobtravel | Name a job that involves a lot of travel. | job, work, career
+  Pilot; Flight attendant; Truck driver; Salesperson; Travel agent; Journalist; Photographer; Consultant; Musician; Athlete; Tour guide; Diplomat; Sailor; Travel blogger
+
+joboutside | Name a job where you work outside. | job, work, career
+  Farmer; Construction worker; Landscaper =gardener; Lifeguard; Mail carrier; Park ranger; Police officer; Roofer; Firefighter; Tour guide; Golf caddy; Fisherman; Lumberjack; Crossing guard
+
+jobdanger | Name a dangerous job. | job, work, career
+  Firefighter; Police officer =cop; Soldier; Miner; Logger =lumberjack; Stuntman; Fisherman; Pilot; Construction worker; Electrician; Window washer; Roofer; Bomb squad; Astronaut
+
+jobstress | Name a job that's stressful. | job, work, career
+  Doctor =surgeon; Nurse; Teacher; Police officer; Air traffic controller; Firefighter; Lawyer; CEO; Pilot; Paramedic; Soldier; Chef; Stockbroker; Waiter
+
+jobpaid | Name a job that pays a lot. | job, work, career
+  Doctor; Lawyer; CEO; Surgeon; Engineer; Pilot; Athlete; Dentist; Actor; Banker; Software developer =programmer; Investment banker; Pharmacist; Anesthesiologist
+
+jobkids | Name a job that involves working with kids. | job, work, career
+  Teacher; Babysitter =nanny; Pediatrician; Daycare worker; Coach; Camp counselor; Principal; Children's librarian; Tutor; Social worker; School nurse; Child psychologist; Bus driver; Clown
+
+jobcar | Name a job where you drive all day. | job, work, career
+  Truck driver; Taxi driver; Bus driver; Delivery driver; Uber driver; Mail carrier; Police officer; Ambulance driver; Chauffeur; Race car driver; Garbage collector; Tow truck driver; Courier; Pizza delivery
+
+jobanimal | Name a job that involves animals. | job, work, career
+  Vet =veterinarian; Zookeeper; Farmer; Dog groomer; Dog walker; Animal trainer; Pet sitter; Marine biologist; Animal control; Rancher; Jockey; Wildlife photographer; Breeder; Beekeeper
+
+jobfun | Name a job that sounds fun. | job, work, career
+  Video game tester; Actor; Ice cream taster; Professional athlete; Travel blogger; Chef; Musician; Zookeeper; Toy tester; Photographer; Astronaut; Dolphin trainer; DJ; Mattress tester
+
+morningperson | Name something early birds do. | stuff, things, morning
+  Exercise =work out; Drink coffee; Watch the sunrise; Eat breakfast; Read the news; Walk the dog; Meditate; Go for a run; Shower; Make lunch; Get to work early; Yoga; Garden; Read
+
+waste | Name something people waste. | stuff, things
+  Time; Money; Food; Water; Paper; Electricity =energy; Gas; Talent; Space; Breath; Plastic; Opportunities; Clothes; Effort
+
+collect | Name something people collect. | collection, stuff, things
+  Stamps; Coins; Cards =baseball cards; Rocks; Shells; Comic books; Records; Dolls; Stuffed animals; Postcards; Magnets; Art; Toy cars; Spoons
+
+garagekeep | Name something people keep in the garage instead of the car. | stuff, things, junk
+  Tools; Boxes; Bikes; Lawn mower; Junk; Freezer; Holiday decorations; Sports equipment; Paint; Workbench; Fridge; Exercise equipment; Old furniture; Gym
+
+reception | Name something that happens at a wedding reception. | stuff, things, party
+  First dance; Toasts =speech; Cut the cake =cake; Bouquet toss; Dancing; Dinner; Garter toss; Open bar; Father-daughter dance; Photos; Thank you speech; Send-off; Conga line; Cake smash
+
+noisy | Name a sound you hear at night. | sound, noise
+  Crickets; Owls; Dogs barking; Wind; Cars; Sirens; Snoring; Rain; Frogs; Clock ticking; House creaking; Coyotes; Neighbors; Fridge humming
+
+seriesstreaming | Name something people binge. | stuff, things
+  TV shows =shows; Netflix; Food; Snacks; Movies; Video games; Books; Podcasts; Candy; Ice cream; Chips; YouTube; Music; Shopping
+
+whispers | Name something people whisper. | words, stuff, things
+  Secrets; I love you; Gossip; Answers; Prayers; Sweet nothings; Jokes; Surprises; Names; Lullabies; Promises; Sorry; Goodnight; Hints
+
+sing | Name a place people sing. | place, location, spot
+  Shower; Car; Church; Karaoke bar =karaoke; Concert; Choir; Birthday party; Stage; Bathroom; School; Kitchen; Musical; Campfire; Stadium
+
+nap | Name a place people take naps. | place, location, spot
+  Couch; Bed; Car; Hammock; Office =desk; Plane; Beach; Recliner; Train; Class; Floor; Park; Library; Church
+
+sadmovie | Name a movie that makes people cry. | movie, film
+  Titanic; The Notebook; Marley and Me; Up; Toy Story 3; Old Yeller; Bambi; The Lion King; Schindler's List; Forrest Gump; Hachi; The Green Mile; Coco; Steel Magnolias
+
+lostitem | Name something you're always looking for. | stuff, things
+  Keys; Phone; Remote; Glasses; Wallet; Socks; Shoes; Pen; Charger; Hair ties; Sunglasses; Purse; Scissors; Tape
+
+anniversaryday | Name something people do on their wedding anniversary. | stuff, things, celebrate
+  Go to dinner =dinner; Exchange gifts =gifts; Take a trip =vacation; Kiss; Renew vows; Watch the wedding video; Celebrate; Buy flowers; Look at photos; Cook a meal; Write a card; Dance; Eat cake
+
+laundromat | Name something people do at the laundromat. | stuff, things
+  Wash clothes =laundry; Fold clothes =fold; Wait; Read; Check phone; Talk; Watch TV; Use the vending machine; Bring quarters; Sort clothes; Dry clothes; Nap; Do homework; People watch
+
+sickcall | Name something that's contagious. | illness, stuff, things
+  Cold; Flu; Yawning; Laughing; Smiles; Lice; Chicken pox; Pink eye; Measles; Strep throat; Bad attitude; Germs; Stomach bug
+
+birthdayget | Name something people get for their birthday besides presents. | stuff, things
+  Cake; Cards; Hugs; Money; Free dessert; Balloons; Party; Older; Phone calls; Wishes; Flowers; Attention; Candles
+
+relaxing | Name something people do to relax. | stuff, things, rest
+  Take a bath =bath; Read; Sleep =nap; Watch TV; Listen to music; Meditate; Yoga; Go for a walk; Get a massage; Drink tea; Exercise; Garden; Fish; Breathe
+
+saturdaymorning | Name a cartoon people watched as kids on Saturday mornings. | cartoon, show, tv
+  Scooby-Doo; Looney Tunes =bugs bunny; Tom and Jerry; The Smurfs =smurfs; SpongeBob; Teenage Mutant Ninja Turtles =ninja turtles; Pokemon; Rugrats; The Flintstones; Garfield; X-Men; Power Rangers; Transformers; DuckTales
+
+amusement | Name something you'd win at a carnival. | prize, stuff, toy
+  Stuffed animal =teddy bear; Goldfish; Balloon; Candy; Toy; Hat; Poster; Mirror; Inflatable; Sunglasses; Plush; Kazoo; Bracelet; Ribbon
+
+ballgame | Name something you'd eat at a baseball game. | food, snack
+  Hot dog; Peanuts; Popcorn; Nachos; Cracker Jack; Pretzel; Hamburger; Sunflower seeds; Cotton candy; Ice cream; Pizza; Soda; Fries; Garlic fries
+
+toolboxother | Name something you'd find in a toolbox other than tools. | stuff, things
+  Nails; Screws; Tape; Batteries; Glue; Bolts; Washers; Wire; Gloves; Pencil; Rags; Zip ties; Sandpaper; Safety glasses
+
+kitchentrash | Name something people throw away too soon. | stuff, things
+  Food; Leftovers; Receipts; Boxes; Instructions; Batteries; Clothes; Toothbrush; Gift cards; Coupons; Mail; Tickets; Bags; Old phones
+
+morningbad | Name something that can ruin your morning. | stuff, things
+  Oversleeping =oversleep; Traffic; No coffee; Spilled coffee; Rain; Bad hair day; Stubbed toe; Burnt toast; Cold shower; Missing the bus; Dead phone; Argument; Lost keys; Flat tire
+
+teacherhate | Name something teachers hate. | stuff, things, school
+  Talking in class =talking; Phones; Gum; Late homework; Cheating; Excuses; Grading; Meetings; Being interrupted; Lying; Tardiness; Low pay; Messy desks; Parents
+
+kidshate | Name a food kids hate. | food, vegetable
+  Broccoli; Brussels sprouts; Spinach; Peas; Liver; Mushrooms; Asparagus; Cauliflower; Fish; Onions; Green beans; Beets; Tomatoes; Olives
+
+grownuplove | Name something adults love that kids hate. | stuff, things
+  Coffee; Vegetables; Naps; Quiet; News; Bedtime; Wine; Cleaning; Black coffee; Spicy food; Classical music; Golf; Opera; Taxes
+
+beforetrip | Name something you do before a long trip. | stuff, things, travel
+  Pack; Check the weather; Get gas; Lock the house; Charge phone; Make a playlist; Print tickets; Hire a pet sitter; Stop the mail; Clean the house; Water plants; Get snacks; Check passport; Exchange money
+
+teethstuck | Name something people have stuck in their teeth. | stuff, things, snack
+  Spinach; Popcorn; Food; Seeds; Meat; Corn; Lettuce; Pepper; Strawberry seeds; Sesame seeds; Parsley; Chicken; Broccoli; Floss
+
+hairsalon | Name something people do at a hair salon. | stuff, things, beauty
+  Get a haircut =cut hair; Color hair =dye; Wash hair; Gossip =talk; Blow dry; Read magazines; Get highlights; Get a perm; Get bangs; Wait; Style; Get a manicure; Tip; Look in mirror
+
+clown | Name something a clown has. | costume, stuff, things
+  Red nose =nose; Big shoes =shoes; Wig =rainbow hair; Makeup =face paint; Balloons; Horn; Flower; Bow tie; Juggling balls; Unicycle; Pie; Squirting flower; Suit; Little car
+
+pirate | Name something a pirate has. | stuff, things, costume
+  Eye patch; Parrot; Ship; Treasure; Sword; Hook; Peg leg; Hat; Map; Flag; Beard; Cannon; Rum; Telescope
+
+wizard | Name something a wizard has. | stuff, things, magic
+  Wand; Hat; Beard; Robe =cloak; Spell book; Staff; Owl; Broom; Crystal ball; Potions; Cat; Cauldron; Magic; Familiar
+
+witch | Name something a witch has. | stuff, things, magic
+  Broom =broomstick; Black cat =cat; Pointy hat =hat; Cauldron; Wand; Spell book; Warts; Potions; Green skin; Crystal ball; Black dress; Long nose; Cackle; Frog
+
+astronaut | Name something an astronaut needs. | stuff, things, gear
+  Space suit =suit; Helmet; Rocket; Oxygen; Food; Water; Training; Gloves; Boots; Radio; Courage; Space station; Tether; Diapers
+
+chef | Name something a chef uses. | stuff, tools, kitchen
+  Knife; Stove; Pan; Pot; Spatula; Apron; Hat; Cutting board; Oven; Spoon; Whisk; Salt; Spices; Recipe
+
+doctor | Name something a doctor carries. | stuff, tools, medical
+  Stethoscope; Clipboard; Pen; Pager; Phone; Badge; Thermometer; Flashlight; Gloves; Reflex hammer; Prescription pad; Lab coat; Mask; Tablet
+
+cowboy | Name something a cowboy has. | stuff, things, costume
+  Hat; Horse; Boots; Lasso =rope; Spurs; Gun; Saddle; Belt buckle; Bandana; Vest; Chaps; Cattle; Guitar; Badge
+
+heroitems | Name something superheroes have. | stuff, things, costume
+  Cape; Mask; Superpowers =powers; Costume =suit; Secret identity; Sidekick; Gadgets; Muscles; Logo; Boots; Archenemy =villain; Hideout; Belt; Shield
+
+sciencefair | Name something you'd see at a science fair. | project, stuff, things
+  Volcano; Poster board =posters; Plants; Robots; Judges; Experiments; Ribbons; Batteries; Potato clock; Solar system model; Crystals; Magnets; Slime; Trophies
+
+morningcoffee | Name a reason people drink coffee. | reason, stuff
+  Wake up =energy; Taste; Habit; Warmth; Stay awake; Focus; Social; Addiction; Headache; Breakfast; Smell; Studying; Keep warm; Work

@@ -1,0 +1,125 @@
+# Medium stray: geography. Many valid answers with a long tail.
+%stray medium
+
+asia | Name a country in Asia. | asia, country, continent
+  China; Japan; India; South Korea =korea; Thailand; Vietnam; Philippines; Indonesia; Malaysia; Singapore; Pakistan; North Korea; Nepal; Bangladesh; Sri Lanka; Mongolia; Cambodia; Laos; Myanmar =burma; Afghanistan; Kazakhstan; Taiwan; Bhutan; Uzbekistan; Saudi Arabia; Iran; Iraq; Israel; Jordan; Syria; Lebanon; Turkey; Kuwait; Qatar; Oman; Yemen; United Arab Emirates =uae; Brunei; Maldives; Tajikistan; Kyrgyzstan; Turkmenistan; Timor-Leste =east timor
+
+southamerica | Name a country in South America. | south america, country, continent
+  Brazil; Argentina; Colombia; Peru; Chile; Venezuela; Ecuador; Bolivia; Uruguay; Paraguay; Guyana; Suriname; French Guiana
+
+usstate | Name a U.S. state. | state, america, usa
+  California; Texas; Florida; New York; Hawaii; Alaska; Washington; Ohio; Georgia; Colorado; Arizona; Nevada; Michigan; Illinois; Pennsylvania; Oregon; Utah; Massachusetts; Virginia; North Carolina; Tennessee; Louisiana; New Jersey; Montana; Idaho; Wyoming; Maine; Vermont; New Hampshire; Kentucky; Alabama; Mississippi; Arkansas; Missouri; Iowa; Kansas; Nebraska; Oklahoma; Minnesota; Wisconsin; Indiana; South Carolina; West Virginia; Maryland; Delaware; Connecticut; Rhode Island; New Mexico; North Dakota; South Dakota
+
+sea | Name an ocean or a sea. | water, ocean, sea
+  Pacific; Atlantic; Indian Ocean =indian; Arctic; Southern Ocean =antarctic; Mediterranean =mediterranean sea; Caribbean =caribbean sea; Red Sea; Dead Sea; Black Sea; Caspian Sea; North Sea; Baltic Sea; Arabian Sea; South China Sea; Sea of Japan; Aegean Sea; Adriatic Sea; Coral Sea; Bering Sea; Tasman Sea; Irish Sea; Sargasso Sea; Yellow Sea
+
+river | Name a river. | river, water, stream
+  Nile; Amazon; Mississippi; Thames; Danube; Yangtze; Rhine; Ganges; Seine; Colorado; Missouri; Hudson; Rio Grande; Mekong; Volga; Tigris; Euphrates; Congo; Zambezi; Niger; Yellow River; Columbia; Ohio; Jordan; Tiber; Po; Loire; Indus; St. Lawrence =saint lawrence; Potomac; Delaware; Yukon; Elbe
+
+mountain | Name a famous mountain. | mountain, hill, peak
+  Mount Everest =everest; Kilimanjaro; Mount Fuji =fuji; K2; Matterhorn; Mont Blanc; Mount Rushmore =rushmore; Denali =mount mckinley; Mount Olympus =olympus; Mount Vesuvius =vesuvius; Mount Kenya; Mount Etna =etna; Mount Rainier =rainier; Mount St. Helens =st helens; Aconcagua; Pikes Peak; Mount Sinai; Ben Nevis; Mount Kosciuszko; Table Mountain; Annapurna; Mount Elbrus =elbrus; Half Dome; Sugarloaf Mountain; Mount Whitney
+
+island | Name an island. | island, land, beach
+  Hawaii; Jamaica; Iceland; Madagascar; Ireland; Cuba; Bali; Sicily; Tahiti; Puerto Rico; Bermuda; Fiji; Sri Lanka; Australia; Japan; New Zealand; Borneo; Sardinia; Crete; Corsica; Malta; Cyprus; Long Island; Manhattan; Maui; Galapagos; Easter Island; Isle of Man; Tasmania; Java; Sumatra; Santorini; Capri; Martha's Vineyard; Nantucket; Barbados; Aruba; Mallorca =majorca; Ibiza
+
+desert | Name a desert. | desert, sand, dry
+  Sahara; Gobi; Mojave; Kalahari; Atacama; Sonoran; Arabian; Antarctica =antarctic; Death Valley; Namib; Great Victoria; Thar; Chihuahuan; Great Basin; Patagonian; Syrian; Painted Desert; Negev; Taklamakan; Simpson; Karakum; Arctic
+
+europecity | Name a city in Europe. | city, europe, capital
+  Paris; London; Rome; Berlin; Madrid; Barcelona; Amsterdam; Vienna; Prague; Venice; Athens; Lisbon; Dublin; Brussels; Munich; Milan; Florence; Copenhagen; Stockholm; Oslo; Helsinki; Budapest; Warsaw; Zurich; Geneva; Edinburgh; Manchester; Lyon; Marseille; Nice; Seville; Naples; Hamburg; Krakow; Moscow; Istanbul; Monaco; Porto; Salzburg; Bruges
+
+asiacity | Name a city in Asia. | city, asia, capital
+  Tokyo; Beijing; Shanghai; Hong Kong; Seoul; Bangkok; Singapore; Mumbai =bombay; Delhi =new delhi; Dubai; Kyoto; Osaka; Manila; Jakarta; Kuala Lumpur; Hanoi; Ho Chi Minh City =saigon; Taipei; Kathmandu; Karachi; Dhaka; Kolkata =calcutta; Bangalore =bengaluru; Shenzhen; Guangzhou; Busan; Phnom Penh; Colombo; Doha; Abu Dhabi; Tehran; Baghdad; Riyadh; Jerusalem; Tel Aviv; Beirut; Macau; Chennai; Lahore; Ulaanbaatar
+
+uscity | Name a big city in the United States. | city, america, usa
+  New York =new york city =nyc; Los Angeles =la; Chicago; Houston; Miami; San Francisco; Seattle; Boston; Dallas; Philadelphia; Las Vegas =vegas; Atlanta; Denver; Phoenix; San Diego; Washington, D.C. =dc =washington dc; Austin; Nashville; New Orleans; Detroit; Portland; Minneapolis; San Antonio; Orlando; Baltimore; Pittsburgh; Cleveland; St. Louis =saint louis; Kansas City; Salt Lake City; Charlotte; Indianapolis; Columbus; Honolulu; Sacramento; Milwaukee; Tampa; Memphis
+
+landmark | Name a famous landmark. | building, place, monument
+  Eiffel Tower; Statue of Liberty; Great Wall of China =great wall; Pyramids =pyramids of giza; Big Ben; Taj Mahal; Colosseum =coliseum; Golden Gate Bridge; Leaning Tower of Pisa =tower of pisa; Mount Rushmore; Stonehenge; Machu Picchu; Sydney Opera House =opera house; Christ the Redeemer; Grand Canyon; Empire State Building; Niagara Falls; Acropolis =parthenon; Petra; Angkor Wat; Sphinx; Buckingham Palace; Kremlin; Burj Khalifa; Times Square; Hollywood sign; Space Needle; Gateway Arch; Louvre; Notre Dame; Sagrada Familia; Chichen Itza; Tower Bridge; Brandenburg Gate; Arc de Triomphe
+
+bordergermany | Name a country that borders Germany. | country, europe, neighbor
+  France; Poland; Austria; Switzerland; Netherlands =holland; Belgium; Denmark; Czech Republic =czechia; Luxembourg
+
+canada | Name a city in Canada. | city, canada, province
+  Toronto; Vancouver; Montreal; Ottawa; Calgary; Edmonton; Quebec City =quebec; Winnipeg; Halifax; Victoria; Saskatoon; Regina; Hamilton; Kelowna; St. John's =saint johns; Banff; Whistler; Niagara Falls; London; Kingston; Windsor; Charlottetown; Fredericton; Yellowknife; Whitehorse; Moncton; Mississauga; Thunder Bay
+
+australia | Name a city in Australia. | city, australia, town
+  Sydney; Melbourne; Brisbane; Perth; Adelaide; Canberra; Darwin; Hobart; Gold Coast; Cairns; Newcastle; Alice Springs; Townsville; Geelong; Wollongong; Byron Bay; Ballarat; Toowoomba; Launceston; Bendigo
+
+mexico | Name a city in Mexico. | city, mexico, town
+  Mexico City; Cancun; Tijuana; Guadalajara; Monterrey; Acapulco; Puerto Vallarta; Cabo San Lucas =cabo; Oaxaca; Puebla; Merida; Playa del Carmen; Tulum; Veracruz; Chihuahua; Juarez =ciudad juarez; Mazatlan; Ensenada; Leon; Queretaro; San Miguel de Allende; Cozumel; Durango; Morelia
+
+france | Name a city in France. | city, france, town
+  Paris; Lyon; Marseille; Nice; Bordeaux; Toulouse; Strasbourg; Lille; Nantes; Cannes; Montpellier; Avignon; Reims; Rouen; Grenoble; Versailles; Dijon; Le Mans; Calais; Saint-Tropez =st tropez; Rennes; Normandy; Chamonix; Biarritz; Orleans; Annecy; Toulon
+
+spain | Name a city in Spain. | city, spain, town
+  Madrid; Barcelona; Seville =sevilla; Valencia; Granada; Malaga; Bilbao; Ibiza; Toledo; Cordoba; Salamanca; Pamplona; San Sebastian; Zaragoza; Palma; Alicante; Cadiz; Marbella; Murcia; Santiago de Compostela; Segovia; Tenerife; Benidorm
+
+germany | Name a city in Germany. | city, germany, town
+  Berlin; Munich; Hamburg; Frankfurt; Cologne =koln; Stuttgart; Dresden; Dusseldorf; Leipzig; Nuremberg; Bonn; Heidelberg; Bremen; Hanover; Dortmund; Essen; Potsdam; Freiburg; Augsburg; Mainz; Wiesbaden; Kiel; Rostock; Weimar
+
+japan | Name a city in Japan. | city, japan, town
+  Tokyo; Kyoto; Osaka; Hiroshima; Nagasaki; Yokohama; Sapporo; Kobe; Nagoya; Nara; Fukuoka; Okinawa; Sendai; Kawasaki; Hakone; Nikko; Kanazawa; Kamakura; Hakodate; Chiba
+
+ukcity | Name a city in the United Kingdom. | city, england, britain
+  London; Manchester; Liverpool; Edinburgh; Birmingham; Glasgow; Oxford; Cambridge; Bristol; Leeds; Cardiff; Belfast; Newcastle; Bath; York; Brighton; Sheffield; Nottingham; Aberdeen; Southampton; Leicester; Coventry; Plymouth; Dundee; Canterbury; Swansea; Inverness
+
+islandcountry | Name a country that's an island. | island, country, nation
+  Japan; Iceland; Madagascar; Ireland; Cuba; Jamaica; New Zealand; Sri Lanka; Philippines; Indonesia; Australia; United Kingdom =uk =great britain; Fiji; Malta; Cyprus; Taiwan; Bahamas; Barbados; Maldives; Singapore; Mauritius; Haiti; Dominican Republic; Trinidad and Tobago; Samoa; Tonga; Seychelles; Bahrain; Papua New Guinea; Saint Lucia; Grenada; Palau; Vanuatu
+
+flagstars | Name a country with a red and white flag. | country, flag, nation
+  Canada; Japan; Switzerland; Denmark; Poland; Austria; Indonesia; Monaco; Peru; Turkey; Tunisia; Lebanon; Latvia; Singapore; Georgia; Bahrain; Qatar; Malta; Tonga
+
+landlocked | Name a country with no coastline. | country, landlocked, nation
+  Switzerland; Austria; Mongolia; Nepal; Bolivia; Paraguay; Hungary; Czech Republic =czechia; Afghanistan; Kazakhstan; Ethiopia; Uganda; Zambia; Zimbabwe; Chad; Mali; Niger; Rwanda; Luxembourg; Slovakia; Serbia; Belarus; Laos; Bhutan; Botswana; Lesotho; Liechtenstein; Andorra; Vatican City; San Marino; Malawi; Burundi; South Sudan; Uzbekistan; Armenia; Moldova
+
+stan | Name a country whose name ends in "stan". | country, asia, nation
+  Pakistan; Afghanistan; Kazakhstan; Uzbekistan; Turkmenistan; Kyrgyzstan; Tajikistan; Kurdistan; Tatarstan; Dagestan; Balochistan; Hindustan; Waziristan
+
+mcountry | Name a country that starts with M. | country, nation
+  Mexico; Morocco; Madagascar; Malaysia; Mongolia; Mali; Malta; Monaco; Mozambique; Myanmar; Maldives; Mauritius; Malawi; Mauritania; Moldova; Montenegro; Micronesia; Marshall Islands; Macedonia =north macedonia
+
+scountry | Name a country that starts with S. | country, nation
+  Spain; Sweden; Switzerland; South Africa; Scotland; Saudi Arabia; Singapore; South Korea; Sri Lanka; Somalia; Sudan; South Sudan; Senegal; Syria; Serbia; Slovakia; Slovenia; Samoa; San Marino; Seychelles; Sierra Leone; Suriname; Solomon Islands; Saint Lucia; Sao Tome and Principe
+
+bcountry | Name a country that starts with B. | country, nation
+  Brazil; Belgium; Bolivia; Bangladesh; Bahamas; Bulgaria; Belarus; Barbados; Bhutan; Botswana; Belize; Bosnia and Herzegovina =bosnia; Bahrain; Benin; Brunei; Burundi; Burkina Faso; Burma
+
+ccountry | Name a country that starts with C. | country, nation
+  Canada; China; Chile; Colombia; Cuba; Croatia; Costa Rica; Cambodia; Cameroon; Czech Republic =czechia; Congo; Cyprus; Chad; Comoros; Cape Verde; Central African Republic
+
+citizenship | Name a nationality. | nationality, people, country
+  American; Canadian; Mexican; British; French; German; Italian; Spanish; Chinese; Japanese; Korean; Indian; Brazilian; Russian; Irish; Australian; Greek; Egyptian; Swedish; Dutch; Polish; Portuguese; Turkish; Thai; Vietnamese; Filipino; Nigerian; Kenyan; Argentinian =argentine; Peruvian; Cuban; Jamaican; Norwegian; Danish; Swiss; Scottish; Welsh; Israeli; Iranian
+
+currency | Name a currency. | money, cash, currency
+  Dollar; Euro; Pound =pound sterling; Yen; Peso; Rupee; Yuan =renminbi; Franc; Ruble =rouble; Won; Real; Krona; Krone; Rand; Lira; Dinar; Baht; Shekel; Dirham; Ringgit; Rupiah; Zloty; Forint; Dong; Riyal; Bitcoin; Mark; Drachma; Shilling; Naira
+
+oceania | Name a country in Oceania. | country, island, nation
+  Australia; New Zealand; Fiji; Papua New Guinea; Samoa; Tonga; Vanuatu; Solomon Islands; Kiribati; Micronesia; Palau; Tuvalu; Nauru; Marshall Islands
+
+lake | Name a lake. | lake, water, pond
+  Lake Superior =superior; Lake Michigan =michigan; Lake Erie =erie; Lake Ontario =ontario; Lake Huron =huron; Lake Tahoe =tahoe; Lake Victoria =victoria; Loch Ness; Lake Titicaca =titicaca; Lake Baikal =baikal; Great Salt Lake; Lake Geneva; Lake Como =como; Lake Placid; Crater Lake; Lake Tanganyika; Lake Malawi; Lake Louise; Lake Champlain; Lake Okeechobee; Lake Mead; Lake Powell; Lake Garda; Lake Winnipeg; Caspian Sea
+
+waterfall | Name a place famous for its waterfall. | waterfall, water, place
+  Niagara Falls =niagara; Victoria Falls; Angel Falls; Iguazu Falls =iguacu; Yosemite Falls; Multnomah Falls; Gullfoss; Skogafoss; Seljalandsfoss; Plitvice Lakes; Havasu Falls; Kaieteur Falls; Sutherland Falls; Rhine Falls; Jog Falls; Dettifoss; Burney Falls; Bridalveil Fall; Horseshoe Falls; Tugela Falls
+
+nationalpark | Name a national park. | park, nature, outdoors
+  Yellowstone; Yosemite; Grand Canyon; Zion; Glacier; Rocky Mountain; Arches; Everglades; Great Smoky Mountains =smoky mountains; Acadia; Olympic; Grand Teton; Joshua Tree; Bryce Canyon; Sequoia; Death Valley; Denali; Banff; Jasper; Kruger; Serengeti; Redwood; Mount Rainier; Shenandoah; Badlands; Big Bend; Canyonlands; Hawaii Volcanoes; Torres del Paine; Fiordland
+
+castle | Name a famous palace or castle. | castle, palace, building
+  Buckingham Palace; Versailles =palace of versailles; Neuschwanstein; Windsor Castle; Edinburgh Castle; Alhambra; Kremlin; Forbidden City; Hampton Court; Schonbrunn; Prague Castle; Balmoral; Blarney Castle; Himeji Castle; Tower of London; Kensington Palace; Peterhof; Topkapi Palace; Bran Castle =dracula's castle; Hearst Castle; Cinderella Castle; Chambord; Potala Palace; Warwick Castle
+
+safari | Name an animal you'd see on an African safari. | animal, wildlife, safari
+  Lion; Elephant; Giraffe; Zebra; Rhino =rhinoceros; Hippo =hippopotamus; Cheetah; Leopard; Buffalo =water buffalo; Gazelle; Hyena; Wildebeest =gnu; Crocodile; Warthog; Antelope; Baboon; Ostrich; Meerkat; Impala; Flamingo; Vulture; Jackal; Gorilla; Chimpanzee; Wild dog; Kudu; Eland; Mongoose; Springbok; Oryx
+
+famousstreet | Name a famous street or road. | street, road, place
+  Broadway; Wall Street; Fifth Avenue; Hollywood Boulevard =hollywood walk of fame; Route 66; Abbey Road; Champs-Elysees; Bourbon Street; Lombard Street; Las Vegas Strip =the strip; Sunset Boulevard; Rodeo Drive; Pennsylvania Avenue; Baker Street; Downing Street; Oxford Street; Park Avenue; Bond Street; Penny Lane; Las Ramblas; Michigan Avenue; Beale Street; Haight-Ashbury; Main Street
+
+volcano | Name a volcano. | volcano, mountain, lava
+  Mount Vesuvius =vesuvius; Mount St. Helens =st helens; Mount Etna =etna; Mount Fuji =fuji; Kilauea; Mauna Loa; Krakatoa; Mount Pinatubo =pinatubo; Yellowstone; Eyjafjallajokull; Mount Kilimanjaro =kilimanjaro; Stromboli; Popocatepetl; Mount Rainier =rainier; Mauna Kea; Cotopaxi; Mount Tambora =tambora; Mount Pelee; Mount Hood; Mount Shasta; Hekla; Mount Erebus; Paricutin; Santorini
+
+famousbeach | Name a famous beach. | beach, sand, shore
+  Waikiki; Copacabana; Bondi Beach =bondi; Miami Beach =south beach; Venice Beach; Malibu; Santa Monica; Myrtle Beach; Daytona Beach; Clearwater; Ipanema; Cancun; Huntington Beach; Virginia Beach; Seven Mile Beach; Whitehaven Beach; Omaha Beach; Long Beach; Laguna Beach; Pebble Beach; Coney Island; Cape Cod; Outer Banks; Maya Bay; Navagio; Pink Sands; Grace Bay
+
+famousbridge | Name a famous bridge. | bridge, structure, road
+  Golden Gate Bridge =golden gate; Brooklyn Bridge; London Bridge; Tower Bridge; Sydney Harbour Bridge =harbour bridge =sydney harbor bridge; Rialto Bridge; Ponte Vecchio; Bridge of Sighs; Charles Bridge; Mackinac Bridge; Chesapeake Bay Bridge; Bay Bridge; George Washington Bridge; Akashi Kaikyo Bridge; Millau Viaduct; Verrazzano Bridge; Seven Mile Bridge; Pont Neuf; Pont Alexandre III; Confederation Bridge; Manhattan Bridge; Tacoma Narrows Bridge

@@ -10,11 +10,22 @@
 //   preview <day>   print the link to play a scheduled day on your phone
 //   report [day]    after the day: misses, timeouts, and whether the next week is ready
 //   tick            publish/close/plan now instead of waiting for the minute timer
+//   learn [--dry]   add answers that enough players typed (the server does this every hour);
+//                   --dry only shows what it would add
+//   learned [days]  answers learned from players in the last 7 (or n) days, with the command to remove each
+//   unlearn <prompt> <answer>
+//                   remove a learned answer for good (it's never learned again)
+//   diagnose [--send]
+//                   the daily Discord report: prints it, or posts it with --send
+//                   (on the server, deploy/diagnose.sh runs this every morning)
 import { pool, withTx } from '../src/db.js'
 import { addDays, gameDay, isDay } from '../src/daily/clock.js'
 import { MANUAL_CHECKS, checkPrompt, planDays, readBank, readBlocked, syncBank } from '../src/daily/content.js'
 import { migrate } from '../src/setup.js'
 import { tick } from '../src/daily/service.js'
+import { learnAnswers, listLearned, unlearnAnswer, unlearnCommand } from '../src/daily/learn.js'
+import { formatReport, gatherReport } from '../src/ops/report.js'
+import { sendDiscord } from '../src/ops/discord.js'
 
 const [cmd, ...args] = process.argv.slice(2)
 const days = (list) => {
@@ -140,8 +151,32 @@ try {
     case 'tick':
       console.log((await tick()).join('\n') || 'nothing to do')
       break
+    case 'learn':
+      console.log((await learnAnswers({ dryRun: args.includes('--dry') })).join('\n') || 'nothing new to learn')
+      break
+    case 'learned': {
+      const list = await listLearned(Number(args[0]) || 7)
+      if (!list.length) console.log('nothing learned in that time')
+      for (const a of list) {
+        console.log(`${a.learned_at.toISOString().slice(0, 16).replace('T', ' ')}  ${a.prompt_id}: "${a.name}" (${a.players ?? '?'} players, count ${a.count})`)
+        console.log(`    ${a.text}\n    remove: ${unlearnCommand(a.prompt_id, a.name)}`)
+      }
+      break
+    }
+    case 'unlearn':
+      if (args.length < 2) fail('Usage: unlearn <prompt id> <answer>')
+      console.log(await unlearnAnswer(args[0], args.slice(1).join(' ')))
+      break
+    case 'diagnose': {
+      const text = formatReport(await gatherReport())
+      if (args.includes('--send')) {
+        if (!(await sendDiscord(text))) process.exitCode = 1
+        else console.log('sent to Discord')
+      } else console.log(text)
+      break
+    }
     default:
-      console.log('Commands: check, sync, plan [--redo], show [day], preview <day>, report [day], tick')
+      console.log('Commands: check, sync, plan [--redo], show [day], preview <day>, report [day], tick, learn [--dry], learned [days], unlearn <prompt> <answer>, diagnose [--send]')
   }
 } catch (err) {
   console.error(err.message)

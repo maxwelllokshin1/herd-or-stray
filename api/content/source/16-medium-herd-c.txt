@@ -1,0 +1,158 @@
+# Medium herd, part three.
+%herd medium
+
+chipflavor | Name a flavor of chips. | flavor, chips, snack
+  Barbecue =bbq; Sour cream and onion; Salt and vinegar; Plain =original =salted; Cheddar =cheese; Jalapeno; Ranch; Sweet chili; Dill pickle; Buffalo; Salsa; Nacho cheese; Honey barbecue; Ketchup
+
+donut | Name a kind of donut. | donut, pastry, dessert
+  Glazed; Chocolate; Jelly =jelly filled; Boston cream; Sprinkle; Powdered; Cinnamon sugar; Maple; Old-fashioned; Cruller; Bear claw; Long john; Strawberry frosted; Apple fritter
+
+milkshake | Name a milkshake flavor. | flavor, milkshake, drink
+  Chocolate; Vanilla; Strawberry; Cookies and cream =oreo; Banana; Peanut butter; Mint; Coffee; Caramel; Salted caramel; Malt; Cherry; Birthday cake; Pumpkin
+
+bagel | Name something you put on a bagel. | topping, spread, food
+  Cream cheese; Butter; Lox =smoked salmon; Peanut butter; Jam; Egg; Cheese; Avocado; Bacon; Tomato; Onion; Honey; Nutella; Everything seasoning
+
+hotpepper | Name a type of hot sauce or spicy pepper. | pepper, spice, sauce
+  Jalapeno; Habanero; Sriracha; Tabasco; Cayenne; Ghost pepper; Chipotle; Serrano; Carolina Reaper; Scotch bonnet; Poblano; Buffalo; Frank's; Cholula
+
+milktype | Name a type of milk. | milk, drink, dairy
+  Whole milk =whole; Skim =fat-free; Chocolate milk; 2% =two percent; Almond milk; Oat milk; Soy milk; Goat milk; Coconut milk; Strawberry milk; Lactose-free; Buttermilk; Rice milk; Condensed milk
+
+
+pickyeater | Name a food picky eaters like. | food, dish
+  Chicken nuggets =nuggets; Pizza; Mac and cheese; French fries; Plain pasta; Grilled cheese; Hot dogs; Cereal; Peanut butter and jelly; Bread; Rice; Cheese; Crackers; Apples
+
+sleepawaycamp | Name something you'd find at a sleepaway camp. | stuff, things
+  Cabins; Bunk beds; Campfire; Lake; Canoes; Counselors; Mess hall; Trails; Archery range; Tents; Flagpole; Pool; Arts and crafts; Mosquitoes
+
+sockdrawer | Name something you'd find in a sock drawer besides socks. | stuff, things
+  Underwear; Money; Jewelry; Letters; Candy; Watch; Keys; Belt; Tights; Gloves; Photos; Lint; Ties; Receipts
+
+nightstand | Name something you'd find on a nightstand. | stuff, things
+  Lamp; Alarm clock =clock; Phone; Book; Glasses; Water; Charger; Tissues; Remote; Lotion; Picture frame; Jewelry; Medicine; Candle
+
+backseat | Name something kids do in the back seat of a car. | stuff, things
+  Sleep; Fight; Play games; Watch movies; Ask "are we there yet" =are we there yet; Kick the seat; Eat snacks; Sing; Look out the window; Read; Cry; Spill drinks; Play on a tablet; Make a mess
+
+coffeenotcoffee | Name something you'd order at a coffee shop besides coffee. | drink, food, order
+  Tea; Muffin; Bagel; Croissant; Hot chocolate; Smoothie; Scone; Sandwich; Cookie; Water; Juice; Cake pop; Danish; Chai
+
+firstcar | Name something people put in their car to make it nicer. | stuff, things
+  Air freshener; Seat covers; Phone holder; Floor mats; Dashboard ornament; Stickers; Steering wheel cover; Fuzzy dice; Sunshade; Charger; Pictures; Organizer; Speakers; Trash can
+
+bakesale | Name something you'd find at a bake sale. | food, dessert, treats
+  Cookies; Brownies; Cupcakes; Muffins; Pie; Cake; Rice Krispies treats; Lemon bars; Banana bread; Cinnamon rolls; Fudge; Donuts; Scones; Pumpkin bread
+
+adultsleepover | Name something you'd do at a sleepover with adults. | stuff, things, fun
+  Watch movies; Drink wine; Talk; Play games; Eat snacks; Gossip; Face masks; Stay up late; Order pizza; Karaoke; Paint nails; Dance; Play cards; Laugh
+
+vacationhome | Name something you'd find in a beach house. | stuff, things
+  Sand; Beach towels; Seashells; Boogie boards; Sunscreen; Hammock; Deck chairs; Grill; Surfboard; Flip flops; Outdoor shower; Coolers; Beach umbrella; Fishing poles
+
+lunchtreat | Name something parents put in their kid's lunchbox as a treat. | treat, snack, food
+  Cookies; Candy; Chips; Fruit snacks; Chocolate; Pudding; Note; Juice box; Granola bar; Cupcake; Brownie; Gum; Lollipop; Popcorn
+
+
+lunchmeat | Name a type of lunch meat. | meat, deli, food
+  Turkey; Ham; Bologna; Salami; Roast beef; Chicken; Pastrami; Pepperoni; Corned beef; Prosciutto; Liverwurst; Capicola; Mortadella; Spam
+
+slang | Name something people say when they're surprised. | word, phrase, saying
+  Wow; Oh my god =omg; No way; What; Oh no; Whoa; Really; Seriously; Holy cow; Oh my gosh; Get out; Are you kidding; Yikes; Shut up
+
+
+
+
+carnivalnotride | Name something you'd find at a carnival besides rides. | stuff, things
+  Games; Cotton candy; Funnel cake; Prizes; Clowns; Popcorn; Corn dogs; Balloons; Face painting; Lights; Music; Tickets; Petting zoo; Fortune teller
+
+summerfood | Name a food you'd eat in the summer. | food, dish
+  Watermelon; Ice cream; Hot dogs; Burgers; Corn on the cob; Popsicles; Salad; Barbecue; Lemonade; Strawberries; Potato salad; Peaches; Snow cones; Grilled chicken
+
+teacherdesk | Name something you'd find in a teacher's desk. | stuff, things, supplies
+  Pens; Papers; Grade book; Stapler; Candy; Red pen; Tape; Scissors; Tissues; Hand sanitizer; Coffee mug; Sticky notes; Confiscated phones; Rubber bands
+
+teaadd | Name something you put in a cup of tea. | flavor, sweetener, stuff
+  Sugar; Honey; Milk; Lemon; Cream; Ice; Mint; Ginger; Cinnamon; Sweetener; Boba; Lime; Agave; Peach
+
+dogbuy | Name something you'd buy for a new dog. | stuff, supplies, pet
+  Food; Leash; Collar; Bed; Toys; Bowls; Treats; Crate; Chew toys; Shampoo; Brush; Poop bags; Tag; Sweater
+
+catbuy | Name something you'd buy for a new cat. | stuff, supplies, pet
+  Litter box; Food; Toys; Scratching post; Bed; Litter; Bowls; Collar; Treats; Catnip; Carrier; Brush; Cat tree; Laser pointer
+
+fishtank | Name something you'd find in a fish tank. | stuff, things
+  Fish; Water; Gravel =rocks; Plants; Castle; Filter; Bubbles; Snail; Treasure chest; Light; Heater; Diver figure; Food; Algae
+
+nursery | Name something you'd find in a nursery. | stuff, things, baby
+  Crib; Changing table; Rocking chair; Diapers; Toys; Mobile; Stuffed animals; Baby monitor; Blankets; Books; Night light; Dresser; Wipes; Bottles
+
+hotelbuffet | Name a breakfast food you'd find at a hotel buffet. | food, breakfast
+  Eggs; Bacon; Waffles; Pancakes; Sausage; Fruit; Cereal; Toast; Yogurt; Oatmeal; Muffins; Bagels; Hash browns; Juice
+
+salonthing | Name something you'd find in a hair salon. | stuff, things, tools
+  Chairs; Scissors; Hair dryer; Mirrors; Shampoo; Combs; Brushes; Hairspray; Sinks; Magazines; Hair dye; Curling iron; Straightener; Capes
+
+
+gymbag | Name something you'd find in a gym bag. | stuff, things
+  Water bottle; Towel; Shoes; Clothes; Deodorant; Headphones; Socks; Lock; Protein bar; Shampoo; Gloves; Hair tie; Phone; Sweatband
+
+junkaisle | Name something you'd find in a junk food aisle. | food, snack
+  Chips; Candy; Cookies; Soda; Popcorn; Pretzels; Crackers; Chocolate; Gummy bears; Cheese puffs; Snack cakes; Licorice; Beef jerky; Nuts
+
+doghome | Name something a dog does when you come home. | stuff, things, dog
+  Wag its tail =wag; Jump on you =jump; Bark; Lick you =lick; Run around; Spin; Bring a toy; Whine; Roll over; Sniff you; Follow you; Howl; Sit
+
+newyearseve | Name something people do on New Year's Eve. | stuff, things, celebrate
+  Count down =countdown; Kiss at midnight =kiss; Party; Drink champagne =champagne; Watch the ball drop; Make resolutions; Watch fireworks; Stay up late; Dance; Sing Auld Lang Syne; Make noise; Wear party hats; Toast; Fall asleep early
+
+valentine | Name something people give on Valentine's Day. | gift, present
+  Flowers =roses; Chocolate =candy; Card; Jewelry; Teddy bear; Love letter; Dinner; Kiss; Balloons; Perfume; Necklace; Hugs; Candy hearts; Wine
+
+easter | Name something you associate with Easter. | holiday, stuff, things
+  Easter eggs =eggs; Easter Bunny =bunny; Candy; Baskets; Egg hunt; Chocolate bunnies; Jelly beans; Church; Peeps; Ham; Spring; Lilies; Chicks; Dyeing eggs
+
+fourthjuly | Name something people do on the Fourth of July. | stuff, things, celebrate
+  Fireworks; Barbecue =bbq; Parade; Picnic; Watch fireworks; Swim; Wave flags; Eat hot dogs; Go to the beach; Party; Sparklers; Drink; Camp; Grill burgers
+
+mothersday | Name something people do on Mother's Day. | stuff, things, celebrate
+  Give flowers =flowers; Brunch; Give a card =card; Breakfast in bed; Call mom; Give gifts; Go out to eat; Spa day; Visit mom; Hug; Cook dinner; Clean the house; Take photos; Go to church
+
+newhousebuy | Name something people buy for a new house. | stuff, things
+  Furniture; Couch; Bed; Curtains; Rugs; Plants; Dishes; Paint; Lamps; Towels; Decorations; Lawn mower; Pictures; Welcome mat
+
+rv | Name something you'd find in an RV. | stuff, things
+  Bed; Kitchen; Bathroom; Table; TV; Fridge; Steering wheel; Couch; Shower; Microwave; Awning; Generator; Bunk beds; Maps
+
+cleaningsupply | Name a cleaning product. | cleaner, product, supplies
+  Bleach; Windex =glass cleaner; Soap; Lysol; Clorox wipes =wipes; Pledge; Comet; Dish soap; Mr. Clean; Febreze; Vinegar; Baking soda; Swiffer; Ammonia
+
+swissarmy | Name something that comes in a Swiss Army knife. | tool, tools, gadget
+  Knife =blade; Scissors; Can opener; Bottle opener; Screwdriver; Corkscrew; Toothpick; Tweezers; File; Saw; Magnifying glass; Pliers; Pen; Flashlight
+
+camera | Name something you'd take a picture of. | photo, picture, stuff
+  Sunset; Food; Family; Friends; Pets; Kids; Selfie; Flowers; Landmarks; Ocean; Mountains; Baby; Birthday cake; Wedding
+
+mailbox | Name something you'd find in your mailbox. | mail, stuff
+  Bills; Letters; Junk mail =ads; Magazines; Packages; Cards; Coupons; Catalogs; Postcards; Checks; Credit card offers; Flyers; Invitations; Bugs
+
+keyring | Name something you'd find on a key ring besides keys. | stuff, things
+  Keychain; Bottle opener; Flashlight; USB drive; Pepper spray; Charm; Loyalty card; Photo; Car fob; Whistle; Lanyard; Mini knife; Tag; Bell
+
+restaurantorder | Name a drink you'd order at a restaurant. | drink, beverage
+  Water; Soda =coke; Iced tea; Lemonade; Coffee; Wine; Juice; Milk; Sweet tea; Hot tea; Sprite; Root beer
+
+pastryshop | Name a breakfast pastry. | pastry, food, breakfast
+  Croissant; Donut; Muffin; Danish; Cinnamon roll; Scone; Bagel; Pop-Tart; Toaster strudel; Turnover; Bear claw; Coffee cake; Pain au chocolat; Kolache
+
+hairtool | Name something people use to style their hair. | tool, product, stuff
+  Brush; Comb; Hair dryer; Straightener; Curling iron; Gel; Hairspray; Mousse; Bobby pins; Hair ties; Clips; Headband; Wax; Rollers
+
+leftoverbread | Name something you'd do with leftover bread. | stuff, food
+  Toast; French toast; Bread pudding; Croutons; Feed the ducks; Breadcrumbs; Stuffing; Sandwiches; Garlic bread; Grilled cheese; Throw it away; Freeze it; Strata; Panzanella
+
+vibrates | Name something that vibrates. | stuff, things
+  Phone; Massage chair; Electric toothbrush; Washing machine; Video game controller; Watch; Pager; Car; Earthquake; Guitar string; Drum; Cat purring; Bed; Speakers
+
+showersong | Name something people sing in the shower. | song, music
+  Pop songs; Happy Birthday; Bohemian Rhapsody; Love songs; Their favorite song; Country songs; Opera; Disney songs; The national anthem; Christmas songs; Rock songs; Show tunes; Old songs; Anything

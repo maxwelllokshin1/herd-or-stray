@@ -1,0 +1,253 @@
+# Hard herd: trickier survey questions. The favorite is there but less obvious.
+%herd hard
+
+fridgedoor | Name something people keep in the fridge door. | food, stuff, things
+  Ketchup; Milk; Eggs; Mustard; Butter; Condiments =sauces; Juice; Salad dressing =dressing; Mayonnaise =mayo; Soda; Pickles; Jam =jelly; Water bottles; Hot sauce
+
+drawerkitchen | Name something people keep in a kitchen drawer besides silverware. | stuff, things, junk
+  Batteries; Rubber bands; Scissors; Takeout menus =menus; Tape; Pens; Plastic wrap; Aluminum foil =foil; Twist ties; Matches; Coupons; Can opener; Keys; Chip clips
+
+nolonger | Name something people did before smartphones. | stuff, things, activity
+  Used maps =map; Called from a landline =landline; Wrote letters =letters; Read newspapers =newspaper; Used a phone book =phone book; Talked to people =talk; Used a camera =camera; Rented movies =video store; Used an alarm clock; Memorized numbers; Used encyclopedias; Played outside; Wore watches; Used pay phones
+
+grownupsay | Name something adults say they'll do "tomorrow." | stuff, chores, things
+  Diet =start a diet; Exercise =go to the gym; Clean =clean the house; Laundry; Call someone =call mom; Pay bills; Homework; Dishes; Wake up early; Quit smoking; Organize; Go to bed early; Study; Fix it
+
+hidefrom | Name something people hide from guests. | stuff, things, mess
+  Dirty laundry =laundry; Mess; Dishes =dirty dishes; Clutter; Valuables =jewelry; Bills; Junk mail; Medicine; Pets; Money; Diary; Snacks; Toilet paper; Bad photos
+
+checkprice | Name something people buy that's always too expensive. | stuff, things, purchase
+  Gas; Groceries =food; Movie popcorn =popcorn; Concert tickets =tickets; Rent; Textbooks; Coffee; Airline tickets =flights; Phones; Wedding dresses; Printer ink; Diapers; Insulin; Car repairs
+
+eatalone | Name something people do when they're home alone. | stuff, things, fun
+  Sing; Dance; Watch TV; Eat junk food; Sleep; Walk around in underwear; Talk to themselves; Take a long bath; Play music loudly; Snoop; Cry; Clean; Nap; Order takeout
+
+offended | Name something you shouldn't ask a woman. | question, stuff, things
+  Her age =age; Her weight =weight; If she's pregnant =pregnant; Her salary; Why she's single; When she's having kids; If that's her real hair; How many boyfriends she's had; If she's tired; Her dress size; If she cooks; If she's dyed her hair; Her phone password
+
+ratecar | Name something you'd check on a used car. | stuff, parts, things
+  Mileage; Engine; Tires; Brakes; Oil; Rust; Body =dents; Lights; Transmission; Price; Interior; Battery; Air conditioning; Car history
+
+callback | Name a reason someone might not answer their phone. | reason, excuse, phone
+  Busy; Sleeping; Driving; Dead battery =phone died; At work; In a meeting; Didn't hear it =on silent; In the shower; Avoiding the caller; Don't know the number; Eating; At the movies; Lost it; In church
+
+bigbox | Name something you'd buy at a warehouse store in bulk. | stuff, things, groceries
+  Toilet paper; Paper towels; Water; Snacks; Diapers; Meat; Laundry detergent; Coffee; Rice; Batteries; Eggs; Cereal; Trash bags; Soda
+
+dogname | Name a popular dog name. | name, dog, pet
+  Max; Buddy; Bella; Charlie; Lucy; Rocky; Daisy; Spot; Fido; Duke; Bailey; Rex; Luna; Cooper
+
+catname | Name a popular cat name. | name, cat, pet
+  Whiskers; Tiger; Luna; Kitty; Fluffy; Oliver; Simba; Garfield; Mittens; Smokey; Shadow; Felix; Socks; Leo
+
+hardtocut | Name something that's hard to cut. | stuff, things
+  Steak =meat; Diamond; Bread; Hair; Squash =butternut squash; Glass; Rope; Wood; Metal; Cake; Watermelon; Pineapple; Tile; Leather
+
+mostannoying | Name a sound that's annoying. | noise, sound, stuff
+  Nails on a chalkboard =chalkboard; Alarm clock =alarm; Baby crying =crying; Snoring; Mosquito buzzing =buzzing; Car alarm; Dripping faucet =drip; Chewing =loud chewing; Dog barking =barking; Construction; Whistling; Sniffling; Vacuum; Leaf blower
+
+worstpart | Name the worst part about going to the dentist. | stuff, thing, pain
+  Drill =drilling; Shots =needles; Pain; Cleaning; Cost =bill; Flossing; Waiting; Sound; Small talk; X-rays; Cavities; Fluoride; Smell; Sore jaw
+
+dayoff | Name something you'd do with a surprise day off. | stuff, fun, things
+  Sleep in =sleep; Relax; Watch TV; Go shopping; Go to the beach; Clean; Play video games; See a movie; Go out to eat; Spend time with family; Read; Run errands; Nap; Go golfing
+
+flew | Name something that's hard to do on an airplane. | stuff, things
+  Sleep; Use the bathroom; Stretch your legs; Eat; Get comfortable; Work; Walk around; Hear; Read; Change clothes; Pop your ears; Get your bag down; Charge your phone; Stay calm
+
+misplace | Name something people always say they'll return but don't. | stuff, things, borrow
+  Books; Pens; Money; Tupperware =containers; Clothes; Movies; Tools; Umbrellas; Lighters; Phone chargers; Shopping carts; Video games; Cups; Library books
+
+overstay | Name something you'd find in a teenager's bedroom. | stuff, things, mess
+  Dirty clothes =clothes; Phone; Posters; Bed; Computer; Video games; Mess; Headphones; Makeup; Snacks; Dirty dishes; Mirror; TV; Shoes
+
+wink | Name something people do to flirt. | stuff, things, romance
+  Wink; Smile; Touch arm =touch; Laugh =laugh at their jokes; Compliment =compliments; Play with hair; Make eye contact =eye contact; Buy a drink; Text; Dance; Tease; Lean in; Bite lip; Stare
+
+hairysituation | Name something people do to look younger. | stuff, things, beauty
+  Dye hair =dye; Botox; Plastic surgery =surgery; Wear makeup =makeup; Exercise; Moisturize =lotion; Dress younger; Lie about age; Use wrinkle cream; Sleep; Drink water; Wear sunscreen; Wear a wig; Get a facelift
+
+doorbell | Name someone who rings your doorbell. | person, people, someone
+  Mail carrier =mailman =postman; Delivery driver =ups =fedex; Neighbor; Friend; Pizza delivery =pizza guy; Salesperson; Kids =trick or treaters; Family; Girl Scouts; Police; Missionaries; Repair person; Landlord; Census taker
+
+coins | Name something you might find in a couch cushion. | stuff, things
+  Coins =change =money; Remote; Crumbs; Food; Popcorn; Keys; Toys; Pens; Hair; Phone; Earrings; Chips; Candy; Lint
+
+steal | Name something people take from hotels. | stuff, things
+  Towels; Shampoo; Soap; Robe; Pens; Toiletries; Pillows; Hangers; Notepads; Coffee; Slippers; Lotion; Bible; Ice bucket
+
+marry | Name a reason people get married. | reason, love, stuff
+  Love; Kids =start a family; Money; Pregnancy =pregnant; Companionship; Taxes; Security; Health insurance; Pressure from family; Religion; Citizenship =green card; Fear of being alone; Best friend; Tradition
+
+breakup | Name a reason couples break up. | reason, stuff, fight
+  Cheating; Fighting =arguing; Money; Lies =lying; Distance; Falling out of love; Different goals; Jealousy; Boredom; Family; Trust issues; Kids; Work
+
+lunchbreak | Name something people do on their lunch break. | stuff, things, break
+  Eat =eat lunch; Check phone; Take a walk =walk; Run errands; Nap =sleep; Talk to coworkers; Read; Go to the gym; Shop; Smoke; Call family; Watch videos; Get coffee; Work
+
+grocerybuy | Name something people buy at the last minute. | stuff, things
+  Gifts =presents; Milk; Bread; Gas; Groceries; Batteries; Birthday card =card; Flowers; Wine; Ice; Snacks; Tickets; Costume; Toilet paper
+
+reasonlate | Name something people do in a traffic jam. | stuff, things, driving
+  Honk =honk the horn; Listen to music =music; Check phone =phone; Sing; Complain =yell; Call someone =call; Text; Eat; Wait; Look around; Switch lanes; Drink coffee; Put on makeup; Pray
+
+tvshow | Name something you'd see on the news. | stuff, things, news
+  Weather; Sports; Crime; Politics; Traffic; Anchors =news anchor; Fires; Accidents; Elections; Stock market; War; Celebrities; Storms; Ads
+
+ruin | Name something that can ruin a vacation. | stuff, things, problem
+  Rain =bad weather =weather; Getting sick =sickness; Lost luggage; Missed flight =flight delay; Sunburn; Bugs; Running out of money; Fighting; Bad hotel; Losing passport; Theft; Work calls; Food poisoning; Injury
+
+phonecheck | Name something people check every morning. | stuff, things
+  Phone; Email; Weather; News; Social media; Time =clock; Mirror; Bank account; Calendar; Texts; Traffic; Scale =weight; Messages; Stocks
+
+paint | Name a room people repaint most often. | room, space, house
+  Living room; Bedroom; Kitchen; Bathroom; Nursery =baby's room; Dining room; Kids' room; Office; Hallway; Basement; Guest room; Den; Garage; Laundry room
+
+paycash | Name something you'd still pay for with cash. | stuff, things, money
+  Tips; Parking meter =parking; Garage sale; Vending machine; Farmers market; Lemonade stand; Laundromat; Haircut; Taxi; Street food; Bake sale; Babysitter; Ice cream truck; Tolls
+
+reunionworry | Name something people worry about before a high school reunion. | stuff, worry, things
+  Weight; Looks =appearance; Job; Money; Clothes =outfit; Being single =relationship status; Hair =hair loss; Old crushes; Kids; Wrinkles; Car; Old enemies; Being remembered; Success
+
+animalsmart | Name the smartest animal. | animal, mammal
+  Dolphin; Chimpanzee =chimp; Dog; Monkey; Elephant; Pig; Crow; Octopus; Orangutan; Parrot; Gorilla; Rat; Cat; Raven
+
+ugly | Name an animal people think is ugly. | animal, creature
+  Naked mole rat =mole rat; Warthog; Hyena; Vulture; Rat; Pug; Possum =opossum; Bat; Toad; Aye-aye; Anglerfish; Blobfish; Hairless cat; Sloth
+
+cuteanimal | Name an animal people think is cute. | animal, creature, pet
+  Puppy =dog; Kitten =cat; Panda; Bunny =rabbit; Koala; Penguin; Hamster; Otter; Red panda; Baby seal =seal; Sloth; Fox; Hedgehog; Lamb
+
+slowanimal | Name a slow animal. | animal, creature
+  Turtle =tortoise; Sloth; Snail; Slug; Koala; Starfish; Manatee; Caterpillar; Worm; Seahorse; Elephant; Hippo; Banana slug; Jellyfish
+
+fastanimal | Name a fast animal. | animal, creature
+  Cheetah; Horse; Falcon =peregrine falcon; Rabbit =hare; Greyhound =dog; Gazelle; Lion; Ostrich; Antelope; Leopard; Kangaroo; Sailfish; Hummingbird; Tiger
+
+nightanimal | Name an animal that's awake at night. | animal, creature, nocturnal
+  Owl; Bat; Raccoon; Cat; Possum =opossum; Mouse; Fox; Wolf; Hedgehog; Skunk; Firefly; Moth; Coyote; Badger
+
+loudanimal | Name a loud animal. | animal, creature, noise
+  Lion; Elephant; Dog; Rooster; Howler monkey =monkey; Parrot; Donkey; Whale; Wolf; Cow; Peacock; Frog; Hyena; Goose
+
+sleepanimal | Name an animal that sleeps a lot. | animal, creature, mammal
+  Sloth; Cat; Koala; Bear; Dog; Bat; Lion; Opossum; Armadillo; Panda; Hamster; Python; Snail; Owl
+
+wise | Name an animal known for being wise. | animal, creature
+  Owl; Elephant; Turtle =tortoise; Dolphin; Fox; Raven =crow; Monkey; Snake; Dragon; Wolf; Eagle; Salmon; Bear; Cat
+
+trick | Name a trick you can teach a dog. | trick, command, dog
+  Sit; Roll over; Shake =shake hands =paw; Stay; Fetch; Play dead; Lie down =down; Speak; Beg; Come; Spin; High five; Jump; Heel
+
+cartrip | Name something kids ask on a long car ride. | question, stuff, words
+  Are we there yet; I need to use the bathroom =bathroom; I'm hungry; How much longer; Can we stop; I'm bored; Can I have a snack; Can we listen to my music; Where are we; She's touching me; Can I play on your phone; I'm thirsty; I feel sick; Why
+
+newbaby | Name something new parents lose. | stuff, things
+  Sleep; Free time =time; Money; Patience; Sanity; Social life; Their minds; Weight; Privacy; Hair; Romance; Energy; Hobbies; Their keys
+
+putice | Name something you put ice on. | injury, stuff, things
+  Sprain =ankle; Bruise; Drinks =soda; Swollen knee =knee; Head =headache; Burn; Back; Black eye =eye; Bug bite; Fish; Sore muscle; Lip; Cooler; Wrist
+
+playgroundget | Name something people get from the playground. | injury, stuff, things
+  Scraped knee =scrape; Bruise; Splinter; Cut; Sand in shoes =sand; Broken arm; Friends; Dirt; Bump on the head; Sunburn; Rope burn; Bee sting; Germs; Exercise
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+sizzle | Name a food that sizzles. | food, cooking, sound
+  Bacon; Steak; Fajitas; Sausage; Eggs; Onions; Burgers; Shrimp; Chicken; Butter; Pancakes; Stir fry; Garlic; Hot dogs
+
+coldfood | Name a food that's served cold. | food, dish
+  Ice cream; Salad; Sushi; Gazpacho; Sandwich; Popsicle; Yogurt; Fruit; Pasta salad; Potato salad; Shrimp cocktail; Cheesecake; Jello; Coleslaw
+
+handfood | Name a food you eat with your hands. | food, dish, meal
+  Pizza; Burger; Sandwich; Chicken wings =wings; French fries =fries; Tacos; Hot dog; Ribs; Fried chicken; Chips; Corn on the cob; Burrito; Popcorn; Cookies
+
+chopsticks | Name a food people eat with chopsticks. | food, dish, asian
+  Sushi; Noodles; Rice; Dumplings; Ramen; Stir fry; Lo mein; Sashimi; Fried rice; Dim sum; Chow mein; Tempura; Udon; Edamame
+
+breakfastside | Name something you'd order with eggs. | food, side, breakfast
+  Bacon; Toast; Hash browns; Sausage; Pancakes; Ham; Coffee; Orange juice; Potatoes; Grits; Biscuits; Fruit; Avocado; Waffles
+
+sprinkles | Name something you sprinkle. | stuff, food, topping
+  Salt; Pepper; Sugar; Cheese; Sprinkles; Glitter; Cinnamon; Water; Seeds; Flour; Powdered sugar; Fairy dust; Parsley; Chocolate chips
+
+whip | Name something you'd whip. | stuff, food, cooking
+  Cream; Eggs; Butter; Potatoes; Horse; Frosting; Batter; Meringue; Pudding; Cream cheese; Hair; Coffee; Egg whites; Topping
+
+dip | Name something you dip chips in. | dip, sauce, food
+  Salsa; Guacamole; Queso =cheese dip; French onion dip =onion dip; Ranch; Hummus; Bean dip; Spinach dip; Sour cream; Ketchup; Buffalo chicken dip; Tzatziki; Pico de gallo; Salsa verde
+
+dessertafter | Name a dessert you'd order at a restaurant. | dessert, sweet, treat
+  Cheesecake; Chocolate cake; Ice cream; Brownie sundae; Tiramisu; Creme brulee; Apple pie; Lava cake; Key lime pie; Flan; Molten cake; Sorbet; Banana split; Panna cotta
+
+fruitbasket | Name a fruit that's hard to eat. | fruit, food, produce
+  Pomegranate; Coconut; Mango; Pineapple; Grapefruit; Orange; Artichoke; Kiwi; Watermelon; Cherry; Lychee; Durian; Jackfruit; Persimmon
+
+smellfood | Name a food that smells strong. | food, smell, dish
+  Garlic; Onions; Fish; Cheese =blue cheese; Durian; Broccoli; Eggs; Curry; Sauerkraut; Kimchi; Brussels sprouts; Coffee; Tuna; Vinegar
+
+messyfood | Name a food that's messy to eat. | food, dish, meal
+  Spaghetti; Ribs; Tacos; Chicken wings =wings; Sloppy joe; Burger; Ice cream; Watermelon; Pizza; Crab; Corn on the cob; Burrito; Soup; Nachos
+
+orderlast | Name something people order at a drive-thru. | food, order, meal
+  Burger; Fries; Coffee; Chicken nuggets =nuggets; Soda; Milkshake; Chicken sandwich; Happy Meal; Breakfast sandwich; Tacos; Salad; Ice cream; Hash browns; Apple pie
+
+kitchenmess | Name something people burn while cooking. | food, stuff, things
+  Toast; Popcorn; Rice; Bacon; Cookies; Eggs; Pizza; Grilled cheese; Pancakes; Garlic; Steak; Hand; Fingers; Sauce
+
+knockon | Name something people knock on. | stuff, things
+  Door; Wood; Window; Head; Table; Wall; Desk; Melons; Coconut; Glass; Knock knock jokes; Car window; Ceiling; Box
+
+lineat | Name a place where people wait in long lines. | place, store, line
+  DMV; Airport =security; Amusement park; Grocery store; Bank; Post office; Concert; Theme park ride; Restaurant; Bathroom; Black Friday sale; Movie theater; Doctor's office; Coffee shop
+
+slowmo | Name something that takes forever. | stuff, things, time
+  Waiting =waiting in line; Traffic; Downloads; School; Doctor's office; Christmas; Taxes; Cooking a turkey; Paint drying; Building a house; Healing; Waiting for food; Grass growing; Work
+
+sweat | Name something that makes people sweat. | stuff, things
+  Exercise =working out; Heat; Sauna; Running; Spicy food; Nerves; Stress; Summer; Hot tub; Fever; Job interview; Public speaking; Dancing; Yoga
+
+tickle | Name a place on the body that's ticklish. | body, part
+  Feet; Armpits; Stomach =belly; Neck; Sides; Ribs; Knees; Toes; Ears; Back; Chin; Palms; Thighs; Elbows
+
+sunburn | Name a part of the body that gets sunburned. | body, part
+  Nose; Shoulders; Face; Back; Neck; Arms; Legs; Ears; Forehead; Scalp; Feet; Chest; Lips; Cheeks
+
+itch | Name something that makes you itch. | stuff, things, skin
+  Mosquito bites =bug bites; Poison ivy; Wool; Rash; Allergies; Sunburn; Dry skin; Lice; Fleas; Hay; Chicken pox; Tags; Dust; Sweaters
+
+cantstand | Name something people can't stand the smell of. | smell, scent, stuff
+  Garbage; Skunk; Smoke =cigarettes; Feet; Fish; Rotten eggs =eggs; Bathroom; Vomit; Sweat; Diapers; Gas; Bleach; Perfume; Mold
+
+shakeup | Name something you shake. | stuff, things
+  Hands; Salt; Snow globe; Ketchup; Dice; Bottle; Maracas; Rug; Head; Martini; Milkshake; Tree; Hips; Pom poms
+
+
+
+beep | Name something that beeps. | sound, noise, stuff
+  Microwave; Alarm clock =alarm; Car horn =horn; Smoke detector; Truck backing up =truck; Phone; Timer; Watch; Cash register; Oven; Heart monitor; Dishwasher; Washing machine; Pager
+
+
+
+
+
+
+forgetbirthday | Name something people forget. | stuff, things, memory
+  Keys; Names; Birthdays; Passwords; Phone; Wallet; Appointments; Homework; Anniversaries; Glasses; Lunch; Where they parked; Umbrella; Wallet
+
+interviewprep | Name something people do before a job interview. | stuff, things, prep
+  Practice =rehearse; Research the company =research; Dress up =get dressed; Shower; Get a haircut; Pray; Eat; Breathe; Print resume; Iron clothes; Brush teeth; Arrive early; Use the bathroom; Check teeth

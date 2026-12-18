@@ -4,7 +4,8 @@
   left: max(10px, env(safe-area-inset-left));
   bottom: max(8px, env(safe-area-inset-bottom));
   z-index: 4;
-  max-width: min(340px, calc(100vw - 20px));
+  /* leaves room for the version tag in the bottom-right corner */
+  max-width: min(340px, calc(100vw - 100px));
   margin: 0;
   font-size: 0.65rem;
   line-height: 1.35;
