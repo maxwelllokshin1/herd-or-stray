@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { setPastureGame } from '../scene/gameStore'
-import { getSettings, nightsLabel } from '../settings/settings'
+import { NIGHT_CHOICES, TIME_CHOICES, getSettings, nightsLabel, updateSettings, useSettings } from '../settings/settings'
+import { Choice } from '../settings/SettingsScreen'
 import { SLIDES } from '../tutorial/slides'
 import { dailyApi, unlimitedApi } from './api'
 import { sceneFor } from './progress'
@@ -19,18 +20,13 @@ const RETRY = {
 }
 
 // ---- unlimited games: several nights (rounds) in a row ----------------------
-// { nights (0 = endless), night, round, past: [{ total, eaten }] }, kept so a
-// refresh mid-game carries on.
-const GAME_KEY = 'unlimitedGame'
-function loadGame() {
-  try {
-    return JSON.parse(localStorage.getItem(GAME_KEY)) ?? null
-  } catch {
-    return null
-  }
-}
+// { nights (0 = endless), night, round, past: [{ total, eaten }] }, kept in
+// memory only, so every time the game loads Unlimited starts from night 1.
+let currentGame = null
+localStorage.removeItem('unlimitedGame') // left over from when games were saved
+const loadGame = () => currentGame
 function saveGame(game) {
-  localStorage.setItem(GAME_KEY, JSON.stringify(game))
+  currentGame = game
   return game
 }
 
@@ -442,10 +438,13 @@ function Summary({ daily, scene, onBack, game, onNextNight, onNewGame }) {
         </div>
       )}
       <div className="final__buttons">
-        <button type="button" onClick={more ? onNextNight : onNewGame}>
-          {more ? 'Next night' : 'New game'}
-        </button>
-        <button type="button" onClick={onBack}>
+        {/* the daily is once a day: no new game, just back to the pasture */}
+        {game && (
+          <button type="button" onClick={more ? onNextNight : onNewGame}>
+            {more ? 'Next night' : 'New game'}
+          </button>
+        )}
+        <button type="button" className={game ? undefined : 'final__wide'} onClick={onBack}>
           Back to pasture
         </button>
         <ShareButtons text={() => shareText({ daily, scene, game })} />
@@ -454,7 +453,36 @@ function Summary({ daily, scene, onBack, game, onNextNight, onNewGame }) {
   )
 }
 
-export default function DailyScreen({ name, onBack, onPlay, mode = 'daily' }) {
+// Unlimited's start card: nights and time on the left, a big Start on the right.
+function UnlimitedSetup({ onStart }) {
+  const s = useSettings()
+  return (
+    <section className="daily-card unlimited-setup">
+      <h2>New game</h2>
+      <div className="unlimited-setup__row">
+        <div className="unlimited-setup__options">
+          <Choice
+            label="Nights"
+            options={NIGHT_CHOICES}
+            value={s.nights}
+            onChange={(nights) => updateSettings({ nights })}
+            format={(n) => (n === 0 ? '∞' : n)}
+          />
+          <Choice label="Seconds per question" options={TIME_CHOICES} value={s.timeSeconds} onChange={(timeSeconds) => updateSettings({ timeSeconds })} />
+        </div>
+        <button type="button" className="unlimited-setup__start" onClick={onStart}>
+          Start
+        </button>
+      </div>
+      <p className="daily-card__small">
+        {s.nights === 0 ? 'Night after night until you stop' : nightsLabel(s.nights)} of 5 random questions. These don't
+        count toward the daily.
+      </p>
+    </section>
+  )
+}
+
+export default function DailyScreen({ name, onBack, mode = 'daily' }) {
   const unlimited = mode === 'unlimited'
   const api = unlimited ? unlimitedApi : dailyApi
   const [daily, setDaily] = useState(null)
@@ -523,7 +551,8 @@ export default function DailyScreen({ name, onBack, onPlay, mode = 'daily' }) {
 
   // the meadow behind acts out the answers so far (and the feast at the end)
   useEffect(() => {
-    if (sceneKey) setPastureGame(JSON.parse(sceneKey))
+    // no game going (e.g. back on Unlimited's start card): the meadow goes back to normal
+    setPastureGame(sceneKey ? JSON.parse(sceneKey) : { active: false })
   }, [sceneKey])
   useEffect(() => () => setPastureGame({ active: false }), [])
 
@@ -548,18 +577,13 @@ export default function DailyScreen({ name, onBack, onPlay, mode = 'daily' }) {
     )
   } else if (!daily) {
     body = <p className="panel-text">Rounding up the questions...</p>
+  } else if (!daily.started && unlimited) {
+    body = <UnlimitedSetup onStart={() => startNight()} />
   } else if (!daily.started) {
     body = (
       <section className="daily-card">
-        <h2>{unlimited ? 'Unlimited' : "Today's daily"}</h2>
-        {unlimited ? (
-          <p>
-            {getSettings().nights === 0 ? 'Endless nights' : nightsLabel(getSettings().nights)} of 5 random questions,{' '}
-            {getSettings().timeSeconds} seconds each. Change this in Settings. These don't count toward the daily.
-          </p>
-        ) : (
-          <p>5 questions. You get {daily.timeLimitMs / 1000} seconds for each.</p>
-        )}
+        <h2>Today's daily</h2>
+        <p>5 questions. You get {daily.timeLimitMs / 1000} seconds for each.</p>
         <p>
           <LabelBadge label="herd" /> {introText('herd')}
         </p>
@@ -567,7 +591,7 @@ export default function DailyScreen({ name, onBack, onPlay, mode = 'daily' }) {
           <LabelBadge label="stray" /> {introText('stray')}
         </p>
         <p>{introText('feast')}</p>
-        <button type="button" className="big-button" onClick={() => (unlimited ? startNight() : startDaily())}>
+        <button type="button" className="big-button" onClick={startDaily}>
           Start
         </button>
       </section>
@@ -588,8 +612,11 @@ export default function DailyScreen({ name, onBack, onPlay, mode = 'daily' }) {
           onBack={onBack}
           game={unlimited ? (game?.round === daily.round ? game : { nights: 1, night: 1, past: [] }) : null}
           onNextNight={() => startNight(scene.target.eaten)}
-          // a daily has no next night: New game starts an unlimited one
-          onNewGame={() => (unlimited ? startNight() : onPlay?.('unlimited'))}
+          // back to the start card, to pick nights and time again
+          onNewGame={() => {
+            setGame(saveGame(null))
+            setDaily((d) => ({ ...d, started: false }))
+          }}
         />
       )
     } else if (current.state === 'open') {
@@ -613,6 +640,13 @@ export default function DailyScreen({ name, onBack, onPlay, mode = 'daily' }) {
   return (
     <main className="screen daily">
       <div className="daily__top">
+        {/* Unlimited can be left any time (the round is kept until the game is
+            reloaded); the daily is left from its final card */}
+        {unlimited && (
+          <button type="button" onClick={onBack}>
+            Back
+          </button>
+        )}
         <h1 className="daily__title">{unlimited ? 'Unlimited' : 'Daily'}</h1>
       </div>
       {body}

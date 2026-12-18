@@ -4,6 +4,7 @@ import PixelTitle from './components/PixelTitle'
 import DailyScreen from './daily/DailyScreen'
 import Tutorial, { TutorialButton } from './tutorial/Tutorial'
 import PrivacyNotice, { PrivacyLink } from './privacy/Privacy'
+import Feedback from './feedback/Feedback'
 import Pasture from './scene/Pasture'
 import SettingsScreen from './settings/SettingsScreen'
 import { getSettings } from './settings/settings'
@@ -117,6 +118,7 @@ function App() {
   // the how-to-play slides open with the game (unless turned off in Settings)
   const [tutorial, setTutorial] = useState(() => getSettings().tutorialOnStart)
   const [privacy, setPrivacy] = useState(false)
+  const [feedback, setFeedback] = useState(false)
 
   const handleNameChange = (value) => {
     setName(value)
@@ -131,15 +133,16 @@ function App() {
       {screen === 'title' ? (
         <TitleScreen name={name} onNameChange={handleNameChange} onSelect={setScreen} />
       ) : screen === 'daily' || screen === 'unlimited' ? (
-        <DailyScreen key={screen} mode={screen} name={name} onBack={() => setScreen('title')} onPlay={setScreen} />
+        <DailyScreen key={screen} mode={screen} name={name} onBack={() => setScreen('title')} />
       ) : screen === 'settings' ? (
-        <SettingsScreen onBack={() => setScreen('title')} />
+        <SettingsScreen onBack={() => setScreen('title')} onFeedback={() => setFeedback(true)} onPrivacy={() => setPrivacy(true)} />
       ) : (
         <PlaceholderScreen title={SCREENS[screen]} name={name} onBack={() => setScreen('title')} />
       )}
       {tutorial && <Tutorial onClose={() => setTutorial(false)} />}
       <PrivacyLink onOpen={() => setPrivacy(true)} />
-      {privacy && <PrivacyNotice onClose={() => setPrivacy(false)} />}
+      {privacy && <PrivacyNotice onClose={() => setPrivacy(false)} onFeedback={() => setFeedback(true)} />}
+      {feedback && <Feedback onClose={() => setFeedback(false)} />}
     </>
   )
 }

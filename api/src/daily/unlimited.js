@@ -194,8 +194,17 @@ export async function unlimitedAnswer({ playerId, round, position, text }) {
     )
     // every answer adds to the count, so the answer list keeps learning (a
     // day's own scoring uses counts frozen when it went live, so this never
-    // changes the daily mid-day)
-    await c.query('UPDATE answers SET count = count + 1 WHERE id = $1', [m.answerId])
+    // changes the daily mid-day). One vote per player per prompt, so nobody
+    // can stuff an answer by replaying the same question over and over.
+    await c.query(
+      `UPDATE answers SET count = count + 1
+       WHERE id = $1 AND NOT EXISTS (
+         SELECT 1 FROM unlimited_questions uq JOIN unlimited_rounds ur ON ur.id = uq.round_id
+         WHERE ur.player_id = (SELECT player_id FROM unlimited_rounds WHERE id = $2)
+           AND uq.prompt_id = $3 AND uq.answer_id IS NOT NULL
+           AND NOT (uq.round_id = $2 AND uq.position = $4))`,
+      [m.answerId, round, q.prompt_id, position],
+    )
     return { status: 'locked', answer: hit.name, share, points, position }
   })
 }

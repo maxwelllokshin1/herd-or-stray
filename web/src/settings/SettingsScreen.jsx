@@ -1,8 +1,9 @@
-import { NIGHT_CHOICES, TIME_CHOICES, nightsLabel, updateSettings, useSettings } from './settings'
+import DeleteData from '../privacy/DeleteData'
+import { updateSettings, useSettings } from './settings'
 import './SettingsScreen.css'
 
-// A row of pixel buttons where one is picked.
-function Choice({ label, options, value, onChange, format = String }) {
+// A row of pixel buttons where one is picked. Also used on the Unlimited card.
+export function Choice({ label, options, value, onChange, format = String }) {
   return (
     <fieldset className="choice">
       <legend>{label}</legend>
@@ -17,7 +18,8 @@ function Choice({ label, options, value, onChange, format = String }) {
   )
 }
 
-export default function SettingsScreen({ onBack }) {
+// Nights and time for Unlimited are picked on the Unlimited card itself.
+export default function SettingsScreen({ onBack, onFeedback, onPrivacy }) {
   const s = useSettings()
   return (
     <main className="screen settings">
@@ -27,29 +29,6 @@ export default function SettingsScreen({ onBack }) {
         </button>
         <h1 className="daily__title">Settings</h1>
       </div>
-
-      <section className="daily-card settings__card">
-        <h2>Unlimited</h2>
-        <Choice
-          label="Nights per game"
-          options={NIGHT_CHOICES}
-          value={s.nights}
-          onChange={(nights) => updateSettings({ nights })}
-          format={(n) => (n === 0 ? '∞' : n)}
-        />
-        <p className="daily-card__small">
-          {s.nights === 0
-            ? 'Play night after night until you stop.'
-            : `${nightsLabel(s.nights)} of 5 questions. Your score adds up over the game.`}
-        </p>
-        <Choice
-          label="Seconds per question"
-          options={TIME_CHOICES}
-          value={s.timeSeconds}
-          onChange={(timeSeconds) => updateSettings({ timeSeconds })}
-        />
-        <p className="daily-card__small">The daily always gives everyone 20 seconds.</p>
-      </section>
 
       <section className="daily-card settings__card">
         <h2>General</h2>
@@ -67,6 +46,25 @@ export default function SettingsScreen({ onBack }) {
           onChange={(tutorialOnStart) => updateSettings({ tutorialOnStart })}
           format={(v) => (v ? 'Show' : 'Skip')}
         />
+      </section>
+
+      <section className="daily-card settings__card">
+        <h2>Feedback</h2>
+        <p className="daily-card__small">Found a bug, have an idea or a question? Tell us here.</p>
+        <button type="button" onClick={onFeedback}>
+          Send feedback
+        </button>
+      </section>
+
+      <section className="daily-card settings__card">
+        <h2>Your data</h2>
+        <p className="daily-card__small">
+          Deletes your plays, scores, name and feedback from our server, and everything the game keeps on this device.{' '}
+          <button type="button" className="privacy__inline-link" onClick={onPrivacy}>
+            Privacy notice
+          </button>
+        </p>
+        <DeleteData />
       </section>
     </main>
   )

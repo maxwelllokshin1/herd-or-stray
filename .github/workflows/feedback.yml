@@ -1,0 +1,41 @@
+# Turns feedback from the in-game form into an issue labelled "feedback".
+#
+# The API sends a repository_dispatch event (api/src/feedback/feedback.js)
+# after its spam filter. The message is player-written text, so it is never
+# put inside a shell command: it goes through env vars and a file, which keeps
+# it from running as code.
+#
+# Note: on a PUBLIC repo, issues and Actions logs are public. To keep feedback
+# private, put this file in a private repo and point GITHUB_FEEDBACK_REPO at it.
+name: Player feedback
+
+on:
+  repository_dispatch:
+    types: [feedback]
+
+permissions:
+  issues: write
+
+jobs:
+  file-issue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Open an issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          KIND: ${{ github.event.client_payload.kind }}
+          MESSAGE: ${{ github.event.client_payload.message }}
+          FEEDBACK_ID: ${{ github.event.client_payload.id }}
+          SENT: ${{ github.event.client_payload.sent }}
+        run: |
+          case "$KIND" in idea|bug|question|other) ;; *) KIND=other ;; esac
+          first_line=$(printf '%s' "$MESSAGE" | head -n 1 | cut -c1-60)
+          {
+            printf '%s\n\n' "$MESSAGE" | sed 's/^/> /'
+            printf -- '---\nFeedback #%s (%s), sent %s from the in-game form.\n' "$FEEDBACK_ID" "$KIND" "$SENT"
+          } > body.md
+          gh label create feedback --color FBCA04 --description "From the in-game form" 2>/dev/null || true
+          gh label create "$KIND" --color C5DEF5 2>/dev/null || true
+          gh issue create --title "[$KIND] $first_line" --body-file body.md --label feedback --label "$KIND"

@@ -149,3 +149,23 @@ ALTER TABLE unlimited_rounds ADD COLUMN IF NOT EXISTS time_limit_ms integer NOT 
 
 -- How hard a prompt is (easy, medium, hard): days go from easy to hard.
 ALTER TABLE prompts ADD COLUMN IF NOT EXISTS level text NOT NULL DEFAULT 'medium';
+
+-- Feedback from the in-game form. Spam is kept (marked) so the filter can be
+-- checked, but only 'sent' rows ever leave the server (to GitHub Actions).
+--   pending  passed the filter, not forwarded yet (no token, or GitHub was down)
+--   sent     forwarded to GitHub
+--   held     looked fine to a bot check but has a link or a blocked word: read it by hand
+--   spam     bot signals (hidden field filled, sent too fast, many links, repeats)
+CREATE TABLE IF NOT EXISTS feedback (
+  id         serial PRIMARY KEY,
+  player_id  text,
+  kind       text NOT NULL CHECK (kind IN ('idea', 'bug', 'question', 'other')),
+  message    text NOT NULL,
+  status     text NOT NULL DEFAULT 'pending' CHECK (status IN ('pending', 'sent', 'held', 'spam')),
+  reason     text,
+  attempts   smallint NOT NULL DEFAULT 0,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  sent_at    timestamptz
+);
+CREATE INDEX IF NOT EXISTS feedback_status_idx ON feedback (status, created_at);
+CREATE INDEX IF NOT EXISTS feedback_player_idx ON feedback (player_id, created_at);

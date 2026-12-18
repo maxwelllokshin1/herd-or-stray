@@ -21,13 +21,18 @@ export function playerId() {
 // ?day=YYYY-MM-DD plays a scheduled day as a preview (only when the server allows it)
 const previewDay = () => new URLSearchParams(location.search).get('day') || undefined
 
+// The player id goes in a header, never in the address, so it doesn't end up
+// in server and proxy logs.
+const request = (body) => ({
+  method: body ? 'POST' : 'GET',
+  headers: { 'x-player-id': playerId(), ...(body && { 'content-type': 'application/json' }) },
+  ...(body && { body: JSON.stringify(body) }),
+})
+
 async function call(path, body) {
   const day = previewDay()
-  const init = body
-    ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ...body, day, playerId: playerId() }) }
-    : undefined
-  const qs = body ? '' : `?${new URLSearchParams({ playerId: playerId(), ...(day ? { day } : {}) })}`
-  const res = await fetch(`/api/daily${path}${qs}`, init)
+  const qs = body || !day ? '' : `?${new URLSearchParams({ day })}`
+  const res = await fetch(`/api/daily${path}${qs}`, request(body && { ...body, day }))
   const data = await res.json().catch(() => ({}))
   if (!res.ok) throw new Error(data.error || 'Could not reach the server')
   return data
@@ -39,24 +44,23 @@ export const openQuestion = (position) => call('/open', { position })
 export const sendAnswer = (position, text) => call('/answer', { position, text })
 
 // ---- unlimited mode: practice rounds, as many as you like -------------------
-// The round being played is remembered so a refresh picks it back up.
-const ROUND_KEY = 'unlimitedRound'
-const savedRound = () => Number(localStorage.getItem(ROUND_KEY)) || undefined
+// The round being played is kept in memory only: leaving and coming back to
+// Unlimited carries on, but loading the game again starts from the beginning.
+let currentRound
+const savedRound = () => currentRound
+localStorage.removeItem('unlimitedRound') // left over from when rounds were saved
 
 async function callUnlimited(path, body) {
   const round = savedRound()
-  const init = body
-    ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ round, ...body, playerId: playerId() }) }
-    : undefined
-  const qs = body ? '' : `?${new URLSearchParams({ playerId: playerId(), ...(round ? { round } : {}) })}`
-  const res = await fetch(`/api/unlimited${path}${qs}`, init)
+  const qs = body || !round ? '' : `?${new URLSearchParams({ round })}`
+  const res = await fetch(`/api/unlimited${path}${qs}`, request(body && { round, ...body }))
   const data = await res.json().catch(() => ({}))
   if (res.status === 404 && !body) {
-    localStorage.removeItem(ROUND_KEY) // that round is gone: start fresh
+    currentRound = undefined // that round is gone: start fresh
     return callUnlimited('')
   }
   if (!res.ok) throw new Error(data.error || 'Could not reach the server')
-  if (data.round) localStorage.setItem(ROUND_KEY, data.round)
+  if (data.round) currentRound = data.round
   return data
 }
 

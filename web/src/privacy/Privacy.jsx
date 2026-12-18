@@ -2,16 +2,13 @@
 // and the full notice (with "Delete my data") when it's opened.
 //
 // Keep this in step with what the game really does. What's stored is in
-// api/src/schema.sql; nothing is sent to anyone else; deleting is
-// api/src/daily/privacy.js.
-import { useEffect, useRef, useState } from 'react'
+// api/src/schema.sql; only feedback is sent anywhere (to GitHub, by
+// api/src/feedback/feedback.js); deleting is api/src/daily/privacy.js.
+import { useEffect, useRef } from 'react'
+import DeleteData from './DeleteData'
 import './Privacy.css'
 
 const UPDATED = 'December 17, 2026'
-const CONTACT = 'https://github.com/maxwelllokshin1/herd-or-stray/issues'
-
-// everything this browser keeps for the game
-const LOCAL_KEYS = ['playerId', 'playerName', 'unlimitedGame', 'unlimitedRound', 'herdSettings']
 
 export function PrivacyLink({ onOpen }) {
   return (
@@ -24,29 +21,9 @@ export function PrivacyLink({ onOpen }) {
   )
 }
 
-export default function PrivacyNotice({ onClose }) {
+export default function PrivacyNotice({ onClose, onFeedback }) {
   const card = useRef(null)
-  const [deleting, setDeleting] = useState('idle') // idle | confirm | busy | done | failed
   useEffect(() => card.current?.focus(), [])
-
-  const deleteData = async () => {
-    setDeleting('busy')
-    try {
-      const id = localStorage.getItem('playerId')
-      if (id) {
-        const res = await fetch('/api/player/delete', {
-          method: 'POST',
-          headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ playerId: id }),
-        })
-        if (!res.ok) throw new Error()
-      }
-      for (const k of LOCAL_KEYS) localStorage.removeItem(k)
-      setDeleting('done')
-    } catch {
-      setDeleting('failed')
-    }
-  }
 
   return (
     <div className="privacy" role="dialog" aria-modal="true" aria-label="Privacy notice" onKeyDown={(e) => e.key === 'Escape' && onClose()}>
@@ -71,6 +48,10 @@ export default function PrivacyNotice({ onClose }) {
             that don't count are saved on their own, with no ID or name.
           </li>
           <li>
+            <strong>Feedback you send</strong> through the in-game form: the kind (idea, bug, question or other) and
+            your message, saved with your player ID so you can delete it and so one player can't flood the form.
+          </li>
+          <li>
             <strong>Settings</strong> such as sound and timer length, kept only on your device.
           </li>
         </ul>
@@ -86,6 +67,7 @@ export default function PrivacyNotice({ onClose }) {
             that answer, and future scores are based on those counts. Daily answers are added once the day ends;
             unlimited answers are added straight away.
           </li>
+          <li>To read your feedback and fix bugs or add ideas, and to filter out spam sent through the form.</li>
           <li>
             To keep the questions going on their own: the game picks each day's questions automatically, and guesses that
             weren't on the list help us add new answers and catch misspellings by hand.
@@ -101,24 +83,35 @@ export default function PrivacyNotice({ onClose }) {
           <li>
             <strong>The services that host the game,</strong> which carry its traffic and store its database for us.
           </li>
+          <li>
+            <strong>GitHub,</strong> the service we use to track bugs and ideas. Feedback that passes our spam filter is
+            sent there as the kind and the message only, without your name or player ID. Messages that look like spam are
+            never sent.
+          </li>
           <li>Anyone the law requires us to share it with.</li>
         </ul>
 
         <h3>How long we keep it</h3>
         <p>
-          We keep your plays until you delete them. Your settings stay on your device until you clear your browser data.
+          We keep your plays until you delete them. We keep feedback until we've dealt with it, and spam for up to 90
+          days so we can check the filter. Your settings stay on your device until you clear your browser data.
         </p>
 
         <h3>Your choices</h3>
         <p>
-          You can delete everything saved under your player ID at any time with the button below: your plays, name,
-          answers, wrong guesses and unlimited games, and this device's saved name, settings and ID. Answers already added
-          to an answer's count stay only as part of that number, with nothing tying them to you. You can also ask us
-          questions or for a copy of your data through{' '}
-          <a href={CONTACT} target="_blank" rel="noreferrer">
-            our project page
-          </a>
-          .
+          You can delete everything saved under your player ID at any time, with the button below or in Settings: your
+          plays, name, answers, wrong guesses, unlimited games and feedback, and this device's saved name, settings and
+          ID. Answers already added to an answer's count stay only as part of that number, with nothing tying them to
+          you. Feedback already sent to GitHub has no name or ID on it, so tell us in a message if you'd like one removed.
+        </p>
+
+        <h3>Contact us</h3>
+        <p>
+          For questions, a copy of your data, or anything else, use the{' '}
+          <button type="button" className="privacy__inline-link" onClick={onFeedback}>
+            feedback form
+          </button>{' '}
+          (also in Settings). You don't need an account anywhere.
         </p>
 
         <h3>Children</h3>
@@ -127,34 +120,15 @@ export default function PrivacyNotice({ onClose }) {
         <h3>Keeping it safe</h3>
         <p>
           The game is served over an encrypted connection (HTTPS) and its database isn't open to the public. No system is
-          perfectly secure, so please don't type personal details into your name or answers.
+          perfectly secure, so please don't type personal details into your name, answers or feedback.
         </p>
 
         <h3>Changes</h3>
         <p>If this notice changes, we'll update the date at the top.</p>
 
         <div className="privacy__actions">
-          {deleting === 'done' ? (
-            <p className="privacy__done">Your data has been deleted.</p>
-          ) : deleting === 'confirm' || deleting === 'busy' ? (
-            <>
-              <p>Delete all your plays and scores? This can't be undone.</p>
-              <button type="button" className="privacy__danger" onClick={deleteData} disabled={deleting === 'busy'}>
-                {deleting === 'busy' ? 'Deleting...' : 'Yes, delete'}
-              </button>
-              <button type="button" onClick={() => setDeleting('idle')} disabled={deleting === 'busy'}>
-                Keep it
-              </button>
-            </>
-          ) : (
-            <>
-              {deleting === 'failed' && <p className="privacy__failed">That didn't work. Please try again.</p>}
-              <button type="button" className="privacy__danger" onClick={() => setDeleting('confirm')}>
-                Delete my data
-              </button>
-            </>
-          )}
-          <button type="button" onClick={deleting === 'done' ? () => location.reload() : onClose}>
+          <DeleteData />
+          <button type="button" onClick={onClose}>
             Close
           </button>
         </div>

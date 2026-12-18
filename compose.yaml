@@ -15,15 +15,21 @@ services:
   api:
     build: ./api
     ports:
-      - "3001:3000"
+      - "127.0.0.1:3001:3000"
     environment:
       PORT: 3000
       DATABASE_URL: postgres://herd:herd@db:5432/herd
-      # dev: load content/ on start, and allow ?day= previews of scheduled days
+      # dev: load content/ on start, and allow ?day= previews of scheduled days.
+      # Turn DAILY_PREVIEW off before sharing the game: it lets anyone see future dailies.
       DAILY_AUTOLOAD: "1"
       DAILY_PREVIEW: "1"
       DAILY_TZ: America/New_York
-      # optional AI referee for answers nobody listed (see README / api/src/daily/judge.js)
+      # trust one proxy hop (Vite / cloudflared) for the real client IP in rate limits
+      TRUST_PROXY: "1"
+      # feedback form -> GitHub Actions. Put these in a .env file next to this one
+      # (it's git-ignored); empty means feedback is only saved in the database.
+      GITHUB_FEEDBACK_REPO: ${GITHUB_FEEDBACK_REPO:-}
+      GITHUB_FEEDBACK_TOKEN: ${GITHUB_FEEDBACK_TOKEN:-}
     volumes:
       - ./api:/app
       - /app/node_modules
@@ -34,7 +40,7 @@ services:
   db:
     image: postgres:17-alpine
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     environment:
       POSTGRES_USER: herd
       POSTGRES_PASSWORD: herd
