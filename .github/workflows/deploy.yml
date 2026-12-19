@@ -1,0 +1,57 @@
+# Every push to main: test it, then ship it to the server (deploy/update.sh).
+# If the tests fail, nothing ships. If the update fails on the server,
+# update.sh sends a 🔴 SYSTEM ALERT to Discord.
+#
+# Secrets (repo Settings > Secrets and variables > Actions), see docs/deploy.md step 9:
+#   DEPLOY_HOST         the droplet's IP
+#   DEPLOY_SSH_KEY      a private key that may only run deploy/update.sh on the server
+#   DEPLOY_KNOWN_HOSTS  the server's SSH host key, so nobody can pose as the server
+name: Test and deploy
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['docs/**', '**.md']
+  workflow_dispatch: # the "Run workflow" button: deploy main again by hand
+
+# one deploy at a time, in push order
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: API tests
+        working-directory: api
+        run: npm ci && npm test
+      - name: Web lint and build
+        working-directory: web
+        run: npm ci && npm run lint && npm run build
+
+  deploy:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: production
+    steps:
+      - name: Ship it
+        env:
+          HOST: ${{ secrets.DEPLOY_HOST }}
+          KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          # the server only lets this key run deploy/update.sh, whatever is asked
+          ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes "deploy@$HOST" update

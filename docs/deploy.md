@@ -21,7 +21,8 @@ player ──https──> web (Caddy) ──/api──> api (Node) ──> db (P
 | `compose.prod.yaml` | the production setup (`compose.yaml` stays the dev setup) |
 | `.env.example` | the settings to copy into `.env` on the server |
 | `web/Dockerfile.prod`, `web/Caddyfile` | building and serving the game, HTTPS, security headers, caching |
-| `deploy/update.sh` | pulls the latest code from GitHub and restarts |
+| `deploy/update.sh` | pulls the latest code from GitHub and restarts (run by GitHub on every push to `main`) |
+| `.github/workflows/deploy.yml` | tests every push to `main`, then deploys it |
 | `deploy/backup.sh` | the nightly database backup (alerts Discord if it fails) |
 | `deploy/diagnose.sh` | the morning Discord report |
 | `deploy/watchdog.sh` | checks the server every 5 minutes, 🔴 SYSTEM ALERT in Discord when something breaks |
@@ -226,11 +227,36 @@ in the morning report. Paste its command to remove it for good:
 
 ## 9. Shipping updates
 
-On your Mac: commit and push. Then on the server:
+**Push to `main` and it ships by itself** (`.github/workflows/deploy.yml`):
+
+1. GitHub runs the API tests, the web lint and the build. If any fail, nothing
+   ships; GitHub emails you, and the run is under the repo's **Actions** tab.
+2. If they pass, it logs into the server and runs `deploy/update.sh`, which
+   pulls, rebuilds, restarts and waits for the game to be healthy.
+3. Discord gets **🚀 Deployed …**, or a 🔴 SYSTEM ALERT if the update failed.
+
+Changes only to `docs/` or `.md` files don't deploy. To deploy again without a
+push: Actions → Test and deploy → Run workflow. By hand on the server still
+works too: `cd ~/herd-or-stray && ./deploy/update.sh`.
+
+**How it's locked down.** GitHub has its own SSH key (`DEPLOY_SSH_KEY`), not
+yours. On the server that key is limited, in `~/.ssh/authorized_keys`, to
+running `deploy/update.sh` and nothing else (`command="…",restrict`): no shell
+or file access, even if the key leaks. `DEPLOY_KNOWN_HOSTS` pins the server's
+identity, and `DEPLOY_HOST` is its IP. If you ever rebuild the droplet, set up
+the key and secrets again:
 
 ```bash
-cd ~/herd-or-stray && ./deploy/update.sh
+# on your Mac (IP = the droplet's IP)
+ssh-keygen -t ed25519 -N "" -C "github-actions-deploy herd-or-stray" -f ~/.ssh/herd_deploy
+echo "command=\"/home/deploy/herd-or-stray/deploy/update.sh\",restrict $(cat ~/.ssh/herd_deploy.pub)" | ssh deploy@IP 'cat >> ~/.ssh/authorized_keys'
+gh secret set DEPLOY_HOST --body IP
+gh secret set DEPLOY_SSH_KEY < ~/.ssh/herd_deploy
+ssh-keyscan -t ed25519 IP | gh secret set DEPLOY_KNOWN_HOSTS
 ```
+
+To turn auto-deploy off: delete that line from the server's
+`~/.ssh/authorized_keys`, or disable the workflow in the Actions tab.
 
 - Changes to `api/content/prompts.json` load on restart. Answer counts that
   players added are kept.

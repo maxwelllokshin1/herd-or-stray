@@ -36,4 +36,6 @@ until [ "$(docker inspect -f '{{.State.Health.Status}}' "$($COMPOSE ps -q api)" 
   sleep 5
 done
 $COMPOSE ps
-echo "updated to $(git log -1 --format='%h %s')"
+release=$(git log -1 --format='%h "%s" by %an')
+echo "updated to $release"
+send_discord "🚀 Deployed $release to https://$SITE" || true
