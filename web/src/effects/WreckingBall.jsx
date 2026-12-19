@@ -122,7 +122,7 @@ export default function WreckingBall({ start, label, onDone }) {
       ctx.fillRect(cx - 1, cy - r - 2, 3, 2) // shackle
 
       ctx.fillStyle = '#ffffff'
-      ctx.font = `${Math.round(r * 1.4)}px KiwiSoda, monospace`
+      ctx.font = `${Math.round(r * 1.4)}px Title, monospace`
       ctx.textAlign = 'center'
       ctx.textBaseline = 'middle'
       ctx.fillText(label, cx, cy)

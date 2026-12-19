@@ -371,7 +371,7 @@ function Result({ q, effect, onNext, last }) {
         Question {q.number} of 5 <LabelBadge label={q.label} />
       </p>
       {!q.timedOut && (
-        <p>
+        <p className="daily-card__answer">
           <strong>{q.answer}</strong>: {pct(q.share)} of people said it
         </p>
       )}

@@ -16,7 +16,10 @@ fail() {
   exit 1
 }
 
-git pull --ff-only || fail "git pull couldn't fast-forward (local changes on the server?)"
+# match GitHub exactly (also after a rewritten history). Untracked files such
+# as .env and api/release.json are left alone.
+git fetch -q origin main || fail "git fetch couldn't reach GitHub"
+git reset -q --hard origin/main || fail "git reset to origin/main failed"
 python3 - <<'PY' || fail "couldn't write api/release.json"
 import json, subprocess
 from datetime import datetime, timezone

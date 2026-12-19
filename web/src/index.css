@@ -1,11 +1,23 @@
+/* Two fonts:
+   - title.ttf (KiwiSoda): titles and everything not listed below
+   - text.ttf (Upheaval): what people read: questions, answers, instructions,
+     buttons, the privacy and feedback pages, and the version tag */
 @font-face {
-  font-family: 'KiwiSoda';
-  src: url('./assets/fonts/KiwiSoda.ttf') format('truetype');
+  font-family: 'Title';
+  src: url('./assets/fonts/title.ttf') format('truetype');
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Text';
+  src: url('./assets/fonts/text.ttf') format('truetype');
   font-display: block;
 }
 
 :root {
-  font-family: 'KiwiSoda', monospace;
+  --font-title: 'Title', monospace;
+  --font-text: 'Text', monospace;
+  font-family: var(--font-title);
   font-size: 20px;
   /* keep pixel edges crisp */
   -webkit-font-smoothing: none;
@@ -17,10 +29,33 @@ body {
   margin: 0;
 }
 
-/* form controls don't inherit fonts by default */
+/* form controls don't inherit fonts by default; typing and buttons use the text font */
 button,
-input {
+input,
+textarea,
+select {
   font: inherit;
+  font-family: var(--font-text);
+}
+
+/* the reading font */
+.font-text,
+.tutorial, /* instructions */
+.daily-card__prompt, /* questions */
+.daily-card__message, /* "Did you mean...?", what you got, wrong answers */
+.daily-card__answer, /* "Kiwi: 40% of people said it" */
+.summary__prompt,
+.summary__answer,
+.privacy, /* privacy and feedback pages */
+.privacy-line,
+.version-tag {
+  font-family: var(--font-text);
+}
+
+/* ...but page and slide titles keep the title font */
+.tutorial__title,
+.privacy h2 {
+  font-family: var(--font-title);
 }
 
 /* pixel-art canvases scale up without blurring in every browser */
