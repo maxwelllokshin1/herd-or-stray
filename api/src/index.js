@@ -9,6 +9,7 @@ import { startScheduler } from './daily/service.js'
 import { errors, headers, limits, notFound, trustProxy } from './security.js'
 import { alert } from './ops/discord.js'
 import { LOGS, recordError } from './ops/errors.js'
+import { announceBankLoaded, bankSize } from './ops/updates.js'
 
 // a crash nobody caught: tell Discord, then exit so Docker starts a fresh API.
 // (A crash right after starting is a crash loop: the server watchdog reports
@@ -70,7 +71,10 @@ await migrate()
 if (process.env.DAILY_AUTOLOAD === '1') {
   // a broken prompts.json must not take the game down: the questions already
   // in the database keep running, and you get told
-  await autoload().catch(async (err) => {
+  const before = await bankSize()
+  try {
+    await autoload()
+  } catch (err) {
     await recordError({ kind: 'Question bank not loaded', place: 'API start-up (api/content/prompts.json)', err, hint: 'docker compose -f compose.prod.yaml exec api npm run daily -- check' })
     await alert('autoload', {
       what: `api/content/prompts.json didn't load: ${err.message}. The game keeps running on the questions already in the database.`,
@@ -79,7 +83,9 @@ if (process.env.DAILY_AUTOLOAD === '1') {
       look: 'docker compose -f compose.prod.yaml exec api npm run daily -- check',
       blame: 'the last edit to api/content/prompts.json',
     })
-  })
+  }
+  // 📚 to Discord, if the deploy changed the bank
+  await bankSize().then((after) => announceBankLoaded(before, after)).catch((err) => console.error('[updates]', err.message))
 }
 startScheduler()
 startLearning() // new answers from what players type, every hour

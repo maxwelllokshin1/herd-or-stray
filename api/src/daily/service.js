@@ -8,6 +8,7 @@ import { SUGGEST_VIA } from './text.js'
 import { LEARN } from './learn.js'
 import { alert } from '../ops/discord.js'
 import { LOGS, recordError } from '../ops/errors.js'
+import { announceDayClosed } from '../ops/updates.js'
 
 export const TIME_LIMIT_MS = Number(process.env.DAILY_TIME_LIMIT_MS) || 20_000
 const GRACE_MS = 1500 // network slack on top of the visible timer
@@ -33,6 +34,7 @@ export async function tick(now = new Date()) {
   }
 
   const { rows: toClose } = await pool.query(`SELECT day FROM dailies WHERE status = 'live' AND day < $1`, [today])
+  const closed = []
   for (const { day } of toClose) {
     await withTx(async (c) => {
       const { rows } = await c.query(`SELECT status FROM dailies WHERE day = $1 FOR UPDATE`, [day])
@@ -48,8 +50,11 @@ export async function tick(now = new Date()) {
       )
       await c.query(`UPDATE dailies SET status = 'closed', closed_at = now() WHERE day = $1`, [day])
       log.push(`closed ${day}`)
+      closed.push(day)
     })
   }
+  // 📊 to Discord: the day's answers are in the popularity counts now
+  for (const day of closed) await announceDayClosed(day)
 
   await withTx(async (c) => {
     const { rows } = await c.query(`SELECT status FROM dailies WHERE day = $1 FOR UPDATE`, [today])

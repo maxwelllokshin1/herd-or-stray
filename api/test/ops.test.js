@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import { LEARN, needed, readLearnBlocked, unlearnCommand, usable } from '../src/daily/learn.js'
 import { blame, formatAlert, splitMessage } from '../src/ops/discord.js'
 import { formatReport } from '../src/ops/report.js'
+import { formatBankLoaded, formatDayClosed, formatLearned } from '../src/ops/updates.js'
 
 // ---- learning: who counts, how many must agree, what's never learned --------
 
@@ -105,7 +106,50 @@ test('report: problems show up', () => {
   assert.match(text, /⚠️ Errors in the last 24h: 12\n- Request failed ×12 \| POST \/api\/daily\/answer \| `docker compose logs api`$/)
 })
 
+test('report: says when the next report comes', () => {
+  const next = Date.parse('2026-12-20T14:00:00Z')
+  assert.match(formatReport({ ...base, nextReportAt: next }), /\n\n🕘 Next report: Dec 20, 9:00am EST \(in 24h 0m\)$/)
+  assert.match(formatReport({ ...base, nextReportAt: base.now + 45 * 60_000 }), /\(in 45m\)$/)
+  assert.ok(!formatReport(base).includes('Next report')) // no cron line: no guess
+})
+
 test('report: no errors means no errors section', () => {
   assert.ok(!formatReport(base).includes('Errors'))
   assert.match(formatReport({ ...base, unused: { herd: 100, stray: 100 } }), /⚠️ Questions never used: 200 \(~40 days left\)/)
+})
+
+// ---- 📊 🧠 📚 data updated -------------------------------------------------------
+
+test('updates: a closed day', () => {
+  const text = formatDayClosed({
+    day: '2026-12-18',
+    players: 212,
+    unlimited: { rounds: 64, answers: 310 },
+    questions: [
+      { position: 1, text: 'Name a fruit.', answers: 200, top: 'Apple', topTimes: 45 },
+      { position: 2, text: 'Name a *bird*.', answers: 0, top: null, topTimes: 0 },
+    ],
+  })
+  assert.equal(
+    text,
+    [
+      "📊 **Data updated: Dec 18's daily is in**",
+      '- 212 players · 200 answers added to the popularity counts',
+      '- Unlimited that day: 64 rounds · 310 answers counted',
+      '1. Name a fruit. | top: Apple (45 of 200)',
+      '2. Name a \\*bird\\*. | no answers',
+    ].join('\n'),
+  )
+  assert.match(formatDayClosed({ day: '2026-12-18', players: 0, unlimited: { rounds: 1, answers: 5 }, questions: [] }), /Nobody played the daily[\s\S]*1 round · 5 answers counted$/)
+})
+
+test('updates: learned answers and bank loads', () => {
+  assert.equal(
+    formatLearned([{ prompt_id: 'fruit', text: 'Name a fruit.', name: 'Kiwi', players: 5 }]),
+    '🧠 **Data updated: learned 1 new answer**\n1. Question: Name a fruit. | Answer: Kiwi | 5 players | unlearn = `./deploy/unlearn.sh fruit "kiwi"`',
+  )
+  assert.equal(
+    formatBankLoaded({ questions: 1177, answers: 25771 }, { questions: 1180, answers: 25840 }),
+    '📚 **Data updated: question bank loaded**\n- 1,180 questions (+3) · 25,840 answers (+69)',
+  )
 })

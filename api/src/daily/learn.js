@@ -36,6 +36,7 @@ import { recordError } from '../ops/errors.js'
 import { DAILY_TZ } from './clock.js'
 import { readBlocked } from './content.js'
 import { distance, makeMatcher, normalize, singular, slack } from './text.js'
+import { announceLearned } from '../ops/updates.js'
 
 export const LEARN = {
   minPlayers: 3, // different trusted players who must try the same thing
@@ -211,10 +212,15 @@ export async function learnAnswers({ dryRun = false } = {}) {
 
 /** Runs learnAnswers now and every hour, logging what it adds. */
 export function startLearning() {
-  const run = () =>
-    learnAnswers()
-      .then((log) => log.forEach((l) => console.log(`[learn] ${l}`)))
+  const run = () => {
+    const since = new Date(Date.now() - 1000)
+    return learnAnswers()
+      .then(async (log) => {
+        log.forEach((l) => console.log(`[learn] ${l}`))
+        if (log.length) await announceLearned(since) // 🧠 to Discord
+      })
       .catch((err) => recordError({ kind: 'Learning failed', place: 'answer learning (every hour)', err }))
+  }
   run()
   return setInterval(run, 60 * 60_000)
 }

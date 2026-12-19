@@ -7,16 +7,11 @@
 import { pool } from '../db.js'
 import { DAILY_TZ, addDays, gameDay } from '../daily/clock.js'
 import { PLAN_AHEAD_DAYS, readBank } from '../daily/content.js'
-import { unlearnCommand } from '../daily/learn.js'
+import { dayLabel, learnedLines, n, plain } from './format.js'
 
 const PER_DAY = 2.5 // each daily uses 2 or 3 of each label
-const SHOW_LEARNED = 15
 const SHOW_ERRORS = 8
 
-// player-typed text can't format the message
-const plain = (s) => String(s).replace(/([\\*_~`|>#[\]()])/g, '\\$1')
-const n = (x) => Number(x).toLocaleString('en-US')
-const dayLabel = (day) => new Date(`${day}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
 const clock = (ms) =>
   new Date(ms).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: DAILY_TZ }).replace(' ', '').toLowerCase()
 
@@ -89,6 +84,7 @@ export async function gatherReport(env = process.env, now = new Date()) {
       memFree: num(env.MEM_FREE_PCT),
       known: env.DISK_PCT !== undefined,
     },
+    nextReportAt: num(env.NEXT_REPORT_AT) && num(env.NEXT_REPORT_AT) * 1000, // from the cron line, via diagnose.sh
     errors,
     now: now.getTime(),
   }
@@ -110,15 +106,7 @@ export function formatReport(r) {
 
   if (!r.learned.length) out.push('🧠 No new answers learned')
   else {
-    out.push(`🧠 Learned ${r.learned.length} answer${r.learned.length === 1 ? '' : 's'}:`)
-    r.learned.slice(0, SHOW_LEARNED).forEach((a, i) => {
-      out.push(
-        `${i + 1}. Question: ${plain(a.text)} | Answer: ${plain(a.name)} | ${a.players ?? '?'} players | unlearn = \`${unlearnCommand(a.prompt_id, a.name)}\``,
-      )
-    })
-    if (r.learned.length > SHOW_LEARNED) {
-      out.push(`…and ${r.learned.length - SHOW_LEARNED} more: \`./deploy/daily.sh learned\``)
-    }
+    out.push(`🧠 Learned ${r.learned.length} answer${r.learned.length === 1 ? '' : 's'}:`, ...learnedLines(r.learned))
   }
   out.push('')
 
@@ -151,5 +139,23 @@ export function formatReport(r) {
     }
     if (r.errors.length > SHOW_ERRORS) out.push(`…and ${r.errors.length - SHOW_ERRORS} more kinds`)
   }
+
+  if (r.nextReportAt > r.now) out.push('', `🕘 Next report: ${when(r.nextReportAt)} (in ${until(r.nextReportAt - r.now)})`)
   return out.join('\n')
+}
+
+// "Dec 19, 9:00am EST", in the daily's time zone
+function when(ms) {
+  const zone = new Intl.DateTimeFormat('en-US', { timeZone: DAILY_TZ, timeZoneName: 'short' })
+    .formatToParts(ms)
+    .find((p) => p.type === 'timeZoneName').value
+  const day = new Date(ms).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: DAILY_TZ })
+  return `${day}, ${clock(ms)} ${zone}`
+}
+
+// "23h 59m", "45m"
+function until(ms) {
+  const minutes = Math.max(1, Math.round(ms / 60_000))
+  const h = Math.floor(minutes / 60)
+  return h ? `${h}h ${minutes % 60}m` : `${minutes}m`
 }
