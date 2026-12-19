@@ -599,3 +599,11 @@
     font-size: 1.4rem;
   }
 }
+
+/* the first second of a question: grayed out, then it's yours */
+.screen .answer-form--cooling input {
+  background-color: #d6d2dc;
+  border-color: #8a8494;
+  color: #8a8494;
+  cursor: wait;
+}

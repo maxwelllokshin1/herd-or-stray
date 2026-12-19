@@ -5,7 +5,8 @@ import { Choice } from '../settings/SettingsScreen'
 import { SLIDES } from '../tutorial/slides'
 import { dailyApi, unlimitedApi } from './api'
 import { sceneFor } from './progress'
-import { maxOf, nightName, rankFor, shareText, titleFor } from './titles'
+import { badgeFor, maxOf, nightName, rankFor, shareText, titleFor } from './titles'
+import Sticker from './Sticker'
 import './DailyScreen.css'
 
 const LABELS = {
@@ -95,6 +96,7 @@ function Timer({ remainingMs, limitMs, onDone }) {
 }
 
 const RIGHT_HOLD_MS = 750
+const COOLDOWN_MS = 1000 // the answer box is grayed out this long when a question opens
 
 // a quick side-to-side shake for a guess that didn't count
 function shake(el) {
@@ -126,12 +128,20 @@ function Question({ q, limitMs, onLocked, api }) {
   const [got, setGot] = useState('') // the answer it counted as
   const done = useRef(false)
   const input = useRef(null)
+  // a short cooldown before you can answer: the box is grayed out, then it's yours
+  const [ready, setReady] = useState(false)
 
-  useEffect(() => input.current?.focus(), [])
+  useEffect(() => {
+    const id = setTimeout(() => setReady(true), COOLDOWN_MS)
+    return () => clearTimeout(id)
+  }, [])
+  useEffect(() => {
+    if (ready) input.current?.focus()
+  }, [ready])
 
   const submit = async (e) => {
     e.preventDefault()
-    if (busy || timeUp || done.current) return
+    if (!ready || busy || timeUp || done.current) return
     // first Enter on a suggestion puts it in the box; the next one sends it
     if (suggestion && text === suggestion.from) {
       takeSuggestion()
@@ -194,7 +204,7 @@ function Question({ q, limitMs, onLocked, api }) {
         Question {q.number} of 5 <LabelBadge label={q.label} />
       </p>
       <h2 className="daily-card__prompt">{q.prompt}</h2>
-      <form className={`answer-form${verdict ? ` answer-form--${verdict}` : ''}`} onSubmit={submit}>
+      <form className={`answer-form${verdict ? ` answer-form--${verdict}` : ''}${ready ? '' : ' answer-form--cooling'}`} onSubmit={submit}>
         <Timer remainingMs={q.remainingMs} limitMs={limitMs} onDone={handleTimeUp} />
         <input
           ref={input}
@@ -212,9 +222,9 @@ function Question({ q, limitMs, onLocked, api }) {
           spellCheck={false}
           enterKeyHint="send"
           readOnly={verdict === 'right'}
-          disabled={timeUp}
+          disabled={timeUp || !ready}
         />
-        <button type="submit" disabled={busy || timeUp || verdict === 'right'}>
+        <button type="submit" disabled={!ready || busy || timeUp || verdict === 'right'}>
           {busy ? '...' : 'Go'}
         </button>
       </form>
@@ -257,7 +267,7 @@ function Ready({ q, onOpen }) {
 // A score that counts up fast from 0; a higher
 // score takes a little longer to climb. The title stamps in once it lands.
 // Out of 100 it reads as a percent, otherwise as value/max.
-function ScoreMeter({ value, max = 100, title, best, big = false }) {
+function ScoreMeter({ value, max = 100, title, sticker, best, big = false }) {
   const still = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
   const [counted, setShown] = useState(0)
   const shown = still ? value : counted
@@ -280,7 +290,10 @@ function ScoreMeter({ value, max = 100, title, best, big = false }) {
         {shown}
         {max === 100 ? '%' : <span>/{max}</span>}
       </p>
-      <p className={`score-meter__title${landed ? ' score-meter__title--in' : ''}`}>{title}</p>
+      <p className={`score-meter__title${landed ? ' score-meter__title--in' : ''}`}>
+        {sticker && <Sticker name={sticker} />}
+        {title}
+      </p>
     </div>
   )
 }
@@ -375,7 +388,7 @@ function Result({ q, effect, onNext, last }) {
           <strong>{q.answer}</strong>: {pct(q.share)} of people said it
         </p>
       )}
-      <ScoreMeter value={q.points ?? 0} title={title} best={q.points >= 90} />
+      <ScoreMeter value={q.points ?? 0} title={title} sticker={badgeFor(q).sticker} best={q.points >= 90} />
       <p className="daily-card__outcome">{story}</p>
       <button type="button" className="big-button" onClick={next}>
         {last ? 'Feeding time' : 'Next question'} <span className="next-in">{Math.max(left, 0)}</span>

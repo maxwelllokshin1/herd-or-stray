@@ -4,30 +4,43 @@
 // An answer scores 1 to 100 (see api scoring.js); a night is out of 100 x the
 // number of questions.
 //
-// Emojis only ever go in the copied / shared text, never on screen.
+// Each answer's title comes with a sticker (on screen, next to the title: see
+// Sticker.jsx) and the matching emoji (in the copied / shared score). A
+// perfect 100 gets the crown instead.
 
+//          from  title           sticker  emoji
 const TITLES = {
   // Herd: you want the answer everyone gave
   herd: [
-    [90, 'Sheep King'],
-    [60, 'Good Ewe'],
-    [30, 'Lost Lamb'],
-    [1, 'Baa-thetic'],
+    [90, 'Sheep King', 'sheep', '🐏'],
+    [60, 'Good Ewe', 'sheep', '🐑'],
+    [30, 'Lost Lamb', 'grass', '🌱'],
+    [1, 'Baa-thetic', 'log', '🪵'],
   ],
   // Stray: you want the answer nobody gave
   stray: [
-    [90, 'Big Bad Wolf'],
-    [60, 'Sly Wolf'],
-    [30, 'Wolf Pup'],
-    [1, 'Sheepish'],
+    [90, 'Big Bad Wolf', 'wolf', '🐺'],
+    [60, 'Sly Wolf', 'wolf', '🐺'],
+    [30, 'Wolf Pup', 'paws', '🐾'],
+    [1, 'Sheepish', 'z', '💤'],
   ],
 }
-const ASLEEP = 'Fell Asleep' // time ran out: 0
+const ASLEEP = [0, 'Fell Asleep', 'z', '💤'] // time ran out: 0
+const PERFECT = { sticker: 'crown', emoji: '👑' } // 100
+
+function tierFor(q) {
+  if (q.timedOut || !q.points) return ASLEEP
+  return TITLES[q.label].find(([min]) => q.points >= min)
+}
 
 /** The title for a locked question. */
-export function titleFor(q) {
-  if (q.timedOut || !q.points) return ASLEEP
-  return TITLES[q.label].find(([min]) => q.points >= min)[1]
+export const titleFor = (q) => tierFor(q)[1]
+
+/** Its sticker and emoji: { sticker, emoji }. */
+export function badgeFor(q) {
+  if (q.points >= 100 && !q.timedOut) return PERFECT
+  const [, , sticker, emoji] = tierFor(q)
+  return { sticker, emoji }
 }
 
 export const maxOf = (daily) => 100 * daily.questions.length
@@ -57,15 +70,9 @@ export function nightName({ daily, game }) {
   return game.nights ? `Unlimited` : `Unlimited`
 }
 
-// ---- the copied / shared score (the only place emojis appear) ----
+// ---- the copied / shared score ----
 //
-//  Herd   🐏 90+, 🐑 67+, 🌱 34+, 🪵 below that
-//  Stray  🐺 67+, 🐾 34+, 💤 below that
-function emojiFor(q) {
-  const score = q.points ?? 0
-  if (q.label === 'herd') return score >= 90 ? '🐏' : score >= 67 ? '🐑' : score >= 34 ? '🌱' : '🪵'
-  return score >= 67 ? '🐺' : score >= 34 ? '🐾' : '💤'
-}
+// Each answer as its score and emoji: "100👑 87🐏 45🌱 62🐺 0💤"
 
 /** The score as text to paste anywhere. */
 export function shareText({ daily, scene, game }) {
@@ -73,7 +80,7 @@ export function shareText({ daily, scene, game }) {
   const { herd, eaten } = scene.target
   return [
     `Herd or Stray 🐑${game || daily.mode === 'unlimited' ? ` ${nightName({ daily, game })}` : `#${dailyNumber(daily.day)}`}`,
-    questions.map(emojiFor).join(''),
+    questions.map((q) => `${q.timedOut ? 0 : (q.points ?? 0)}${badgeFor(q).emoji}`).join(' '),
     `${eaten} of ${herd} eaten`,
     window.location.origin,
   ].join('\n')
