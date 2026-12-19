@@ -15,19 +15,19 @@ export const SLIDES = [
   {
     picture: 'welcome.png',
     title: 'Welcome to Herd or Stray',
-    text: "You're a wolf hiding in a sheep's clothes.\n\nEvery day there are 5 new questions. Your answers decide how full your belly is.",
+    text: "You're a wolf hiding in a sheep's clothes.\n\nEvery day there are 5 new questions containing either Herd or Stray questions.",
   },
   {
     picture: 'herd.png',
     intro: 'herd',
     title: 'Herd questions',
-    text: 'Try to guess what other people would. The more popular your answer, the more sheep join your flock.',
+    text: 'Try to guess the most common answer. The more popular your answer, the more sheep join your flock.',
   },
   {
     picture: 'stray.png',
     intro: 'stray',
     title: 'Stray questions',
-    text: "Try guessing as unique as possible. You want to unzip your costume as much as you can to eat more sheep",
+    text: "Try to guess the most unique answer. The rarer, the more sheep you can eat.",
   },
   // {
   //   picture: 'timer.png',
