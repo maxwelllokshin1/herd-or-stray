@@ -15,7 +15,7 @@ export const SLIDES = [
   {
     picture: 'welcome.png',
     title: 'Welcome to Herd or Stray',
-    text: "You're a wolf hiding in a sheep's clothes.\n\nEvery day there are 5 new questions. Your answers decide what happens in the meadow.",
+    text: "You're a wolf hiding in a sheep's clothes.\n\nEvery day there are 5 new questions. Your answers decide how full your belly is.",
   },
   {
     picture: 'herd.png',
@@ -29,15 +29,15 @@ export const SLIDES = [
     title: 'Stray questions',
     text: "Try guessing as unique as possible. You want to unzip your costume as much as you can to eat more sheep",
   },
-  {
-    picture: 'timer.png',
-    title: 'Beat the clock',
-    text: 'You have 20 seconds for each question.\n\nYou better guess something good before the time runs out.',
-  },
-  {
-    picture: 'feast.png',
-    intro: 'feast',
-    title: 'Feeding time',
-    text: 'Once the night comes the wolf wants to eat. The more sheep you lured in and more youre out of the costume, the larger you get.',
-  },
+  // {
+  //   picture: 'timer.png',
+  //   title: 'Beat the clock',
+  //   text: 'You have 20 seconds for each question.\n\nYou better guess something good before the time runs out.',
+  // },
+  // {
+  //   picture: 'feast.png',
+  //   intro: 'feast',
+  //   title: 'Feeding time',
+  //   text: 'Once the night comes the wolf wants to eat. The more sheep you lured in and more youre out of the costume, the larger you get.',
+  // },
 ]
