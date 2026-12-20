@@ -10,7 +10,8 @@ import { errors, headers, limits, notFound, trustProxy } from './security.js'
 import { alert } from './ops/discord.js'
 import { LOGS, recordError } from './ops/errors.js'
 import { announceBankLoaded, bankSize } from './ops/updates.js'
-import { barnRoutes, startBarns } from './friends/routes.js'
+import { barnRoutes, barns, startBarns } from './friends/routes.js'
+import { statsRoutes } from './ops/dashboard.js'
 
 // a crash nobody caught: tell Discord, then exit so Docker starts a fresh API.
 // (A crash right after starting is a crash loop: the server watchdog reports
@@ -68,6 +69,7 @@ app.use('/api/unlimited', unlimitedRoutes)
 app.use('/api/player', playerRoutes)
 app.use('/api/feedback', feedbackRoutes)
 app.use('/api/barn', barnRoutes)
+app.use('/api/stats', limits.stats, statsRoutes(() => barns?.live() ?? { rooms: 0, players: [] }))
 app.use('/api', notFound)
 app.use(errors)
 

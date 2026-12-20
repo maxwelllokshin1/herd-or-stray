@@ -52,6 +52,8 @@ services:
       GITHUB_FEEDBACK_TOKEN: ${GITHUB_FEEDBACK_TOKEN:-}
       # daily report and 🔴 SYSTEM ALERTs (docs/deploy.md, step 8)
       DISCORD_WEBHOOK_URL: ${DISCORD_WEBHOOK_URL:-}
+      # the stats page at /api/stats (any username, this password). Empty = no page.
+      DASHBOARD_PASSWORD: ${DASHBOARD_PASSWORD:-}
       SITE_DOMAIN: ${SITE_DOMAIN}
     healthcheck:
       test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/api/health"]

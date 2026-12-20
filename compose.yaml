@@ -32,6 +32,8 @@ services:
       GITHUB_FEEDBACK_TOKEN: ${GITHUB_FEEDBACK_TOKEN:-}
       # Discord report and alerts; dev messages start with "(dev)". Empty = printed to the log.
       DISCORD_WEBHOOK_URL: ${DISCORD_WEBHOOK_URL:-}
+      # the stats page at /api/stats (any username, this password). Empty = no page.
+      DASHBOARD_PASSWORD: ${DASHBOARD_PASSWORD:-}
     volumes:
       - ./api:/app
       - /app/node_modules

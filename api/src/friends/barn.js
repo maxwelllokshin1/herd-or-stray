@@ -683,6 +683,19 @@ export function createBarns({ pickQuestions, judge, worldCounts, tally = async (
     },
 
     size: () => barns.size,
+
+    /** Who's in a flock right now (not left, not away): for the stats dashboard. */
+    live() {
+      let rooms = 0
+      const players = []
+      for (const barn of barns.values()) {
+        if (barn.phase === 'closed') continue
+        const here = seated(barn).filter((p) => !isAway(p))
+        if (here.length) rooms++
+        players.push(...here.map((p) => p.playerId))
+      }
+      return { rooms, players }
+    },
     _barns: barns,
   }
 

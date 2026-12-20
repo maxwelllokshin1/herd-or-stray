@@ -46,6 +46,8 @@ export const limits = {
   rounds: limit(60 * 60_000, 120, "That's a lot of rounds! Take a breather and try again soon."),
   // feedback form (each player is also capped at 5 a day)
   feedback: limit(60 * 60_000, 10, 'Thanks! Please wait a bit before sending more.'),
+  // the stats dashboard (it refreshes every 30 s; a wrong password costs a try)
+  stats: limit(15 * 60_000, 120, 'Too many tries. Please wait a few minutes.'),
   // deleting data
   delete: limit(15 * 60_000, 5, 'Too many tries. Please wait a few minutes.'),
 }
