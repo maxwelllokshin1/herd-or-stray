@@ -13,9 +13,11 @@ import FriendsScreen from './friends/FriendsScreen'
 import { cleanCode, savedBarn } from './friends/barnApi'
 import { getSettings } from './settings/settings'
 import { setMusic } from './audio/music'
+import { installButtonSounds } from './audio/sfx'
 import './App.css'
 
 const FRIENDS = new Set(['join', 'host', 'barn'])
+installButtonSounds() // a soft pop on every button
 
 // where the game opens: a preview day, an invite link (?flock=CODE), the flock
 // you were in before a refresh, or the title screen

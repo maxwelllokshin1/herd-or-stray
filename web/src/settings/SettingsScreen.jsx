@@ -1,4 +1,6 @@
+import { useRef } from 'react'
 import DeleteData from '../privacy/DeleteData'
+import { tick } from '../audio/sfx'
 import { updateSettings, useSettings } from './settings'
 import './SettingsScreen.css'
 
@@ -18,25 +20,93 @@ export function Choice({ label, options, value, onChange, format = String }) {
   )
 }
 
-// A volume slider, 0-100%, in the game's pixel style.
-function Volume({ label, value, onChange, disabled }) {
+// pixel icons for the sound rows, drawn on a 12 x 12 grid
+const ICONS = {
+  // a speaker, with 0-2 sound waves for how loud (or a cross: muted)
+  speaker: (level, off) => (
+    <>
+      <path d="M1 4h2v4H1zM3 4h1v4H3zM4 3h1v6H4zM5 2h1v8H5z" />
+      {off ? (
+        <path d="M8 4h1v1H8zM9 5h1v1H9zM10 6h1v1h-1zM9 7h1v1H9zM8 8h1v1H8zM10 4h1v1h-1zM10 8h1v1h-1z" />
+      ) : (
+        <>
+          {level > 0 && <path d="M7 5h1v2H7z" />}
+          {level > 0.5 && <path d="M9 3h1v1H9zM10 4h1v4h-1zM9 8h1v1H9z" />}
+        </>
+      )}
+    </>
+  ),
+  // a music note (crossed out when off)
+  music: (level, off) => (
+    <>
+      <path d="M5 1h6v2H7v6H5V3zM9 3h2v5H9zM2 8h4v3H2zM7 7h3v3H7z" />
+      {off && <path d="M1 1h1v1H1zM2 2h1v1H2zM3 3h1v1H3zM8 8h1v1H8zM9 9h1v1H9zM10 10h1v1h-1z" />}
+    </>
+  ),
+  // a sparkle (crossed out when off)
+  effects: (level, off) => (
+    <>
+      <path d="M5 1h2v3H5zM5 8h2v3H5zM1 5h3v2H1zM8 5h3v2H8zM4 4h4v4H4z" />
+      {!off && <path d="M1 1h1v1H1zM10 1h1v1h-1zM1 10h1v1H1zM10 10h1v1h-1z" />}
+      {off && <path d="M1 1h1v1H1zM2 2h1v1H2zM9 9h1v1H9zM10 10h1v1h-1z" />}
+    </>
+  ),
+}
+
+/**
+ * One volume row: an icon that mutes (and unmutes back to where it was), the
+ * slider, and how loud it is. `onPreview` makes a sound to hear the new level.
+ */
+function Volume({ icon, label, value, muted = value === 0, onChange, onMute, onPreview }) {
+  const back = useRef(value || 100) // where unmuting goes back to
+  const lastTick = useRef(-1)
+  const shown = muted ? 0 : value
   return (
-    <label className={`volume${disabled ? ' is-off' : ''}`}>
-      <span className="volume__label">
-        {label}
-        <span className="volume__value">{disabled ? 'Off' : `${value}%`}</span>
+    <div className={`volume${muted ? ' is-muted' : ''}`}>
+      <button
+        type="button"
+        className="volume__icon"
+        data-sound="none"
+        aria-label={`${muted ? 'Unmute' : 'Mute'} ${label.toLowerCase()}`}
+        title={muted ? 'Unmute' : 'Mute'}
+        onClick={() => {
+          if (onMute) return onMute(!muted)
+          if (value > 0) {
+            back.current = value
+            onChange(0)
+          } else onChange(back.current || 100)
+        }}
+      >
+        <svg viewBox="0 0 12 12" shapeRendering="crispEdges" aria-hidden="true">
+          {ICONS[icon](shown / 100, muted)}
+        </svg>
+      </button>
+      <label className="volume__slider">
+        <span className="volume__label">{label}</span>
+        <input
+          type="range"
+          min="0"
+          max="100"
+          step="1"
+          value={shown}
+          style={{ '--fill': `${shown}%` }}
+          onChange={(e) => {
+            const v = Number(e.target.value)
+            if (v > 0) back.current = v
+            onChange(v)
+            // a tick every 10%, so you can hear it while you drag
+            const step = Math.round(v / 10)
+            if (onPreview && step !== lastTick.current) {
+              lastTick.current = step
+              onPreview(v / 100)
+            }
+          }}
+        />
+      </label>
+      <span className="volume__value" aria-hidden="true">
+        {muted ? 'Off' : `${value}%`}
       </span>
-      <input
-        type="range"
-        min="0"
-        max="100"
-        step="5"
-        value={value}
-        disabled={disabled}
-        style={{ '--fill': `${value}%` }}
-        onChange={(e) => onChange(Number(e.target.value))}
-      />
-    </label>
+    </div>
   )
 }
 
@@ -53,20 +123,31 @@ export default function SettingsScreen({ onBack, onFeedback, onPrivacy }) {
       </div>
 
       <section className="daily-card settings__card">
-        <h2>General</h2>
-        <Choice
-          label="Sound"
-          options={[true, false]}
-          value={s.sound}
-          onChange={(sound) => updateSettings({ sound })}
-          format={(v) => (v ? 'On' : 'Off')}
-        />
-        <div className="volumes">
-          <Volume label="Master volume" value={s.masterVolume} disabled={!s.sound} onChange={(masterVolume) => updateSettings({ masterVolume })} />
-          <Volume label="Music" value={s.musicVolume} disabled={!s.sound} onChange={(musicVolume) => updateSettings({ musicVolume })} />
-          <Volume label="Sound effects" value={s.effectsVolume} disabled={!s.sound} onChange={(effectsVolume) => updateSettings({ effectsVolume })} />
-          <p className="daily-card__small">While you play, sound is at half this volume.</p>
+        <h2>Sound</h2>
+        <div className={`volumes${!s.sound || s.masterVolume === 0 ? ' is-silent' : ''}`}>
+          <Volume
+            icon="speaker"
+            label="Master volume"
+            value={s.masterVolume}
+            muted={!s.sound || s.masterVolume === 0}
+            onMute={(mute) => updateSettings(mute ? { sound: false } : { sound: true, masterVolume: s.masterVolume || 100 })}
+            onChange={(masterVolume) => updateSettings({ masterVolume, sound: masterVolume > 0 ? true : s.sound })}
+            onPreview={tick}
+          />
+          <Volume icon="music" label="Music" value={s.musicVolume} onChange={(musicVolume) => updateSettings({ musicVolume })} />
+          <Volume
+            icon="effects"
+            label="Sound effects"
+            value={s.effectsVolume}
+            onChange={(effectsVolume) => updateSettings({ effectsVolume })}
+            onPreview={tick}
+          />
         </div>
+        <p className="daily-card__small settings__note">While you play, everything is at half this volume.</p>
+      </section>
+
+      <section className="daily-card settings__card">
+        <h2>General</h2>
         <Choice
           label="How-to-play on start"
           options={[true, false]}

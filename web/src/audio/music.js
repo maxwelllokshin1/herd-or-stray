@@ -4,169 +4,146 @@
 //   daily.mp3         the daily and Unlimited
 //   party-games.mp3   flock mode (playing with friends)
 //
-// One track plays at a time, on a loop. Switching fades the old one out
-// completely before the new one starts: they never overlap. As loud as the
-// Master and Music sliders in Settings say (half that while you're playing,
-// see mix.js), off when Sound is off, paused while the tab is hidden. Browsers only allow
-// sound after a tap or a key, so until then the track waits and starts on the
-// first one.
+// One track plays at a time, looping without a gap (any silence at either end
+// of the file is skipped). Switching fades the old one out completely before
+// the new one comes in: they never overlap. Come back to a track within a
+// couple of minutes and it carries on where it was instead of starting over.
+//
+// How loud: see engine.js (the Settings sliders, half while you're playing).
 import mainUrl from '../assets/sounds/music/main-game.mp3'
 import dailyUrl from '../assets/sounds/music/daily.mp3'
 import partyUrl from '../assets/sounds/music/party-games.mp3'
-import { subscribeSettings } from '../settings/settings'
-import { loudness, setInGame } from './mix'
+import { audio, glide, loadSound, musicAudible, musicBus, setInGame, subscribeLevels } from './engine'
 
 const TRACKS = { main: mainUrl, daily: dailyUrl, party: partyUrl }
-const VOLUME = 0.35 // the music at full volume (the sliders at 100%, on the title screen)
-const volume = () => VOLUME * loudness('music')
-const SLIDE_S = 0.15 // a slider moved: the music follows this quickly
-const FADE_S = 1.2
+const VOLUME = 0.35 // the music at full volume (every slider at 100%, on the title screen)
+const OUT_S = 0.7 // the track you've left fades out over this long...
+const GAP_S = 0.12 // ...a breath of quiet...
+const IN_S = 1.6 // ...then the next one fades in (carrying on mid-song) ...
+const IN_FRESH_S = 0.35 // ...or just softens its first notes (from the top)
+const RESUME_WITHIN_MS = 2 * 60 * 1000
 
-const players = {} // track -> <audio>
-if (import.meta.env.DEV) window.__music = players // (for checking by hand in the browser's console)
 let wanted = null // the track that should be playing
 let quiet = false // faded out on purpose (fadeOutMusic) until the track changes
-let watching = false
+let current = null // { name, source, gain, startAt, offset, loop }
+let freeAt = 0 // (context time) when the last track will have faded out
+let turn = 0 // each sync() bumps this: an older one still loading gives up
+const left = {} // track -> { offset, at }: where it was when it last stopped
 
-function playerFor(track) {
-  if (!players[track]) {
-    const a = new Audio(TRACKS[track])
-    a.loop = true
-    a.preload = 'auto'
-    a.volume = 0
-    // on repeat: if a browser lets it reach the end anyway, start it over
-    a.addEventListener('ended', () => {
-      if (wanted !== track || !allowed()) return
-      a.currentTime = 0
-      a.play().catch(() => {})
-    })
-    players[track] = a
+// the part of a track that loops: from its first sound to its last
+const loops = new WeakMap()
+function loopOf(buf) {
+  if (!loops.has(buf)) {
+    const quietBelow = 0.001 // -60 dB
+    const chans = Array.from({ length: buf.numberOfChannels }, (_, i) => buf.getChannelData(i))
+    const loud = (i) => chans.some((d) => Math.abs(d[i]) > quietBelow)
+    let a = 0
+    let b = buf.length - 1
+    while (a < b && !loud(a)) a++
+    while (b > a && !loud(b)) b--
+    const start = a / buf.sampleRate
+    const end = (b + 1) / buf.sampleRate
+    loops.set(buf, end - start > 1 ? { start, end } : { start: 0, end: buf.duration })
   }
-  return players[track]
+  return loops.get(buf)
 }
 
-// slide an <audio>'s volume to `to` over `seconds` (pausing it at 0); resolves
-// when it gets there, or when another fade on the same track takes over
-const fades = new Map() // <audio> -> { timer, done }
-function fadeTo(a, to, seconds = FADE_S) {
-  const was = fades.get(a)
-  if (was) {
-    clearTimeout(was.timer)
-    was.done()
-  }
-  return new Promise((done) => {
-    const from = a.volume
-    const start = performance.now()
-    const step = () => {
-      const f = Math.min(1, (performance.now() - start) / (seconds * 1000))
-      a.volume = Math.max(0, Math.min(1, from + (to - from) * f))
-      if (f < 1) {
-        fades.get(a).timer = setTimeout(step, 30)
-        return
-      }
-      if (to === 0) a.pause()
-      fades.delete(a)
-      done()
-    }
-    fades.set(a, { timer: setTimeout(step, 0), done })
-  })
+// where in its buffer a playing track is now (seconds)
+function positionOf(t, now) {
+  const p = t.offset + Math.max(0, now - t.startAt)
+  if (p < t.loop.end) return p
+  const len = t.loop.end - t.loop.start
+  return t.loop.start + ((p - t.loop.start) % len)
 }
 
-const allowed = () => volume() > 0 && !document.hidden && !quiet
+function fadeOut(seconds) {
+  const c = audio()
+  const t = current
+  current = null
+  const now = c.currentTime
+  if (now >= t.startAt) left[t.name] = { offset: positionOf(t, now), at: performance.now() }
+  glide(t.gain.gain, 0, seconds)
+  t.source.stop(now + seconds + 0.05)
+  t.source.onended = () => t.gain.disconnect()
+  freeAt = Math.max(freeAt, now + seconds)
+}
 
-const OUT_S = 0.8 // the track you've left fades out over this long, then the next one starts
-let turn = 0 // each update() bumps this: an older one that's still waiting gives up
-
-/**
- * Brings the music in line with `wanted`: anything else that's playing fades
- * out first, and only once it's silent does the wanted track start (and fade
- * in). Two tracks never play at once.
- */
-async function update(fadeIn = FADE_S) {
+/** Brings what's playing in line with `wanted`. */
+async function sync() {
   const mine = ++turn
-  const others = Object.entries(players)
-    .filter(([track, a]) => (track !== wanted || !allowed()) && !a.paused)
-    .map(([, a]) => a)
-  if (others.length) {
-    await Promise.all(others.map((a) => fadeTo(a, 0, OUT_S)))
-    if (mine !== turn) return // something changed while it faded: that update carries on
-  }
-  if (!wanted || !allowed()) return
-  const track = wanted
-  const a = playerFor(track)
-  if (!a.paused) {
-    fadeTo(a, volume(), fadeIn)
+  const c = audio()
+  if (!c) return
+  const want = wanted && !quiet && musicAudible() ? wanted : null
+  if (current?.name === want) {
+    glide(current.gain.gain, VOLUME, 0.3) // (in case it was on its way out)
     return
   }
-  a.volume = 0
-  try {
-    await a.play()
-  } catch {
-    waitForTap()
-    return
-  }
-  // starting takes a moment: if you've moved on meanwhile, this track stays off
-  if (mine !== turn || wanted !== track || !allowed()) {
-    if (mine === turn) update(fadeIn)
-    else if (wanted !== track) {
-      a.pause()
-      a.volume = 0
-    }
-    return
-  }
-  fadeTo(a, volume(), fadeIn)
+  if (current) fadeOut(OUT_S)
+  if (!want) return
+  const buf = await loadSound(TRACKS[want])
+  if (mine !== turn) return // something changed while it loaded: that sync carries on
+
+  const loop = loopOf(buf)
+  const was = left[want]
+  const carryOn = was && performance.now() - was.at < RESUME_WITHIN_MS
+  const offset = carryOn ? was.offset : loop.start
+  const source = c.createBufferSource()
+  source.buffer = buf
+  source.loop = true
+  source.loopStart = loop.start
+  source.loopEnd = loop.end
+  const gain = c.createGain()
+  gain.gain.value = 0
+  source.connect(gain).connect(musicBus())
+  const startAt = Math.max(c.currentTime + 0.02, freeAt + GAP_S)
+  source.start(startAt, offset)
+  glide(gain.gain, VOLUME, carryOn ? IN_S : IN_FRESH_S, startAt)
+  current = { name: want, source, gain, startAt, offset, loop }
 }
 
-let waiting = false
-function waitForTap() {
-  if (waiting) return
-  waiting = true
-  const go = () => {
-    waiting = false
-    for (const e of ['pointerdown', 'keydown', 'touchstart']) window.removeEventListener(e, go, true)
-    update()
-  }
-  for (const e of ['pointerdown', 'keydown', 'touchstart']) window.addEventListener(e, go, true)
-}
-
+let watching = false
 function watch() {
   if (watching) return
   watching = true
-  subscribeSettings(() => update(SLIDE_S))
-  document.addEventListener('visibilitychange', () => update())
+  subscribeLevels(sync) // a slider down to 0 stops the music; back up starts it again
+  // the other tracks get ready in the background, so switching is instant
+  setTimeout(() => Object.values(TRACKS).forEach((url) => loadSound(url).catch(() => {})), 1500)
 }
 
-/** Plays `track` (main, daily or party), crossfading from whatever was on. */
+/** Plays `track` (main, daily or party), fading over from whatever was on. */
 export function setMusic(track) {
-  if (!TRACKS[track]) return
+  if (!TRACKS[track] || !audio()) return
   watch()
-  if (track !== wanted) quiet = false
-  wanted = track
   setInGame(track !== 'main') // daily, Unlimited and flock mode are played at half volume
-  update()
+  if (track === wanted) return
+  quiet = false
+  wanted = track
+  sync()
 }
 
 /** Fades the music out (the end of an Unlimited walk), until the track changes. */
 export function fadeOutMusic(seconds = 4) {
   quiet = true
-  for (const a of Object.values(players)) if (!a.paused) fadeTo(a, 0, seconds)
+  turn++
+  if (current) fadeOut(seconds)
 }
 
 /** Back on after fadeOutMusic (a new Unlimited walk). */
 export function resumeMusic() {
   if (!quiet) return
   quiet = false
-  update()
+  sync()
 }
 
-// in development, an edit reloads this file: silence the old copy's tracks, or
-// they'd play on with nothing left to stop them (not even the Sound switch)
+// (for checking by hand in the browser's console)
+if (import.meta.env.DEV) window.__music = { now: () => current && { name: current.name, gain: current.gain.gain.value } }
+
 if (import.meta.hot) {
   import.meta.hot.dispose(() => {
-    for (const a of Object.values(players)) {
-      a.pause()
-      a.removeAttribute('src')
-      a.load()
+    try {
+      current?.source.stop()
+    } catch {
+      // already stopped
     }
   })
 }
