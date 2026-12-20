@@ -10,6 +10,7 @@ import { errors, headers, limits, notFound, trustProxy } from './security.js'
 import { alert } from './ops/discord.js'
 import { LOGS, recordError } from './ops/errors.js'
 import { announceBankLoaded, bankSize } from './ops/updates.js'
+import { barnRoutes, startBarns } from './friends/routes.js'
 
 // a crash nobody caught: tell Discord, then exit so Docker starts a fresh API.
 // (A crash right after starting is a crash loop: the server watchdog reports
@@ -60,10 +61,13 @@ app.use(['/api/daily/answer', '/api/unlimited/answer'], limits.answers)
 app.use('/api/unlimited/new', limits.rounds)
 app.use('/api/player/delete', limits.delete)
 app.use('/api/feedback', limits.feedback)
+app.use('/api/barn', limits.barn)
+app.post('/api/barn', limits.barns)
 app.use('/api/daily', dailyRoutes)
 app.use('/api/unlimited', unlimitedRoutes)
 app.use('/api/player', playerRoutes)
 app.use('/api/feedback', feedbackRoutes)
+app.use('/api/barn', barnRoutes)
 app.use('/api', notFound)
 app.use(errors)
 
@@ -88,6 +92,7 @@ if (process.env.DAILY_AUTOLOAD === '1') {
   await bankSize().then((after) => announceBankLoaded(before, after)).catch((err) => console.error('[updates]', err.message))
 }
 startScheduler()
+await startBarns() // friends mode
 startLearning() // new answers from what players type, every hour
 // feedback that couldn't reach GitHub yet (or arrived before a token was set)
 setInterval(

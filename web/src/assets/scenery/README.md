@@ -49,3 +49,13 @@ far ones 6×4; the templates show the current ones.
 
 The templates in `templates/hill-sheep/` aren't used until you copy them up to
 `hill-sheep/` here.
+
+## Castles and flowers
+
+| Folder | What goes in it |
+|---|---|
+| `castles/` | Castles (PNG). Every picture in here is used, in turn, scattered at random over the far hills and the mid hills. They replace the old ruined abbey. |
+| `flowers/` | Flowers (an animated GIF plays at its own speed; a PNG stands still). They replace the gorse and heather. They're drawn at half the size of your picture on the meadow, and at a quarter on the mid hills, where there are fewer. |
+
+Draw them facing the viewer, standing on their bottom row (that row sits on
+the ground). Any file name works, and you can save at 1x, 2x or 4x.

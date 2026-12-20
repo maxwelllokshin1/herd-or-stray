@@ -18,6 +18,28 @@ export function Choice({ label, options, value, onChange, format = String }) {
   )
 }
 
+// A volume slider, 0-100%, in the game's pixel style.
+function Volume({ label, value, onChange, disabled }) {
+  return (
+    <label className={`volume${disabled ? ' is-off' : ''}`}>
+      <span className="volume__label">
+        {label}
+        <span className="volume__value">{disabled ? 'Off' : `${value}%`}</span>
+      </span>
+      <input
+        type="range"
+        min="0"
+        max="100"
+        step="5"
+        value={value}
+        disabled={disabled}
+        style={{ '--fill': `${value}%` }}
+        onChange={(e) => onChange(Number(e.target.value))}
+      />
+    </label>
+  )
+}
+
 // Nights and time for Unlimited are picked on the Unlimited card itself.
 export default function SettingsScreen({ onBack, onFeedback, onPrivacy }) {
   const s = useSettings()
@@ -39,6 +61,12 @@ export default function SettingsScreen({ onBack, onFeedback, onPrivacy }) {
           onChange={(sound) => updateSettings({ sound })}
           format={(v) => (v ? 'On' : 'Off')}
         />
+        <div className="volumes">
+          <Volume label="Master volume" value={s.masterVolume} disabled={!s.sound} onChange={(masterVolume) => updateSettings({ masterVolume })} />
+          <Volume label="Music" value={s.musicVolume} disabled={!s.sound} onChange={(musicVolume) => updateSettings({ musicVolume })} />
+          <Volume label="Sound effects" value={s.effectsVolume} disabled={!s.sound} onChange={(effectsVolume) => updateSettings({ effectsVolume })} />
+          <p className="daily-card__small">While you play, sound is at half this volume.</p>
+        </div>
         <Choice
           label="How-to-play on start"
           options={[true, false]}

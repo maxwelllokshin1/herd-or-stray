@@ -204,3 +204,23 @@ CREATE TABLE IF NOT EXISTS server_errors (
   hint    text NOT NULL DEFAULT '' -- where to look
 );
 CREATE INDEX IF NOT EXISTS server_errors_at_idx ON server_errors (at);
+
+-- Friends mode: each barn (room) as it stands, so a restart or a deploy
+-- doesn't end a game in progress (api/src/friends/barn.js). Barns idle for a
+-- few hours are deleted.
+CREATE TABLE IF NOT EXISTS barns (
+  code       text PRIMARY KEY,
+  state      jsonb NOT NULL,
+  updated_at timestamptz NOT NULL DEFAULT now()
+);
+
+-- Friends mode adds answers (and likes) to the worldwide counts like
+-- Unlimited does: once per player per prompt for an answer, once per player
+-- per answer for a like (key: 'answer' or 'like:<answer id>').
+CREATE TABLE IF NOT EXISTS barn_tallies (
+  player_id  text NOT NULL,
+  prompt_id  text NOT NULL,
+  key        text NOT NULL,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  PRIMARY KEY (player_id, prompt_id, key)
+);

@@ -1,0 +1,435 @@
+/* ---- going up: the side-on countryside drops away as the camera rises
+   through the clouds, and the meadow appears far below ---- */
+.pasture {
+  transition:
+    transform 1.6s cubic-bezier(0.5, 0, 0.75, 0),
+    opacity 1.3s ease-in 0.3s,
+    filter 1.6s ease-in;
+}
+
+body.sky-high .pasture {
+  transform: translateY(55%) scale(1.35);
+  opacity: 0;
+  filter: blur(3px);
+}
+
+.sky {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: #4cb42c;
+  animation: sky-in 2.2s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --puff-scale: 3; /* screen pixels per pixel of a sheep's art (the cloud puffs) */
+  --sprite-scale: 1.5; /* ...and of the sprite sheep and wolf */
+}
+
+@keyframes sky-in {
+  0%, 30% { opacity: 0; transform: scale(2.4); filter: blur(6px); }
+  100% { opacity: 1; transform: scale(1); filter: blur(0); }
+}
+
+.sky__field {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
+/* your own meadow art (assets/friends) */
+.sky__art {
+  background-repeat: repeat;
+}
+
+.sky__art--night {
+  opacity: 0;
+  transition: opacity 0.7s steps(4);
+}
+
+.sky--night .sky__art--night {
+  opacity: 1;
+}
+
+/* the clouds you came up through, rushing past, then their shadows drifting
+   over the meadow */
+.sky::after {
+  content: '';
+  position: absolute;
+  inset: -20%;
+  background:
+    radial-gradient(closest-side, #fff 60%, transparent) 10% 20% / 40% 30% no-repeat,
+    radial-gradient(closest-side, #fff 60%, transparent) 70% 30% / 45% 35% no-repeat,
+    radial-gradient(closest-side, #fff 60%, transparent) 40% 75% / 50% 35% no-repeat,
+    radial-gradient(closest-side, #fff 60%, transparent) 90% 80% / 40% 30% no-repeat;
+  animation: sky-rush 2s ease-in forwards;
+}
+
+@keyframes sky-rush {
+  0% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(2.6); }
+}
+
+.sky__clouds span {
+  position: absolute;
+  width: 34vmax;
+  height: 18vmax;
+  border-radius: 50%;
+  background: rgba(20, 50, 30, 0.16);
+  filter: blur(14px);
+  animation: sky-drift 70s linear infinite;
+}
+
+.sky__clouds span:nth-child(1) { top: 5%; animation-delay: -10s; }
+.sky__clouds span:nth-child(2) { top: 45%; animation-duration: 90s; animation-delay: -55s; }
+.sky__clouds span:nth-child(3) { top: 75%; animation-duration: 80s; animation-delay: -30s; }
+
+@keyframes sky-drift {
+  from { transform: translateX(-40vmax); }
+  to { transform: translateX(110vw); }
+}
+
+/* Stray rounds are played at night */
+.sky__night {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 30%, rgba(40, 60, 150, 0.55), rgba(8, 12, 50, 0.85));
+  mix-blend-mode: multiply;
+  opacity: 0;
+  transition: opacity 0.7s steps(4);
+}
+
+.sky--night .sky__night {
+  opacity: 1;
+}
+
+.sky__flash {
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  opacity: 0;
+  animation: sky-flash 0.5s ease-out;
+}
+
+@keyframes sky-flash {
+  0% { opacity: 0.55; }
+  100% { opacity: 0; }
+}
+
+/* the reveal: the meadow dims a little, so the lone wolves' spotlights shine */
+.sky--reveal .sky__field {
+  filter: brightness(0.82);
+  transition: filter 0.6s;
+}
+
+.sky__spotlight {
+  position: absolute;
+  width: 150px;
+  height: 120px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255, 246, 190, 0.9), rgba(255, 246, 190, 0.45) 55%, transparent);
+  mix-blend-mode: screen;
+  animation: spot-in 0.6s steps(3) 1.1s both;
+}
+
+@keyframes spot-in {
+  from { opacity: 0; transform: translate(-50%, -50%) scale(0.3); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+
+/* ---- the sheep ---- */
+.sky__sheep {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translate(-50%, -50%);
+  transition:
+    left 1.5s cubic-bezier(0.4, 0, 0.3, 1),
+    top 1.5s cubic-bezier(0.4, 0, 0.3, 1);
+}
+
+.sky__sheep .puff {
+  width: calc(var(--w, 18) * var(--puff-scale) * 1px);
+  image-rendering: pixelated;
+  filter: drop-shadow(3px 4px 0 rgba(0, 40, 0, 0.35));
+  animation: puff-bob 1.6s steps(2) infinite;
+}
+
+.sky__sheep:nth-child(odd) .puff {
+  animation-delay: -0.8s;
+}
+
+@keyframes puff-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+}
+
+/* walking: a very slight bounce as it goes */
+.sky__sheep.is-walking .puff {
+  animation: puff-walk 0.5s steps(2) infinite;
+}
+
+@keyframes puff-walk {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+}
+
+/* back from the wolf: pops into the meadow */
+.sky__sheep.is-pop {
+  animation: puff-pop 0.5s steps(4) both;
+}
+
+@keyframes puff-pop {
+  from { opacity: 0; transform: translate(-50%, -50%) scale(0.2); }
+  60% { opacity: 1; transform: translate(-50%, -50%) scale(1.25); }
+  to { transform: translate(-50%, -50%) scale(1); }
+}
+
+/* the survival round: a red-tinted night */
+.sky--wolf .sky__night {
+  background: radial-gradient(ellipse at 50% 30%, rgba(170, 50, 60, 0.6), rgba(35, 6, 22, 0.9));
+}
+
+.sky__spotlight--danger {
+  background: radial-gradient(closest-side, rgba(255, 120, 110, 0.4), rgba(255, 120, 110, 0.12) 70%, transparent);
+}
+
+.sky__sheep--danger .puff {
+  animation: puff-shiver 0.25s steps(2) infinite;
+}
+
+@keyframes puff-shiver {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(-2px); }
+}
+
+.sky__sheep--safe .puff {
+  animation: puff-hop 0.5s steps(3) infinite alternate;
+}
+
+/* caught: the wolf runs in from the side, then drags the sheep off that way */
+.sky__sheep--taken {
+  transition-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6);
+}
+
+.sky__sheep--taken .puff {
+  transform: rotate(-12deg);
+  animation: none;
+}
+
+.sky__catcher {
+  position: absolute;
+  top: 0;
+  animation: catcher-in 1.3s steps(8) both;
+}
+
+.sky__catcher .sticker {
+  width: 3.2em;
+  height: 3.2em;
+  margin: 0;
+}
+
+.sky__catcher--left {
+  right: 55%;
+  --from: -70vw;
+}
+
+.sky__catcher--right {
+  left: 55%;
+  --from: 70vw;
+}
+
+/* the daily's wolf sprite: faces the sheep as it runs in, then turns to drag it off */
+.sky__wolf {
+  position: relative;
+  display: block;
+  width: calc(var(--w) * var(--sprite-scale) * 1px);
+  aspect-ratio: var(--w) / var(--h);
+  image-rendering: pixelated;
+  filter: drop-shadow(3px 4px 0 rgba(0, 0, 0, 0.35));
+  animation: wolf-turn 0.01s steps(1) both;
+}
+
+.sky__wolf--left {
+  --face: 1;
+  --away: -1;
+}
+
+.sky__wolf--right {
+  --face: -1;
+  --away: 1;
+}
+
+@keyframes wolf-turn {
+  from { scale: var(--face) 1; }
+  to { scale: var(--away) 1; }
+}
+
+@keyframes catcher-in {
+  from { transform: translateX(var(--from)); }
+  to { transform: translateX(0); }
+}
+
+/* answered: a little hop */
+.sky__sheep.is-in .puff {
+  animation: puff-hop 0.5s steps(3) infinite alternate;
+}
+
+@keyframes puff-hop {
+  from { transform: translateY(0); }
+  to { transform: translateY(-6px); }
+}
+
+.sky__sheep.is-away {
+  opacity: 0.45;
+}
+
+.sky__name {
+  margin-top: 2px;
+  padding: 0 4px;
+  background: rgba(42, 29, 58, 0.72);
+  color: #fff6d8;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.sky__sheep.is-you .sky__name {
+  background: #ffd23a;
+  color: #2a1d3a;
+}
+
+.sky__sheep .sticker {
+  position: absolute;
+  top: -1.4em;
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.sky__sheep--wolf .sticker {
+  top: auto;
+  left: -1.9em;
+  bottom: 0.9em;
+  font-size: 1.4rem;
+}
+
+.sky__sheep--leader .puff {
+  width: calc(var(--w, 18) * var(--puff-scale) * 1.25px);
+}
+
+.sky__sheep--asleep {
+  opacity: 0.7;
+}
+
+.sky__zzz {
+  position: absolute;
+  top: -0.6em;
+  right: -0.4em;
+  color: #fff6d8;
+  font-size: 0.9rem;
+  text-shadow: 2px 2px 0 #2a1d3a;
+  animation: zzz 1.6s steps(4) infinite;
+}
+
+@keyframes zzz {
+  from { transform: translate(0, 0); opacity: 1; }
+  to { transform: translate(6px, -10px); opacity: 0; }
+}
+
+/* the answer over each group */
+.sky__mark {
+  position: absolute;
+  margin: 0;
+  padding: 2px 8px;
+  transform: translate(-50%, -100%);
+  border: 3px solid #2a1d3a;
+  background: #fff6d8;
+  color: #2a1d3a;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  box-shadow: 0 3px 0 #2a1d3a;
+  animation: mark-in 0.35s steps(3) both;
+}
+
+.sky__mark--wolf {
+  background: #a05ac0;
+  color: #fff;
+  text-shadow: 1px 1px 0 #2a1d3a;
+}
+
+@keyframes mark-in {
+  from { opacity: 0; transform: translate(-50%, -60%) scale(0.6); }
+  to { opacity: 1; transform: translate(-50%, -100%) scale(1); }
+}
+
+.sky__float {
+  position: absolute;
+  font-size: 1rem;
+  animation: float-up 1.7s ease-out forwards;
+}
+
+@keyframes float-up {
+  from { opacity: 1; transform: translate(-50%, 0) scale(0.7); }
+  to { opacity: 0; transform: translate(-50%, -110px) scale(1.3); }
+}
+
+@media (max-width: 640px) {
+  .sky {
+    --puff-scale: 2.2;
+    --sprite-scale: 1.25;
+  }
+  .sky__name {
+    font-size: 0.6rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pasture,
+  .sky,
+  .sky::after,
+  .sky__sheep,
+  .sky__sheep .puff,
+  .sky__flash,
+  .sky__float,
+  .sky__catcher,
+  .sky__sheep.is-pop,
+  .sky__spotlight,
+  .sky__mark {
+    animation: none;
+    transition: none;
+  }
+  .sky::after {
+    display: none;
+  }
+  body.sky-high .pasture {
+    transform: none;
+  }
+}
+
+/* the sprite sheep: smaller, and moving like the main game's flock (no bob:
+   the frames do the moving). An answered sheep still hops. */
+.sky__sheep .puff.sprite {
+  width: calc(var(--w) * var(--sprite-scale) * 1px);
+  animation: none;
+}
+
+.sky__sheep--leader .puff.sprite {
+  width: calc(var(--w) * var(--sprite-scale) * 1.25px);
+}
+
+.sky__sheep.is-in .puff.sprite,
+.sky__sheep--safe .puff.sprite {
+  animation: puff-hop 0.5s steps(3) infinite alternate;
+}
+
+.sky__sheep--danger .puff.sprite {
+  animation: puff-shiver 0.25s steps(2) infinite;
+}
+
+/* walking: the sheep slides at a steady pace, as in the main game */
+.sky__sheep--graze.is-walking {
+  transition-timing-function: linear;
+}

@@ -4,21 +4,14 @@ import { NIGHT_CHOICES, TIME_CHOICES, getSettings, nightsLabel, updateSettings, 
 import { Choice } from '../settings/SettingsScreen'
 import { SLIDES } from '../tutorial/slides'
 import { dailyApi, unlimitedApi } from './api'
-import { sceneFor } from './progress'
+import { recordDaily } from './best'
+import { nightStats, sceneFor, walkFor } from './progress'
+import { LANDSCAPE_EVERY, biomeAt } from '../scene/biomes'
+import { fadeOutMusic, resumeMusic } from '../audio/music'
 import { badgeFor, maxOf, nightName, rankFor, shareText, titleFor } from './titles'
 import Sticker from './Sticker'
+import { LabelBadge, Question } from './QuestionCard'
 import './DailyScreen.css'
-
-const LABELS = {
-  herd: { name: 'Herd' },
-  stray: { name: 'Stray' },
-}
-
-const RETRY = {
-  too_broad: 'Too broad! Be more specific.',
-  not_listed: 'Guess again',
-  empty: 'Type an answer first.',
-}
 
 // ---- unlimited games: several nights (rounds) in a row ----------------------
 // { nights (0 = endless), night, round, past: [{ total, eaten }] }, kept in
@@ -57,199 +50,6 @@ function Countdown({ go }) {
 }
 
 const pct = (share) => (share == null ? '' : `${share < 0.01 ? '<1' : Math.round(share * 100)}%`)
-
-function LabelBadge({ label }) {
-  return <span className={`label-badge label-badge--${label}`}>{LABELS[label].name}</span>
-}
-
-function Timer({ remainingMs, limitMs, onDone }) {
-  const [left, setLeft] = useState(remainingMs)
-  const done = useRef(onDone)
-  useEffect(() => {
-    done.current = onDone
-  })
-  useEffect(() => {
-    const end = performance.now() + remainingMs
-    const id = setInterval(() => {
-      const l = Math.max(0, end - performance.now())
-      setLeft(l)
-      if (l === 0) {
-        clearInterval(id)
-        done.current()
-      }
-    }, 100)
-    return () => clearInterval(id)
-  }, [remainingMs])
-  const frac = left / limitMs
-  const seconds = Math.ceil(left / 1000)
-  // the solid ring empties clockwise from the top middle
-  return (
-    <div
-      className={`timer${frac < 0.25 ? ' is-low' : ''}`}
-      style={{ '--gone': `${((1 - frac) * 100).toFixed(2)}%` }}
-      role="timer"
-      aria-label={`${seconds} seconds left`}
-    >
-      <span className="timer__text">{seconds}</span>
-    </div>
-  )
-}
-
-const RIGHT_HOLD_MS = 750
-const COOLDOWN_MS = 1000 // the answer box is grayed out this long when a question opens
-
-// a quick side-to-side shake for a guess that didn't count
-function shake(el) {
-  if (!el?.animate || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return
-  el.animate(
-    [
-      { transform: 'translateX(0)' },
-      { transform: 'translateX(-6px)' },
-      { transform: 'translateX(5px)' },
-      { transform: 'translateX(-3px)' },
-      { transform: 'translateX(2px)' },
-      { transform: 'translateX(0)' },
-    ],
-    { duration: 300, easing: 'steps(6)' },
-  )
-}
-
-function Question({ q, limitMs, onLocked, api }) {
-  const [text, setText] = useState('')
-  const [message, setMessage] = useState('')
-  const [tries, setTries] = useState(0) // bumps on every wrong guess so the message pops again
-  // "Did you mean ...?": { name, from } where from is what the player had typed
-  const [suggestion, setSuggestion] = useState(null)
-  const [busy, setBusy] = useState(false)
-  const [timeUp, setTimeUp] = useState(false)
-  // how the answer box looks: checking (waiting on the server), right (it
-  // counted: shown for a moment before the result), wrong, maybe (Did you mean)
-  const [verdict, setVerdict] = useState(null)
-  const [got, setGot] = useState('') // the answer it counted as
-  const done = useRef(false)
-  const input = useRef(null)
-  // a short cooldown before you can answer: the box is grayed out, then it's yours
-  const [ready, setReady] = useState(false)
-
-  useEffect(() => {
-    const id = setTimeout(() => setReady(true), COOLDOWN_MS)
-    return () => clearTimeout(id)
-  }, [])
-  useEffect(() => {
-    if (ready) input.current?.focus()
-  }, [ready])
-
-  const submit = async (e) => {
-    e.preventDefault()
-    if (!ready || busy || timeUp || done.current) return
-    // first Enter on a suggestion puts it in the box; the next one sends it
-    if (suggestion && text === suggestion.from) {
-      takeSuggestion()
-      return
-    }
-    setBusy(true)
-    setVerdict('checking')
-    try {
-      const r = await api.answer(q.position, text)
-      if (r.status === 'locked') {
-        done.current = true
-        if (r.timedOut) return onLocked()
-        // it counts: a beat of green before the result card
-        setVerdict('right')
-        setGot(r.answer ?? text)
-        setMessage('')
-        setSuggestion(null)
-        setTimeout(onLocked, RIGHT_HOLD_MS)
-      } else if (r.status === 'suggest') {
-        setVerdict('maybe')
-        setSuggestion({ name: r.suggestion, from: text })
-        setMessage('')
-        setTries((n) => n + 1)
-      } else {
-        setVerdict('wrong')
-        shake(input.current)
-        setSuggestion(null)
-        setMessage(r.why || RETRY[r.reason] || 'Guess again')
-        setTries((n) => n + 1)
-        setText('')
-        input.current?.focus()
-      }
-    } catch (err) {
-      setVerdict(null)
-      setMessage(err.message)
-    } finally {
-      setBusy(false)
-    }
-  }
-
-  const takeSuggestion = () => {
-    setText(suggestion.name)
-    setSuggestion(null)
-    setVerdict(null)
-    setMessage('')
-    input.current?.focus()
-  }
-
-  // the server scores a question 0 once its time (plus a little slack) is up
-  const handleTimeUp = () => {
-    if (done.current) return // already answered: the result is on its way
-    done.current = true
-    setTimeUp(true)
-    setTimeout(onLocked, 2200)
-  }
-
-  return (
-    <section className={`daily-card${verdict === 'right' ? ' daily-card--flash' : ''}`}>
-      <p className="daily-card__meta">
-        Question {q.number} of 5 <LabelBadge label={q.label} />
-      </p>
-      <h2 className="daily-card__prompt">{q.prompt}</h2>
-      <form className={`answer-form${verdict ? ` answer-form--${verdict}` : ''}${ready ? '' : ' answer-form--cooling'}`} onSubmit={submit}>
-        <Timer remainingMs={q.remainingMs} limitMs={limitMs} onDone={handleTimeUp} />
-        <input
-          ref={input}
-          type="text"
-          value={text}
-          onChange={(e) => {
-            setText(e.target.value)
-            if (suggestion) setSuggestion(null) // they're typing something else
-            if (verdict === 'wrong' || verdict === 'maybe') setVerdict(null)
-          }}
-          placeholder="Your answer"
-          maxLength={60}
-          autoComplete="off"
-          autoCapitalize="off"
-          spellCheck={false}
-          enterKeyHint="send"
-          readOnly={verdict === 'right'}
-          disabled={timeUp || !ready}
-        />
-        <button type="submit" disabled={!ready || busy || timeUp || verdict === 'right'}>
-          {busy ? '...' : 'Go'}
-        </button>
-      </form>
-      <p className="daily-card__message" aria-live="polite">
-        {!timeUp && suggestion && (
-          <span key={`s${tries}`} className="daily-card__pop daily-card__suggest">
-            Did you mean →{' '}
-            <button type="button" className="suggestion" onClick={takeSuggestion}>
-              {suggestion.name}
-            </button>
-            ?
-          </span>
-        )}
-        {verdict === 'right' && (
-          <span className="daily-card__pop daily-card__got">{got}</span>
-        )}
-        {(timeUp || (message && !suggestion)) && (
-          <span key={timeUp ? 'time' : tries} className="daily-card__pop">
-            {timeUp ? "Time's up!" : message}
-          </span>
-        )}
-      </p>
-    </section>
-  )
-}
 
 function Ready({ q, onOpen }) {
   return (
@@ -353,7 +153,7 @@ async function copyText(text) {
 
 const NEXT_AFTER_S = 10 // the result stays up this long, then the game moves on by itself
 
-function Result({ q, effect, onNext, last }) {
+function Result({ q, effect, onNext, last, walk }) {
   const [left, setLeft] = useState(NEXT_AFTER_S)
   const moved = useRef(false)
   const next = useCallback(() => {
@@ -371,7 +171,10 @@ function Result({ q, effect, onNext, last }) {
   }, [left, next])
   let story = 'Time ran out. You stood still: nothing happened.'
   if (effect?.sheep) story = `${effect.sheep} sheep joined your flock!`
-  else if (effect && q.label === 'stray') {
+  else if (effect && q.label === 'stray' && walk) {
+    // Unlimited's walk: you don't wander off, you hide in the crowd
+    story = `You slip deeper into the flock so nobody notices. Your costume is ${Math.round(walk.wolf * 100)}% unzipped.`
+  } else if (effect && q.label === 'stray') {
     story =
       effect.wolf >= 0.999
         ? 'You strayed and the costume fell off. You are all wolf!'
@@ -399,16 +202,26 @@ function Result({ q, effect, onNext, last }) {
 
 // The end of the night: which night, how many sheep the wolf ate, the wolf you
 // turned out to be, your stats (hidden until you reveal them), and what next.
-function Summary({ daily, scene, onBack, game, onNextNight, onNewGame }) {
+function Summary({ daily, scene, onBack, game, onNextNight, onNewGame, onEndWalk }) {
   const [reveal, setReveal] = useState(false)
-  const { herd, eaten } = scene.target
-  const more = game && (game.nights === 0 || game.night < game.nights)
+  const { herd, eaten, mode, end } = scene.target
+  // Unlimited's walk only stops at the very end of the game
+  const walking = mode === 'endless' && !end
+  const more = game && !game.ended && (game.nights === 0 || game.night < game.nights)
   return (
     <section className="daily-card daily-card--compact daily-card--enter">
-      <p className="daily-card__meta">{nightName({ daily, game })}</p>
-      <p className="final__eaten">
-        Eaten {eaten} of {herd}
+      <p className="daily-card__meta">
+        {game ? `Night ${game.night}${game.nights ? ` of ${game.nights}` : ''}` : nightName({ daily, game })}
       </p>
+      {walking ? (
+        <p className="final__eaten">Your flock: {herd} sheep</p>
+      ) : mode === 'endless' ? (
+        <p className="final__eaten">The wolf ate all {eaten}!</p>
+      ) : (
+        <p className="final__eaten">
+          Eaten {eaten} of {herd}
+        </p>
+      )}
       <p className="final__title score-meter__title--in">{rankFor(daily)}</p>
       <button type="button" onClick={() => setReveal((v) => !v)} aria-expanded={reveal}>
         {reveal ? 'Hide stats' : 'Reveal stats'}
@@ -457,7 +270,12 @@ function Summary({ daily, scene, onBack, game, onNextNight, onNewGame }) {
             {more ? 'Next night' : 'New game'}
           </button>
         )}
-        <button type="button" className={game ? undefined : 'final__wide'} onClick={onBack}>
+        {walking && (
+          <button type="button" className="final__end-walk" onClick={onEndWalk}>
+            End the walk
+          </button>
+        )}
+        <button type="button" className={game && !walking ? undefined : 'final__wide'} onClick={onBack}>
           Back to pasture
         </button>
         <ShareButtons text={() => shareText({ daily, scene, game })} />
@@ -536,8 +354,9 @@ export default function DailyScreen({ name, onBack, mode = 'daily' }) {
     const s = getSettings()
     const next =
       eaten === undefined || !game
-        ? { nights: s.nights, night: 1, past: [] }
-        : { ...game, night: game.night + 1, past: [...game.past, { total: daily.total, eaten }] }
+        ? { id: Date.now(), nights: s.nights, night: 1, past: [] }
+        : { ...game, night: game.night + 1, past: [...game.past, { total: daily.total, ...nightStats(daily) }] }
+    resumeMusic() // a new walk: the music comes back if the last one faded out
     setCountdown(() => () =>
       refresh(async () => {
         const d = await api.start(s.timeSeconds * 1000)
@@ -558,9 +377,46 @@ export default function DailyScreen({ name, onBack, mode = 'daily' }) {
   const result = daily?.questions.find((x) => x.position === showing && x.state === 'locked')
   const current = daily?.questions.find((x) => x.state !== 'locked')
   const atSummary = !!daily?.started && !result && !current
-  const scene = daily?.started ? sceneFor(daily, { feast: atSummary }) : null
-  // a new round starts the meadow over
-  const sceneKey = scene ? JSON.stringify({ ...scene.target, key: daily.round ?? daily.day }) : ''
+  // Unlimited's game (a round that belongs to none counts as a game of one night)
+  const thisGame = unlimited && daily?.started ? (game?.round === daily.round ? game : { id: daily.round, round: daily.round, nights: 1, night: 1, past: [] }) : null
+  // the walk ends after the last night, or when you end it
+  const walkOver = !!thisGame && atSummary && (thisGame.ended || (thisGame.nights !== 0 && thisGame.night >= thisGame.nights))
+  let scene = null
+  if (daily?.started) {
+    scene = sceneFor(daily, { feast: atSummary })
+    if (thisGame) scene = { ...scene, target: walkFor(thisGame, daily, { end: walkOver, every: LANDSCAPE_EVERY }) }
+  }
+  // a new round (or a new Unlimited game) starts the meadow over
+  const sceneKey = scene ? JSON.stringify({ ...scene.target, key: thisGame ? `walk-${thisGame.id}` : (daily.round ?? daily.day) }) : ''
+
+  // a finished daily: keep its score on this phone (the title's best-daily card)
+  const finished = !unlimited && daily?.started && daily.done && !daily.preview ? daily : null
+  useEffect(() => {
+    if (finished) recordDaily(finished.day, finished.total, finished.maxTotal)
+  }, [finished])
+
+  // the music (daily.mp3, chosen in App.jsx) fades out at the very end of an Unlimited walk
+  const inGame = !!thisGame
+  useEffect(() => {
+    if (!unlimited) return
+    if (walkOver) fadeOutMusic(4)
+    else if (inGame) resumeMusic()
+  }, [unlimited, walkOver, inGame])
+
+  // a new landscape on the walk: say where you are
+  const biome = scene?.target.mode === 'endless' && !walkOver ? scene.target.biome : null
+  const [place, setPlace] = useState(null)
+  const lastBiome = useRef(biome)
+  useEffect(() => {
+    if (biome == null || lastBiome.current === biome) {
+      lastBiome.current = biome
+      return
+    }
+    lastBiome.current = biome
+    setPlace(biomeAt(biome))
+    const t = setTimeout(() => setPlace(null), 4500)
+    return () => clearTimeout(t)
+  }, [biome])
 
   // the meadow behind acts out the answers so far (and the feast at the end)
   useEffect(() => {
@@ -616,15 +472,25 @@ export default function DailyScreen({ name, onBack, mode = 'daily' }) {
         if (current?.state === 'new') await refresh(() => api.open(current.position))
         setShowing(null)
       }
-      body = <Result key={result.position} q={result} effect={scene.effects[result.position]} onNext={next} last={!current} />
+      body = (
+        <Result
+          key={result.position}
+          q={result}
+          effect={scene.effects[result.position]}
+          walk={scene.target.mode === 'endless' ? scene.target : null}
+          onNext={next}
+          last={!current}
+        />
+      )
     } else if (!current) {
       body = (
         <Summary
           daily={daily}
           scene={scene}
           onBack={onBack}
-          game={unlimited ? (game?.round === daily.round ? game : { nights: 1, night: 1, past: [] }) : null}
-          onNextNight={() => startNight(scene.target.eaten)}
+          game={thisGame}
+          onNextNight={() => startNight(0)}
+          onEndWalk={() => setGame(saveGame({ ...thisGame, ended: true }))}
           // back to the start card, to pick nights and time again
           onNewGame={() => {
             setGame(saveGame(null))
@@ -662,6 +528,11 @@ export default function DailyScreen({ name, onBack, mode = 'daily' }) {
         )}
         <h1 className="daily__title">{unlimited ? 'Unlimited' : 'Daily'}</h1>
       </div>
+      {place && (
+        <p className="walk-place" role="status">
+          {place.emoji} {place.name}
+        </p>
+      )}
       {body}
     </main>
   )

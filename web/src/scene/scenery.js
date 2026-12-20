@@ -10,9 +10,16 @@
 //   assets/scenery/hill-sheep/near/<breed>/{look,step,graze}.png   the sheep
 //   assets/scenery/hill-sheep/far/<breed>/{look,step,graze}.png    on the hills
 //
+//   assets/scenery/castles/*.png     castles, scattered over the far and mid hills
+//   assets/scenery/flowers/*.gif     flowers (a GIF plays; a PNG stands still),
+//                                    mostly on the meadow, some half size on
+//                                    the mid hills
+//
 // Pixel art can be saved at any whole-number size (1x, 2x, 4x like Piskel's
 // export): it's shrunk back to one art pixel per pixel.
 import { canvas, flipped } from './pixels'
+import { boundsOf } from './spriteFolders'
+import { gifFrames } from './gif'
 
 export const LAYERS = {
   'far-mountains': 'farMountains',
@@ -28,6 +35,8 @@ const POSES = ['look', 'step', 'graze']
 
 const layerFiles = import.meta.glob('../assets/scenery/*.png', { eager: true, query: '?url', import: 'default' })
 const sheepFiles = import.meta.glob('../assets/scenery/hill-sheep/**/*.png', { eager: true, query: '?url', import: 'default' })
+const castleFiles = import.meta.glob('../assets/scenery/castles/*.png', { eager: true, query: '?url', import: 'default' })
+const flowerFiles = import.meta.glob('../assets/scenery/flowers/*.{gif,png}', { eager: true, query: '?url', import: 'default' })
 
 const loadImage = (url) =>
   new Promise((resolve, reject) => {
@@ -55,7 +64,7 @@ function blockSize(data, w, h) {
 }
 
 /** The picture at one art pixel per pixel. */
-async function artFrom(url) {
+export async function artFrom(url) {
   const img = await loadImage(url)
   const full = canvas(img.width, img.height)
   const g = full.getContext('2d', { willReadFrequently: true })
@@ -69,9 +78,65 @@ async function artFrom(url) {
   return out
 }
 
+// a picture's frames at one art pixel per pixel, cropped to what's drawn in any of them
+function cleaned(frames) {
+  const s = Math.min(
+    ...frames.map((f) => blockSize(f.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, f.width, f.height).data, f.width, f.height)),
+  )
+  const small = frames.map((f) => {
+    const o = canvas(f.width / s, f.height / s)
+    const g = o.getContext('2d')
+    g.imageSmoothingEnabled = false
+    g.drawImage(f, 0, 0, o.width, o.height)
+    return o
+  })
+  const box = boundsOf(small)
+  return small.map((f) => {
+    const o = canvas(box.w, box.h)
+    o.getContext('2d').drawImage(f, box.x, box.y, box.w, box.h, 0, 0, box.w, box.h)
+    return o
+  })
+}
+
+// half size (the flowers)
+export function halved(f) {
+  const o = canvas(Math.max(1, Math.round(f.width / 2)), Math.max(1, Math.round(f.height / 2)))
+  const g = o.getContext('2d')
+  g.imageSmoothingEnabled = false
+  g.drawImage(f, 0, 0, o.width, o.height)
+  return o
+}
+
+/**
+ * A flower: { frames, ms (per frame), small }. Flowers are drawn at half the
+ * size they're drawn in the file (frames, on the meadow), and the mid hills'
+ * at half that again (small).
+ */
+async function flowerFrom(url) {
+  if (/\.gif($|\?)/i.test(url)) {
+    const gif = await gifFrames(url)
+    const frames = cleaned(gif.map((g) => g.frame)).map(halved)
+    return { frames, ms: gif.map((g) => g.ms), small: frames.map(halved) }
+  }
+  const frame = halved(cleaned([await artFrom(url)])[0])
+  return { frames: [frame], ms: [1000], small: [halved(frame)] }
+}
+
+/** The frame a flower shows `ms` into its loop. */
+export function flowerFrame(flower, ms, small = false) {
+  const total = flower.ms.reduce((a, b) => a + b, 0)
+  let t = ms % total
+  let i = 0
+  while (t >= flower.ms[i] && i < flower.ms.length - 1) t -= flower.ms[i++]
+  return (small ? flower.small : flower.frames)[i]
+}
+
 let cached = null
 
-/** { layers: { farHills: canvas, ... }, sheep: { near: [...breeds], far: [...] } }, only what you've drawn */
+/**
+ * { layers: { farHills: canvas, ... }, sheep: { near: [...breeds], far: [...] },
+ *   castles: [canvas], flowers: [flower] }, only what you've drawn
+ */
 export function loadScenery() {
   cached ??= (async () => {
     const layers = {}
@@ -98,10 +163,20 @@ export function loadScenery() {
         .map((right) => ({ 1: right, [-1]: Object.fromEntries(POSES.map((p) => [p, flipped(right[p])])) }))
       if (breeds.length) sheep[size] = breeds
     }
-    return { layers, sheep }
+    const castles = []
+    for (const url of Object.values(castleFiles)) castles.push(cleaned([await artFrom(url)])[0])
+    const flowers = []
+    for (const url of Object.values(flowerFiles)) {
+      try {
+        flowers.push(await flowerFrom(url))
+      } catch (err) {
+        console.error('[scenery] could not read a flower:', url, err)
+      }
+    }
+    return { layers, sheep, castles, flowers }
   })().catch((err) => {
     console.error('[scenery] could not load your art:', err)
-    return { layers: {}, sheep: {} }
+    return { layers: {}, sheep: {}, castles: [], flowers: [] }
   })
   return cached
 }

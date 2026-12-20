@@ -1,4 +1,3 @@
-import { randomInt } from 'node:crypto'
 import { pool, withTx } from '../db.js'
 import { addDays, gameDay } from './clock.js'
 import { planDays, readBank } from './content.js'
@@ -188,18 +187,9 @@ async function findPlay(c, day, playerId, lock = false) {
   return rows[0] ?? null
 }
 
-// Fisher-Yates with a crypto-strength random source
-function shuffled(list) {
-  const a = [...list]
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = randomInt(i + 1)
-    ;[a[i], a[j]] = [a[j], a[i]]
-  }
-  return a
-}
-
-// The order this player sees the questions in (plays from before the shuffle
-// existed keep the day's order).
+// The order this player sees the questions in: the day's order, the same for
+// everyone. (For a while each play got its own shuffled order; plays started
+// then keep the order they had.)
 function orderOf(play, questions) {
   const all = questions.map((q) => q.position)
   const order = play?.question_order
@@ -280,7 +270,7 @@ export async function start({ day: requested, playerId, name }) {
     await c.query(
       `INSERT INTO plays (day, player_id, player_name, preview, question_order) VALUES ($1, $2, $3, $4, $5)
        ON CONFLICT (day, player_id) DO NOTHING`,
-      [day, playerId, name, preview, shuffled((await questionsOf(c, day)).map((q) => q.position))],
+      [day, playerId, name, preview, (await questionsOf(c, day)).map((q) => q.position)],
     )
   })
   return state({ day: requested, playerId })

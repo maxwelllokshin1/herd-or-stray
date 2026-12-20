@@ -607,3 +607,31 @@
   color: #8a8494;
   cursor: wait;
 }
+
+/* Unlimited's walk: where you are, when the landscape changes */
+.walk-place {
+  position: fixed;
+  top: 0.9rem;
+  right: 0.9rem;
+  z-index: 5;
+  margin: 0;
+  padding: 0.35rem 0.9rem;
+  border: 3px solid #1e1b26;
+  background: #fffbe8;
+  color: #1e1b26;
+  font-size: 1.05rem;
+  white-space: nowrap;
+  box-shadow: 0 4px 0 #1e1b26;
+  animation: walk-place 4.5s ease forwards;
+  pointer-events: none;
+}
+
+@keyframes walk-place {
+  0% { opacity: 0; transform: translateY(-12px); }
+  10%, 85% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .walk-place { animation: none; }
+}

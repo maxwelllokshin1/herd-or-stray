@@ -60,3 +60,51 @@ export function sceneFor(daily, { feast = false } = {}) {
   const phase = feast ? 6 : answered
   return { target: { active: true, herd, wolf, lastRarity, feast, eaten, phase }, effects }
 }
+
+// ---- Unlimited: one long walk across every night of a game ----------------
+//
+// The flock and the costume carry on from night to night (the meadow keeps
+// walking: see scene/endlessWalk.js). The light stays soft and still, with no
+// sun going down to hurry you; the landscape changes every 10 questions
+// (scene/biomes.js); at the very end of the game night falls and the wolf
+// eats every sheep.
+
+const WALK_LIGHT = 1.5 // a soft morning, all game long (see scene/daylight.js)
+const MOST_WOLF = 0.9 // the costume never quite comes off until the end
+const UNZIP_EACH = 0.1 // a very rare Stray answer opens it this much
+
+/** What one night added to the walk: { answered, sheep, rarities }. */
+export function nightStats(daily) {
+  const out = { answered: 0, sheep: 0, rarities: [] }
+  for (const q of daily.questions) {
+    if (q.state !== 'locked') continue
+    out.answered++
+    if (q.timedOut) continue
+    if (q.label === 'herd') out.sheep += sheepFor(q.share)
+    else out.rarities.push(rarity(q.share))
+  }
+  return out
+}
+
+/** The walk's scene target after the nights before (game.past) and this one. */
+export function walkFor(game, daily, { end = false, every = 10 } = {}) {
+  const nights = [...(game?.past ?? []), nightStats(daily)]
+  const herd = BASE_FLOCK + nights.reduce((s, n) => s + (n.sheep ?? 0), 0)
+  const rarities = nights.flatMap((n) => n.rarities ?? [])
+  const answered = nights.reduce((s, n) => s + (n.answered ?? 0), 0)
+  // each Stray answer opens the costume a little (more for a rarer answer)
+  const wolf = Math.min(MOST_WOLF, rarities.reduce((s, r) => s + r * UNZIP_EACH, 0))
+  return {
+    active: true,
+    mode: 'endless',
+    herd,
+    wolf,
+    lastRarity: rarities.at(-1) ?? 0,
+    end,
+    feast: end,
+    eaten: end ? herd : 0,
+    phase: end ? 6 : WALK_LIGHT,
+    biome: Math.floor(answered / every),
+    answered,
+  }
+}

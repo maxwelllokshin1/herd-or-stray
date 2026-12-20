@@ -11,6 +11,10 @@ const DEFAULTS = {
   nights: 3,
   timeSeconds: 20,
   sound: true,
+  // volume sliders, 0-100: master scales both of the others
+  masterVolume: 100,
+  musicVolume: 100,
+  effectsVolume: 100,
   tutorialOnStart: true,
 }
 
@@ -20,6 +24,10 @@ function load() {
     const s = { ...DEFAULTS, ...saved }
     if (!NIGHT_CHOICES.includes(s.nights)) s.nights = DEFAULTS.nights
     if (!TIME_CHOICES.includes(s.timeSeconds)) s.timeSeconds = DEFAULTS.timeSeconds
+    for (const k of ['masterVolume', 'musicVolume', 'effectsVolume']) {
+      const v = Number(s[k])
+      s[k] = Number.isFinite(v) ? Math.max(0, Math.min(100, Math.round(v))) : DEFAULTS[k]
+    }
     return s
   } catch {
     return { ...DEFAULTS }
@@ -37,11 +45,18 @@ export function updateSettings(patch) {
   listeners.forEach((l) => l())
 }
 
-function subscribe(listener) {
+/** Calls listener whenever a setting changes; returns a function that stops it. */
+export function subscribeSettings(listener) {
   listeners.add(listener)
   return () => listeners.delete(listener)
 }
 
-export const useSettings = () => useSyncExternalStore(subscribe, getSettings)
+export const useSettings = () => useSyncExternalStore(subscribeSettings, getSettings)
+
+/** How loud music or effects should be, 0-1, from the Sound switch and the sliders. */
+export function volumeOf(kind, s = current) {
+  if (!s.sound) return 0
+  return (s.masterVolume / 100) * ((kind === 'music' ? s.musicVolume : s.effectsVolume) / 100)
+}
 
 export const nightsLabel = (n) => (n === 0 ? 'Endless' : `${n} night${n === 1 ? '' : 's'}`)

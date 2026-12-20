@@ -32,7 +32,7 @@ export const packCount = (eaten) => (eaten <= 1 ? eaten : Math.ceil(eaten * PACK
 
 const arrived = (a) => Math.abs(a.x - a.tx) < 0.01
 
-function drawMarker(g, x, y) {
+export function drawMarker(g, x, y) {
   g.fillStyle = '#1e1b26'
   g.fillRect(x - 4, y - 1, 9, 1)
   g.fillRect(x - 4, y, 1, 1)

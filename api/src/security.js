@@ -21,10 +21,11 @@ export const headers = helmet({
   contentSecurityPolicy: { directives: { defaultSrc: ["'none'"], frameAncestors: ["'none'"] } },
 })
 
-const limit = (windowMs, limit, message) =>
+const limit = (windowMs, limit, message, skip) =>
   rateLimit({
     windowMs,
     limit,
+    skip,
     standardHeaders: 'draft-8',
     legacyHeaders: false,
     message: { error: message },
@@ -32,8 +33,13 @@ const limit = (windowMs, limit, message) =>
 
 // Per address. Generous for a person playing, tight for a script.
 export const limits = {
-  // every API request
-  all: limit(60_000, 240, 'Too many requests. Slow down a little!'),
+  // every API request (friends mode has its own, below)
+  all: limit(60_000, 240, 'Too many requests. Slow down a little!', (req) => req.path.startsWith('/barn')),
+  // friends mode: a room of phones on the same Wi-Fi shares one address, and
+  // each one keeps a request open for live updates
+  barn: limit(60_000, 1500, 'Too many requests. Slow down a little!'),
+  // new barns
+  barns: limit(60 * 60_000, 30, "That's a lot of barns! Try again in a little while."),
   // guesses: a fast typist manages maybe one every two seconds
   answers: limit(60_000, 60, 'Too many guesses at once. Take a breath!'),
   // new unlimited rounds (each player is also capped at 60 an hour)

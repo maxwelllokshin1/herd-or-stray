@@ -77,11 +77,13 @@ export function nightName({ daily, game }) {
 /** The score as text to paste anywhere. */
 export function shareText({ daily, scene, game }) {
   const questions = [...daily.questions].sort((a, b) => a.number - b.number)
-  const { herd, eaten } = scene.target
+  const { herd, eaten, mode, end } = scene.target
+  // Unlimited's walk: the flock so far, or the feast at the very end
+  const outcome = mode === 'endless' && !end ? `A flock of ${herd} 🐑` : `${eaten} of ${herd} eaten`
   return [
     `Herd or Stray 🐑${game || daily.mode === 'unlimited' ? ` ${nightName({ daily, game })}` : `#${dailyNumber(daily.day)}`}`,
     questions.map((q) => `${q.timedOut ? 0 : (q.points ?? 0)}${badgeFor(q).emoji}`).join(' '),
-    `${eaten} of ${herd} eaten`,
+    outcome,
     window.location.origin,
   ].join('\n')
 }

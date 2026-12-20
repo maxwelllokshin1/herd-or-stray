@@ -1,0 +1,52 @@
+/* the best-daily card: beside the title panel on wide screens, under it on phones */
+.best-daily {
+  width: min(400px, 100%);
+  box-sizing: border-box;
+  padding: 10px 14px;
+  background: #fff6d8;
+  border: 4px solid #2a1d3a;
+  box-shadow: inset 0 -6px 0 #e8d9a8, 0 6px 0 #2a1d3a;
+  text-align: center;
+}
+
+.best-daily p {
+  margin: 0;
+}
+
+.best-daily__title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+
+.best-daily__title .sticker {
+  width: 1.8em;
+  height: 1.8em;
+}
+
+.best-daily__score {
+  font-family: var(--font-title);
+  font-size: 2.2rem;
+  line-height: 1.1;
+}
+
+.best-daily__score small {
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+.best-daily__about {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+@media (min-width: 900px) {
+  .best-daily {
+    position: fixed;
+    left: 24px;
+    top: 50%;
+    width: 200px;
+    transform: translateY(-50%);
+  }
+}

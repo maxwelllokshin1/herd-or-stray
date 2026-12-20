@@ -2,13 +2,15 @@ import { useEffect, useRef } from 'react'
 import { fixedLoop } from '../effects/pixelCanvas'
 import { loadBirdFrames } from './bird'
 import { createDailyHerd } from './dailyHerd'
+import { createEndlessWalk } from './endlessWalk'
+import { biomeAt, recolored } from './biomes'
 import { lightFor } from './daylight'
 import { watchPastureGame } from './gameStore'
 import { seeded } from './pixels'
 import { FEET, frameOf, loadFlockArt, nextMood, randomBreed } from './flockArt'
 import { loadWolfArt } from './wolf'
 import { makeSprites } from './sprites'
-import { loadScenery } from './scenery'
+import { flowerFrame, halved, loadScenery } from './scenery'
 import { buildWorld } from './world'
 import './Pasture.css'
 
@@ -49,7 +51,7 @@ export default function Pasture() {
     const sprites = makeSprites()
 
     let world = null
-    let scenery = { layers: {}, sheep: {} } // your own background art (see scenery.js)
+    let scenery = { layers: {}, sheep: {}, castles: [], flowers: [] } // your own background art (see scenery.js)
     let wolfArt = null // your sheep costume and the wolf inside (see wolf.js)
     let flockArt = null // the sheep and rams (see flockArt.js)
     let birdArt = null // sprites/bird
@@ -63,6 +65,7 @@ export default function Pasture() {
     let birds = []
     let nextFlock = 240
     let hillBushes = []
+    let castles = [] // your castles, scattered over the far and mid hills
     let herd = []
     let line = { fenceX: 0, depth: 0.08, sheep: [] }
     let game = { active: false } // what the daily wants shown (gameStore)
@@ -71,6 +74,13 @@ export default function Pasture() {
     let night = 0 // 0..1: how much moon and stars to draw
     let sky = 2 // time of day the sky shows (index into SKIES, fractional while it fades)
     let skyTarget = 2 // midday when no game is on
+    let skyStep = 1 / 150 // a change of time of day takes about 2.5s, however big
+    // Unlimited's walk: the countryside scrolls past and its landscape changes
+    // (biomes.js); `fade` crossfades from the one before to this one
+    let biome = 0
+    let biomeFrom = 0
+    let fade = 1
+    let looks = new Map() // landscape -> its recoloured layers (made the first time it's needed)
     let stars = []
 
     // ---------- layout (runs again on resize) ----------
@@ -85,6 +95,7 @@ export default function Pasture() {
       cnv.style.height = `${H * scale}px`
       ctx.imageSmoothingEnabled = false
       world = buildWorld(W, H, scenery.layers)
+      looks = new Map()
       const { groundY } = world
 
       fenceX = Math.round(W * 0.62)
@@ -106,25 +117,64 @@ export default function Pasture() {
         landed: 0,
       }))
 
+      // your flowers (assets/scenery/flowers) take the place of the gorse and heather
+      const flowers = scenery.flowers.length ? scenery.flowers : null
       plants = []
-      for (let i = 0; i < W / 40; i++) {
-        const kind = rand() < 0.55 ? 'gorse' : 'heather'
+      for (let i = 0; i < W / (flowers ? 28 : 40); i++) {
+        const kind = flowers ? 'flower' : rand() < 0.55 ? 'gorse' : 'heather'
         plants.push({
           kind,
           x: Math.round(rand() * W),
           y: Math.round(groundY + 3 + rand() * (H - groundY - 4)),
-          variant: Math.floor(rand() * 3),
-          phase: Math.floor(rand() * 40),
+          variant: Math.floor(rand() * (flowers ? flowers.length : 3)),
+          phase: Math.floor(rand() * 4000),
         })
       }
 
-      hillBushes = Array.from({ length: Math.ceil(W / 45) }, () => ({
+      // the mid hills: a few flowers there too, half size (fewer than on the meadow)
+      hillBushes = Array.from({ length: Math.ceil(W / (flowers ? 70 : 45)) }, () => ({
         x: rand() * W,
         depth: rand(),
-        kind: rand() < 0.6 ? 'smallGorse' : 'heather',
-        variant: Math.floor(rand() * 3),
-        phase: Math.floor(rand() * 40),
+        kind: flowers ? 'flower' : rand() < 0.6 ? 'smallGorse' : 'heather',
+        variant: Math.floor(rand() * (flowers ? flowers.length : 3)),
+        phase: Math.floor(rand() * (flowers ? 4000 : 40)),
       }))
+
+      // your castles: scattered at random over the far hills and the mid hills,
+      // each picture used in turn so they don't all look the same. The far
+      // ones are half size (they're further away). No two overlap, and none
+      // stands on a fence: the meadow's, or the one the hill sheep jump.
+      castles = []
+      if (scenery.castles.length) {
+        const full = scenery.castles
+        const half = full.map(halved)
+        const widest = Math.max(...full.map((c) => c.width))
+        const span = W + widest * 2 + 40
+        const taken = [] // [from, to] across the screen, at the start (nothing has scrolled yet)
+        const clear = (x, w, pad) => taken.every(([a, b]) => x + w + pad <= a || x - pad >= b)
+        // the fences: the meadow's, and the little one on the mid hills
+        taken.push([fenceX - 4, fenceX + sprites.fence.width + 4], [Math.round(W * 0.38) - 4, Math.round(W * 0.38) + sprites.smallFence.width + 4])
+        let pick = Math.floor(rand() * full.length)
+        for (const [layer, imgs, every] of [
+          ['midHills', full, 150],
+          ['farHills', half, 95],
+        ]) {
+          const want = Math.max(1, Math.round(span / every))
+          let placed = 0
+          for (let tries = 0; tries < want * 8 && placed < want; tries++) {
+            const img = imgs[pick % imgs.length]
+            const x = rand() * (span - img.width)
+            if (!clear(x, img.width, layer === 'midHills' ? 18 : 10)) continue
+            pick++
+            placed++
+            taken.push([x, x + img.width])
+            // each stands at the front of the strip its hill's sheep walk in
+            // (and is drawn after them), so they pass behind it, never over it
+            const band = layer === 'midHills' ? 0.07 : 0.04
+            castles.push({ layer, img, span, x, depth: band + rand() * 0.015 })
+          }
+        }
+      }
 
       herd = [
         ...Array.from({ length: Math.ceil(W / 55) }, () => ({ layer: 'midHills', set: 'nearSheep', walk: 0.05, minDepth: 0.4 })),
@@ -185,6 +235,7 @@ export default function Pasture() {
       if (art.sheep.near) sprites.nearSheep = art.sheep.near
       if (art.sheep.far) sprites.farSheep = art.sheep.far
       layout()
+      syncDaily()
     })
     loadWolfArt().then((art) => {
       if (cancelled) return
@@ -201,16 +252,17 @@ export default function Pasture() {
       if (!cancelled) birdArt = frames
     })
 
-    // the daily takes over the meadow sheep while it's being played
+    // the daily (or Unlimited's walk) takes over the meadow sheep while it's being played
     const syncDaily = () => {
       if (!game.active) {
         daily = null
         return
       }
-      if (!wolfArt || !flockArt) return // tried again once the sprites have loaded
+      if (!wolfArt || !flockArt || !world) return // tried again once the sprites have loaded
       if (daily && game.key !== dailyKey) daily = null // a new round: start the meadow over
       dailyKey = game.key
-      daily ??= createDailyHerd({ world, wolfArt, flockArt, rand, from: meadowSheep.map((m) => ({ x: m.x })) })
+      const make = game.mode === 'endless' ? createEndlessWalk : createDailyHerd
+      daily ??= make({ world, wolfArt, flockArt, rand, from: meadowSheep.map((m) => ({ x: m.x })) })
       daily.setTarget(game)
     }
     // morning to night as the questions are answered
@@ -221,12 +273,29 @@ export default function Pasture() {
       landRef.current.style.backgroundColor = light ? light.land : 'transparent'
       night = light ? light.night : 0
       skyTarget = game.active ? Math.min(6, game.phase ?? 0) : 2
+      skyStep = Math.max(1 / 150, Math.abs(skyTarget - sky) / 150)
+      const next = game.active && game.mode === 'endless' ? (game.biome ?? 0) : 0
+      if (next !== biome) {
+        biomeFrom = biome
+        biome = next
+        fade = game.active ? 0 : 1 // back on the title screen: straight to the meadow
+      }
     }
     const unwatch = watchPastureGame((next) => {
       game = next
       syncDaily()
       applyLight()
     })
+
+    // ---------- scrolling (Unlimited's walk) ----------
+
+    const cam = () => daily?.camera ?? 0
+    const mod = (a, n) => ((a % n) + n) % n
+    // how far a layer has slid: the further back, the slower it goes (parallax)
+    const off = (layer) => Math.round(cam() * layer.speed)
+    // where something that sits on a layer is on screen, wrapping round so
+    // there's always more countryside coming
+    const wrapX = (x, layer, span = world.W + 40) => mod(x - off(layer) + 20, span) - 20
 
     // ---------- behaviour ----------
 
@@ -283,13 +352,14 @@ export default function Pasture() {
       for (const s of herd) {
         if (panic) {
           if (s.gone) continue
+          const sx = wrapX(s.x, world[s.layer])
           if (!s.fleeing) {
             s.fleeing = true
-            s.dir = s.x + 5 < W / 2 ? -1 : 1
+            s.dir = sx + 5 < W / 2 ? -1 : 1
           }
           s.x += s.dir * s.walk * 14
           s.pose = Math.floor(time / 6) % 2 ? 'step' : 'look'
-          if (panic === 'gone' || s.x < -16 || s.x > W + 4) s.gone = true
+          if (panic === 'gone' || sx < -16 || sx > W + 4) s.gone = true
           continue
         }
         if (s.fleeing) {
@@ -323,7 +393,7 @@ export default function Pasture() {
           if (s.gone) continue
           s.x += LINE_SPEED * 6
           if (s.hop >= 0 && (s.hop += 3) > LINE_HOP_STEPS) s.hop = -2
-          if (panic === 'gone' || s.x > W + 12) s.gone = true
+          if (panic === 'gone' || wrapX(s.x, world.midHills) > W + 12) s.gone = true
           continue
         }
         if (s.gone) {
@@ -360,8 +430,10 @@ export default function Pasture() {
         }
       }
 
-      // the sky changes along with the CSS light (2.5s per step of the day)
-      if (sky !== skyTarget) sky = Math.abs(skyTarget - sky) < 1 / 150 ? skyTarget : sky + Math.sign(skyTarget - sky) / 150
+      // the sky changes along with the CSS light
+      if (sky !== skyTarget) sky = Math.abs(skyTarget - sky) <= skyStep ? skyTarget : sky + Math.sign(skyTarget - sky) * skyStep
+      // a new landscape fades in over about 4 seconds
+      if (fade < 1) fade = Math.min(1, fade + 1 / 240)
 
       for (const c of clouds) {
         c.x -= c.speed
@@ -396,7 +468,32 @@ export default function Pasture() {
 
     // ---------- drawing ----------
 
-    const surfaceY = (layer, x) => layer.surface[Math.max(0, Math.min(layer.period - 1, Math.round(x)))]
+    // the top of a layer's land at screen x
+    const surfaceY = (layer, x) => layer.surface[mod(Math.round(x) + off(layer), layer.period)]
+
+    // a layer's picture in a landscape's colours
+    const lookOf = (key, i) => {
+      if (!i) return world[key].canvas
+      if (!looks.has(i)) looks.set(i, {})
+      const set = looks.get(i)
+      set[key] ??= recolored(world[key].canvas, biomeAt(i))
+      return set[key]
+    }
+    // a whole layer, slid along and repeated across the screen, in the
+    // landscape it's in now (fading in over the one before)
+    const drawLayer = (key, paint = (img, x) => ctx.drawImage(img, x, 0)) => {
+      const layer = world[key]
+      const start = -mod(off(layer), layer.period)
+      const each = (img) => {
+        for (let x = start; x < world.W; x += layer.period) paint(img, x)
+      }
+      if (fade < 1) {
+        each(lookOf(key, biomeFrom))
+        ctx.globalAlpha = fade
+        each(lookOf(key, biome))
+        ctx.globalAlpha = 1
+      } else each(lookOf(key, biome))
+    }
 
     const drawHerd = (layerName) => {
       const layer = world[layerName]
@@ -405,8 +502,9 @@ export default function Pasture() {
         if (s.layer !== layerName || s.gone) continue
         const set = sprites[s.set]
         const img = set[s.breed % set.length][s.dir][s.pose]
-        const y = surfaceY(layer, s.x + img.width / 2) + 2 + s.depth * band - img.height
-        ctx.drawImage(img, Math.round(s.x), Math.round(y))
+        const x = wrapX(s.x, layer)
+        const y = surfaceY(layer, x + img.width / 2) + 2 + s.depth * band - img.height
+        ctx.drawImage(img, Math.round(x), Math.round(y))
       }
     }
 
@@ -415,14 +513,16 @@ export default function Pasture() {
       const band = world.H * 0.07
       const groundAt = (x) => surfaceY(mid, x) + 2 + line.depth * band
       const fence = sprites.smallFence
-      ctx.drawImage(fence, line.fenceX, Math.round(groundAt(line.fenceX + 5) - fence.height + 1))
+      const fx = wrapX(line.fenceX, mid)
+      ctx.drawImage(fence, fx, Math.round(groundAt(fx + 5) - fence.height + 1))
       for (const s of line.sheep) {
         if (s.gone) continue
+        const sx = wrapX(s.x, mid)
         const hopping = s.hop >= 0
         const img = sprites.nearSheep[s.breed % sprites.nearSheep.length][1][hopping ? 'look' : Math.floor((time + s.x * 7) / 15) % 2 ? 'step' : 'look']
         const t = hopping ? s.hop / LINE_HOP_STEPS : 0
         const lift = hopping ? Math.round(4 * LINE_HOP_HEIGHT * t * (1 - t)) : 0
-        ctx.drawImage(img, Math.round(s.x), Math.round(groundAt(s.x + 5) - img.height - lift))
+        ctx.drawImage(img, Math.round(sx), Math.round(groundAt(sx + 5) - img.height - lift))
       }
     }
 
@@ -485,18 +585,19 @@ export default function Pasture() {
     // as the sun goes down the mountains turn into deep purple-blue
     // silhouettes against the glowing sky (multiplying a layer by itself
     // darkens just its own pixels), and darker again at night
-    const drawShaded = (img) => {
-      ctx.drawImage(img, 0, 0)
+    const drawShaded = (key) => {
+      drawLayer(key)
       const dusk = Math.max(0, Math.min(1, (sky - 3.5) / 1.5))
       if (!dusk) return
       ctx.globalCompositeOperation = 'multiply'
-      ctx.globalAlpha = dusk * 0.85
-      ctx.drawImage(img, 0, 0)
-      if (sky > 5) {
-        ctx.globalAlpha = sky - 5
-        ctx.drawImage(img, 0, 0)
-      }
-      ctx.globalAlpha = 1
+      const darken = (alpha) => drawLayer(key, (img, x) => {
+        const before = ctx.globalAlpha
+        ctx.globalAlpha = before * alpha
+        ctx.drawImage(img, x, 0)
+        ctx.globalAlpha = before
+      })
+      darken(dusk * 0.85)
+      if (sky > 5) darken(sky - 5)
       ctx.globalCompositeOperation = 'source-over'
     }
 
@@ -515,6 +616,18 @@ export default function Pasture() {
       ctx.globalAlpha = 1
     }
 
+    // your castles on a hill layer: standing on its ridge, coming round again as it scrolls
+    const drawCastles = (key) => {
+      const layer = world[key]
+      for (const c of castles) {
+        if (c.layer !== key) continue
+        const x = mod(c.x - off(layer) + c.img.width, c.span) - c.img.width
+        if (x > world.W) continue
+        const y = surfaceY(layer, x + c.img.width / 2) + 2 + c.depth * world.H
+        ctx.drawImage(c.img, Math.round(x), Math.round(y - c.img.height))
+      }
+    }
+
     const draw = () => {
       if (!world) return true
       const { W, H, groundY } = world
@@ -531,34 +644,45 @@ export default function Pasture() {
         }
       }
 
-      drawShaded(world.farMountains.canvas)
+      drawShaded('farMountains')
       for (const m of wisps) drawToned(m.sprite, Math.round(m.x), m.y)
-      drawShaded(world.nearMountains.canvas)
+      drawShaded('nearMountains')
 
       const far = world.farHills
-      ctx.drawImage(far.canvas, 0, 0)
-      const ruinX = Math.round(W * 0.78)
-      ctx.drawImage(sprites.ruin, ruinX, Math.round(surfaceY(far, ruinX + 12) - sprites.ruin.height + 2))
+      drawLayer('farHills')
+      if (!castles.length) {
+        const ruinX = wrapX(Math.round(W * 0.78), far, Math.max(far.period, W + 60))
+        ctx.drawImage(sprites.ruin, ruinX, Math.round(surfaceY(far, ruinX + 12) - sprites.ruin.height + 2))
+      }
       drawHerd('farHills')
+      drawCastles('farHills') // in front of the far sheep: they walk behind it
 
       const mid = world.midHills
-      ctx.drawImage(mid.canvas, 0, 0)
+      drawLayer('midHills')
       for (const b of hillBushes) {
-        const img = sprites[b.kind][b.variant][Math.floor((time + b.phase) / 40) % 2]
-        ctx.drawImage(img, Math.round(b.x), Math.round(surfaceY(mid, b.x) + 3 + b.depth * H * 0.07 - img.height))
+        const img =
+          b.kind === 'flower'
+            ? flowerFrame(scenery.flowers[b.variant], ((time + b.phase) * 1000) / 60, true)
+            : sprites[b.kind][b.variant][Math.floor((time + b.phase) / 40) % 2]
+        const bx = wrapX(b.x, mid)
+        ctx.drawImage(img, Math.round(bx), Math.round(surfaceY(mid, bx) + 3 + b.depth * H * 0.07 - img.height))
       }
       drawLine()
       drawHerd('midHills')
+      drawCastles('midHills') // in front of the hill's sheep: they walk behind it
 
-      for (let x = 0; x < W; x += world.meadow.period) ctx.drawImage(world.meadow.canvas, x, 0)
+      drawLayer('meadow')
 
       // meadow: plants, the fence and the sheep, back to front
       const items = [
         ...plants.map((p) => ({ y: p.y, draw: () => {
-          const img = sprites[p.kind][p.variant % sprites[p.kind].length][Math.floor((time + p.phase) / 36) % 2]
-          ctx.drawImage(img, p.x, p.y - img.height)
+          const img =
+            p.kind === 'flower'
+              ? flowerFrame(scenery.flowers[p.variant], ((time + p.phase) * 1000) / 60)
+              : sprites[p.kind][p.variant % sprites[p.kind].length][Math.floor((time + p.phase) / 36) % 2]
+          ctx.drawImage(img, Math.round(wrapX(p.x, world.meadow)), p.y - img.height)
         } })),
-        { y: groundY, draw: () => ctx.drawImage(sprites.fence, fenceX, groundY - sprites.fence.height + 1) },
+        { y: groundY, draw: () => ctx.drawImage(sprites.fence, Math.round(wrapX(fenceX, world.meadow, W + 160)), groundY - sprites.fence.height + 1) },
       ]
       if (daily) {
         for (const item of daily.items()) items.push({ y: item.y, draw: () => item.draw(ctx) })
