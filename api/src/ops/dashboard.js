@@ -167,6 +167,13 @@ const PAGE = `<!DOCTYPE html>
   .legend i { display: inline-block; width: 10px; height: 10px; margin: 0 4px 0 12px; vertical-align: -1px; }
   .legend .t { background: #5a9e3a; } .legend .y { background: #d9d3c3; }
   ul { margin: 0; padding-left: 18px; }
+  .chart { position: relative; }
+  .hit { fill: transparent; cursor: default; }
+  .hit.on { fill: rgba(42, 29, 58, .06); }
+  .tip { position: absolute; pointer-events: none; background: #2a1d3a; color: #fff; font-size: 13px; line-height: 1.35;
+         padding: 6px 9px; border-radius: 6px; white-space: nowrap; transform: translate(-50%, calc(-100% - 8px)); }
+  .tip b { display: block; font-size: 12px; color: #d9d3c3; font-weight: 600; }
+  .tip[hidden] { display: none; }
 </style>
 </head>
 <body>
@@ -179,7 +186,10 @@ const PAGE = `<!DOCTYPE html>
   </section>
   <section class="card">
     <h2>Players each hour <span class="legend"><i class="t"></i>today<i class="y"></i>yesterday</span></h2>
-    <svg id="chart" viewBox="0 0 480 150" role="img" aria-label="Players each hour"></svg>
+    <div class="chart">
+      <svg id="chart" viewBox="0 0 480 150" role="img" aria-label="Players each hour"></svg>
+      <div class="tip" id="tip" hidden></div>
+    </div>
   </section>
   <section class="card">
     <h2>Today so far</h2>
@@ -197,7 +207,7 @@ const PAGE = `<!DOCTYPE html>
 <script nonce="{{nonce}}">
 const $ = (id) => document.getElementById(id)
 const n = (x) => Number(x).toLocaleString('en-US')
-const el = (tag, attrs = {}, text) => {
+const el = (tag, attrs = {}, text) => { // (no style attributes: the page's content policy blocks them)
   const e = document.createElementNS(['svg', 'rect', 'text', 'g', 'title'].includes(tag) ? 'http://www.w3.org/2000/svg' : 'http://www.w3.org/1999/xhtml', tag)
   for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v)
   if (text !== undefined) e.textContent = text
@@ -206,7 +216,34 @@ const el = (tag, attrs = {}, text) => {
 const stat = (value, label) => { const d = el('div', { class: 'stat' }); d.append(el('b', {}, n(value)), el('span', {}, label)); return d }
 const li = (text, cls = '') => el('li', { class: cls }, text)
 
-function chart({ today, yesterday, now }) {
+const hourName = (h) => (h % 12 || 12) + (h < 12 ? ' AM' : ' PM')
+const players = (v) => n(v) + ' player' + (v === 1 ? '' : 's')
+let hovered = null // the hour under the pointer (kept across refreshes)
+
+// the box over the chart: which hour, and how many played then
+function showTip(h, data) {
+  const tip = $('tip'), svg = $('chart')
+  for (const r of svg.querySelectorAll('.hit')) r.classList.toggle('on', Number(r.dataset.h) === h)
+  if (h === null) { tip.hidden = true; return }
+  const { today, yesterday, now } = data
+  tip.replaceChildren(
+    el('b', {}, hourName(h) + ' to ' + hourName((h + 1) % 24)),
+    el('div', {}, 'Today: ' + (h > now ? 'not yet' : players(today[h]) + (h === now ? ' so far' : ''))),
+    el('div', {}, 'Yesterday: ' + players(yesterday[h])),
+  )
+  tip.hidden = false
+  // above the taller bar of the two, kept inside the chart
+  const box = svg.getBoundingClientRect(), scale = box.width / 480
+  const r = svg.querySelector('.hit[data-h="' + h + '"]')
+  const x = (Number(r.getAttribute('x')) + Number(r.getAttribute('width')) / 2) * scale
+  const top = Math.min(...[...svg.querySelectorAll('[data-bar="' + h + '"]')].map((b) => Number(b.getAttribute('y')))) * scale
+  const half = tip.offsetWidth / 2
+  tip.style.left = Math.max(half, Math.min(box.width - half, x)) + 'px'
+  tip.style.top = Math.max(tip.offsetHeight + 8, top) + 'px'
+}
+
+function chart(data) {
+  const { today, yesterday, now } = data
   const svg = $('chart'); svg.replaceChildren()
   const W = 480, H = 150, top = 10, bottom = 18, left = 22
   const max = Math.max(1, ...today, ...yesterday)
@@ -216,12 +253,18 @@ function chart({ today, yesterday, now }) {
   for (let h = 0; h < 24; h++) {
     const x = left + h * step
     const g = el('g')
-    g.append(el('title', {}, h + ':00  today ' + today[h] + ' · yesterday ' + yesterday[h]))
-    g.append(el('rect', { class: 'bar ghost', x: x + 1, y: y(yesterday[h]), width: bw, height: H - bottom - y(yesterday[h]) }))
-    if (h <= now) g.append(el('rect', { class: 'bar' + (h === now ? ' now' : ''), x: x + 1 + bw, y: y(today[h]), width: bw, height: H - bottom - y(today[h]) }))
+    // the whole column answers the pointer, so even an empty hour shows its numbers
+    const hit = el('rect', { class: 'hit', x, y: top, width: step, height: H - top - bottom, 'data-h': h })
+    g.append(hit)
+    g.append(el('rect', { class: 'bar ghost', x: x + 1, y: y(yesterday[h]), width: bw, height: H - bottom - y(yesterday[h]), 'data-bar': h }))
+    if (h <= now) g.append(el('rect', { class: 'bar' + (h === now ? ' now' : ''), x: x + 1 + bw, y: y(today[h]), width: bw, height: H - bottom - y(today[h]), 'data-bar': h }))
+    g.addEventListener('pointerenter', () => { hovered = h; showTip(h, data) })
+    g.addEventListener('pointerdown', () => { hovered = h; showTip(h, data) }) // a tap, on a phone
     svg.append(g)
     if (h % 3 === 0) svg.append(el('text', { x: x + 1, y: H - 4, class: 'axis' }, h === 0 ? '12a' : h < 12 ? h + 'a' : h === 12 ? '12p' : (h - 12) + 'p'))
   }
+  svg.onpointerleave = (e) => { if (e.pointerType === 'mouse') { hovered = null; showTip(null, data) } }
+  if (hovered !== null) showTip(hovered, data) // a refresh while hovering: the box stays, with the new numbers
 }
 
 async function load() {
