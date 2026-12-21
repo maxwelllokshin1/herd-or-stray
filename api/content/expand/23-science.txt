@@ -1,0 +1,259 @@
+# Hand-researched answers: science and nature. Elements and constellations are complete.
+element
+  Hydrogen; Helium; Lithium; Beryllium; Boron; Carbon; Nitrogen; Oxygen; Fluorine; Neon; Sodium; Magnesium; Aluminum =aluminium; Silicon
+  Phosphorus; Sulfur =sulphur; Chlorine; Argon; Potassium; Calcium; Scandium; Titanium; Vanadium; Chromium; Manganese; Iron; Cobalt; Nickel
+  Copper; Zinc; Gallium; Germanium; Arsenic; Selenium; Bromine; Krypton; Rubidium; Strontium; Yttrium; Zirconium; Niobium; Molybdenum
+  Technetium; Ruthenium; Rhodium; Palladium; Silver; Cadmium; Indium; Tin; Antimony; Tellurium; Iodine; Xenon; Cesium =caesium; Barium
+  Lanthanum; Cerium; Praseodymium; Neodymium; Promethium; Samarium; Europium; Gadolinium; Terbium; Dysprosium; Holmium; Erbium; Thulium
+  Ytterbium; Lutetium; Hafnium; Tantalum; Tungsten; Rhenium; Osmium; Iridium; Platinum; Gold; Mercury; Thallium; Lead; Bismuth; Polonium
+  Astatine; Radon; Francium; Radium; Actinium; Thorium; Protactinium; Uranium; Neptunium; Plutonium; Americium; Curium; Berkelium
+  Californium; Einsteinium; Fermium; Mendelevium; Nobelium; Lawrencium; Rutherfordium; Dubnium; Seaborgium; Bohrium; Hassium; Meitnerium
+  Darmstadtium; Roentgenium; Copernicium; Nihonium; Flerovium; Moscovium; Livermorium; Tennessine; Oganesson
+constellation
+  Andromeda; Antlia; Apus; Aquarius; Aquila; Ara; Aries; Auriga; Bootes; Caelum; Camelopardalis; Cancer; Canes Venatici; Canis Major; Canis Minor
+  Capricornus =capricorn; Carina; Cassiopeia; Centaurus; Cepheus; Cetus; Chamaeleon; Circinus; Columba; Coma Berenices; Corona Australis
+  Corona Borealis; Corvus; Crater; Crux =southern cross; Cygnus; Delphinus; Dorado; Draco; Equuleus; Eridanus; Fornax; Gemini; Grus; Hercules
+  Horologium; Hydra; Hydrus; Indus; Lacerta; Leo; Leo Minor; Lepus; Libra; Lupus; Lynx; Lyra; Mensa; Microscopium; Monoceros; Musca; Norma
+  Octans; Ophiuchus; Orion; Pavo; Pegasus; Perseus; Phoenix; Pictor; Pisces; Piscis Austrinus; Puppis; Pyxis; Reticulum; Sagitta; Sagittarius
+  Scorpius =scorpio; Sculptor; Scutum; Serpens; Sextans; Taurus; Telescopium; Triangulum; Triangulum Australe; Tucana; Ursa Major =great bear
+  Ursa Minor =little bear; Vela; Virgo; Volans; Vulpecula; Big Dipper; Little Dipper; Orion's Belt; Summer Triangle; Pleiades =seven sisters
+dinosaur
+  Tyrannosaurus rex =t rex; Triceratops; Velociraptor =raptor; Stegosaurus; Brachiosaurus; Brontosaurus; Apatosaurus; Diplodocus; Spinosaurus
+  Ankylosaurus; Pterodactyl =pteranodon; Allosaurus; Iguanodon; Parasaurolophus; Pachycephalosaurus; Dilophosaurus; Carnotaurus; Giganotosaurus
+  Argentinosaurus; Gallimimus; Oviraptor; Deinonychus; Compsognathus; Archaeopteryx; Maiasaura; Edmontosaurus; Corythosaurus; Protoceratops
+  Styracosaurus; Centrosaurus; Pentaceratops; Torosaurus; Therizinosaurus; Microraptor; Utahraptor; Baryonyx; Suchomimus; Megalosaurus
+  Ceratosaurus; Albertosaurus; Daspletosaurus; Tarbosaurus; Mapusaurus; Carcharodontosaurus; Acrocanthosaurus; Coelophysis; Herrerasaurus
+  Eoraptor; Plateosaurus; Mamenchisaurus; Camarasaurus; Titanosaurus; Dreadnoughtus; Patagotitan; Sauroposeidon; Amargasaurus; Nigersaurus
+  Kentrosaurus; Euoplocephalus; Nodosaurus; Borealopelta; Minmi; Psittacosaurus; Hadrosaurus; Lambeosaurus; Saurolophus; Troodon
+  Dimetrodon; Mosasaurus; Plesiosaurus; Ichthyosaurus; Quetzalcoatlus; Rhamphorhynchus; Indominus rex; Yutyrannus; Dracorex; Stygimoloch
+greekgod
+  Zeus; Hera; Poseidon; Hades; Athena; Apollo; Artemis; Ares; Aphrodite; Hermes; Hephaestus; Dionysus; Demeter; Hestia; Persephone; Eros
+  Nike; Pan; Gaia; Uranus; Cronus =kronos; Rhea; Helios; Selene; Eos; Hecate; Nemesis; Tyche; Hypnos; Thanatos; Morpheus; Iris; Hebe
+  Asclepius; Hygieia; Ananke; Chaos; Nyx; Erebus; Aether; Hemera; Tartarus; Oceanus; Tethys; Hyperion; Theia; Coeus; Phoebe; Mnemosyne
+  Themis; Crius; Iapetus; Atlas; Prometheus; Epimetheus; Metis; Leto; Dione; Maia; Triton; Amphitrite; Proteus; Nereus; Pontus; Boreas
+  Zephyrus; Notus; Eurus; Aeolus; Harmonia; Phobos; Deimos; Eris; Enyo; Plutus; Tyche; Nemesis; The Muses =muses; Calliope; Clio; Erato
+  Euterpe; Melpomene; Polyhymnia; Terpsichore; Thalia; Urania; The Fates =moirai; Clotho; Lachesis; Atropos; Graces =charites; Heracles =hercules
+  Achilles; Perseus; Odysseus; Medusa; Psyche; Ganymede; Persephone; Adonis; Priapus; Hymen; Aristaeus; Asteria; Astraea; Hesperus; Phosphorus
+bone
+  Skull =cranium; Femur =thigh bone; Tibia =shin bone; Fibula; Humerus =funny bone; Radius; Ulna; Rib; Spine =vertebra; Pelvis =hip bone; Clavicle =collarbone
+  Scapula =shoulder blade; Sternum =breastbone; Patella =kneecap; Mandible =jaw =jawbone; Maxilla; Coccyx =tailbone; Sacrum; Phalanges =finger bones
+  Metacarpals; Metatarsals; Carpals =wrist bones; Tarsals; Calcaneus =heel bone; Talus =ankle bone; Navicular; Cuboid; Cuneiform; Scaphoid
+  Lunate; Triquetrum; Pisiform; Trapezium; Trapezoid; Capitate; Hamate; Hyoid; Stapes =stirrup; Incus =anvil; Malleus =hammer; Frontal bone
+  Parietal bone; Temporal bone; Occipital bone; Sphenoid; Ethmoid; Nasal bone; Zygomatic =cheekbone; Lacrimal bone; Palatine bone; Vomer
+  Atlas; Axis; Cervical vertebrae; Thoracic vertebrae; Lumbar vertebrae; Ilium; Ischium; Pubis; Floating rib; Xiphoid process; Manubrium
+  Sesamoid bone; Big toe bone =hallux; Pinky toe; Ossicles; Inferior nasal concha; Fontanelle; Wishbone; Pinky finger bone; Knuckle
+cloud
+  Cumulus; Stratus; Cirrus; Nimbus; Cumulonimbus =thunderhead; Nimbostratus; Altostratus; Altocumulus; Cirrostratus; Cirrocumulus; Stratocumulus
+  Fog; Mist; Mammatus; Lenticular =ufo cloud; Shelf cloud; Wall cloud; Funnel cloud; Roll cloud =morning glory cloud; Anvil cloud =incus
+  Pileus =cap cloud; Kelvin-Helmholtz =wave cloud; Noctilucent cloud; Nacreous =mother of pearl cloud; Contrail; Pyrocumulus =fire cloud
+  Asperitas; Fluctus; Cavum =hole punch cloud =fallstreak hole; Virga; Arcus; Velum; Pannus; Tuba; Murus; Cauda; Mamma; Praecipitatio
+  Castellanus; Floccus; Fibratus; Uncinus =mares' tails; Spissatus; Lenticularis; Fractus =scud; Humilis; Mediocris; Congestus =towering cumulus
+  Calvus; Capillatus; Nebulosus; Undulatus; Radiatus; Translucidus; Opacus; Duplicatus; Lacunosus; Vertebratus; Intortus; Mushroom cloud
+  Thunderstorm cloud; Rain cloud; Storm cloud; Cotton ball cloud; Mackerel sky; Orographic cloud; Banner cloud; Cloud street; Pileus; Ship track
+rock
+  Granite; Basalt; Marble; Limestone; Sandstone; Shale; Slate; Obsidian; Pumice; Quartz; Diamond; Gypsum; Talc; Mica; Feldspar; Coal; Chalk
+  Flint; Chert; Jasper; Agate; Onyx; Amethyst; Geode; Quartzite; Gneiss; Schist; Conglomerate; Breccia; Gabbro; Diorite; Andesite; Rhyolite
+  Tuff; Scoria; Dolomite; Calcite; Fluorite; Apatite; Corundum; Topaz; Orthoclase; Pyrite =fool's gold; Galena; Hematite; Magnetite; Malachite
+  Azurite; Turquoise; Lapis lazuli; Jade; Serpentine; Soapstone; Travertine; Tufa; Halite =rock salt; Sulfur; Graphite; Bauxite; Cinnabar
+  Garnet; Olivine =peridot; Tourmaline; Beryl; Emerald; Ruby; Sapphire; Opal; Moonstone; Labradorite; Obsidian; Kimberlite; Peridotite
+  Meteorite; Lodestone; Mudstone; Siltstone; Claystone; Ironstone; Coquina; Oil shale; Anthracite; Bituminous coal; Lignite; Phyllite; Hornfels
+metaltype
+  Iron; Gold; Silver; Copper; Aluminum =aluminium; Steel; Stainless steel; Brass; Bronze; Tin; Lead; Zinc; Nickel; Platinum; Titanium; Mercury
+  Chromium =chrome; Cobalt; Tungsten; Magnesium; Lithium; Sodium; Potassium; Calcium; Uranium; Plutonium; Palladium; Rhodium; Iridium; Osmium
+  Pewter; Cast iron; Wrought iron; Pig iron; Sterling silver; White gold; Rose gold; Electrum; Solder; Babbitt; Nichrome; Invar; Alnico; Gunmetal
+  Bismuth; Antimony; Cadmium; Vanadium; Manganese; Molybdenum; Niobium; Tantalum; Zirconium; Beryllium; Gallium; Indium; Thallium; Barium
+  Strontium; Cesium; Rubidium; Ruthenium; Rhenium; Hafnium; Scandium; Yttrium; Neodymium; Cerium; Lanthanum; Europium; Thorium; Radium
+  Galvanized steel; Carbon steel; Tool steel; Damascus steel; Chrome-moly; Nitinol; Mischmetal; Britannia metal; Tombac; Nickel silver
+gas
+  Oxygen; Nitrogen; Hydrogen; Helium; Carbon dioxide; Carbon monoxide; Methane; Propane; Butane; Natural gas; Neon; Argon; Krypton; Xenon
+  Radon; Chlorine; Fluorine; Ozone; Ammonia; Nitrous oxide =laughing gas; Nitric oxide; Nitrogen dioxide; Sulfur dioxide; Hydrogen sulfide
+  Steam =water vapor; Ethylene; Acetylene; Ethane; Freon; Chlorofluorocarbons =cfc; Hydrogen cyanide; Phosgene; Mustard gas; Tear gas; Sarin
+  Arsine; Phosphine; Silane; Diborane; Hydrogen chloride; Hydrogen fluoride; Sulfur hexafluoride; Nitrogen trifluoride; Fluoromethane; Chloromethane
+  Formaldehyde; Dimethyl ether; Isobutane; Propylene; Butadiene; Biogas; Coal gas; Tear gas; Swamp gas; Marsh gas; Air; Exhaust; Fart =flatulence
+  Smoke; Greenhouse gas; Liquid petroleum gas =lpg; Compressed natural gas =cng; Deuterium; Tritium; Oganesson; Nerve gas
+planetmoon
+  The Moon =moon =luna; Phobos; Deimos; Io; Europa; Ganymede; Callisto; Amalthea; Himalia; Elara; Pasiphae; Sinope; Lysithea; Carme; Ananke
+  Leda; Thebe; Adrastea; Metis; Titan; Enceladus; Mimas; Tethys; Dione; Rhea; Hyperion; Iapetus; Phoebe; Janus; Epimetheus; Helene; Telesto
+  Calypso; Atlas; Prometheus; Pandora; Pan; Daphnis; Ymir; Paaliaq; Tarvos; Ijiraq; Kiviuq; Siarnaq; Methone; Pallene; Anthe; Aegaeon
+  Miranda; Ariel; Umbriel; Titania; Oberon; Puck; Cordelia; Ophelia; Bianca; Cressida; Desdemona; Juliet; Portia; Rosalind; Belinda; Perdita
+  Mab; Cupid; Caliban; Sycorax; Prospero; Setebos; Stephano; Trinculo; Francisco; Margaret; Ferdinand; Triton; Nereid; Proteus; Larissa
+  Galatea; Despina; Thalassa; Naiad; Halimede; Sao; Laomedeia; Psamathe; Neso; Hippocamp; Charon; Nix; Hydra; Kerberos; Styx; Dysnomia
+  Hi'iaka; Namaka; Vanth; Weywot; Ilmare; Dactyl; Linus; Hiiaka; Valetudo; Dia; Callirrhoe; Megaclite; Taygete; Harpalyke; Iocaste; Praxidike
+spacething
+  Apollo 13; Apollo 1; Apollo 8; Apollo 17; Challenger; Columbia; Enterprise; Buran; Vostok 1; Voskhod; Soyuz; Salyut; Tiangong; Shenzhou
+  Chang'e; Tianwen-1; Zhurong; Yutu =jade rabbit; Mangalyaan =mars orbiter mission; Aditya-L1; Hayabusa; Hayabusa2; Akatsuki; SLIM; Luna 2
+  Luna 9; Lunokhod; Venera; Vega; Mariner; Mariner 4; Mariner 9; Magellan; Ulysses; Galileo probe; MESSENGER; BepiColombo; Parker Solar Probe
+  Solar Orbiter; SOHO; Dawn; Stardust; Deep Impact; Genesis; OSIRIS-REx; Lucy; Psyche; DART; Hera; JUICE; Europa Clipper; Dragonfly; InSight
+  Phoenix lander; Pathfinder; Sojourner; MAVEN; Mars Express; ExoMars; Mars Reconnaissance Orbiter; Odyssey; Gaia; Planck; Herschel; Spitzer
+  Chandra; Compton; Kepler telescope; TESS; Euclid; Starship; Crew Dragon; Starliner; Orion; Artemis I; Artemis II; SLS; New Shepard; Blue Origin
+  Virgin Galactic; SpaceShipOne; Vanguard; Explorer 1; Telstar; Laika =sputnik 2; Ham the chimp; Gemini 4; Freedom 7; Friendship 7; Lunar rover
+astronautfamous
+  Kalpana Chawla; Sunita Williams; Rakesh Sharma; Christina Koch; Jessica Meir; Anne McClain; Victor Glover; Jeremy Hansen; Reid Wiseman
+  Bob Behnken; Doug Hurley; Thomas Pesquet; Samantha Cristoforetti; Alexander Gerst; Koichi Wakata; Chiaki Mukai; Yang Liwei; Wang Yaping
+  Liu Yang; Marc Garneau; Roberta Bondar; Julie Payette; David Saint-Jacques; Andreas Mogensen; Ulf Merbold; Helen Sharman; Michael Lopez-Alegria
+  Ellison Onizuka; Ronald McNair; Judith Resnik; Dick Scobee; Michael J. Smith; Gregory Jarvis; Rick Husband; Laurel Clark; Ilan Ramon
+  David Brown; Michael Anderson; William McCool; Guion Bluford; Franklin Chang-Diaz; Ellen Ochoa; Jose Hernandez; Story Musgrave; Shannon Lucid
+  Jerry Linenger; Bruce McCandless; Kathryn Sullivan; Wally Schirra; Scott Carpenter; Gordon Cooper; Deke Slayton; Frank Borman; Bill Anders
+  Rusty Schweickart; Dave Scott; Al Worden; Stuart Roosa; Ken Mattingly; Jack Swigert; Fred Haise; Ron Evans; Gherman Titov; Sergei Krikalev
+  Gennady Padalka; Valeri Polyakov; Svetlana Savitskaya; Elena Kondakova; Jared Isaacman; Wally Funk; William Shatner; Richard Branson
+scienceunit
+  Biology; Chemistry; Physics; Astronomy; Geology; Ecology; Botany; Zoology; Anatomy; Genetics; Microbiology; Biochemistry; Neuroscience
+  Psychology; Meteorology; Oceanography; Paleontology; Archaeology; Anthropology; Astrophysics; Quantum physics =quantum mechanics; Thermodynamics
+  Organic chemistry; Inorganic chemistry; Physical chemistry; Analytical chemistry; Nuclear physics; Particle physics; Optics; Acoustics
+  Mechanics; Electromagnetism; Cosmology; Seismology; Volcanology; Mineralogy; Petrology; Hydrology; Glaciology; Climatology; Entomology
+  Ornithology; Herpetology; Ichthyology; Mammalogy; Mycology; Virology; Bacteriology; Immunology; Pathology; Pharmacology; Toxicology
+  Physiology; Histology; Cytology =cell biology; Embryology; Endocrinology; Epidemiology; Marine biology; Molecular biology; Evolutionary biology
+  Biophysics; Geophysics; Geochemistry; Astrobiology; Planetary science; Computer science; Data science; Materials science; Forensic science
+  Nanotechnology; Ethology; Primatology; Limnology; Speleology; Cryogenics; Crystallography; Taxonomy; Horticulture; Agronomy; Soil science
+labequipment
+  Microscope; Test tube; Beaker; Flask =erlenmeyer flask; Bunsen burner; Pipette; Goggles =safety goggles; Lab coat; Gloves; Petri dish
+  Graduated cylinder; Funnel; Scale =balance; Thermometer; Tongs; Test tube rack; Burette; Centrifuge; Fume hood; Eyewash station; Slides
+  Cover slip; Dropper; Stirring rod; Magnetic stirrer; Hot plate; Ring stand; Clamp; Wire gauze; Crucible; Mortar and pestle; Spatula
+  Watch glass; Volumetric flask; Round-bottom flask; Condenser; Distillation apparatus; Desiccator; Autoclave; Incubator; Spectrophotometer
+  pH meter; Litmus paper; Filter paper; Wash bottle; Fire extinguisher; Fire blanket; Safety shower; Periodic table; Lab notebook; Calculator
+  Timer; Stopwatch; Magnifying glass; Scalpel; Dissection kit; Frog; Skeleton; Model of the body; Chemicals; Acid; Bases; Glassware; Sink
+  Gas tap; Lab bench; Stool; Microscope slides; PCR machine; Gel electrophoresis; Telescope; Prism; Magnet; Battery; Wires; Circuit; Laser
+muscle
+  Biceps; Triceps; Quadriceps =quads; Hamstrings; Calves =calf; Glutes =gluteus maximus; Abs =abdominals; Pecs =pectorals; Deltoids =delts
+  Lats =latissimus dorsi; Traps =trapezius; Heart =cardiac muscle; Diaphragm; Obliques; Rectus abdominis =six pack; Transverse abdominis
+  Gastrocnemius; Soleus; Tibialis anterior; Hip flexors; Iliopsoas; Psoas; Adductors; Abductors; Gluteus medius; Gluteus minimus; Piriformis
+  Rotator cuff; Supraspinatus; Infraspinatus; Teres major; Teres minor; Subscapularis; Rhomboids; Serratus anterior; Erector spinae; Forearm
+  Brachioradialis; Brachialis; Masseter; Temporalis; Tongue; Sternocleidomastoid; Platysma; Orbicularis oculi; Orbicularis oris; Frontalis
+  Buccinator; Zygomaticus; Sartorius; Gracilis; Vastus lateralis; Vastus medialis; Rectus femoris; Tensor fasciae latae; Pectoralis minor
+  Levator scapulae; Coracobrachialis; Pronator teres; Flexor carpi; Extensor carpi; Thenar; Intercostals; Pelvic floor; Kegel muscle; Sphincter
+vaccine
+  Measles; Mumps; Rubella; Polio; Flu =influenza; COVID-19 =covid; Tetanus; Diphtheria; Whooping cough =pertussis; Chickenpox =varicella
+  Shingles; Hepatitis A; Hepatitis B; HPV; Pneumonia =pneumococcal; Meningitis =meningococcal; Rabies; Yellow fever; Typhoid; Cholera
+  Japanese encephalitis; Tick-borne encephalitis; Tuberculosis =tb =bcg; Smallpox; Mpox =monkeypox; Rotavirus; Hib; Dengue; Malaria; Ebola
+  Anthrax; RSV; Chikungunya; Zoster; Plague; Q fever; Cowpox; Diarrhea =rotavirus diarrhea; Hepatitis E; Leptospirosis
+  Distemper =dogs; Parvo =parvovirus; Feline leukemia; Bird flu =avian influenza; Swine flu =h1n1; Pneumococcus; Lockjaw
+phobia
+  Spiders =arachnophobia; Heights =acrophobia; Snakes =ophidiophobia; Flying =aerophobia; Small spaces =claustrophobia; Crowds =agoraphobia
+  Public speaking =glossophobia; Needles =trypanophobia; Dogs =cynophobia; Clowns =coulrophobia; The dark =nyctophobia; Germs =mysophobia
+  Water =aquaphobia; Thunder =astraphobia; Holes =trypophobia; Blood =hemophobia; Death =thanatophobia; Dentists =dentophobia; Doctors =iatrophobia
+  Social anxiety =social phobia; Long words =hippopotomonstrosesquippedaliophobia; Number 13 =triskaidekaphobia; Friday the 13th =paraskevidekatriaphobia
+  Being alone =monophobia; Commitment =gamophobia; Vomiting =emetophobia; Bees =apiphobia; Birds =ornithophobia; Cats =ailurophobia; Mice =musophobia
+  Insects =entomophobia; Fish =ichthyophobia; Sharks =galeophobia; Deep water =thalassophobia; Ghosts =phasmophobia; Fire =pyrophobia
+  Cold =cryophobia; Mirrors =catoptrophobia; Dolls =pediophobia; Driving =amaxophobia; Bridges =gephyrophobia; Elevators; Darkness; Failure =atychiphobia
+  Change =metathesiophobia; Missing out =fomo; No phone =nomophobia; Food =cibophobia; Spiders and snakes; Feathers =pteronophobia; Buttons =koumpounophobia
+poisonous
+  Poison ivy; Poison oak; Poison sumac; Hemlock =poison hemlock; Water hemlock; Foxglove; Oleander; Deadly nightshade =belladonna; Nightshade
+  Death cap; Destroying angel; Fly agaric; Amanita; Castor bean; Rosary pea; Lily of the valley; Monkshood =wolfsbane; Aconite; Yew; Mistletoe
+  Holly; Daffodil; Rhododendron; Azalea; Hydrangea; Dieffenbachia =dumb cane; Philodendron; Pothos; Peace lily; Lilies =cats; Jimsonweed
+  Datura; Angel's trumpet; Manchineel; Giant hogweed; Stinging nettle; Pokeweed; Larkspur; Delphinium; Lupine; Wisteria; Laburnum; Bloodroot
+  Mandrake; Henbane; Tobacco; Sago palm; Rhubarb leaves; Apple seeds; Cherry pits; Potato leaves; Tomato leaves; Elderberry; Buttercup; Bittersweet
+  Morning glory seeds; Daphne; Lantana; Privet; Jerusalem cherry; Poinsettia; Autumn crocus; Galerina; False morel; Deadly webcap; Jack-o'-lantern mushroom
+  Conocybe; Panther cap; Sulfur tuft; Funeral bell; Gyromitra; Ackee =unripe ackee; White snakeroot; Tansy; Strychnine tree
+houseplant
+  Snake plant; Pothos; Spider plant; Peace lily; Monstera; Fiddle-leaf fig; Rubber plant; ZZ plant; Philodendron; Aloe vera; Succulent; Cactus
+  Orchid; African violet; Jade plant; Bamboo =lucky bamboo; Boston fern; Fern; Ivy =english ivy; Calathea; Prayer plant; Chinese evergreen
+  Dracaena; Dragon tree; Money tree; Bird of paradise; Croton; Begonia; Peperomia; Hoya; String of pearls; Air plant; Bonsai; Ponytail palm
+  Parlor palm; Areca palm; Kentia palm; Cast iron plant; Dieffenbachia; Aglaonema; Anthurium; Bromeliad; Christmas cactus; Poinsettia; Amaryllis
+  Herbs; Basil; Mint; Rosemary; Venus flytrap; Pitcher plant; Sundew; Echeveria; Haworthia; Zebra plant; Polka dot plant; Nerve plant
+  Swiss cheese plant; Arrowhead plant; Wandering dude; Tradescantia; Umbrella plant; Schefflera; Norfolk pine; Yucca; Asparagus fern; Maidenhair fern
+  Staghorn fern; Bird's nest fern; Kalanchoe; Cyclamen; Gardenia; Jasmine; Geranium; Coleus; Oxalis =shamrock plant; Pilea =chinese money plant
+deciduous
+  Oak; Maple; Birch; Elm; Ash; Willow; Poplar; Aspen; Cottonwood; Beech; Hickory; Walnut; Chestnut; Horse chestnut; Sycamore; Linden =basswood
+  Tulip tree; Magnolia; Dogwood; Cherry; Apple; Pear; Plum; Peach; Redbud; Crabapple; Ginkgo; Larch =tamarack; Bald cypress; Dawn redwood
+  Alder; Hornbeam; Hawthorn; Rowan =mountain ash; Sweetgum; Black gum =tupelo; Sassafras; Catalpa; Honey locust; Black locust; Mulberry
+  Hackberry; Buckeye; Persimmon; Pawpaw; Serviceberry; Sumac; Box elder; Silver maple; Sugar maple; Red maple; Japanese maple; Red oak; White oak
+  Pin oak; Bur oak; Weeping willow; Paper birch; River birch; Quaking aspen; American elm; London plane; Fig; Pomegranate; Pecan; Butternut
+  Kentucky coffeetree; Osage orange; Mimosa =silk tree; Crepe myrtle; Smoke tree; Hazel; Sourwood; Yellowwood; Teak =dry season; Baobab
+evergreen
+  Pine; Spruce; Fir; Cedar; Hemlock; Cypress; Juniper; Yew; Redwood; Sequoia =giant sequoia; Douglas fir; Christmas tree; Holly; Magnolia =southern magnolia
+  Live oak; Eucalyptus; Palm tree; Rhododendron; Laurel; Bay laurel; Boxwood; Arborvitae; Thuja; Leyland cypress; Monkey puzzle; Norfolk Island pine
+  Blue spruce; Norway spruce; White pine; Scots pine; Ponderosa pine; Lodgepole pine; Longleaf pine; Loblolly pine; Bristlecone pine; Pinyon pine
+  Sugar pine; Stone pine; Balsam fir; Fraser fir; Noble fir; Grand fir; White fir; Silver fir; Western red cedar; Cedar of Lebanon; Deodar cedar
+  Atlas cedar; Incense cedar; Eastern hemlock; Western hemlock; Coast redwood; Italian cypress; Monterey cypress; Olive tree
+  Camellia; Gardenia; Wax myrtle; Mountain laurel; Privet; Photinia; Cork oak; Holm oak; Kauri; Podocarpus; Wollemi pine; Araucaria; Banyan
+herbs
+  Coriander; Lemon verbena; Bay leaves; Vietnamese mint =rau ram; Mexican oregano; Sweet cicely; Hyssop; Rue; Angelica; Caraway; Anise; Fenugreek leaves =methi
+  Pandan; Perilla; Mitsuba; Sawtooth coriander; Holy basil =tulsi; Lemon basil; Purple basil; Genovese basil; Spearmint; Peppermint; Apple mint
+  Chocolate mint; Pineapple sage; Summer savory; Winter savory; Lemon thyme; Bergamot =bee balm; Chamomile; Catnip; Yarrow; Comfrey; Burnet
+  Nasturtium; Ramps =wild garlic; Wild garlic; Fines herbes; Herbes de Provence; Za'atar; Lemon myrtle; Myrtle; Curry plant; Garlic mustard
+  Dill weed; Fennel fronds; Celery leaves; Lovage; Sweet woodruff; Bay laurel; Mint leaves; Kaffir lime =makrut lime; Betel leaf; Shiso =perilla
+mushroom
+  Button =white mushroom; Cremini =baby bella; Portobello; Shiitake; Oyster; Enoki; Chanterelle; Morel; Porcini =cep =king bolete; Truffle
+  Maitake =hen of the woods; Lion's mane; King oyster =king trumpet; Chicken of the woods; Puffball; Shimeji; Wood ear =cloud ear; Reishi
+  Chaga; Cordyceps; Turkey tail; Black trumpet; Hedgehog mushroom; Lobster mushroom; Matsutake; Nameko; Blewit; Fly agaric; Death cap
+  Destroying angel; Magic mushroom =psilocybin; Shaggy mane; Inky cap; Honey fungus; Jack-o'-lantern; Stinkhorn; Earthstar; Coral fungus
+  Bolete; Russula; Milk cap; Saffron milk cap; Amanita; Parasol mushroom; Fairy ring mushroom; Velvet foot; Beefsteak fungus; Jelly fungus
+  Witches' butter; Snow fungus; Bird's nest fungus; Cauliflower mushroom; Black truffle; White truffle; False morel; Field mushroom; Horse mushroom
+  Agaricus; Pioppino; Beech mushroom; Brown mushroom; Paddy straw mushroom =straw mushroom; Caesar's mushroom; Blue oyster; Pink oyster
+bulbplant
+  Tulip; Daffodil; Onion; Garlic; Lily; Hyacinth; Crocus; Iris; Amaryllis; Snowdrop; Allium; Gladiolus; Dahlia; Freesia; Ranunculus; Anemone
+  Narcissus; Paperwhite; Grape hyacinth =muscari; Bluebell; Fritillaria; Crown imperial; Calla lily; Canna lily; Begonia =tuberous begonia
+  Cyclamen; Lily of the valley; Star of Bethlehem; Scilla; Chionodoxa =glory of the snow; Winter aconite; Camassia; Nerine; Agapanthus
+  Crinum; Hippeastrum; Shallot; Leek; Chive; Fennel; Elephant ear; Caladium; Oxalis; Ixia; Sparaxis; Watsonia; Crocosmia; Liatris
+  Asiatic lily; Oriental lily; Tiger lily; Easter lily; Stargazer lily; Daylily; Saffron crocus =saffron; Autumn crocus; Spider lily; Lycoris
+  Snowflake =leucojum; Trout lily; Trillium; Dutch iris; Bearded iris; Peony; Ginger; Turmeric; Potato; Tuberose; Zephyranthes
+seacreature
+  Octopus; Squid; Jellyfish; Starfish =sea star; Crab; Lobster; Shrimp; Sea urchin; Sea cucumber; Sea anemone; Coral; Sponge; Clam; Oyster
+  Mussel; Scallop; Whale; Dolphin; Seal; Sea lion; Walrus; Sea otter; Manatee; Sea turtle; Sea snake; Krill; Plankton; Nudibranch =sea slug
+  Cuttlefish; Nautilus; Conch; Barnacle; Hermit crab; King crab; Horseshoe crab; Sand dollar; Brittle star; Sea pen; Sea squirt
+  Portuguese man o' war; Box jellyfish; Comb jelly; Sea spider; Isopod =giant isopod; Mantis shrimp; Copepod; Sea butterfly; Sea angel; Salp
+  Penguin; Pelican; Albatross; Narwhal; Beluga; Orca; Porpoise; Dugong; Marine iguana; Saltwater crocodile; Sea worm; Bristle worm; Tube worm
+  Feather duster worm; Christmas tree worm; Sea lily; Coral polyp; Abalone; Limpet; Whelk; Cowrie; Chiton; Geoduck; Cockle; Vampire squid
+  Dumbo octopus; Blue-ringed octopus; Giant squid; Colossal squid; Sea pig; Spanish dancer; Sea hare; Lion's mane jellyfish; Moon jelly
+vitamin
+  Vitamin A; Vitamin B; Vitamin B1 =thiamine; Vitamin B2 =riboflavin; Vitamin B3 =niacin; Vitamin B5 =pantothenic acid; Vitamin B6 =pyridoxine
+  Vitamin B7 =biotin; Vitamin B9 =folate =folic acid; Vitamin B12 =cobalamin; Vitamin C =ascorbic acid; Vitamin D; Vitamin D3; Vitamin E; Vitamin K
+  Vitamin K2; Calcium; Iron; Magnesium; Zinc; Potassium; Sodium; Phosphorus; Iodine; Selenium; Copper; Manganese; Chromium; Molybdenum
+  Fluoride; Chloride; Sulfur; Cobalt; Boron; Silicon; Vanadium; Choline; Beta-carotene; Omega-3 =fish oil; Retinol; Lutein; Coenzyme Q10
+  Electrolytes; Multivitamin; Prenatal vitamin; Gummy vitamins; Lycopene; Inositol; Carnitine; Collagen; Probiotics; Melatonin; Creatine
+eyepart
+  Pupil; Iris; Cornea; Lens; Retina; Sclera =white of the eye; Optic nerve; Eyelid; Eyelash; Eyebrow; Tear duct; Macula; Fovea; Rods; Cones
+  Vitreous humor; Aqueous humor; Conjunctiva; Choroid; Ciliary body; Ciliary muscle; Blind spot =optic disc; Uvea; Anterior chamber
+  Posterior chamber; Lacrimal gland; Tear gland; Tears; Suspensory ligaments; Zonules; Eye socket =orbit; Extraocular muscles; Rectus muscles
+  Oblique muscles; Tarsal plate; Meibomian glands; Caruncle; Puncta; Trabecular meshwork; Schlemm's canal; Bruch's membrane; Tapetum
+  Ganglion cells; Photoreceptors; Limbus; Canthus; Waterline; Crease; Lid margin; Nictitating membrane =third eyelid; Ocular muscles; Eyeball
+mouthpart
+  Incisor; Canine =eye tooth; Molar; Premolar =bicuspid; Wisdom tooth; Baby tooth =milk tooth; Front tooth; Fang; Tongue; Gums; Lips; Palate
+  Roof of the mouth; Hard palate; Soft palate; Uvula; Tonsils; Taste buds; Saliva; Salivary glands; Jaw; Cheeks; Enamel; Dentin; Pulp; Root
+  Crown; Cusp; Nerve; Frenulum; Throat; Epiglottis; Gum line; Plaque; Tartar; Filling; Braces; Cavity; Buck teeth; Overbite; Underbite; Gap
+  Bite; Tooth socket; Alveolar ridge; Lingual frenulum; Labial frenulum; Philtrum; Cupid's bow; Corner of the mouth; Vermilion border
+  Papillae; Mandible; Maxilla; Upper teeth; Lower teeth; Permanent teeth; Third molar; First molar; Second molar; Central incisor; Lateral incisor
+forecast
+  Rain; Snow; Temperature; Wind; Humidity; Sunshine =sunny; Clouds =cloudy; Storms =thunderstorms; Hurricane; Tornado; Fog; Hail; Sleet; Frost
+  Heat wave; Cold front; Warm front; High pressure; Low pressure; Barometric pressure; Dew point; UV index; Pollen count; Air quality; Wind chill
+  Heat index; Feels like; Chance of rain =precipitation; Radar; Doppler; Satellite; Jet stream; El Nino; La Nina; Polar vortex; Nor'easter
+  Monsoon; Blizzard; Ice storm; Freezing rain; Flood =flood warning; Flash flood; Drought; Wildfire risk; Tropical storm; Watch =tornado watch
+  Warning; Advisory; Sunrise; Sunset; Highs and lows =high; Low; Overnight low; Five-day forecast =extended forecast; Weekend weather
+  Pollen; Allergy alert; Visibility; Gusts; Breezy; Drizzle; Showers; Scattered showers; Partly cloudy; Overcast; Clear skies; Inversion; Smog
+energysource
+  Solar; Wind; Hydroelectric =hydro =water; Nuclear; Coal; Oil =petroleum; Natural gas; Geothermal; Biomass; Tidal; Wave; Hydrogen; Biofuel
+  Ethanol; Biodiesel; Wood; Fire; Gasoline; Diesel; Propane; Kerosene; Uranium; Plutonium; Fusion; Fission; Batteries; Electricity; Sun
+  Food; Sugar; Glucose; Fat; ATP; Caffeine; Coffee; Muscle =human power; Animals =horse power; Steam; Peat; Charcoal; Dung =cow dung; Methane
+  Landfill gas; Biogas; Ocean thermal; Osmotic power =salinity gradient; Waste =waste-to-energy; Trash incineration; Hydrogen fuel cell
+  Lightning; Static electricity; Magnetism; Gravity; Kinetic energy; Potential energy; Chemical energy; Thermal energy; Light; Shale gas
+  Fracking; Tar sands; Oil shale; Compressed air; Pumped hydro; Flywheel; Antimatter; Dark energy; Wind turbines; Solar panels; Windmill
+organ
+  Heart; Brain; Lungs; Liver; Kidneys; Stomach; Intestines; Small intestine; Large intestine =colon; Skin; Pancreas; Spleen; Gallbladder; Bladder
+  Appendix; Esophagus; Thyroid; Adrenal glands; Pituitary gland; Pineal gland; Hypothalamus; Thymus; Tonsils; Eyes; Ears; Tongue; Nose
+  Uterus =womb; Ovaries; Prostate; Placenta; Bone marrow; Lymph nodes; Trachea =windpipe; Larynx =voice box; Pharynx; Diaphragm
+  Mouth; Teeth; Rectum; Duodenum; Cecum; Ureter; Urethra; Spinal cord; Cerebellum; Mesentery; Interstitium; Salivary glands; Parathyroid; Muscles
+  Blood vessels; Arteries; Veins; Nerves; Bones; Cartilage; Tendons; Ligaments; Breast =mammary glands; Hair; Nails; Cornea; Retina
+bodypart
+  Elbow; Wrist; Ankle; Shin; Calf; Thigh; Hip; Waist; Belly button =navel; Stomach =belly; Chest; Back; Shoulder; Neck; Throat; Chin; Cheek
+  Forehead; Temple; Eyebrow; Eyelash; Eyelid; Nostril; Lip; Tongue; Tooth; Gums; Jaw; Earlobe; Scalp; Hair; Nail =fingernail; Toenail; Knuckle
+  Thumb; Pinky; Index finger; Ring finger; Middle finger; Palm; Heel; Arch; Sole; Big toe; Armpit; Collarbone; Rib; Spine; Tailbone; Buttocks =butt
+  Kneecap; Shoulder blade; Forearm; Upper arm; Bicep; Hamstring; Achilles tendon; Instep; Ball of the foot; Adam's apple
+  Uvula; Tonsils; Sinus; Skull; Brain; Heart; Lungs; Liver; Kidney; Muscle; Skin; Vein; Artery; Nerve; Bone; Pupil; Iris; Eardrum; Septum
+emotion
+  Happy =happiness; Sad =sadness; Angry =anger; Fear =scared; Surprise; Disgust; Love; Hate; Joy; Excitement; Anxiety; Jealousy; Envy; Guilt
+  Shame; Embarrassment; Pride; Hope; Loneliness; Boredom; Confusion; Frustration; Nervousness; Calm; Contentment; Gratitude; Relief; Grief
+  Despair; Regret; Nostalgia; Awe; Wonder; Curiosity; Amusement; Compassion; Empathy; Sympathy; Affection; Admiration; Contempt; Resentment
+  Bitterness; Rage; Irritation; Annoyance; Disappointment; Melancholy; Euphoria; Bliss; Ecstasy; Serenity; Peace; Satisfaction; Trust
+  Insecurity; Panic; Dread; Terror; Worry; Stress; Overwhelm; Hopelessness; Helplessness; Anticipation; Eagerness; Enthusiasm; Confidence
+  Shyness; Humiliation; Remorse; Sorrow; Longing; Yearning; Lust; Desire; Passion; Tenderness; Schadenfreude; Hygge; Ennui; Angst; Fomo
+weather
+  Sunshine; Hot; Cold; Warm; Cool; Clear; Fair; Rainy; Stormy; Foggy; Misty; Icy; Snowy; Frosty; Dry; Wet; Damp; Humid; Calm; Gusty; Gale
+  Downpour; Sprinkle; Shower =rain shower; Thunderstorm; Graupel; Whiteout; Black ice; Derecho; Microburst; Waterspout; Dust devil; Sandstorm
+  Haboob; Nor'easter; Polar vortex; Cold snap; Indian summer; Chinook; Santa Ana winds; Mistral; Sirocco; Bomb cyclone; Atmospheric river
+  Lake effect snow; Freezing fog; Hoarfrost; Rime; Dew; Drought; Flood; Tropical storm; Gale force winds; Arctic blast; Thaw; Slush; Graupel
+disaster
+  Earthquake; Tsunami; Hurricane; Tornado; Flood; Wildfire =forest fire; Volcanic eruption =volcano; Drought; Blizzard; Avalanche; Landslide
+  Mudslide; Heat wave; Cyclone; Typhoon; Monsoon; Hailstorm; Ice storm; Sinkhole; Famine; Pandemic; Epidemic; Plague; Locust swarm; Meteor strike
+  Asteroid impact; Solar flare; Geomagnetic storm; Dust storm =sandstorm; Dust Bowl; Flash flood; Storm surge; Rockslide; Lahar; Pyroclastic flow
+  Limnic eruption; Firestorm; Bushfire; Derecho; Cold wave; Glacial lake outburst; Waterspout; Coastal erosion; Lightning strike; Thunderstorm
+  Snowstorm; Whiteout; Polar vortex; El Nino; Desertification; Crop failure; Heat dome; Supercell; Fire tornado; Earthquake swarm; Mega-drought

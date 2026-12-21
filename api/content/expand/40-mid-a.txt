@@ -1,0 +1,86 @@
+# Mid-size questions, batch A: words, compounds, letters.
+late
+  Flat tire; Dead battery; Kids wouldn't get ready; Daycare drop-off; Phone died; Lost track of time; Bad weather; Snow; Road closed; Detour; Meeting ran over
+lie
+  Their salary; Their job; Their education; Being single; Being married; Having read the book; Seeing the movie; Their ex; Being allergic; Shoe size; Natural hair; Santa Claus; Tooth fairy; Feelings; Being happy
+rhymecat
+  Bat; Format; Acrobat; Aristocrat; Bureaucrat; Democrat; Autocrat; Technocrat; Plutocrat; Kit-Kat; Pussycat; Tomcat; Bobcat; Polecat; Hellcat; Wildcat; Fat cat; Top hat; Hard hat; Ziggurat; Ararat; Caveat; Pitapat; Rat-a-tat; Tit for tat; Thereat; Whereat; Dingbat; Fruit bat; Muskrat; Packrat; Lab rat; Mud flat; Stand pat; Sprat; Drat; Plat; Frat
+silentk
+  Knives; Knowledge; Knew; Known; Knocking; Knockout; Knuckles; Knitting; Knickknack; Knotted; Knelled; Knell; Knish; Knurl; Kneecap; Knockoff; Knotty; Knavery; Knighthood; Knobby; Knothole; Unknown; Acknowledge; Doorknob; Penknife; Jackknife; Pocketknife; Bareknuckle; Knock-kneed; Knackwurst; Knickerbocker; Knout; Knop
+racket
+  Jai alai =pelota; Cesta punta; Basque pelota; Frontenis; Xare; Paleta; Racquets; Tennis polo
+beforeball
+  Baseball; Football; Basketball; Snowball; Volleyball; Softball; Dodgeball; Eyeball; Fireball; Meatball; Handball; Gumball; Cotton ball; Mothball; Golf ball
+  Beach ball; Hairball; Paintball; Oddball; Curveball; Pinball; Dust ball; Netball; Fastball; Cannonball; Hardball; Screwball; Kickball; Racquetball
+  Pickleball; Wiffle ball; Tennis ball; Bowling ball; Crystal ball; Disco ball; Masquerade ball; Spitball; Butterball; Cheese ball; Matzo ball
+  Rice ball; Fish ball; Popcorn ball; Stress ball; Bouncy ball; Rubber ball; Yarn ball; Wrecking ball; Medicine ball; Dragon Ball; Ping pong ball
+  Slider ball; Knuckleball; Highball; Lowball; Goofball; Screwball; Puffball; Furball; Spitball; Hacky sack ball; Polo ball; Corner ball; Foosball
+aftersun
+  Sunshine; Sunflower; Sunglasses; Sunburn; Sunset; Sunrise; Sunscreen; Sunday; Sunlight; Suntan; Sundial; Sunroof; Sunbeam; Sunblock; Sunspot
+  Sundress; Sun hat; Sunfish; Sunbathe; Sunstroke; Sun deck; Sun porch; Sun room =sunroom; Sun visor; Sun god; Sun dance; Sun salutation; Sun Valley
+  Sun Devils; Sunkist; Sunchips; Sun Maid; Sun-dried tomatoes; Sun tea; Sun bear; Sun conure; Sun lamp; Sun bed; Sun lounger; Sun cream; Sunbird
+  Sunbelt; Sunbow; Sundae; Sundog; Sunfast; Sunporch; Sunshade; Sunup; Sunward; Sunwise; Sunlamp; Sun king; Sun Records; Sunspots
+redinside
+  Red dragon fruit; Pink pineapple; Pinkglow pineapple; Blood lime; Finger lime; Red papaya; Strawberry papaya; Red guava; Pitanga =surinam cherry
+  Lingonberry; Salmonberry; Wineberry; Raspberries; Strawberries; Cherries; Pomegranates; Grapefruits; Pink grapefruit; Ruby red grapefruit; Moro orange; Sanguinello; Tarocco
+  Red plums; Black plums; Santa Rosa plum; Red fleshed plum; Red kiwi; Red-fleshed kiwi; Acerola; Barbados cherry; Rose apple; Red mombin
+novowel
+  Crwth; Cwm; Hmm; Pfft; Tsk; Nth; Brr; Zzz; Grr; Shh; Pst; Psst; Cyst; Crypts; Gyms; Hymns; Lymphs; Myths; Nymphs; Rhythms; Spryly; Flyby; Dryly; Shyly; Slyly; Wryly; Trysts; Glyphs; Syncs; Synths; Tryst; Ply; Sly; Sty; Xyst; Cwms; Pygmy; Sylph; Syzygy; Nymph
+endsz
+  Abuzz; Blintz; Chez; Coz; Cruz; Ditz; Fizz; Frizz; Glitz; Kibitz; Mitz; Phiz; Quartz; Quizz; Ritz; Schnitz; Squiz; Swizz; Viz; Wiz; Zizz; Kolkhoz; Sovkhoz; Hertz; Gigahertz; Megahertz; Kilohertz; Terahertz; Pez; Matz; Shiraz; Alcatraz; Shiraz; Oz; Fez; Showbiz; Cheez Whiz
+hood
+  Hardihood; Likelihood; Unlikelihood; Brotherhood; Spinsterhood; Bachelorhood; Wifehood; Husbandhood; Maidenhood; Orphanhood; Kinghood; Godhood; Apehood; Cubhood; Kittenhood; Victimhood; Sonhood; Daughterhood; Grandparenthood; Grandmotherhood; Grandfatherhood; Stepmotherhood; Ladyhood; Princehood; Queenhood; Popehood; Bishophood; Christhood; Peoplehood; Cityhood; Ladyhood
+anagramlisten
+  Stile; Tiles; Tines; Inset; Instil; Nil; Ens; Ins; Net; Tie; Sit; Ten; Tis; Tin; Lei; Til; Lie
+anagramheart
+  Thar; Tahr; Rath; Rhea; Tae; Eth; Het; Rah; Tah; Ha; He; Eh; Ah; At; Ta; Re; Er
+aftermoon
+  Moon walker; Moonwalker; Moon bounce; Moonbow; Moon dust; Moon base; Moon buggy; Moon cycle; Moon phase; Moon river; Moon unit; Moon child; Moonchild; Moon goddess; Moonglow; Moonless; Moon-faced; Moonward; Moon shot; Moonbeams; Moon gate; Moon sand; Moonshiner; Moonshining; Moonwort; Moonseed; Moonraker; Moonlighter; Moonfaced; Moon lander; Moon mission; Moon orbit; Moon bear; Moon snail
+afterrain
+  Rainwear; Raindrops; Rainmaking; Rain cap; Rain pants; Rain poncho; Rain fly; Rain garden; Rain chain; Rain lily; Rain tree; Rain stick; Rain shadow; Rainless; Rain date; Rain sensor; Rain tire; Rain room; Rain bird; Rain spout; Rain cover; Rain bonnet
+afterstar
+  Starfruit; Starchild; Starfighter; Starflower; Stargazing; Stargate; Starboard side; Star Destroyer; Star Fox; Starbucks; Starkist; Star Tribune; Star of David; Star of Bethlehem; Star tracker; Star-crossed; Starlike; Starless; Starlite; Star witness; Star turn; Star billing; Starman; Stardom
+afterbutter
+  Butterflies; Buttercream; Butter beans; Butter churns; Butter dishes; Butter knives; Butter bell; Butter chicken curry; Butter cake; Butter mints; Butter toffee; Butterfingered; Butterfish; Butterfly stroke; Butterfly kiss; Butterfly effect; Butterfly net; Butterfly knife; Butterwort; Butter paper; Butter beer; Butterbeer; Butter Pecan ice cream; Butter tub; Butter stick; Butter brickle; Butter braid; Butter crunch; Butter burger; Butter boy
+afterfoot
+  Footballer; Footmen; Footprints; Footsteps; Footnotes; Foot locker; Foot Locker; Footlocker store; Foot pump; Foot powder; Foot cream; Footsy; Foot fault; Footboy; Footcloth; Footgear; Foot warmer; Foot rub; Footwall; Footway; Footy
+afterback
+  Backpacker; Backpacking; Backroads; Backroom; Backsplash; Backstory; Backstreet Boys; Back to school; Back to the Future; Backbiting; Backcountry; Backlit; Backhanded; Backstitch; Backwash; Backlist; Backyard barbecue; Back end; Back office; Back order; Back pay; Back row; Back nine; Back stroke; Back seat driver; Backslash
+aftereye
+  Eyebrows; Eyelashes; Eyelids; Eyeballs; Eyetooth; Eye teeth; Eyewash; Eyeshade; Eye shadow; Eye pencil; Eyelash curler; Eye liner; Eye bags; Eyewitnesses; Eye of the tiger; Eye spy; Eyeless; Eyed; Eyeing; Eye-catching; Eye test; Eye surgery; Eye infection; Eye twitch
+afterhand
+  Handbags; Handshakes; Handstands; Handwritten; Handcuffed; Handballs; Handkerchiefs; Handled; Handler; Handsomely; Handfuls; Handouts; Handrails; Handymen; Handbooks; Handlebars; Handprints; Hand lotion; Hand soap; Hand warmer; Handgun; Handgrip; Handhold; Handpicked
+aftersand
+  Sandcastles; Sandboxes; Sandwiches; Sandals; Sandbags; Sandstorms; Sandbars; Sand dollars; Sand dunes; Sandpipers; Sand traps; Sandblaster; Sandlots; Sand fleas; Sand flies; Sand eel; Sand lance; Sand wasp; Sand cat; Sand lizard; Sand viper; Sand bucket; Sand pail; Sand toys; Sand mandala; Sand painting; Sand sculpture; Sand volleyball; Sandboarding; Sand yacht; Sand wedge; Sand cherry; Sand filter
+afterice
+  Ice creams; Ice cubes; Icebergs; Ice skating; Ice skater; Ice pops; Ice lolly; Ice packs; Ice rinks; Ice storms; Ice sculptures; Ice hotel; Ice wine; Ice-T; Ice Cube; Ice climbing; Ice axe; Ice dam; Ice house; Icehouse; Ice cave; Ice cold; Ice blue; Ice bath; Ice princess; Ice palace
+afterhome
+  Homeschooling; Homeowners; Homerun; Homesickness; Homesteader; Homecooked; Home Depot; Home Alone movie; Home Goods; HomeGoods; Home gym; Home loan; Home equity; Home health; Home care; Home stay; Homestay; Home schooling; Home economics; Home ec; Home field; Home crowd; Home turf; Home video; Home movie; Home brew; Homebrew
+aftercup
+  Cupcakes; Cupboards; Cup holders; Cupfuls; Cup cake; Cup board; Cup sleeve; Cup and saucer; Cup of joe; Cup of soup; Cupping therapy; Cup winners; Cup match; Cup run; Cup holder; Cupless; Cupule; Cup coral; Cup fungus; Cup plant; Cup moth; Cupid's bow; Cupidity; Cup-and-ball; Cup o' noodles; Cup Noodles; Cup ramen; Cup song; Cup phone; Cup-tied
+afternight
+  Nightmares; Nightlights; Nightclubs; Nightgowns; Nightstands; Nightingales; Nightcaps; Night owls; Night shifts; Nightjar; Nightdress; Night blindness; Night light; Night club; Night cream; Night court; Night Court; Night vision goggles; Night sky photography; Night swimming; Night fishing; Night hike; Night flight; Night bus; Night duty; Nightrider; Night Rider; Night King; Night Fury; Nightwing
+afternews
+  Newspapers; Newscasts; Newsletters; Newsrooms; Newsstands; Newsflashes; Newsreels; Newsfeeds; News anchors; News reports; Newsagents; Newscasters; Newsboys; News media; News cycle; News desk; News article; News site; News alert; News ticker; News crew; News van; News helicopter; Newsy; Newsmaker; Newspeak; Newshound; Newsweek; Newsmax; Newsday
+beforelight
+  Lamp light; Cockpit light; Dome light; Brake light; Fog light; Hazard light; Night light; Pilot light; Warning light; Check engine light; Strobe; Mood light; Ring light; String light; Fairy light; Christmas light; Tea light; Northern lights; Polar light; LED light; Neon light; Desk light; Reading light; Grow light; Heat light; Work light; Head light; Bud Light; Coors Light; Sky light; Sea light; Half light; First light; Lowlight; Spot light; Torch light; Gas light; Blue light; Ultraviolet light; Infrared light; White light; Dim light; Soft light; Bright light; Moon light; Star light
+beforebird
+  Jail bird; Love bird; Snow bird; Song bird; Sea bird; Blue bird; Black bird; Red bird; Yellowbird; Hummingbirds; Mockingbirds; Thunderbirds; Firebirds; Weaverbird; Butcherbird; Tailorbird; Ovenbird; Mousebird; Antbird; Sunbird; Whirlybird; Dicky bird; Dickey bird; Gooney bird; Thunderbird Ford; Larry Bird; Ladybirds; Rare bird; Odd bird; Night bird; Water bird; Shore bird; State bird; Kiwi bird; Secretary bird; Frigate bird; Tropic bird; Weaver bird; Tailor bird; Elephant bird; Lyre bird; Bower bird; Cat bird; Cow bird; Oven bird; Snake bird; Umbrella bird
+beforefish
+  Bluefish; Blackfish; Redfish; Goosefish; Toadfish; Frogfish; Hagfish; Lizardfish; Needlefish; Pipefish; Ribbonfish; Scorpionfish; Stonefish; Triggerfish; Trumpetfish; Wolffish; Batfish; Boxfish; Cowfish; Damselfish; Dragonfish; Hatchetfish; Lanternfish; Paddlefish; Squirrelfish; Surgeonfish; Tilefish; Unicornfish; Viperfish; Weakfish; Ladyfish; Milkfish; Bonefish
+beforeberry
+  Huckleberries; Raspberries; Strawberries; Blueberries; Blackberries; Cranberries; Gooseberries; Mulberries; Elderberries; Tayberry; Youngberry; Olallieberry; Thimbleberry; Partridgeberry; Bunchberry; Crowberry; Bearberry; Buffaloberry; Serviceberry; Saskatoon berry; Sea buckthorn berry; Aronia berry; Haskap berry; Honeyberry; Wolfberry; Jostaberry; Pineberry; Inkberry; Pokeberry; Hollyberry; Holly berry; Mistletoe berry; Coffee berry; Miracle berry; Sugarberry; Chinaberry; Snowberry; Coralberry; Wax myrtle berry
+beforestorm
+  Mega storm; Super storm; Monster storm; Big storm; Ice-storm; Dust-storm; Sand-storm; Rain-storm; Snow-storm; Hail-storm; Wind-storm; Thunder-storm; Fire-storm; Brain-storm; Magnetic storm; Cytokine storm; Twitter storm; Social media storm; Political storm; Summer storm; Spring storm; Autumn storm; Coastal storm; Ocean storm; Sea storm; Tropical rainstorm; Desert Storm; Operation Desert Storm; Silent storm; Dark storm; Black storm; Snow storm; Winter-storm; Thunderstorms; Snowstorms; Rainstorms; Hailstorms; Sandstorms; Brainstorms; Windstorms; Firestorms
+beforework
+  Housework; Pipework; Plasterwork; Glasswork; Lacework; Scrollwork; Latticework; Openwork; Paintwork; Piecework; Wickerwork; Woodwork; Coursework; Homework; Social work; Shift work; Day work; Night work; Field work; Lab work; Blood work; Desk work; Office work; Farm work; Yard work; Road work; Repair work; Charity work; Volunteer work; Team work; Group work; Contract work; Detective work; Police work; Design work; Art work; Body work; Wire work; Bead work
+beforepaper
+  Writing paper; Printer paper; Copy paper; Computer paper; Loose-leaf paper; Ledger paper; Legal paper; Drawing paper; Watercolor paper; Kraft paper; Brown paper; Freezer paper; Baking paper; Blotting paper; Litmus paper; Origami paper; Washi paper; Tissue-paper; Toilet-paper; Crepe-paper; Silver paper; Gift paper; Christmas paper; Shelf paper; Fly paper; Emery paper; Glass paper; Rice-paper; Research paper; Position paper; Exam paper; Test paper; Question paper; Daily paper; Local paper; Morning paper; Sunday paper; Student paper
+beforeroom
+  Changing room; Dressing room; Fitting room; Break room; Lunch room; Conference room; Meeting room; Control room; Engine room; Operating room; Recovery room; Delivery room; Hospital room; Hotel room; Motel room; Spare room; Utility room; Boiler room; Rec room; Game room; Music room; Art room; Computer room; Reading room; Study room; Tea room; Throne room; War room; Panic room; Escape room; Mud room; Powder room; Drawing room; Sitting room; Front room; Back room; Living-room; Sun room; Bonus room; Steam room; Sauna room; Sick room; Box room; Storage room
+beforestone
+  Gravestone; Grave stone; Flintstone; Flintstones; Freestone; Ironstone; Bluestone; Brownstone; Greystone; Firestone; Keystone Light; Curling stone; Pumice stone; Sharpening stone; Oilstone; Millstone; Capstone; Copestone; Foundation stone; Precious stone; Semiprecious stone; Standing stone; Rune stone; Runestone; Stepping-stones; Healing stone; Worry stone; Philosopher's stone; Infinity stone; Sun stone; Sunstone; Moon-stone; Bloodstones; Hearthstone; Sharon Stone; Emma Stone; Oliver Stone
+beforebox
+  Boom box; Boombox; Moneybox; Money box; Cashbox; Cash box; Ice box; Junk box; Window box; Flower box; Letterbox; Pencil box; Recipe box; Shadow box; Squeezebox; Voice box; Black box; Glovebox; Glove box; Fuse-box; Call box; Phone box; Police box; Sweatbox; Hot box; Horsebox; Shoe box; Gearbox; Gear box; Tinderbox; Strong box; Tackle box; Bento box; Feed box; Nest box; Bird box; Sound box; Juke box; Matchboxes; Tool boxes; Lunch boxes; Mail boxes; Sand boxes
+beforeland
+  Iceland; Finland; Greenland; Ireland; Scotland; England; Poland; Switzerland; Thailand; Holland; New Zealand; Swaziland; Lapland; Queensland; Maryland; Rhode Island; Long Island; Cleveland; Portland; Oakland; Auckland; Lakeland; Fantasyland; Tomorrowland; Adventureland; Frontierland; Sealand; Toyland; Pastureland; Swampland; Bottomland; Upland; Midland; Outland; Overland; Garland; Rowland

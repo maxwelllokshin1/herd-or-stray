@@ -1,0 +1,449 @@
+# Everyday questions, batch D.
+lunchmeat
+  Chicken roll; Turkey ham; Turkey pastrami; Turkey bologna; Beef bologna; Ham off the bone; Peppered ham; Maple ham; Sliced brisket; Smoked meat
+mailbox
+  Free samples; Census form; DMV notice; Renewal notice; Parking ticket; Speeding ticket; Ballot; Absentee ballot; Voter guide; Report card
+roofcar
+  Christmas trees; Suitcases; Bags; Duffel bags; Cargo bag; Roof bag; Cargo carrier; Rooftop tent; Tent; Camping gear; Kayaks; Canoes; Boat
+  Rowboat; Jon boat; Surfboards; Paddleboards; SUP; Windsurf board; Wakeboard; Skis and poles; Ski box; Sled; Bicycles; Bike rack; Mountain bike
+  Mattresses; Box spring; Couch; Sofa; Chairs; Table; Dresser; Desk; Bookcase; Futon; Plywood; Lumber; Two-by-fours; Wood; Pipes; PVC pipes
+  Ladders; Doors; Windows; Lawn chairs; Beach chairs; Beach umbrella; Coolers; Tarp; Rug; Carpet; Deer; Mom's luggage; Dog crate
+  Kiddie pool; Trampoline; Swing set; Sheet of drywall; Fencing; Fishing rods; Pool float; Spare tire; Wheelchair; Stroller; Hay bales; Firewood
+sour
+  Lemons; Limes; Lemon juice; Lime juice; Lemonade; Sour Patch Kids; Warheads; Sour gummies; Sour straws; Sour Skittles; Toxic Waste; Lemonheads
+  Sweet Tarts; Pixy Stix; Pickle; Dill pickles; Pickled onions; Pickled vegetables; Kimchi; Grapefruit juice; Granny Smith apple; Green apples
+  Cranberry; Cranberry juice; Rhubarb; Gooseberries; Currants; Sour cherries; Tamarind; Green mango; Unripe fruit; Passion fruit; Kumquat
+  Yuzu; Calamansi; Pomelo; Citron; Sumac; Sorrel; Starfruit; Plum skin; Umeboshi; Sour plums; Pineapple; Kiwis; Raspberries; Blackberries
+  Apple cider vinegar; Balsamic; Kombucha; Kefir; Buttermilk; Sour milk; Greek yogurt; Cream cheese; Goat cheese; Sourdough bread; Rye bread
+  Sour beer; Gose; Whiskey sour; Margarita; Sour mix; Citric acid; Vitamin C; Spoiled food; Bad milk; Hot and sour soup; Tom yum; Ceviche
+classroomrule
+  Raise your hand to speak; Raise hand; No talking while the teacher is talking; Quiet; Be quiet; Walk; Walk don't run; No running in class
+  No cell phones; Phones away; No gum chewing; No food; No eating in class; No drinks; Respect others; Respect the teacher; Kindness; Be kind
+  Be polite; Use manners; Say please and thank you; Listen; Follow directions; Pay attention; Be on task; Do your best; Try your best
+  Be prepared; Bring supplies; Do homework; Turn in homework; Be punctual; No tardiness; Sit in your seat; Stay seated; Stay in your seat
+  Ask permission; Ask to use the bathroom; Bathroom pass; Hands to yourself; Keep hands feet and objects to yourself; No hitting; No bullying
+  No fighting; No name calling; No cursing; No bad language; No hats; No hoods; Dress code; Take turns; Wait your turn; Share supplies
+  Clean up after yourself; Push in your chair; Line up quietly; No copying; No plagiarism; Eyes on your own paper; Honesty; Tell the truth; Have fun
+morningtrouble
+  Rush; Hurry; Sprint; Run out the door; Drive fast; Speeding; Run red lights; Take a shortcut; Call the boss; Call in; Text the boss; Make an excuse
+  Lie; Blame traffic; Throw on clothes; Wear yesterday's clothes; Mismatched socks; Wrong shoes; Skip makeup; Do makeup in the car; Brush hair in the car
+  No shower; Dry shampoo; Messy bun; Hat; Skip coffee; Coffee to go; Drive-thru; Breakfast bar; Eat on the go; Forget keys; Forget phone
+  Forget lunch; Forget wallet; Lock keys in car; Leave the stove on; Stress; Freak out; Curse; Swear; Scream; Cry; Sweat; Pray; Check the time
+  Look for keys; Search for shoes; Grab whatever; Leave the bed unmade; Leave dishes; Skip brushing teeth; Gum instead of brushing; Uber
+  Take a cab; Order a ride; Run for the bus; Miss the bus; Miss the train; Rush the kids; Yell at the kids; Sneak in; Slip in quietly
+pizzaplace
+  Birthday; Kids party; Movie night in; Football Sunday; Super Bowl; Game day; Watch party; Fight night; Poker night; Halloween; New Year's Eve
+  Friday night; Pizza Friday; Weekend; Lazy night; No time to cook; Too tired to cook; Moving day; Housewarming; Work lunch; Team lunch
+  Office meeting; Late night at work; Overtime; Celebration; Graduation; End of school; Last day of school; Classroom celebration; Pizza party
+  Team party; Little League; Soccer team; After the game; Sleepovers; Slumber party; Study group; Finals week; College; Dorm party; Fraternity party
+  Group project; Hangover; Craving; Cheat day; Date night; Rainy day; Snow day; Babysitting; Kids' dinner; Family movie night; Reunion
+  Wedding after party; Bachelor party; Retirement party; Volunteers; Fundraiser; LAN party; Gaming night; Book club; Trivia night
+plant
+  H2O; Sun; Light; Sunshine; Dirt; Earth; Compost; Manure; Plant food; Minerals; Nitrogen; Phosphorus; Potassium; Carbon dioxide; CO2
+  Photosynthesis; Chlorophyll; Roots; Room to grow; Drainage; Container; Planter; Garden; Warm weather; Heat; Temperature; Seasons; Spring
+  Pollination; Pollinators; Butterflies; Insects; Worms; Earthworms; Mulch; Pruning; Trimming; Weeding; Protection from pests; Pesticide
+  Care; Attention; Patience; Gardener; Green thumb; Talking to it; Music; Humidity; Moisture; Rainwater; Watering can; Sprinkler; Hose; Shade
+  Support; Stake; Trellis; Greenhouse; Grow light; Nutrients in the soil; pH; Lime; Root space; Repotting; Bulb; Seedling; Germination
+morningsound
+  Alarm; Phone alarm; Snooze; Sunlight; Sunrise; Light through the window; Daylight; Barking dog; Dog licking face; Cat walking on you; Hungry cat
+  Children; Baby crying; Toddler; Kids jumping on the bed; Spouse; Partner; Husband snoring; Wife; Mom; Parents yelling; Roommate
+  Phone call; Text message; Notifications; Smell of coffee; Bacon smell; Breakfast smell; Need to pee; Full bladder; Birds; Birds chirping
+  Roosters; Lawn mower; Leaf blower; Construction; Jackhammer; Trash truck; Garbage collectors; Sirens; Ambulance; Car alarm; Horns
+  Traffic noise; Train horn; Church bells; Neighbor's music; Upstairs neighbor; Doorbell; Delivery; Knocking; Thunderstorm; Rain; Wind
+  Earthquake; Smoke detector; Fire alarm; Cold; Heat; Hunger; Nightmare; Bad dream; Leg cramp; Pain; Itching; Mosquito; Radio; TV; Shower running
+babything
+  Diaper; Nappies; Baby wipes; Diaper cream; Formula; Breast milk; Baby bottles; Binky; Pacifiers; Swaddle; Sleep sack; Bassinet; Cradle
+  Car seats; Pram; Carrier; Baby carrier; Sling; High chair; Baby food; Cereal; Rice cereal; Spoon; Bibs; Burp cloth; Onesies; Socks; Hats
+  Mittens; Pajamas; Bath tub; Baby bath; Baby shampoo; Baby soap; Lotion; Towel; Hooded towel; Thermometer; Nail clippers; Baby monitor
+  Mobile; Rattle; Teether; Stuffed animal; Books; Play mat; Bouncer; Swing; Changing table; Changing pad; Diaper bag; Doctor; Pediatrician
+  Vaccines; Check-ups; Attention; Hugs; Cuddles; Kisses; Skin-to-skin; Naps; Burping; Feeding; Food; Warmth; Mom; Dad; Parents; Family; Patience
+newhouse
+  Moving boxes; Packing tape; Bubble wrap; Movers; U-Haul; Truck; Dolly; Hand truck; House keys; New locks; Mortgage; Down payment; Deed
+  Homeowner's insurance; Utilities; Electricity; Water; Gas; Wifi; Cable; Trash service; Mattress; Sheets; Pillows; Blankets; Towels; Shower curtain
+  Plates; Cups; Silverware; Pots and pans; Coffee maker; Microwave; Fridge; Groceries; Takeout; Pizza; Paper plates; Trash bags; Paper towels
+  Soap; Hand soap; Toothbrush; Light bulbs; Flashlight; Tool kit; Hammer; Screwdriver; Drill; Nails; Picture hooks; Paint; Ladder; Plunger
+  Fire extinguisher; Smoke detector; First aid kit; Shower curtain rings; Blinds; Doormat; Welcome mat; Mailbox; Change of address; New address
+  Furniture assembly; Help; Movers' tip; Pets; Plants; Patience; Neighbors; Housewarming party; Champagne; Sage; Blessing; Bread and salt
+mom
+  Love you; Because I said so; Clean up your room; Make your bed; Pick up your clothes; Be careful; Be safe; Drive safe; Call me when you get there
+  Text me; Eat your veggies; Finish your plate; There are starving children; Do your homework first; Go to sleep; Bedtime; Lights out; Brush your teeth
+  Wash your hands; Take a bath; Shower; Put on a jacket; Put a coat on; Wear a hat; You'll catch a cold; Turn it down; Turn the TV off; Get off your phone
+  Ask your dad; Wait till your father gets home; We'll see; Maybe; I'm not asking again; How many times do I have to tell you; Don't make me come up there
+  Don't make me count to three; One, two, three; I'm counting; Don't talk back; Watch your mouth; Watch your tone; Say please; Say thank you
+  Say sorry; Share; Be nice to your sister; Stop fighting; Money doesn't grow on trees; Do you think I'm made of money; Close the door
+  Were you born in a barn; Shut the fridge; Did you wash your hands; Is your homework done; Where are you going; Who are you going with
+  When will you be home; Be home by curfew; Did you eat; Are you hungry; Mom knows best; I told you so; I'm proud of you; Life isn't fair; Because I'm your mother
+morningtv
+  Eating; Snack; Popcorn; Dinner; Eat dinner; Sleeping; Fall asleep; Nap; Scroll social media; Phone; Check phone; Chat; Talk on the phone; Laundry
+  Folding clothes; Ironing clothes; Crochet; Sewing; Knitting; Drinking; Drink beer; Drink wine; Snuggle; Make out; Work out; Treadmill
+  Stretch; Yoga; Do homework; Work; Laptop; Email; Online shopping; Pay bills; Clean; Cook; Paint toenails; Brush hair; Braid hair; Skin care
+  Face mask; Pet the dog; Pet the cat; Play with kids; Play video games; Do puzzles; Crossword; Color; Draw; Read; Yell at the screen
+  Cheer; Cry; Laugh; Talk to the screen; Guess the ending; Bet on the game; Change channels; Channel surf; Fast forward; Commentate; Second screen
+handyman
+  Leaky pipe; Hose leak; Torn shoe; Ripped shoe; Broken box; Cardboard box; Garden hose; Bumper; Side mirror; Broken glasses; Book spine
+  Torn backpack; Ripped tent; Broken window; Cracked window; Broken chair; Wobbly table; Wallet; Phone case; Cracked phone; Ripped jeans
+  Holes in pants; Torn jacket; Coat; Umbrella; Hockey stick; Baseball bat; Tennis racket; Shin guards; Boots; Sneakers; Car seat; Vinyl seat
+  Couch cushion; Torn upholstery; Lampshade; Lamp cord; Cord; Cables; Charger cord; Headphones; Remote control; Battery cover; Toilet seat
+  Plastic bin; Trash can; Bucket; Duct; Air duct; Vent; Dryer vent; Car muffler; Tail light; Headlight; Car door; Hood; Bike seat; Bike tire
+  Ripped flag; Banner; Poster; Map; Fishing rod; Paddle; Kayak; Rain gutter; Wall crack; Ceiling; Drywall; Window screen; Door; Mailbox; Fence
+nervous
+  Nail biting; Bite nails; Bite lip; Chew on pen; Sweaty palms; Sweating; Shaking; Trembling; Pacing; Fidgeting; Tapping; Bounce legs; Leg shaking
+  Stammer; Stutter; Ramble; Talk too much; Talk too fast; Can't talk; Go quiet; Nervous laugh; Giggle; Blush; Turn red; Crack knuckles
+  Twirl hair; Touch face; Rub hands; Wring hands; Clear throat; Swallow; Cough; Deep breaths; Breathe heavy; Hold breath; Heart races
+  Butterflies in stomach; Stomach ache; Nausea; Vomit; Feel sick; Go to the bathroom; Pee; Can't eat; Stress eat; Overeat; Drink; Smoke
+  Chew gum; Check phone; Check the time; Check mirror; Fix hair; Fix clothes; Overthink; Over-prepare; Practice; Rehearse; Pray; Meditate
+  Call a friend; Cry; Freeze; Avoid eye contact; Look down; Clench fists; Grind teeth; Can't sleep; Insomnia; Forget things; Blank; Mumble
+firstdate
+  Dinner; Restaurant; Coffee date; Drinks; Cocktails; Movie; Walk; Walk on the beach; Walk in the park; Stroll; Talk a lot; Get to know each other
+  Ask questions; Flirt; First kiss; Hug; Holding hands; Laughing; Joking; Smile; Dancing; Bowling; Mini golf; Arcade; Picnic in the park; Hike
+  Museum; Art gallery; Zoo; Aquarium; Concert; Comedy show; Play; Theater; Ice skating; Roller skating; Go-karts; Escape room; Trivia night
+  Karaoke; Wine tasting; Cooking class; Paint and sip; Pottery class; Farmers market; Ice cream; Dessert; Bar; Fair; Carnival; Amusement park
+  Get nervous; Dress up; Split the bill; Pay the bill; Pick them up; Bring flowers; Open doors; Exchange numbers; Take a selfie; Awkward silence
+redlight
+  Look at phone; Text; Scroll; Check email; Check GPS; Change the song; Change station; Sing along; Dance; Look at other drivers; People watch
+  Look in the mirror; Check makeup; Fix makeup; Lipstick; Fix hair; Brush hair; Pick nose; Pick teeth; Floss; Shave; Eat a snack; Drink
+  Sip coffee; Smoke; Vape; Light a cigarette; Kiss; Talk to passengers; Turn around to kids; Yell at kids; Hand snacks back; Talk on the phone
+  Stretch; Crack neck; Rest eyes; Close eyes; Yawn; Sigh; Drum on the steering wheel; Tap the wheel; Rev the engine; Inch forward; Creep up
+  Honk at someone; Wait impatiently; Watch the light; Watch the crosswalk timer; Read billboards; Look at the sky; Give money to panhandlers
+  Daydreaming; Think; Plan the day; Write a note; Adjust seat; Adjust mirrors; Adjust temperature; Put on sunglasses; Check the time; Pray
+ageswell
+  Red wine; Fine wine; Aged cheese; Cheddar; Parmesan; Gouda; Scotch; Bourbon; Cognac; Rum; Port; Balsamic vinegar; Soy sauce; Steak
+  Aged beef; Dry-aged steak; Salami; Prosciutto; Ham; Kimchi; Sauerkraut; Miso; Sourdough starter; Pickles; Fruitcake; Chili; Soup
+  Leather jacket; Leather boots; Denim; Raw denim; Leather bag; Baseball glove; Wooden furniture; Hardwood; Violin; Piano; Stradivarius
+  Classic cars; Vintage cars; Coins; Stamps; Baseball cards; Comic books; Paintings; Collectibles; Real estate; Investments; Savings; Gold
+  Trees; Oak tree; Bonsai; Tortoises; George Clooney; Men; Women; Grandparents; Experience; Knowledge; Patience; Confidence; Skills
+  Relationships; Love story; Old friends; Bonds; Memories; Stories; Jokes; Music; Records; Albums; Movies; Classics; Books; Gardens; Bananas for bread
+nightwake
+  Pee; Restroom; Bladder; Have to pee; Noises; Loud noise; Strange sound; Bad dream; Night terror; Thirst; Glass of water; Hunger; Midnight snack
+  Crying baby; Feed the baby; Kids; Child had a nightmare; Sick child; Pets; Cat; Dog barking; Dog needs to go out; Hot; Sweating; Freezing
+  Alarm going off; Smoke alarm; Car alarm; Phone ringing; Text message; Notification; Partner snoring; Spouse; Kicking; Bed hog; Insomnia
+  Stress; Anxiety; Worrying; Thinking; Racing thoughts; Pain; Back pain; Leg cramp; Charley horse; Heartburn; Indigestion; Coughing; Sick
+  Cold; Flu; Fever; Can't breathe; Stuffy nose; Sleep apnea; Thunder; Lightning; Rain; Wind; Neighbors partying; Sirens; Earthquake; Burglar
+  Break-in; Doorbell; Knocking; Work shift; Night shift; Early flight; Hot flashes; Caffeine; Light; Moon; Too much sleep; Itch; Mosquito; Ghost
+complain
+  Bad weather; Rain; Heat; Cold; Snow; Humidity; Job; Coworkers; Boss; Pay; Salary; Commute; Gas prices; Inflation; Cost of living; Rent
+  Bills; Taxes; Groceries; Price of eggs; Healthcare; Insurance; Doctors; Hospital; Service; Customer service; Waiting; Long lines; Lines
+  Restaurants; Slow service; Cold food; Wrong order; Spouse; Husband; Wife; Kids; Teenagers; Parents; In-laws; Neighbors; Roommates; School
+  Homework; Teachers; Government; Politicians; Elections; News; Media; Social media; Internet; Wifi; Phones; Technology; Customer support
+  Sports teams; Refs; Referees; Traffic jams; Drivers; Construction; Potholes; Parking; Airports; Flights; Delays; Hotels; Back pain; Headaches
+  Sickness; Aging; Getting old; Being tired; Lack of sleep; Being bored; Boredom; Being busy; Mondays; Chores; Weight; Diet; Gym; Noise; Smells
+procrastinate
+  School work; Essay; Projects; Reading; Folding laundry; Cleaning the house; Cleaning the garage; Cleaning the car; Organizing; Decluttering
+  Filing taxes; Doctor's appointment; Dentist appointment; Haircut; Oil change; Car maintenance; Car inspection; Bills; Returning calls
+  Calling back; Emails; Answering emails; Texting back; Thank-you notes; Writing cards; Birthday gifts; Christmas shopping; Grocery shopping
+  Errands; Returns; Returning items; Working out; Going to the gym; Diet; Eating healthy; Starting a diet; Quitting smoking; Saving money
+  Budgeting; Retirement planning; Writing a will; Making a will; Home repairs; Fixing things; Painting; Yard work; Raking leaves; Weeding
+  Shoveling snow; Cleaning gutters; Taking out trash; Unpacking; Packing; Moving; Getting up; Going to bed; Breaking up; Apologizing; Job search
+  Resume; Applying for jobs; Studying for tests; Practicing; Learning a language; Writing a book; Reading that book; Changing sheets; Cleaning out the fridge
+resolution
+  Lose weight; Get in shape; Go to the gym; Work out more; Run a marathon; Run; Diet; Eat less sugar; Drink more water; Go vegan; Go vegetarian
+  Stop drinking; Dry January; Stop smoking; Quit vaping; Budget; Pay off debt; Get out of debt; Spend less; Invest; Save for a house; Find a new job
+  Get promoted; Start a business; Learn a language; Learn an instrument; Learn guitar; Learn to cook; Cook more; Read more books; Write a book
+  Journal; Meditate; Practice yoga; Less screen time; Less social media; Quit social media; Phone less; Be kinder; Be happier; Be more positive
+  Volunteer; Give to charity; Call family more; See friends more; Find love; Date more; Get married; Have a baby; Travel; Take a vacation
+  Wake up earlier; Go to bed earlier; Get more sleep; Stop procrastinating; Be on time; Declutter; Clean more; Self-care; Therapy; Be more productive
+payfor
+  Income tax; Property tax; Sales tax; Gasoline; Fuel; Utilities; Electric bill; Water bill; Cell phone bill; Phone bill; Internet; Cable bill
+  Parking fees; Parking tickets; Speeding tickets; Mortgage; Car insurance; Health insurance; Doctor visits; Copays; Hospital bills; Dentist
+  Prescriptions; Medication; Car payments; Repairs; Plumber; Mechanic; Shipping fees; Delivery fees; Service fees; Convenience fees; ATM fees
+  Overdraft fees; Late fees; Interest; Credit card interest; Student loans; Tuition; Textbooks; Daycare; Childcare; Bottled water; Baggage fees
+  Checked bags; Airline fees; Resort fees; Toll roads; Subscriptions; Streaming services; Gym membership; HOA fees; Funeral; Lawyer; Lawyers
+  Tips; Tipping; Concert ticket fees; Ticketmaster fees; Popcorn at the movies; Airport food; Stadium food; Wedding gifts; Bridesmaid dresses; Diapers
+roadtrip
+  Car snacks; Chips; Candy; Drinks; Water bottles; Cooler; Ice; Sandwiches; Playlist; Road trip playlist; Podcasts; Audiobooks; GPS; Navigation
+  Atlas; Road atlas; Full tank of gas; Gas money; Cash; Credit card; License; Registration; Insurance card; Car insurance; Roadside assistance
+  AAA card; Spare; Jack; Jumper cables; Tool kit; Flashlight; First aid kit; Blanket; Pillows; Neck pillow; Comfortable clothes; Sweatshirt
+  Shades; Sunscreen; Hat; Toiletries; Toothbrush; Hand sanitizer; Wipes; Tissues; Toilet paper; Trash bags; Car charger; Aux cord; Bluetooth
+  Card games; Travel games; Car games; Books; Tablet; Movies; Headphones; Camera; Travel buddies; Family; Dog; Patience; Good company; Plan
+  Itinerary; Hotel reservations; Tent; Suitcase; Luggage; Road trip snacks; Coffee; Energy drinks; Gum; Mints; Car wash; Oil change; Tire check
+lazy
+  Nap; Nap all day; Sleep in; Sleep late; Lay around; Lounge; Couch potato; Binge-watch; Watch Netflix; Junk food; Fast food; Delivery; DoorDash
+  Call in sick; Skip the gym; Skip class; Gaming; Phone scrolling; Leave dishes; Pile laundry; Don't do laundry; Don't shower; Skip showers
+  Stay in pajamas; Wear sweatpants; Don't make the bed; Leave clothes on the floor; Leave trash around; Never clean; Messy room; Stay in bed
+  Put things off; Make up excuses; Use drive-thrus; Take the elevator; Take the escalator; Park close; Circle for parking; Use the remote
+  Yell from another room; Text people in the same house; Make others do it; Delegate; Order online; Pay someone else; Cheat; Copy homework
+  Microwave everything; Eat cereal for dinner; Eat from the pot; Use paper plates; Shove things in the closet; Sit around; Do nothing; Daydream
+mistake
+  Lock the front door; Lock up; Lights off; Stove off; Oven off; Turn off the oven; Turn off the iron; Unplug the curling iron; Unplug the straightener
+  Turn off the hair straightener; Turn off the faucet; Turn off the water; Turn off the TV; Turn off the AC; Turn down the heat; Adjust the thermostat
+  Close the garage door; Shut the garage; Close the windows; Shut windows; Feed the dog; Feed the cat; Let the dog out; Walk the dog; Take keys
+  Car keys; House keys; Phone; Phone charger; Wallet; Purse; ID; Passport; Tickets; Glasses; Sunglasses; Lunch; Water bottle; Laptop; Homework
+  Backpack; Umbrella; Coat; Jacket; Medication; Pills; Take out the trash; Trash day; Brush teeth; Deodorant; Zip pants; Fly; Comb hair; Shoes
+  Say goodbye; Kiss the kids; Pee; Use the bathroom; Turn on alarm; Set the alarm; Water the plants; Close the fridge; Blow out candles; Grab mail
+texting
+  Message; Send texts; Make calls; Phone calls; FaceTime; Video calls; Scroll social media; Instagram; TikTok; Facebook; Snapchat; Twitter
+  Post photos; Selfies; Take photos; Record videos; Watch YouTube; Watch TikTok; Watch Netflix; Stream; Play games; Candy Crush; Wordle
+  Listen to podcasts; Listen to Spotify; Read books; Read news; Browse; Google things; Search the web; Look things up; Check the time; Check weather
+  Calendar; Set reminders; Alarms; Timer; Calculator; Flashlight; GPS; Maps; Directions; Uber; Order food; DoorDash; Online shopping; Amazon
+  Online banking; Pay bills; Venmo; Pay for things; Apple Pay; Trade stocks; Crypto; Dating apps; Tinder; Swipe; Email; Work; Slack; Notes
+  Lists; Grocery list; Track fitness; Step counter; Meditate; Learn a language; Duolingo; Scan QR codes; Translate; Shazam; Dictionary; Bible app
+hotday
+  Go swimming; Swim in a pool; Pool; Lake; River; Ocean; Beach; Water park; Run through sprinklers; Splash pad; Hose down; Water fight
+  Water balloons; Water gun; Cold drinks; Ice water; Lemonade; Iced tea; Iced coffee; Slushie; Smoothie; Ice pops; Snow cone; Shaved ice
+  Ice cubes; Chew ice; Frozen grapes; Watermelon; Ice cream cone; Frozen yogurt; Air conditioning; AC; Ceiling fan; Electric fan; Hand fan
+  Portable fan; Misting fan; Shade; Stay in the shade; Umbrella; Stay indoors; Go to the mall; Go to the movies; Go to the library; Nap
+  Wear less; Tank tops; Sandals; Flip-flops; Hat; Sunglasses; Light clothes; Take off shirt; Cold bath; Cool shower; Wet towel; Ice pack
+  Cold compress; Put head in the freezer; Open fridge; Open windows; Close blinds; Basement; Drink a beer; Sit in the car with AC; Hydrate; Rest
+snore
+  Snoring partner; Worry; Anxiety; Stressing; Overthinking; Coffee; Energy drinks; Soda; Late caffeine; Screens; Blue light; TV; Video games
+  Social media; Scrolling; Text messages; Notifications; Loud neighbors; Barking dogs; Cars; Sirens; Thunder; Storms; Wind; Rain; Construction
+  Bright lights; Street lights; Moonlight; Hot room; Too hot; Too cold; Uncomfortable bed; Bad mattress; Pillow; Itchy sheets; Crying baby
+  Newborn; Toddler; Sick kids; Teenagers out late; Pets; Cat; Bills; Money worries; Job; Work stress; Deadlines; Exams; Big day tomorrow
+  Excitement; Christmas Eve; Jet lag; Night shift; Napping too much; Late dinner; Heartburn; Spicy food; Sugar; Alcohol; Back pain; Aches
+  Restless legs; Insomnia; Sleep apnea; Coughing; Cold; Stuffy nose; Allergies; Mosquito; Bugs; Ticking clock; Dripping faucet; Fear; Ghost stories; Scary movie
+compliment
+  You're beautiful; You're gorgeous; You're pretty; You're handsome; You're cute; You look great; You look amazing; You're stunning; You're hot
+  You're so smart; You're brilliant; You're clever; You're hilarious; You're so funny; You have a great smile; Beautiful smile; Beautiful eyes
+  Nice eyes; Great hair; Love your hair; Love your outfit; Nice shoes; You dress well; Great style; You smell good; You look so young
+  You haven't aged a bit; You look younger; You look thin; You look fit; You look healthy; You're strong; You're talented; You're creative
+  You're kind; You're sweet; You're thoughtful; You're generous; You're a good friend; You're a great mom; You're a great dad; Good parent
+  You're a good cook; This is delicious; You did a great job; Well done; Good work; I'm proud of you; You're amazing; You're the best
+  You're my hero; You're inspiring; You're a good listener; You're brave; You're hardworking; You light up the room; You have great taste; I love you
+grandma
+  Cookies; Baking pies; Pies; Cakes; Homemade food; Sunday dinner; Big meals; Feeding everyone; Eat more; You're too skinny; Have another plate
+  Knitted sweaters; Crocheting; Quilts; Afghan; Sewing; Hugging; Kisses; Cheek pinching; Spoiling kids; Treats; Butterscotch candy; Peppermints
+  Money in cards; Birthday cards; $5 in a card; Telling stories; Family history; Old photos; Advice; Patience; Kindness; Love; Prayers; Church
+  Bible; Gardens; Flowers; Roses; Houseplants; Bird watching; Bingo night; Card games; Puzzles; Crossword; Soap operas; Game shows; Wheel of Fortune
+  Jeopardy; Watching the news; Calling on the phone; Facebook; Forwarding emails; Glasses on a chain; Perfume; Pearls; Brooches; Housecoat; Slippers
+  Curlers; Purse full of stuff; Tissues in sleeves; Lipstick kisses; Cats; Recipes; Secret recipe; Canning; Jam; Coupons; Saving everything; Tupperware
+alarmsnooze
+  Traffic jam; Bad traffic; Accident on the highway; Car accident; Car broke down; Flat tire; Dead battery; Out of gas; Couldn't find parking
+  Slept in; Alarm didn't go off; Phone died; Power outage; Woke up late; Daylight saving time; Sick kid; Kids missed the bus; Daycare; School drop-off
+  Babysitter; Dog got out; Pet emergency; Vet; Cat threw up; Feeling sick; Stomach bug; Food poisoning; Migraine; Doctor's appointment
+  Dentist appointment; Snow; Ice; Rain; Flooding; Road closed; Detour; Train delayed; Bus late; Missed the bus; Subway delay; Uber was late
+  Lost my keys; Locked out; Locked keys in the car; Wallet; Forgot something; Had to go back home; Family emergency; Plumbing emergency
+  Burst pipe; House emergency; Water heater; Spilled coffee; Wardrobe malfunction; Got pulled over; Speeding ticket; Funeral; Jury duty; Got lost
+cleanup
+  Bathrooms; Toilet; Toilets; Tub; Sink; Kitchen sink; Stove; Stovetop; Microwave; Oven; Countertops; Kitchen floor; Mop the floors; Vacuum
+  Carpets; Rugs; Sweep; Dust; Dusting furniture; Baseboards; Mirrors; Glass; Windows; Bed sheets; Change the sheets; Bedding; Towels; Clothes
+  Laundry room; Dishwasher; Washing dishes; Pots and pans; Garbage; Take out trash; Recycling; Litter box; Dog bowls; Pet beds; Cage
+  Fish tank; Living room; Couch; Coffee table; Bedrooms; Kids' rooms; Toys; Playroom; Office; Desk; Closets; Garage; Porch; Patio; Yard
+  Lawn; Driveway; Car wash; Inside of car; Doorknobs; Light switches; Remotes; Phones; Keyboards; Trash cans; Fridge shelves; Leftovers
+bigpurchase
+  Home; Down payment; New car; Truck; Motorcycle; Holiday; Trip; Cruise; Wedding ring; Engagement; Honeymoon; New phone; iPhone; Laptop
+  Gaming PC; PlayStation; Xbox; Nintendo; TV set; Big TV; Home theater; Sound system; Camera; Drone; Bike; E-bike; Couch; Mattress; Bed
+  Appliances; Washer and dryer; Fridge; Kitchen remodel; Renovation; Pool; Hot tub; Designer bag; Purse; Watch; Rolex; Sneakers; Jordans
+  Clothes; Concert tickets; Sports tickets; Season tickets; Tuition; College fund; Education; Retirement; Emergency fund; Baby; IVF; Surgery
+  Braces; Teeth; Plastic surgery; Business; Franchise; RV; Camper; Cabin; Lake house; Land; Horse; Puppy; Guitar; Piano; Art; Instruments; Pet surgery
+talkabout
+  Jobs; Career; Careers; Family members; Siblings; Parents; Pets and animals; Dogs; Cats; Hobbies and interests; Interests; Favorite movies
+  Favorite TV shows; Netflix; Books; Favorite music; Concerts; Favorite bands; Travel plans; Places traveled; Dream vacation; Favorite food
+  Restaurants; Cooking; Favorite places; Hometown; Where they grew up; Where they live; College; Education; Major; Sports teams; Workouts
+  Exes; Last relationship; Dating apps; Dating history; Future plans; Life goals; Dreams; Kids; Wanting kids; Marriage; Religion; Politics
+  Childhood; Funny stories; Embarrassing stories; Friends' stories; Weekend plans; What they do for fun; Zodiac signs; Astrology; Current events
+  News; Weather talk; Small talk; Tattoos; Fashion; Video games; Podcasts; Social media; Each other; Compliments; Values; Bucket list
+pretend
+  Superheroes; Spider-Man; Batman; Superman; Wonder Woman; Princesses; Queen; King; Prince; Knight; Dragon; Fairy; Mermaid; Unicorn; Witch
+  Wizard; Magician; Doctors; Nurse; Veterinarian; Dentist; Teachers; Firefighters; Police; Cop; Soldier; Spy; Detective; Astronauts; Pilot
+  Pirates; Ninjas; Cowboys; Cowgirls; Dinosaurs; T-Rex; Lion; Tiger; Dog; Puppy; Cat; Kitty; Horse; Monkey; Monster; Zombie; Ghost
+  Vampire; Robot; Alien; Mom and dad; Parents; Baby; House; Chef; Cook; Waiter; Shopkeeper; Cashier; Store clerk; Mail carrier; Truck driver
+  Construction worker; Farmer; Race car driver; Singer; Pop star; Rock star; Dancer; Ballerina; Movie star; YouTuber; Athlete; Football player
+  Basketball player; Soccer player; Grown-up; Boss; President; Superhero villain; Bad guy; Jedi; Elsa; Barbie; Paw Patrol; Power Rangers; Bus driver
+rich
+  Mansion; Dream house; Beach house; Lake house; Penthouse; Second home; Vacation home; New car; Sports car; Ferrari; Lamborghini; Porsche; Tesla
+  Rolls-Royce; Bugatti; Yacht; Private jet; Helicopter; Private island; Trip around the world; World cruise; First class tickets; Designer clothes
+  Shoes; Diamonds; Rolex; Gold chain; Art; Paintings; Sports team; Ranch; Farm; Land; Horses; Racehorse; Vineyard; Restaurant; Company; Stocks
+  Bitcoin; Gold bars; Real estate; Rental properties; Apartment building; House for parents; House for mom; Cars for family; College for kids
+  Pay off mortgage; Pay off student loans; Pay off bills; Donations; Foundation; Hospital wing; Swimming pool; Tennis court; Home theater; Gym
+  Bowling alley; Arcade; Water slide; Zoo; Pet tiger; Space trip; Rocket ride; Castle; Hot tub; Chef; Butler; Maid; Bodyguard; Driver; Nothing
+garagesale
+  Old clothes; Kids' clothes; Shoes; Purses; Toys; Stuffed animals; Dolls; Action figures; Lego; Puzzles; Games; Video games; DVDs; VHS tapes
+  CDs; Cassettes; Vinyl records; Record player; Old TVs; Electronics; Stereo; Radio; Cameras; Phones; Lamps; Furniture; Chairs; Tables
+  Couches; Dressers; Desks; Bookshelves; Mirrors; Frames; Paintings; Art; Decor; Knick-knacks; Figurines; Vases; Candles; Candle holders
+  Dishes; Plates; Mugs; Glasses; Pots and pans; Kitchen appliances; Bread maker; Blender; Silverware; Tupperware; Cookbooks; Books; Magazines
+  Comic books; Baseball cards; Collectibles; Antiques; Jewelry; Costume jewelry; Watches; Tools; Power tools; Lawn mower; Garden tools; Bikes
+  Exercise equipment; Treadmill; Golf clubs; Sports equipment; Skis; Baby gear; Stroller; Crib; Car seat; Christmas decorations; Halloween decorations; Junk
+waitroom
+  Read magazines; Read a book; Read; Scroll phone; Play on phone; Text friends; Make calls; Check email; Work on laptop; Sit; Sit and wait; Nap
+  Doze off; Talk to people; Chat; Small talk; Watch the TV; Watch the fish tank; Look at the fish; Fill out paperwork; Paperwork; Sign in; Check in
+  Wait for name; Listen for name; Listen to music; Headphones; Podcasts; Stare at the wall; Stare at the clock; Watch the clock; Count tiles
+  Look at posters; Read pamphlets; Read brochures; People-watch; Observe; Eavesdrop; Complain; Ask the receptionist; Ask how long; Get annoyed
+  Drink water; Get coffee; Snack; Eat; Do homework; Do puzzles; Crossword; Sudoku; Knit; Color; Play with kids; Play with toys; Use hand sanitizer
+  Worry; Get nervous; Pray; Pace; Tap foot; Fidget; Bite nails; Sigh; Cough; Sneeze; Wear a mask; Avoid sick people; Charge phone; Use the restroom
+fear
+  Darkness; Monster under the bed; Boogeyman; Spider; Ghost; Clown; Needles; Shot; Dog; Big dogs; Thunderstorms; Lightning; Storms; Bad dreams
+  Nightmare; Doctor; Dentist; Bugs; Bees; Wasps; Snakes; Heights; Getting lost; Being lost; Being alone; Being left alone; Strangers; Kidnappers
+  Vacuum; Loud noises; Fireworks; Toilet flushing; Automatic toilets; Hand dryers; Bath; Water; Drowning; Swimming; Deep water; Sharks
+  Santa Claus; Easter Bunny; Mascots; Costumes; Masks; Dolls; Chucky; Scary movies; Zombies; Vampires; Witches; Werewolves; Aliens; Basement
+  Attic; Closet; Shadows; Haunted house; Halloween; Death; Parents dying; Fire; Fire alarm; Getting in trouble; Teachers; Principal; Bullies
+  First day of school; Tests; Rollercoasters; Escalators; Elevators; Balloons popping; Bath drain; Haircut; Mirrors; Bloody Mary; Sirens; Thunder
+gonedoes
+  Candles; Flashlights; Flashlight; Phone flashlight; Lanterns; Find candles; Go to sleep; Sleep early; Read by candlelight; Board games; Card games
+  Call the electric company; Report the outage; Check breaker box; Flip the breaker; Check the fuse box; Look outside; Check the neighbors
+  Check social media; Use phone; Save phone battery; Charge phone in the car; Power bank; Turn on generator; Start generator; Wait it out
+  Eat ice cream before it melts; Eat leftovers; Keep fridge closed; Grill; Cook on the grill; Camp stove; Order takeout; Go out to eat
+  Talk; Hang out; Tell stories; Tell ghost stories; Sing; Play guitar; Cuddle; Make out; Shadow puppets; Have a campfire; Fireplace; Build a fire
+  Get blankets; Bundle up; Open windows; Go outside; Go to a friend's; Go to a hotel; Go to the mall; Sit in the car; Listen to radio; Battery radio
+  Panic; Curse; Complain; Freak out; Unplug appliances; Reset clocks; Look at the stars; Stargaze; Clean; Nap; Meditate; Do homework by candle
+honeymoon
+  Maui; Kauai; Oahu; Big Island; Hawaiian Islands; Cancun; Cabo; Los Cabos; Tulum; Riviera Maya; Puerto Vallarta; Punta Cana; Dominican Republic
+  Aruba; St. Lucia; Antigua; Turks and Caicos; Barbados; Virgin Islands; St. Barts; Bermuda; Costa Rica; Belize; Santorini; Mykonos; Amalfi Coast
+  Positano; Capri; Venice; Rome; Florence; Tuscany; Lake Como; Sicily; Paris France; French Riviera; Provence; Spain; Barcelona; Ibiza; Mallorca
+  Portugal; Lisbon; Croatia; Switzerland; Swiss Alps; Iceland; Scotland; Ireland; London; Prague; Seychelles; Mauritius; Zanzibar; Safari
+  Kenya; South Africa; Cape Town; Morocco; Marrakech; Dubai; Thailand; Phuket; Japan; Tokyo; Kyoto; Bali Indonesia; Philippines; Palawan
+  Vietnam; Sri Lanka; New Zealand; Australia; Moorea; Cook Islands; Napa Valley; Key West; Disney World; Niagara Falls; Poconos; Cruise
+dreamvacation
+  Rest; Lounge; Lay by the pool; Swim in the ocean; Snorkel; Scuba dive; Surf; Kayak; Paddleboard; Jet ski; Parasail; Boat ride; Sail
+  Fish; Eat out; Try local food; Food tour; Shopping; Souvenir shopping; Sleep late; Nap; Take photos; Selfies; Beach; Sunbathe; Get a tan
+  Hiking; Climb mountains; Ski; Snowboard; Camp; Road trip; Visit landmarks; Explore; Explore the city; Walk around; Museums; Art galleries
+  Historic sites; Ruins; Castles; Churches; Tours; Guided tours; Bus tour; Excursions; Theme parks; Disney; Zoos; Safari; Wildlife; Whale watching
+  Spa; Massage; Yoga; Read books; Drink cocktails; Wine tasting; Brewery tours; Party; Nightclubs; Dancing; Shows; Concerts; Festivals; Gamble
+  Casino; Play golf; Play tennis; Visit family; See friends; Learn a language; Cooking class; Write postcards; Journal; Do nothing; Unplug; Romance
+marriage
+  Finances; Spending; Budget; Debt; Housework; Cleaning; Laundry; Cooking; Who cooks; Parenting; Discipline; Raising kids; Having kids
+  Mother-in-law; Family; Holidays; Where to spend holidays; Friends; Going out; Time together; Not enough time; Attention; Affection; Sex
+  Intimacy; Trust; Jealousy; Flirting; Ex; Exes; Lying; Phones; Phone use; Social media; Video games; TV; What to watch; Sports; Golf
+  Job; Working late; Career; Moving; Where to live; House; Cars; Driving; Directions; Getting lost; Being late; Plans; Vacation; Pets
+  Toilet seat; Toothpaste cap; Dishes in the sink; Thermostat; Temperature; Blankets; Snoring; Bedtime; Food; Dinner; What to eat; Where to eat
+  Politics; Religion; Drinking; Smoking; Gambling; Shopping; Clothes on the floor; Messiness; Chores; Trash; Forgetting things; Anniversaries; Birthdays
+saying
+  Ow; Owww; Ow ow ow; Ouchie; Oww; Aaah; Argh; Agh; Ugh; Oh crap; Crap; Dang it; Darn it; Damn; Dammit; Shoot; Shucks; Fudge; Sugar; Son of a
+  Son of a biscuit; Holy cow; Mother; Mother of God; Jesus; Oh my God; Oh my lord; Lord; Goodness; Good grief; Geez; Jeez; Yowch; Yow; Yeowch
+  Ay; Ay ay ay; Ay caramba; Oy; Oy vey; Nooo; Why me; Stupid table; Stupid chair; Who put that there; I'm fine; That hurt; That hurts; Oof that hurts
+  Rats; Nuts; Phooey; Blast; Bloody hell; Cripes; Crikey; Fiddlesticks; Gosh darn it; Heck; What the heck; Ack; Gah; Meep; Mamma mia; Merde
+  Cursing; Swear words; Screaming; Yelling; Groaning; Moaning; Hopping around; Crying; Silence; Nothing; Laughing; Breathe; Help me; Call 911; Ice
+nomoney
+  Clip coupons; Use coupons; Couponing; Make a budget; Budgeting; Meal prep; Pack lunch; Brown bag lunch; Cook meals; Eat at home; Store brand
+  Generic brands; Buy on sale; Sales; Clearance; Discounts; Cash back; Rewards cards; Price compare; Shop around; Bulk buying; Costco; Aldi
+  Dollar store; Thrift stores; Secondhand; Garage sales; Hand-me-downs; Borrow; Rent instead; Library; Public transit; Bus; Bike; Walk more
+  Ride share; Car pool; Cancel cable; Cut the cord; Cancel memberships; No eating out; Make coffee at home; Skip Starbucks; No takeout
+  Turn off lights; Unplug; Lower the thermostat; Shorter showers; Save water; Fix things; DIY; Cut own hair; Grow vegetables; Garden
+  Roommates; Move in with parents; Downsize; Sell stuff; Side hustle; Second job; Save change; Piggy bank; Savings account; Invest; No credit cards
+  Pay off debt; Negotiate bills; Free activities; Stay home; Staycation; Gift homemade; Regift; Skip vacations; Don't buy coffee; Envelope system
+sunscreen
+  Advil; Ibuprofen; Tylenol; Acetaminophen; Aspirin; Aleve; Bandaids; Bandages; Gauze; Medical tape; Neosporin; Antibiotic ointment; Hydrocortisone
+  Calamine; Benadryl; Allergy pills; Claritin; Zyrtec; Nasal spray; Cough drops; NyQuil; DayQuil; Robitussin; Tums; Pepto-Bismol; Imodium
+  Laxatives; Stool softener; Prescription bottles; Pill bottles; Vitamin bottles; Melatonin; Sleeping pills; Eye drops; Visine; Contact solution
+  Toothbrush; Mouthwash; Dental floss; Shaving cream; Razors; Aftershave; Cologne; Perfume; Lotion; Face cream; Sunscreen; Lip balm; Vaseline
+  Q-tips; Cotton swabs; Nail clippers; Nail file; Hairbrush; Comb; Hair ties; Bobby pins; Makeup; Mascara; Rubbing alcohol; Peroxide; Epsom salt
+  Condoms; Birth control; Pregnancy test; Tampons; Pads; Retainer; Old medicine; Expired pills; Ear plugs; Heating pad; Ice pack; Secrets
+gifts
+  Apples; Coffee mug; World's best teacher mug; Gift cards; Starbucks gift card; Amazon gift card; Target gift card; Bouquet; Flowers; Plant
+  Succulent; Chocolates; Candy jar; Cookies; Baked goods; Homemade treats; Candles; Hand lotion; Hand soap; Hand sanitizer; Bath and Body Works
+  Tote bag; Lanyard; Pens; Markers; Sharpies; School supplies; Classroom supplies; Books; Notebook; Planner; Journal; Sticky notes; Picture frame
+  Ornaments; Christmas ornament; Thank-you card; Handwritten note; Drawing; Kid's art; Poem; Photo; Wine; Coffee beans; Tea; Water bottle
+  Tumbler; Jewelry; Bracelet; Scarf; Socks; Personalized gift; Apple-themed gift; Keychain; Desk organizer; Cash; Class gift; Lunch; Spa gift certificate
+bucketlist
+  Skydive; Travel around the world; Northern lights; Swim with sharks; Swim with dolphins; Climb Everest; Climb Kilimanjaro; Hike the Appalachian Trail
+  Run a half marathon; Bungee jump; See the pyramids; Great Wall of China; Machu Picchu; Eiffel Tower; Paris; Rome; Venice; Japan; Australia
+  Safari; African safari; Hot air balloon ride; Scuba dive; Great Barrier Reef; Learn to surf; Write a book; Learn a new language; Cruise
+  Visit all 50 states; Visit every continent; Antarctica; See a volcano; See the Grand Canyon; Go to space; Zero gravity; Fly a plane; Learn to fly
+  Ride in a helicopter; Zip line; Swim in the ocean; Get married; Have kids; Buy a house; Start a business; Retire early; Become a millionaire
+  Meet a celebrity; Go to the Olympics; Go to the Super Bowl; World Cup; Concert; See a Broadway show; Get a tattoo; Run with the bulls; Tomatina
+  Sleep under the stars; Road trip across the country; Route 66; Learn an instrument; Volunteer abroad; Kiss in the rain; Disney World
+datenight
+  Popcorn machine; Butter; Movie screen; Big screen; Theater seats; Recliners; Reclining seats; Armrests; Sticky floors; Aisles; Exit signs
+  Concession stand; Candy counter; Snacks; Slushies; ICEE; Drinks; Fountain soda; Pretzels; Ticket booth; Ticket taker; Box office; Posters
+  Cardboard cutouts; Previews; Trailers; Commercials; Ads before the movie; 3D glasses; IMAX; Surround sound; Dolby; Projection booth; Dark room
+  Lights; Couples; Teens; Families; Kids; Crying babies; Talkers; Phone lights; Crowds; Lines; Bathroom; Trash; Spilled popcorn; Wrappers
+  Arcade; Claw machine; Photo booth; Bar; Beer; Wine; Restaurant; Waiters; Dinner; Date; Movie; Film; Usher with flashlight; Cleaning crew
+morningpaper
+  Newspaper; Headlines; Front page; Sports section; Sports scores; Comic strips; Funnies; Crossword; Sudoku; Advice column; Dear Abby; Obituaries
+  Business section; Stocks; Classifieds; Ads; Coupons; Weather report; Forecast; Email inbox; Texts; Messages; Group chat; Slack; Work email
+  Instagram; Facebook; Twitter; TikTok; Reddit; News app; Phone news; Calendar; To-do list; Daily planner; Agenda; Devotional; Daily devotional
+  Scripture; Bible verse; Prayer book; Quran; Torah; Meditation app; Daily quote; Book; Novel; Kindle; Cereal box; Milk carton; Coffee bag
+  Magazine; Journal; Letters; Bills; Notes; Sticky notes; Recipe; Shopping list; Wordle; Horoscope; Fortune; Blog; Newsletter; Substack; Text from mom
+birthdaywish
+  More money; Lots of money; Be rich; Win the lottery; True love; Find love; Boyfriend; Girlfriend; Husband; Wife; Marriage; Get married; Baby
+  Good health; Long life; Happiness; Joy; Peace; World peace; End hunger; Family health; Family; Friends; Pets; Puppy; Kitten; Pony; Horse
+  New car; First car; Sports car; New phone; iPhone; Video game; PlayStation; Nintendo Switch; Toys; Bike; New house; Dream house; Vacation
+  Disney trip; Trip to Paris; Travel; Good grades; Pass the test; Graduate; College acceptance; Dream job; Promotion; Raise; Success; Fame
+  Become famous; Superpowers; Fly; Magic; More wishes; Unlimited wishes; Wishes don't tell; Secret; Snow day; No school; Cake; More cake; Candy
+lostfound
+  Jacket; Coat; Hoodie; Sweatshirt; Sweater; Cardigan; Vest; Raincoat; Windbreaker; Mittens; Glove; Hat; Beanie; Baseball cap; Scarf
+  Water bottle; Hydro Flask; Lunch box; Lunch bag; Thermos; Tupperware; Backpack; Book bag; Gym bag; Gym clothes; Gym shoes; Sneakers
+  Cleats; Flip flops; Socks; Uniform; Jersey; Shorts; Pants; Swimsuit; Towel; Books; Textbooks; Library books; Notebooks; Binders; Folders
+  Pencil case; Calculator; Graphing calculator; Headphones; Earbuds; AirPods; Phone; Phone charger; Glasses; Sunglasses; Retainer; Keys
+  Wallet; ID card; Bus pass; Jewelry; Watch; Bracelet; Hair clips; Hair ties; Toys; Stuffed animal; Ball; Basketball; Skateboard; Umbrella; Instrument
+stormprep
+  Bottled water; Gallons of water; Batteries for flashlights; Extra batteries; Loaf of bread; Bread and milk; French toast supplies; Lanterns
+  Candles and matches; Matches; Lighters; Canned goods; Soup; Beans; Tuna; Peanut butter; Crackers; Chips; Junk food; Cookies; Chocolate
+  Cereal; Granola bars; Jerky; Nuts; Fruit; Bananas; Apples; Frozen pizza; Ice cream; Beer; Wine; Liquor; Coffee; Diapers; Formula; Baby food
+  Pet food; Medicine; Prescriptions; First aid kit; Toilet paper; Paper towels; Paper plates; Plastic utensils; Trash bags; Wipes; Hand sanitizer
+  Gasoline; Gas for the car; Gas cans; Propane; Charcoal; Generator fuel; Power banks; Portable chargers; Radio; Weather radio; Plywood
+  Tarps; Duct tape; Sandbags; Rock salt; Ice melt; Snow shovel; Snow blower; Blankets; Space heater; Firewood; Cash; Board games; Movies; Ice chest
+annoying
+  Talk during the movie; Talking loudly; Whisper; Commentary; Ask questions; Phones; Texting; Phone ringing; Bright screen; Take calls; Kick seats
+  Chew loudly; Slurp; Crunch popcorn; Smack lips; Smelly food; Late arrival; Laugh too loud; Laugh at the wrong time; Rustle bags; Crinkle candy wrappers
+  Spoilers; Spoil the movie; Snoring; Sleeping; Making out; Kissing; Feet on seats; Feet on the armrest; Stand up; Bathroom trips; Block the view
+  Tall people; Big hats; Sit in front; Sit in the wrong seat; Take your seat; Steal the armrest; Hog the armrest; Bring babies; Crying babies
+  Kids running; Kicking; Throwing popcorn; Leave trash; Cough; Sneeze; Smell bad; Perfume; Drunk; Yell at the screen; Sing along; Record the movie; Fight
+fridgemagnet
+  Pictures; Family photos; School photos; Kids' artwork; Drawings; Art; Shopping list; Grocery lists; To-do list; Chore chart; Calendars; Schedules
+  Sports schedule; School calendar; Menu; Lunch menu; Takeout menus; Pizza menu; Notes; Love notes; Sticky notes; Reminders; Appointment cards
+  Report card; Certificates; Awards; Coupons; Wedding invitation; Save the date; Party invitation; Birthday card; Christmas cards; Holiday cards
+  Postcards; Ultrasound picture; Baby photo; Comics; Quotes; Inspirational quotes; Poems; Bills; Phone numbers; Emergency numbers; Recipes
+  Souvenir magnets; Magnetic poetry; Letter magnets; Alphabet magnets; Whiteboard; Bottle opener; Clips; Business cards; Tickets; Concert tickets; Prayer cards
+lookfor
+  Car keys; Key fob; Cell phone; Sunglasses; Glasses; Change; Pennies; Quarters; Ink pens; Fries; Food; Old fries; Snacks; Receipts; Earring
+  Jewelry; Rings; Hair tie; Hair clips; Phone charger; Charging cable; Wallet; Credit card; Cash; Gum; Chapstick; Lip balm; Lipstick; Makeup
+  Parking ticket; Parking stub; Toll ticket; Garage ticket; Registration; Insurance card; Toll pass; Remote; Garage door opener; Coffee cup lid
+  Water bottle; Toys; Kids' toys; Pacifier; Sippy cup; Shoes; One shoe; Socks; Gloves; Hats; Umbrella; Sunglasses case; Earbuds; AirPods
+  Mask; Face mask; Hand sanitizer; Mail; Letters; Bills; Homework; Notebook; Book; Lighter; Cigarettes; Bobby pins; Watch; Mind; Way
+bedtimekids
+  Not tired; I'm not sleepy; One more episode; One more game; One more story; Another story; Five more minutes; Ten more minutes; Just one more
+  I'm thirsty; I need water; Can I have water; I'm hungry; Can I have a snack; I'm scared; There's a monster; I had a bad dream; I heard a noise
+  I have to pee; I need to go potty; Bathroom; Read me a book; Sing me a song; Tuck me in; Leave the light on; Turn on the night light
+  Can I sleep with you; Can I sleep in your bed; It's too early; It's still light out; Everybody else stays up; My friends stay up late; Not fair
+  I have homework; I forgot to tell you something; I need to tell you something; I love you; Hug; One more hug; One more kiss; Goodnight kiss
+  My tummy hurts; I don't feel good; My head hurts; I'm too hot; I'm cold; I can't find my teddy; Where's my blanket; Can I stay up for New Year's; Why
+kitchenjunk
+  Clothes that don't fit; Jeans that don't fit; Formal wear; Bridesmaid dress; Wedding dress; Treadmill; Exercise bike; Stationary bike; Weights
+  Yoga mat; Ab roller; Gym equipment; Gift card balance; Cookbook; Recipe books; Gadgets; Juicer; Bread machine; Fondue set; Waffle maker
+  Pasta maker; Ice cream maker; Slow cooker; Rice cooker; Air fryer; Panini press; Stand mixer; Food processor; Good china; Wedding china
+  Crystal glasses; Silverware set; Tupperware without lids; Plastic bags; Twist ties; Takeout menus; Soy sauce packets; Ketchup packets
+  Old phones; Old laptops; Chargers; Cords; Wires; Electronics; Remotes; Manuals; Instruction manuals; Warranties; Boxes; Shoeboxes; Old shoes
+  Candles; Decorative candles; Books never read; DVDs; CDs; VHS; Magazines; Games; Puzzles; Guitar; Piano; Instruments; Craft supplies
+  Yarn; Sewing machine; Camping gear; Tent; Skis; Golf clubs; Roller blades; Bike; Spare keys; Junk drawer; Perfume; Makeup; Lotion; Souvenirs
+overslept
+  Influenza; The flu; Common cold; Sore throat; Strep throat; Ear infection; Pink eye; Migraine; Head cold; Stomach bug; Stomach flu; Upset stomach
+  Diarrhea; Throwing up; Vomiting; Nausea; Bad back; Back injury; Injury; Broken leg; Sprained ankle; Toothache; Dentist; Surgery; Covid
+  Covid test; Sick kid; Child is sick; Daycare closed; No babysitter; Sick parent; Caring for family; Death in the family; Funeral; Bereavement
+  Personal day; Mental health; Burnout; Stress; Anxiety; Depression; Hung over; Too tired; Didn't sleep; Allergies; Asthma; Period cramps
+  Cramps; Pregnancy; Morning sickness; Doctor's appointment; Medical appointment; Car broke down; Flat tire; Snowstorm; Weather; Power outage
+  Plumbing problem; Flooded house; Pet sick; Vet appointment; Jury duty; Court; Job interview; Sports game; Concert; Vacation; Beach day; Just because
+nightout
+  Go to a party; Party; Go clubbing; Club; Bar hop; Happy hour; Drinks with friends; Dinner out; Restaurant; Takeout; Pizza night; Movie night
+  Netflix and chill; Watch a movie; Movie theater; Concert; Show; Comedy club; Karaoke; Bowling; Arcade; Pool; Darts; Trivia night; Game night
+  Board games; Poker night; Video games; Date; Hang out; Sleepover; Football game; High school football; Sports game; Basketball game; Hockey game
+  Dance; Dancing; Live music; Festival; Fair; Roller skating; Ice skating; Mini golf; Drive-in movie; Bonfire; Camping; Road trip; Weekend getaway
+  Stay in; Relax; Sleep early; Go to bed early; Pajamas; Bath; Read; Clean; Laundry; Cook dinner; Family dinner; Shabbat dinner; Church event; Work late
+coffeeshop
+  Sip coffee; Have a latte; Have tea; Sit; Hang out; Work remotely; Work on a laptop; Do homework; Study for exams; Write a paper; Write a novel
+  Read a book; Read the paper; Meet a friend; Catch up; Chat; Gossip; Date; Business meeting; Job interview; Interview; Network; Meet clients
+  Eat; Eat a muffin; Have breakfast; Have a snack; Wifi; Internet; Browse; Scroll phone; Social media; Take a picture of coffee; Instagram
+  Order; Order coffee; Order to-go; Mobile order; Pick up an order; Wait; Line; Tip the barista; Flirt with the barista; Pay; Use the bathroom
+  Charge laptop; People-watch; Watch people; Listen to music; Live music; Open mic; Poetry reading; Play chess; Play cards; Knit; Draw; Sketch
+  Journal; Think; Relax; Get warm; Get out of the rain; Kill time; Wait for someone; Pray; Bible study; Book club; Meet strangers; Rest; Daydream
+cliche
+  Ghost; Poltergeist; Spirits; Apparitions; Phantom; Specter; Cobweb; Spider webs; Spiders; Dust; Sheets on furniture; Creaky floorboards
+  Creaky stairs; Squeaky doors; Slamming doors; Doors opening by themselves; Flickering lights; Candelabra; Candlesticks; Chandelier; Fireplace
+  Paintings with moving eyes; Creepy portraits; Mirrors; Broken mirrors; Creepy dolls; Porcelain dolls; Music box; Rocking chair; Old piano; Organ
+  Skeleton; Skulls; Bones; Coffin; Crypt; Graveyard; Tombstones; Mummies; Vampire; Dracula; Werewolf; Witch; Black cat; Crows; Ravens; Owls
+  Bats in the attic; Rats; Mice; Cockroaches; Cold spots; Fog; Moaning; Screams; Footsteps; Whispers; Ouija board; Chains; Shackles; Dungeon
+  Basement; Attic; Secret room; Secret door; Hidden passage; Trap door; Bookcase door; Butler; Caretaker; Blood; Bloody handprint; Thunderstorm; Full moon
+carpacked
+  Charger; Cell phone charger; Laptop charger; Cell phone; Cables; Headphones; Earbuds; Toothpaste; Hairbrush; Comb; Razor; Shaving kit; Deodorant
+  Shampoo; Conditioner; Toiletry bag; Contact lenses; Contacts; Contact case; Retainer; Night guard; Jewellery; Earrings; Rings; Watch; Necklace
+  Sunglasses; Reading glasses; Underwear; Socks; Bathing suit; Swimsuit; Clothes in the closet; Shirts; Pants; Jacket; Coat; Hat; Belt; Tie
+  Dress shoes; Sneakers; Slippers; Flip flops; Sleepwear; Robe; Book; Kindle; Tablet; iPad; Computer; Passport; ID; Credit card; Cash; Car keys
+  Room key; Teddy bear; Stuffed animal; Blanket; Baby's toy; Pacifier; Pills; Medication; Vitamins; Hair dryer; Curling iron; Straightener; Food in fridge
+  Leftovers; Umbrella; Water bottle; Snacks; Bags; Shopping bags; Souvenirs; Gifts; Safe contents; Valuables in the safe; Dignity
+outofhand
+  Coffee; Espresso; Caffeine pills; Red Bull; Monster; 5-hour Energy; Soda; Coke; Mountain Dew; Tea; Green tea; Ice water; Cold water
+  Splash face; Wash face; Cold shower; Ice cubes; Walk; Pace; Jumping jacks; Push-ups; Run; Exercise; Fresh air; Go outside; Open windows
+  Turn down the heat; Lower the AC; Cold room; Gum; Mints; Chew ice; Snacks; Sour candy; Spicy food; Loud music; Sing; Dance; Talk to someone
+  Call someone; Play games; Video games; Watch TV; Watch YouTube; Phone; Scroll social media; Bright lights; Turn on lights; Stand up; Stand desk
+  Stretching; Yoga; Slap yourself; Pinch yourself; Bite your cheek; Pull your hair; Rub eyes; Eye drops; Take a power nap; Nap; Change tasks; Pomodoro
+footballgame
+  Cheer for the team; Root for the team; Yell; Scream; Shout; Chant; Clap; Stomp; Boo; Boo the other team; Yell at the refs; Complain about calls
+  Eat hot dogs; Eat nachos; Popcorn; Peanuts; Pretzels; Drink beer; Drink soda; Hot chocolate; Tailgating; Grill; Barbecue; Play cornhole
+  Wear jerseys; Wear team colors; Face paint; Body paint; Wave towels; Terrible towel; Foam finger; Signs; Make signs; Hold up signs; The wave
+  Sing the fight song; National anthem; Watch the halftime show; Watch the band; Watch cheerleaders; Kiss cam; Jumbotron; Get on TV; Take selfies
+  Bet on the game; Fantasy football; High-five strangers; Hug strangers; Cry; Get drunk; Fight; Rush the field; Catch a ball; Leave early; Sit in traffic
+hurtwords
+  Exam table; Paper on the exam table; Stethoscope; Blood pressure monitor; Otoscope; Reflex hammer; Tongue depressor; Thermometer; Scale; Height chart
+  Eye chart; Skeleton model; Anatomy posters; Charts; Medical charts; Computer; Files; Clipboard; Paperwork; Forms; Pens; Receptionist; Waiting room
+  Chairs; Magazines; Toys; Fish tank; Hand sanitizer; Masks; Tissues; Sink; Soap; Gloves; Needles; Shots; Vaccines; Band-aids; Cotton swabs
+  Alcohol swabs; Cotton balls; Gauze; Sharps container; Trash can; Biohazard bin; Gown; Hospital gown; Lollipops; Stickers; Prescription pad
+  Diplomas; Certificates; Doctor's coat; Lab coat; Scrubs; Nurses; Physician's assistant; Patients; Sick people; Coughing; Germs; X-ray viewer

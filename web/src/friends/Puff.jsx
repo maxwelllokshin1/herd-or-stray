@@ -2,8 +2,9 @@ import { puffUrl } from './puffs'
 import { useFriendsArt } from './art'
 import { sheetStyle, useSprites } from './sprites'
 
-// how long each frame shows: the main game's pace (FRAME_STEPS in scene/flockArt.js, at 60 a second)
-const FRAME_MS = { idle: 500, walking: 150, sniff: 233, eating: 200 }
+// how long each frame shows: the main game's pace (FRAME_STEPS in scene/flockArt.js, at
+// 60 a second), but a slower walk, to go with the slower amble across the meadow
+const FRAME_MS = { idle: 500, walking: 230, sniff: 233, eating: 200 }
 
 /**
  * A player's sheep: the game's sheep sprite with its wool in their colour

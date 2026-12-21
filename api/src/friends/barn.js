@@ -2,7 +2,8 @@
 //
 //   lobby   the host has a 4-letter code; friends join with it and a
 //           nickname, then pick a sheep colour. The host picks the rounds
-//           (5, 8 or 12), the seconds per question and the packs.
+//           (5, 8 or 12), the seconds per question, the packs and how often
+//           the wolf comes (WOLF_CHOICES).
 //   slam    the round's label (Herd or Stray) slams on screen
 //   answer  everyone types an answer before the timer runs out (it ends early
 //           once everyone has answered)
@@ -10,7 +11,9 @@
 //           each answer nobody else gave. Players can like an answer (a
 //           sheep), which also counts toward it worldwide.
 //   board   the leaderboard
-//   survival  once or twice a game, between rounds, the wolf comes:
+//   survival  between rounds, the wolf comes: the host's chance (10% down to
+//             2%) after each round in the middle of the game, and always at
+//             least once:
 //     danger    a few players are picked at random
 //     survive   they get a Stray question. A Stray score of 60 or more (the
 //               daily's scale) and they're safe, and get nothing
@@ -42,9 +45,13 @@ export const COLORS = ['white', 'cream', 'grey', 'charcoal', 'pink', 'sky', 'min
 export const REACTIONS = ['sheep'] // a like
 export const SURVIVE_AT = 60 // the Stray score that keeps you safe from the wolf
 export const WOLF_TAKES = 0.3 // of your points, if it gets you
+// the chance (in %) the wolf comes after each round in the middle of a game,
+// the host's pick (and the wolf comes at least once whatever it is)
+export const WOLF_CHOICES = [10, 8, 6, 4, 2]
+export const WOLF_DEFAULT = 10
 
 export const TIMES = {
-  slam: 2600,
+  slam: 4200, // long enough for the rule sticker to play out (RuleSticker.css)
   cooldown: 1000, // the answer box is grayed out this long, so the round is that much longer
   grace: 1500, // slack for a slow phone
   allIn: 900, // once everyone has answered, the reveal comes this soon
@@ -82,13 +89,17 @@ export const cleanNickname = (value) =>
  *   judge(promptId, text)                   -> { status: 'match', answerId, name } | { status: 'suggest', suggestion }
  *                                              | { status: 'retry', reason, why }
  *   worldCounts(promptId)                   -> { answerId: count }
+ *   answerName(answerId)                    -> the answer's name (optional)
  *   tally([{ playerId, promptId, answerId, kind }])
  *                                           -> answers given and liked add to the
  *                                              worldwide counts (kind: answer | like)
  *   store                                   -> { save(code, state), remove(code) } (optional)
  *   blocked                                 -> words a code must not spell
  */
-export function createBarns({ pickQuestions, judge, worldCounts, tally = async () => {}, store, blocked = [], now = Date.now, random = Math.random }) {
+/** A half-typed answer, shown live: one line, kept short. */
+const cleanDraft = (text) => String(text ?? '').replace(/\s+/g, ' ').trimStart().slice(0, 40)
+
+export function createBarns({ pickQuestions, judge, worldCounts, answerName = async () => null, tally = async () => {}, store, blocked = [], now = Date.now, random = Math.random }) {
   const barns = new Map()
   const waiters = new Map() // code -> Set of { playerId, done(view) }
   const dirty = new Set()
@@ -198,6 +209,8 @@ export function createBarns({ pickQuestions, judge, worldCounts, tally = async (
     const answers = {}
     for (const p of seated(barn)) answers[p.seat] = barn.answers[p.seat] ?? null
     const result = scoreRound({ label: q.label, answers, world })
+    result.world = await worldBest(world)
+    if (barn.phase !== 'answer' || barn.round !== round) return
     // seats that didn't answer this round: asleep, 0 points
     result.asleep = seated(barn)
       .filter((p) => !barn.answers[p.seat])
@@ -207,6 +220,30 @@ export function createBarns({ pickQuestions, judge, worldCounts, tally = async (
     addToWorld(seated(barn).filter((p) => barn.answers[p.seat]).map((p) => ({ playerId: p.playerId, promptId: q.promptId, answerId: barn.answers[p.seat].answerId, kind: 'answer' })))
     barn.reactions = {}
     setPhase(barn, 'reveal', TIMES.reveal(result.groups.length))
+  }
+
+  /**
+   * The world's answers to a question: the most popular (and its share, which
+   * sets how far off a flock has to be to split away) and the most unique one.
+   */
+  async function worldBest(world) {
+    const counts = Object.entries(world).map(([id, n]) => [id, Number(n)]).filter(([, n]) => n > 0)
+    const total = counts.reduce((a, [, n]) => a + n, 0)
+    if (!total) return null
+    const most = counts.reduce((a, b) => (b[1] > a[1] ? b : a))
+    const least = Math.min(...counts.map(([, n]) => n))
+    const rare = counts.filter(([, n]) => n === least)
+    const pick = rare[Math.floor(random() * rare.length)]
+    const named = async ([id, n]) => {
+      let name = null
+      try {
+        name = await answerName(id)
+      } catch (err) {
+        console.error('[barn] answer name', err.message)
+      }
+      return { name, share: n / total }
+    }
+    return { top: await named(most), rarest: await named(pick) }
   }
 
   // ---- survival: the wolf comes ----
@@ -223,6 +260,7 @@ export function createBarns({ pickQuestions, judge, worldCounts, tally = async (
         .slice(0, n)
         .map((p) => p.seat),
       answers: {},
+      drafts: {},
       openedAt: null,
       result: null,
     }
@@ -318,6 +356,9 @@ export function createBarns({ pickQuestions, judge, worldCounts, tally = async (
             picked: !!you && sv.seats.includes(you.seat),
             prompt: barn.phase === 'danger' ? null : sv.question.text,
             answered: sv.seats.filter((s) => sv.answers[s]),
+            // what the players in danger are typing, live, and what they locked in
+            drafts: barn.phase === 'survive' ? { ...(sv.drafts ?? {}) } : {},
+            said: Object.fromEntries(sv.seats.filter((s) => sv.answers[s]).map((s) => [s, sv.answers[s].name])),
             yours: you ? (sv.answers[you.seat]?.name ?? null) : null,
             ...(barn.phase === 'survive' && {
               limitMs: answerMs(barn),
@@ -358,8 +399,21 @@ export function createBarns({ pickQuestions, judge, worldCounts, tally = async (
             yours: you ? (barn.answers[you.seat]?.name ?? null) : null,
           }
         : null,
-      result: result ? { groups: result.groups, points: result.points, asleep: result.asleep ?? [], reactions } : null,
+      result: result ? { groups: result.groups, points: result.points, asleep: result.asleep ?? [], world: result.world ?? null, reactions } : null,
       awards: barn.phase === 'end' ? barn.awards : null,
+      // every round's answers, to read back at the end
+      history:
+        barn.phase === 'end'
+          ? barn.results.map((r, i) =>
+              r
+                ? {
+                    prompt: barn.questions[i]?.text ?? '',
+                    label: barn.questions[i]?.label,
+                    answers: Object.fromEntries(r.groups.flatMap((g) => g.seats.map((s) => [s, g.name]))),
+                  }
+                : null,
+            ).filter(Boolean)
+          : null,
       closed: barn.phase === 'closed' ? barn.closedReason : null,
       survival,
       taken: barn.taken ?? [],
@@ -423,7 +477,7 @@ export function createBarns({ pickQuestions, judge, worldCounts, tally = async (
         host: null,
         phase: 'lobby',
         endsAt: null,
-        options: { rounds: 8, timeSeconds: 20, packs: [...PACK_IDS] },
+        options: { rounds: 8, timeSeconds: 20, wolfChance: WOLF_DEFAULT, packs: [...PACK_IDS] },
         players: [],
         questions: [],
         round: 0,
@@ -488,7 +542,7 @@ export function createBarns({ pickQuestions, judge, worldCounts, tally = async (
       return view(barn, playerId)
     },
 
-    options({ code, playerId, rounds, timeSeconds, packs }) {
+    options({ code, playerId, rounds, timeSeconds, packs, wolfChance }) {
       const barn = find(code)
       hostOnly(barn, playerId)
       if (barn.phase !== 'lobby') throw new BarnError(409, 'The game has already started')
@@ -500,6 +554,10 @@ export function createBarns({ pickQuestions, judge, worldCounts, tally = async (
       if (timeSeconds !== undefined) {
         if (!TIME_CHOICES_S.includes(Number(timeSeconds))) throw new BarnError(400, 'Pick one of the timer lengths')
         o.timeSeconds = Number(timeSeconds)
+      }
+      if (wolfChance !== undefined) {
+        if (!WOLF_CHOICES.includes(Number(wolfChance))) throw new BarnError(400, 'Pick one of the wolf chances')
+        o.wolfChance = Number(wolfChance)
       }
       if (packs !== undefined) {
         if (!Array.isArray(packs) || !packs.every((p) => PACK_IDS.includes(p))) throw new BarnError(400, 'Unknown pack')
@@ -522,18 +580,20 @@ export function createBarns({ pickQuestions, judge, worldCounts, tally = async (
         const questions = await pickQuestions({ rounds: barn.options.rounds, packs: barn.options.packs, used: barn.used })
         if (!questions.length) throw new BarnError(503, 'No questions in those packs yet. Pick another pack!')
         if (barn.phase !== 'lobby') return view(barn, playerId)
-        // the wolf comes once (twice in a long game), after a round in the middle
-        const visits = questions.length >= 12 ? 2 : questions.length >= 4 ? 1 : 0
-        const wolfQuestions = visits
-          ? (await pickQuestions({ rounds: visits, packs: barn.options.packs, used: [...barn.used, ...questions.map((q) => q.promptId)], label: 'stray' }).catch(() => [])).filter(
+        // the wolf: after each round in the middle, the host's chance it comes,
+        // and at least once a game whatever the dice say
+        const slots = Array.from({ length: Math.max(0, questions.length - 2) }, (_, i) => i + 1)
+        const sure = slots.length ? pick(slots) : null
+        const wolfAt = slots.filter((i) => i === sure || random() * 100 < (barn.options.wolfChance ?? WOLF_DEFAULT))
+        const wolfQuestions = wolfAt.length
+          ? (await pickQuestions({ rounds: wolfAt.length, packs: barn.options.packs, used: [...barn.used, ...questions.map((q) => q.promptId)], label: 'stray' }).catch(() => [])).filter(
               (q) => !questions.some((x) => x.promptId === q.promptId),
             )
           : []
         if (barn.phase !== 'lobby') return view(barn, playerId)
         barn.wolfQuestions = wolfQuestions
-        barn.wolfAt = shuffled(Array.from({ length: Math.max(0, questions.length - 2) }, (_, i) => i + 1))
-          .slice(0, wolfQuestions.length)
-          .sort((a, b) => a - b)
+        // (fewer questions than visits: the guaranteed one keeps its place)
+        barn.wolfAt = wolfQuestions.length >= wolfAt.length ? wolfAt : [sure, ...shuffled(wolfAt.filter((i) => i !== sure))].slice(0, wolfQuestions.length).sort((a, b) => a - b)
         barn.survival = null
         barn.taken = []
         barn.questions = questions
@@ -568,6 +628,20 @@ export function createBarns({ pickQuestions, judge, worldCounts, tally = async (
       if (playing(barn).every((x) => barn.answers[x.seat])) barn.endsAt = Math.min(barn.endsAt, now() + TIMES.allIn)
       changed(barn)
       return { status: 'locked', answer: verdict.name }
+    },
+
+    /** A player in danger is typing: the others watch it live. */
+    typing({ code, playerId, text }) {
+      const barn = find(code)
+      const p = me(barn, playerId)
+      const sv = barn.survival
+      if (barn.phase !== 'survive' || !sv?.seats.includes(p.seat) || sv.answers[p.seat]) return { ok: true }
+      const draft = cleanDraft(text)
+      if ((sv.drafts ??= {})[p.seat] !== draft) {
+        sv.drafts[p.seat] = draft
+        changed(barn)
+      }
+      return { ok: true }
     },
 
     /** The host skips the rest of the reveal, the leaderboard or the wolf's visit. */

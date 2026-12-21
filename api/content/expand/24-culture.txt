@@ -1,0 +1,255 @@
+# Hand-researched answers: mythology, history, arts and famous people.
+romangod
+  Jupiter; Juno; Neptune; Pluto; Minerva; Apollo; Diana; Mars; Venus; Mercury; Vulcan; Bacchus; Ceres; Vesta; Proserpina; Cupid =amor; Janus
+  Saturn; Ops; Aurora; Sol; Luna; Fortuna; Victoria; Faunus; Flora; Pomona; Vertumnus; Terminus; Quirinus; Bellona; Fides; Concordia; Pax
+  Spes; Libertas; Pietas; Salus; Somnus; Mors; Orcus; Dis Pater; Liber; Libera; Lares; Penates; Genius; Juventas; Laverna; Silvanus; Pales
+  Portunus; Fontus; Tellus =terra; Caelus; Nox; Trivia; Hercules; Aesculapius; Mithras; Sol Invictus; Cybele =magna mater; Isis; Bona Dea
+  Carmenta; Egeria; Feronia; Furrina; Volturnus; Robigus; Consus; Angerona; Febris; Cloacina; Priapus; Romulus; Remus; Aeneas; Vejovis
+norsegod
+  Odin; Thor; Loki; Freya =freyja; Frigg; Baldur; Tyr; Heimdall; Hel; Freyr; Njord; Bragi; Idun; Sif; Skadi; Vidar; Vali; Forseti; Ullr
+  Hodur =hoder; Magni; Modi; Mimir; Ymir; Fenrir; Jormungandr =midgard serpent; Sleipnir; Hugin; Munin; Ratatoskr; Nidhogg; Surtr; Ran; Aegir
+  Valkyries =valkyrie; Brynhild; Norns; Urd; Verdandi; Skuld; Jotun =frost giants; Angrboda; Sigyn; Gerd; Nanna; Gefjon; Eir; Saga; Hermod
+  Buri; Bor; Bestla; Audhumla; Yggdrasil; Asgard; Valhalla; Ragnarok; Mjolnir; Bifrost; Midgard; Dwarves; Elves; Draugr; Kraken; Trolls
+  Fafnir; Sigurd; Beowulf; Grendel; Thrym; Utgard-Loki; Skirnir; Kvasir; Hrungnir; Garm; Hati; Skoll; Sol; Mani; Dagr; Nott; Hoenir; Lodur
+egyptgod
+  Ra =re; Osiris; Isis; Horus; Anubis; Set =seth; Thoth; Bastet; Hathor; Sekhmet; Ptah; Amun; Amun-Ra; Aten; Nut; Geb; Shu; Tefnut; Nephthys
+  Sobek; Khnum; Maat; Bes; Taweret; Khonsu; Apep =apophis; Atum; Khepri; Hapi; Min; Montu; Neith; Mut; Serqet =selket; Wadjet; Nekhbet; Meretseger
+  Seshat; Heka; Anuket; Satet; Wepwawet; Imhotep; Aker; Ammit; Apis; Babi; Hedetet; Heh; Hu; Sia; Iah; Kek; Nun; Naunet; Renenutet; Shai
+  Sopdet; Sah; Sopdu; Tatenen; Unut; Wosret; Pakhet; Mafdet; Menhit; Medjed; Mehen; Mertseger; Qetesh; Reshep; Astarte; Anat; Baal; Sphinx
+mythcreature
+  Dragon; Unicorn; Phoenix; Mermaid; Griffin; Centaur; Minotaur; Pegasus; Medusa; Gorgon; Cyclops; Hydra; Kraken; Sphinx; Werewolf; Vampire
+  Fairy; Elf; Dwarf; Gnome; Goblin; Troll; Ogre; Giant; Leprechaun; Banshee; Bigfoot =sasquatch; Yeti; Loch Ness Monster =nessie; Chupacabra
+  Basilisk; Cockatrice; Chimera; Harpy; Siren; Satyr; Faun; Nymph; Dryad; Naiad; Selkie; Kelpie; Wendigo; Thunderbird; Jackalope; Mothman
+  Kitsune; Kappa; Tengu; Oni; Tanuki; Qilin =kirin; Chinese dragon; Baku; Garuda; Naga; Rakshasa; Djinn =genie; Ifrit; Golem; Dybbuk
+  Valkyrie; Fenrir; Jormungandr; Sleipnir; Hippogriff; Manticore; Wyvern; Hellhound; Cerberus; Scylla; Charybdis; Lamia; Gargoyle; Ghoul
+  Zombie; Ghost; Poltergeist; Wraith; Lich; Imp; Pixie; Sprite; Brownie; Hobgoblin; Bogeyman; Krampus; Tooth Fairy; Will-o'-the-wisp
+  Mapinguari; Bunyip; Yowie; Taniwha; Anansi; Mokele-mbembe; El Cuco; La Llorona; Skinwalker; Jersey Devil; Ogopogo; Roc; Simurgh; Behemoth; Leviathan
+shakespeare
+  Hamlet; Macbeth; Romeo and Juliet; Othello; King Lear; A Midsummer Night's Dream; The Tempest; Twelfth Night; Much Ado About Nothing
+  The Merchant of Venice; Julius Caesar; As You Like It; The Taming of the Shrew; Antony and Cleopatra; Richard III; Henry V; Henry IV Part 1
+  Henry IV Part 2; Henry VI Part 1; Henry VI Part 2; Henry VI Part 3; Henry VIII; Richard II; King John; Coriolanus; Titus Andronicus
+  Timon of Athens; Troilus and Cressida; Measure for Measure; All's Well That Ends Well; The Winter's Tale; Cymbeline; Pericles; The Comedy of Errors
+  The Two Gentlemen of Verona; Love's Labour's Lost =loves labors lost; The Merry Wives of Windsor; The Two Noble Kinsmen; Edward III; Cardenio
+composer
+  Mozart; Beethoven; Bach; Chopin; Tchaikovsky; Vivaldi; Handel; Haydn; Brahms; Schubert; Debussy; Wagner; Verdi; Puccini; Liszt; Mendelssohn
+  Schumann; Clara Schumann; Dvorak; Grieg; Rachmaninoff; Stravinsky; Mahler; Strauss =johann strauss; Richard Strauss; Ravel; Satie; Saint-Saens
+  Bizet; Berlioz; Rossini; Paganini; Prokofiev; Shostakovich; Rimsky-Korsakov; Mussorgsky; Borodin; Sibelius; Elgar; Holst; Vaughan Williams
+  Purcell; Monteverdi; Palestrina; Hildegard of Bingen; Pachelbel; Telemann; Scarlatti; Gluck; Salieri; Offenbach; Gounod; Faure; Franck
+  Smetana; Janacek; Bartok; Kodaly; Copland; Gershwin; Bernstein; Barber; Ives; Glass =philip glass; Reich; John Adams; John Williams; Hans Zimmer
+  Ennio Morricone; Arvo Part; Gorecki; Satie; Schoenberg; Berg; Webern; Messiaen; Britten; Respighi; Albinoni; Corelli; Boccherini; Delius
+  Chaminade; Fanny Mendelssohn; Lili Boulanger; Nadia Boulanger; Villa-Lobos; Piazzolla; Ginastera; Joplin =scott joplin; Sousa; Lully; Rameau
+inventor
+  Thomas Edison =edison; Alexander Graham Bell; Nikola Tesla =tesla; Benjamin Franklin; Wright brothers; Henry Ford; Leonardo da Vinci; Galileo
+  Johannes Gutenberg; James Watt; Eli Whitney; Samuel Morse; George Washington Carver; Alfred Nobel; Marie Curie; Guglielmo Marconi; Steve Jobs
+  Tim Berners-Lee; Archimedes; Louis Pasteur; Alessandro Volta; Michael Faraday; Charles Babbage; Ada Lovelace; Hedy Lamarr; Grace Hopper
+  George Westinghouse; Elisha Otis; Isaac Singer; Cyrus McCormick; Karl Benz; Gottlieb Daimler; Rudolf Diesel; Louis Braille; John Logie Baird
+  Philo Farnsworth; Garrett Morgan; Madam C.J. Walker; Mary Anderson; Stephanie Kwolek; Josephine Cochrane; Margaret Knight; Lonnie Johnson
+  Dean Kamen; James Dyson; Elon Musk; Bill Gates; Steve Wozniak; Thomas Newcomen; Richard Arkwright; Robert Fulton; George Stephenson
+  Joseph Lister; Edward Jenner; Alexander Fleming; Willis Carrier; Percy Spencer; Wilhelm Rontgen; Hero of Alexandria; Cai Lun; Zhang Heng
+  Christiaan Huygens; Blaise Pascal; Robert Hooke; Antonie van Leeuwenhoek; Evangelista Torricelli; Joseph Swan; Hiram Maxim; Samuel Colt
+explorer
+  Christopher Columbus =columbus; Marco Polo; Ferdinand Magellan =magellan; Vasco da Gama; Lewis and Clark =lewis =clark; Amerigo Vespucci
+  Leif Erikson; Hernan Cortes; Francisco Pizarro; Ponce de Leon; Hernando de Soto; Francisco de Coronado; James Cook =captain cook
+  Henry Hudson; Jacques Cartier; Samuel de Champlain; John Cabot; Sir Francis Drake; Walter Raleigh; Ernest Shackleton; Roald Amundsen
+  Robert Falcon Scott; Robert Peary; Matthew Henson; Edmund Hillary; Tenzing Norgay; Ibn Battuta; Zheng He; Bartolomeu Dias; Pedro Cabral
+  David Livingstone; Henry Morton Stanley; Richard Burton; John Speke; Mungo Park; Abel Tasman; Vitus Bering; Fridtjof Nansen; Erik the Red
+  Sacagawea; Daniel Boone; Davy Crockett; Zebulon Pike; John Fremont; Kit Carson; Jacques Cousteau; Neil Armstrong; Yuri Gagarin
+  Amelia Earhart; Charles Lindbergh; Gertrude Bell; Isabella Bird; Ida Pfeiffer; Freya Stark; Jeanne Baret; Thor Heyerdahl; Robert Ballard
+  James Clark Ross; John Franklin; Alexander von Humboldt; Charles Darwin; Xuanzang; Faxian; Pytheas; Hanno the Navigator; Juan Sebastian Elcano
+painting
+  Mona Lisa; The Starry Night =starry night; The Last Supper; The Scream; Girl with a Pearl Earring; The Persistence of Memory; Guernica
+  The Birth of Venus; American Gothic; The Creation of Adam; Water Lilies; The Night Watch; Sunflowers; The Kiss; Las Meninas; The Garden of Earthly Delights
+  Nighthawks; Whistler's Mother; Impression, Sunrise; A Sunday Afternoon on the Island of La Grande Jatte; The Great Wave off Kanagawa =the great wave
+  Liberty Leading the People; The Raft of the Medusa; Washington Crossing the Delaware; The Arnolfini Portrait; The School of Athens
+  Primavera; The Hay Wain; The Fighting Temeraire; Wanderer above the Sea of Fog; Christina's World; Campbell's Soup Cans; Marilyn Diptych
+  The Son of Man; Les Demoiselles d'Avignon; Dogs Playing Poker; The Third of May 1808; Saturn Devouring His Son; Olympia; Luncheon on the Grass
+  Bal du moulin de la Galette; The Card Players; The Gleaners; Ophelia; The Lady of Shalott; The Two Fridas; Self-Portrait with Thorn Necklace
+  Café Terrace at Night; Bedroom in Arles; Irises; Wheatfield with Crows; Composition with Red, Blue and Yellow; No. 5, 1948; Number 1
+  The Swing; The Ambassadors; The Laughing Cavalier; Lady with an Ermine; Salvator Mundi; The Sistine Chapel ceiling; Venus of Urbino
+  Judith Slaying Holofernes; The Calling of Saint Matthew; Napoleon Crossing the Alps; The Death of Marat; Flaming June; The Blue Boy
+empire
+  Roman Empire; British Empire; Ottoman Empire; Mongol Empire; Persian Empire =achaemenid empire; Byzantine Empire; Holy Roman Empire
+  Ancient Egypt =egyptian empire; Aztec Empire; Inca Empire; Maya =mayan empire; Spanish Empire; Portuguese Empire; French Empire =napoleonic empire
+  Russian Empire; Austro-Hungarian Empire =austria-hungary; German Empire; Japanese Empire; Qing dynasty; Ming dynasty; Han dynasty; Tang dynasty
+  Mughal Empire; Maurya Empire; Gupta Empire; Mali Empire; Songhai Empire; Ghana Empire; Ethiopian Empire; Kingdom of Kush; Carthage =carthaginian empire
+  Assyrian Empire; Babylonian Empire; Akkadian Empire; Hittite Empire; Macedonian Empire =alexander's empire; Seleucid Empire; Parthian Empire
+  Sasanian Empire; Umayyad Caliphate; Abbasid Caliphate; Fatimid Caliphate; Seljuk Empire; Timurid Empire; Safavid Empire; Khmer Empire
+  Srivijaya; Majapahit; Vijayanagara Empire; Chola Empire; Benin Empire; Ashanti Empire; Zulu Empire; Kanem-Bornu; Dutch Empire; Swedish Empire
+  Carolingian Empire; Frankish Empire; Angevin Empire; Golden Horde; Yuan dynasty; Qin dynasty; Soviet Union =ussr; Third Reich; Empire of Brazil
+civilization
+  Ancient Egypt =egyptians; Ancient Greece =greeks; Ancient Rome =romans; Mesopotamia; Sumerians; Babylonians; Assyrians; Persians; Maya =mayans
+  Aztecs; Incas; Olmecs; Indus Valley =harappan; Ancient China; Phoenicians; Hittites; Minoans; Mycenaeans; Etruscans; Celts; Vikings =norse
+  Carthaginians; Akkadians; Hebrews =israelites; Nubians =kush; Axum =aksum; Zapotec; Toltecs; Teotihuacan; Moche; Nazca; Chavin; Tiwanaku
+  Norte Chico =caral; Anasazi =ancestral puebloans; Mississippians =cahokia; Hopewell; Khmer =angkor; Elamites; Hurrians; Urartu; Scythians
+  Parthians; Sassanids; Mauryans; Guptas; Shang dynasty; Zhou dynasty; Jomon; Yayoi; Great Zimbabwe; Mali; Songhai; Ghana empire; Garamantes
+  Nabataeans =petra; Lydians; Thracians; Dacians; Illyrians; Gauls; Britons; Picts; Huns; Goths; Polynesians; Rapa Nui =easter island; Mapuche
+  Ancient Israel; Philistines; Amorites; Canaanites; Hyksos; Kassites; Chaldeans; Medes; Bactria; Gandhara; Funan; Champa; Dvaravati; Sanxingdui
+famouswar
+  World War II =ww2 =second world war; World War I =ww1 =first world war; American Civil War =civil war; Revolutionary War =american revolution
+  Vietnam War; Korean War; Cold War; War of 1812; Gulf War; Iraq War; War in Afghanistan; Hundred Years' War; Wars of the Roses; Napoleonic Wars
+  Trojan War; Peloponnesian War; Punic Wars; Crusades; Thirty Years' War; Seven Years' War; Spanish Civil War; Mexican-American War
+  Spanish-American War; French and Indian War; Boer War; Crimean War; Russo-Japanese War; Franco-Prussian War; Opium Wars; Falklands War
+  Six-Day War; Yom Kippur War; Iran-Iraq War; Bosnian War; Kosovo War; Russian Civil War; Chinese Civil War; English Civil War; Taiping Rebellion
+  War of Spanish Succession; War of Austrian Succession; Anglo-Zulu War; Mongol invasions; Persian Wars =greco-persian wars; Gallic Wars
+  Russo-Ukrainian War =ukraine war; Syrian Civil War; Soviet-Afghan War; Winter War; Pacific War; Battle of Britain; Star Wars; War of the Worlds
+  Pig War; Football War; Emu War; Anglo-Zanzibar War; War of Jenkins' Ear; Toledo War; Algerian War; Irish War of Independence; Haitian Revolution
+kingqueen
+  King Arthur; Henry VIII; Elizabeth II =queen elizabeth; Queen Elizabeth I; Queen Victoria; King Charles III =charles iii; George III; George VI
+  Louis XIV =sun king; Louis XVI; Marie Antoinette; Cleopatra; Tutankhamun =king tut; Ramses II; Nefertiti; Hatshepsut; Solomon =king solomon
+  King David; Alexander the Great; Charlemagne; William the Conqueror; Richard the Lionheart; King John; Edward I; Edward VIII; Mary Queen of Scots
+  Bloody Mary =mary i; Anne Boleyn; Catherine of Aragon; Isabella of Castile; Ferdinand of Aragon; Philip II; Peter the Great; Catherine the Great
+  Ivan the Terrible; Nicholas II; Frederick the Great; Wilhelm II; Franz Joseph; Empress Sisi =elisabeth of austria; Maria Theresa; Napoleon
+  Josephine; Montezuma; Atahualpa; Pachacuti; Mansa Musa; Shaka Zulu; Haile Selassie; Kamehameha; Liliuokalani; Queen Nzinga; Queen of Sheba
+  Akbar; Shah Jahan; Ashoka; Emperor Hirohito; Puyi; Kangxi; Wu Zetian; Empress Dowager Cixi; Sejong the Great; King Harald; Canute =cnut
+  Alfred the Great; Robert the Bruce; Macbeth; Queen Margrethe; King Felipe; Queen Silvia; King Carl Gustaf; Queen Rania; King Abdullah
+  Lion King =mufasa =simba; Queen Elsa =elsa; King Triton; Queen of Hearts; Burger King; King of Pop =michael jackson; Queen Latifah; B.B. King
+partnerdance
+  Waltz; Tango; Foxtrot; Quickstep; Viennese waltz; Cha-cha =cha cha; Rumba; Samba; Paso doble; Jive; Salsa; Bachata; Merengue; Swing
+  Lindy hop; Jitterbug; East Coast swing; West Coast swing; Charleston; Balboa; Shag; Polka; Mambo; Bolero; Kizomba; Zouk; Lambada; Cumbia
+  Argentine tango; Milonga; Two-step =texas two-step; Country swing; Square dance; Contra dance; Ballroom; Hustle; Disco; Rock and roll
+  Boogie-woogie; Lindy; Blues dance; Fusion; Forro; Quadrille; Minuet; Gavotte; Mazurka; Polonaise; Schottische; Cotillion; Reel
+  Dirty dancing; Slow dance; Prom dance; Wedding first dance; Ballet pas de deux =pas de deux; Ice dancing; Kizomba fusion; Semba; Sevillanas
+musical
+  Hamilton; Wicked; The Phantom of the Opera =phantom; Les Miserables =les mis; Cats; Chicago; The Lion King; Rent; Hairspray; Grease
+  West Side Story; The Sound of Music; Mamma Mia!; Dear Evan Hansen; The Book of Mormon; Cabaret; Annie; Oklahoma!; Fiddler on the Roof
+  Into the Woods; Sweeney Todd; Little Shop of Horrors; Jersey Boys; Beauty and the Beast; Aladdin; Frozen; Mean Girls; Six; Hadestown
+  Come From Away; Moulin Rouge!; Kinky Boots; Waitress; Dreamgirls; A Chorus Line; Evita; Jesus Christ Superstar; Joseph and the Amazing Technicolor Dreamcoat
+  Hello, Dolly!; My Fair Lady; The King and I; South Pacific; Carousel; Guys and Dolls; Anything Goes; Kiss Me, Kate; Show Boat; Gypsy
+  Funny Girl; Mary Poppins; Matilda; Newsies; Spring Awakening; Next to Normal; In the Heights; Heathers; Beetlejuice; Shrek the Musical
+  Legally Blonde; Avenue Q; Spamalot; The Producers; Company; Follies; Sunday in the Park with George; A Little Night Music; Pippin; Godspell
+  Hair; The Rocky Horror Show; Miss Saigon; Starlight Express; Aida; Tarzan; The Music Man; 42nd Street; Bye Bye Birdie; Once; Fun Home
+  Kimberly Akimbo; & Juliet; MJ the Musical; Back to the Future; Harry Potter and the Cursed Child; Mrs. Doubtfire; Tina; Suffs; The Outsiders
+boyband
+  Backstreet Boys; NSYNC =*nsync; One Direction; BTS; New Kids on the Block; Boyz II Men; Jonas Brothers; The Jackson 5; Spice Girls
+  Destiny's Child; Take That; Westlife; Boyzone; 98 Degrees; O-Town; Hanson; Big Time Rush; The Wanted; 5 Seconds of Summer; Blackpink
+  Twice; Stray Kids; Seventeen; EXO; Big Bang; Super Junior; NewJeans; Girls' Generation; Red Velvet; Aespa; Le Sserafim; ATEEZ; Enhypen
+  TXT =tomorrow x together; Monsta X; Got7; SHINee; Little Mix; Girls Aloud; Sugababes; All Saints; Atomic Kitten; Fifth Harmony; TLC; En Vogue
+  Pussycat Dolls; Wham!; Duran Duran; New Edition; Menudo; The Monkees; The Osmonds; The Bee Gees; ABBA; Bananarama; S Club 7; Steps
+  Blue; East 17; Five; A1; Busted; McFly; JLS; Union J; PrettyMuch; CNCO; Why Don't We; In Real Life; Brockhampton; Arashi; SMAP; Kanjani Eight
+  Jackson Five; The Supremes; The Ronettes; Wilson Phillips; Sweet Sensation; Bell Biv DeVoe; Color Me Badd; Dru Hill; Jagged Edge
+sportslegend
+  Michael Jordan; Babe Ruth; Muhammad Ali; Pele; Serena Williams; Tom Brady; Wayne Gretzky; Usain Bolt; Michael Phelps; LeBron James
+  Kobe Bryant; Tiger Woods; Lionel Messi; Cristiano Ronaldo; Diego Maradona; Roger Federer; Rafael Nadal; Novak Djokovic; Simone Biles
+  Jackie Robinson; Jesse Owens; Jim Thorpe; Carl Lewis; Florence Griffith Joyner =flo jo; Jackie Joyner-Kersee; Nadia Comaneci; Mark Spitz
+  Babe Didrikson Zaharias; Billie Jean King; Martina Navratilova; Steffi Graf; Venus Williams; Arthur Ashe; Bjorn Borg; John McEnroe; Pete Sampras
+  Andre Agassi; Jack Nicklaus; Arnold Palmer; Ben Hogan; Magic Johnson; Larry Bird; Kareem Abdul-Jabbar; Wilt Chamberlain; Bill Russell
+  Shaquille O'Neal; Stephen Curry; Tim Duncan; Hank Aaron; Willie Mays; Lou Gehrig; Ted Williams; Mickey Mantle; Joe DiMaggio; Roberto Clemente
+  Derek Jeter; Jim Brown; Walter Payton; Jerry Rice; Joe Montana; Peyton Manning; Barry Sanders; Bobby Orr; Mario Lemieux; Gordie Howe
+  Sidney Crosby; Alex Ovechkin; Mike Tyson; Sugar Ray Robinson; Joe Louis; Rocky Marciano; Floyd Mayweather; Manny Pacquiao; Johan Cruyff
+  Franz Beckenbauer; Zinedine Zidane; Ronaldo Nazario; Ronaldinho; Mia Hamm; Abby Wambach; Megan Rapinoe; Marta; Sachin Tendulkar; Don Bradman
+  Ayrton Senna; Michael Schumacher; Lewis Hamilton; Dale Earnhardt; Richard Petty; Secretariat; Eddy Merckx; Lance Armstrong; Eliud Kipchoge
+  Shohei Ohtani; Caitlin Clark; Katie Ledecky; Allyson Felix; Greg Louganis; Bruce Lee; Ronda Rousey; Kelly Slater; Tony Hawk; Shaun White
+painter
+  Leonardo da Vinci; Michelangelo; Vincent van Gogh =van gogh; Pablo Picasso =picasso; Claude Monet =monet; Rembrandt; Salvador Dali =dali
+  Frida Kahlo; Andy Warhol; Georgia O'Keeffe; Jackson Pollock; Raphael; Botticelli; Caravaggio; Titian; Vermeer; Edvard Munch; Gustav Klimt =Klimt
+  Henri Matisse =Matisse; Paul Cezanne =Cezanne; Edgar Degas =Degas; Pierre-Auguste Renoir =Renoir; Edouard Manet; Paul Gauguin; Georges Seurat =Seurat; Henri de Toulouse-Lautrec
+  Mary Cassatt; Berthe Morisot; Camille Pissarro; Wassily Kandinsky =Kandinsky; Piet Mondrian; Joan Miro; Marc Chagall; Rene Magritte =Magritte; Edward Hopper
+  Grant Wood; Norman Rockwell; Winslow Homer; John Singer Sargent; James Whistler; Andrew Wyeth; Mark Rothko; Willem de Kooning; Roy Lichtenstein
+  Keith Haring; Jean-Michel Basquiat =Basquiat; David Hockney; Francis Bacon; Lucian Freud; J.M.W. Turner =turner; John Constable; William Blake
+  Francisco Goya; Diego Velazquez; El Greco; Peter Paul Rubens; Anthony van Dyck; Jan van Eyck; Hieronymus Bosch; Pieter Bruegel; Albrecht Durer
+  Hans Holbein; Giotto; Donatello; Tintoretto; Artemisia Gentileschi; Eugene Delacroix; Jacques-Louis David; Ingres; Caspar David Friedrich
+  Hokusai; Hiroshige; Diego Rivera; Fernando Botero; Bob Ross; Thomas Kinkade; Banksy; Yayoi Kusama; Gerhard Richter; Egon Schiele; Paul Klee
+  Amedeo Modigliani; Kazimir Malevich; Tamara de Lempicka; Henri Rousseau; Marcel Duchamp; Joan Mitchell; Helen Frankenthaler; Kerry James Marshall
+poet
+  William Shakespeare; Emily Dickinson; Robert Frost; Edgar Allan Poe; Walt Whitman; Maya Angelou; Langston Hughes; William Wordsworth
+  John Keats; Percy Bysshe Shelley; Lord Byron; Samuel Taylor Coleridge; William Blake; Robert Burns; T.S. Eliot; Sylvia Plath; Shel Silverstein
+  Dr. Seuss; Homer; Virgil; Ovid; Dante; Petrarch; Rumi; Hafez; Omar Khayyam; Rabindranath Tagore; Pablo Neruda; Federico Garcia Lorca
+  Octavio Paz; Gabriela Mistral; Rainer Maria Rilke; Goethe; Heinrich Heine; Charles Baudelaire; Arthur Rimbaud; Paul Verlaine; Victor Hugo
+  Alexander Pushkin; Anna Akhmatova; Basho; Li Bai; Du Fu; Sappho; Geoffrey Chaucer; John Milton; John Donne; Alexander Pope; Alfred Tennyson
+  Elizabeth Barrett Browning; Robert Browning; Christina Rossetti; Rudyard Kipling; W.B. Yeats; Dylan Thomas; Seamus Heaney; W.H. Auden; Ted Hughes
+  Philip Larkin; Wilfred Owen; Ezra Pound; E.E. Cummings; Wallace Stevens; William Carlos Williams; Carl Sandburg; Gwendolyn Brooks; Rita Dove
+  Amanda Gorman; Rupi Kaur; Mary Oliver; Billy Collins; Allen Ginsberg; Jack Kerouac; Charles Bukowski; Anne Sexton; Elizabeth Bishop
+  Henry Wadsworth Longfellow; Ralph Waldo Emerson; Paul Laurence Dunbar; Audre Lorde; Nikki Giovanni; Ocean Vuong; Joy Harjo; Louise Gluck
+philosopher
+  Socrates; Plato; Aristotle; Confucius; Lao Tzu =laozi; Buddha; Descartes; Immanuel Kant =kant; Friedrich Nietzsche =nietzsche; Karl Marx
+  John Locke; Thomas Hobbes; Jean-Jacques Rousseau; Voltaire; David Hume; Machiavelli; Thomas Aquinas; Saint Augustine; Spinoza; Leibniz
+  Hegel; Kierkegaard; Schopenhauer; Jean-Paul Sartre; Simone de Beauvoir; Albert Camus; Michel Foucault; Jacques Derrida; Wittgenstein
+  Bertrand Russell; John Stuart Mill; Jeremy Bentham; Adam Smith; Francis Bacon; Pythagoras; Heraclitus; Parmenides; Zeno; Diogenes; Epicurus
+  Seneca; Marcus Aurelius; Epictetus; Cicero; Plotinus; Hypatia; Avicenna =ibn sina; Averroes =ibn rushd; Al-Farabi; Maimonides; Mencius
+  Zhuangzi; Mozi; Sun Tzu; Nagarjuna; Shankara; Chanakya; Thoreau; Emerson; William James; John Dewey; Hannah Arendt; Martin Heidegger
+  Edmund Husserl; Karl Popper; Thomas Kuhn; John Rawls; Robert Nozick; Noam Chomsky; Slavoj Zizek; Judith Butler; Peter Singer; Ayn Rand
+  Mary Wollstonecraft; Montesquieu; Thomas Paine; Erasmus; Thomas More; Pascal; Sartre; Zeno of Citium; Anaximander; Thales; Democritus
+worldfamous
+  Abraham Lincoln; George Washington; Napoleon; Julius Caesar; Cleopatra; Albert Einstein; Isaac Newton; Leonardo da Vinci; Shakespeare
+  Martin Luther King Jr.; Gandhi; Nelson Mandela; Winston Churchill; Joan of Arc; Christopher Columbus; Marie Curie; Galileo; Charles Darwin
+  Mozart; Beethoven; Queen Victoria; Henry VIII; Elizabeth I; Alexander the Great; Genghis Khan; Confucius; Buddha; Jesus; Muhammad; Moses
+  Socrates; Plato; Aristotle; Marco Polo; Ben Franklin; Thomas Jefferson; Thomas Edison; Nikola Tesla; Florence Nightingale; Harriet Tubman
+  Rosa Parks; Frederick Douglass; Susan B. Anthony; Amelia Earhart; Anne Frank; Helen Keller; Mother Teresa; Pocahontas; Sacagawea; Hannibal
+  Attila the Hun; Charlemagne; Karl Marx; Lenin; Stalin; Mao Zedong; Fidel Castro; Che Guevara; JFK =john f kennedy; FDR =franklin roosevelt
+  Theodore Roosevelt; Eleanor Roosevelt; Princess Diana; Elvis Presley; Michael Jackson; Marilyn Monroe; Charlie Chaplin; Walt Disney
+  Pablo Picasso; Vincent van Gogh; Michelangelo; Sigmund Freud; Copernicus; Archimedes; Hippocrates; Pythagoras; Ramses II; Tutankhamun
+  Nefertiti; Montezuma; Simon Bolivar; Peter the Great; Catherine the Great; Rasputin; Marie Antoinette; Louis XIV; Paul Revere; Davy Crockett
+scientist
+  Albert Einstein; Isaac Newton; Marie Curie; Charles Darwin; Galileo; Nikola Tesla; Stephen Hawking; Thomas Edison; Louis Pasteur; Copernicus
+  Johannes Kepler; Michael Faraday; James Clerk Maxwell; Niels Bohr; Werner Heisenberg; Erwin Schrodinger; Max Planck; Richard Feynman
+  Enrico Fermi; J. Robert Oppenheimer; Ernest Rutherford; J.J. Thomson; Dmitri Mendeleev; Antoine Lavoisier; Robert Boyle; John Dalton
+  Gregor Mendel; Rosalind Franklin; James Watson; Francis Crick; Alexander Fleming; Edward Jenner; Jonas Salk; Carl Linnaeus; Alfred Wegener
+  Edwin Hubble; Carl Sagan; Neil deGrasse Tyson; Jane Goodall; Rachel Carson; Dian Fossey; Barbara McClintock; Lise Meitner; Ada Lovelace
+  Alan Turing; Katherine Johnson; Grace Hopper; Tim Berners-Lee; Archimedes; Aristotle; Pythagoras; Euclid; Hippocrates; Galen; Avicenna
+  Al-Khwarizmi; Ibn al-Haytham; Tycho Brahe; Robert Hooke; Antonie van Leeuwenhoek; Benjamin Franklin; George Washington Carver; Gregor Mendel
+  Paul Dirac; Wolfgang Pauli; Max Born; Linus Pauling; Dorothy Hodgkin; Chien-Shiung Wu; Vera Rubin; Jocelyn Bell Burnell; Peter Higgs
+  Bill Nye; Jennifer Doudna; Emmanuelle Charpentier; Tu Youyou; Srinivasa Ramanujan; C.V. Raman; A.P.J. Abdul Kalam; Sigmund Freud; Ivan Pavlov
+author
+  J.K. Rowling; Stephen King; Mark Twain; Charles Dickens; Jane Austen; Ernest Hemingway; F. Scott Fitzgerald; George Orwell; J.R.R. Tolkien
+  C.S. Lewis; Agatha Christie; Roald Dahl; Dr. Seuss; Harper Lee; John Steinbeck; Leo Tolstoy; Fyodor Dostoevsky; Victor Hugo; Toni Morrison
+  Maya Angelou; Virginia Woolf; Mary Shelley; Bram Stoker; Edgar Allan Poe; Herman Melville; Nathaniel Hawthorne; Louisa May Alcott; Emily Bronte
+  Charlotte Bronte; George Eliot; Oscar Wilde; James Joyce; Franz Kafka; Gabriel Garcia Marquez; Isabel Allende; Jorge Luis Borges; Haruki Murakami
+  Margaret Atwood; Kurt Vonnegut; Ray Bradbury; Isaac Asimov; Philip K. Dick; Ursula K. Le Guin; Frank Herbert; Douglas Adams; Terry Pratchett
+  Neil Gaiman; George R.R. Martin; Suzanne Collins; Rick Riordan; Stephenie Meyer; John Green; Dan Brown; James Patterson; John Grisham
+  Nora Roberts; Danielle Steel; Colleen Hoover; Sally Rooney; Khaled Hosseini; Chimamanda Ngozi Adichie; Chinua Achebe; Salman Rushdie
+  Kazuo Ishiguro; Ian McEwan; Zadie Smith; Cormac McCarthy; Toni Morrison; Alice Walker; Zora Neale Hurston; James Baldwin; Ralph Ellison
+  Jack London; Jules Verne; H.G. Wells; Alexandre Dumas; Miguel de Cervantes; Homer; Dante; Goethe; Anton Chekhov; Beverly Cleary; Judy Blume
+  E.B. White; Lewis Carroll; Beatrix Potter; A.A. Milne; L. Frank Baum; Arthur Conan Doyle; Ian Fleming; Tom Clancy; Michael Crichton; Anne Rice
+famouswoman
+  Marie Curie; Rosalind Franklin; Ada Lovelace; Amelia Earhart; Jane Goodall; Sally Ride; Katherine Johnson; Grace Hopper; Hedy Lamarr
+  Mae Jemison; Valentina Tereshkova; Rachel Carson; Dian Fossey; Barbara McClintock; Lise Meitner; Florence Nightingale; Clara Barton
+  Elizabeth Blackwell; Dorothy Hodgkin; Chien-Shiung Wu; Vera Rubin; Henrietta Leavitt; Annie Jump Cannon; Cecilia Payne-Gaposchkin
+  Emmy Noether; Hypatia; Sophie Germain; Mary Anning; Caroline Herschel; Maria Mitchell; Gertrude Elion; Rita Levi-Montalcini; Tu Youyou
+  Jennifer Doudna; Emmanuelle Charpentier; Frances Arnold; Donna Strickland; Andrea Ghez; Jocelyn Bell Burnell; Margaret Hamilton
+  Dorothy Vaughan; Mary Jackson; Stephanie Kwolek; Josephine Cochrane; Mary Anderson; Margaret Knight; Madam C.J. Walker; Patricia Bath
+  Marie Van Brittan Brown; Bette Nesmith Graham; Ruth Wakefield; Beulah Louise Henry; Sacagawea; Isabella Bird; Gertrude Bell; Freya Stark
+  Nellie Bly; Bessie Coleman; Junko Tabei; Sylvia Earle; Kathryn Sullivan; Peggy Whitson; Christina Koch; Eileen Collins; Ann Bancroft; Jeanne Baret
+nickname
+  The King =elvis; The King of Pop =michael jackson; The Greatest =muhammad ali; The Great One =wayne gretzky; Air Jordan =his airness; The Boss =bruce springsteen
+  Queen Bey =beyonce; Ol' Blue Eyes =frank sinatra; The Iron Lady =margaret thatcher; Honest Abe =abraham lincoln; Babe =babe ruth; The Bambino
+  The Sultan of Swat; Magic =magic johnson; Shaq =shaquille o'neal; King James =lebron; The Black Mamba =kobe; Tiger =tiger woods; Lightning Bolt =usain bolt
+  The Fresh Prince =will smith; Slim Shady =eminem; The Material Girl =madonna; The Queen of Soul =aretha franklin; The Godfather of Soul =james brown
+  The Rock =dwayne johnson; Stone Cold; Hulk Hogan; The Iron Duke =wellington; The Little Corporal =napoleon; Old Hickory =andrew jackson
+  Ike =eisenhower; JFK; FDR; Teddy =teddy roosevelt; Dubya =george w bush; Slick Willie =bill clinton; The Gipper =ronald reagan; Tricky Dick =nixon
+  The Maid of Orleans =joan of arc; The Lady with the Lamp =florence nightingale; Bloody Mary; The Virgin Queen; The Sun King; Lionheart
+  The Red Baron; Buffalo Bill; Billy the Kid; Calamity Jane; Wild Bill Hickok; Scarface =al capone; Lady Day =billie holiday; Satchmo =louis armstrong
+  The Chairman of the Board; Mr. October =reggie jackson; The Mailman =karl malone; Big Papi =david ortiz; CR7 =cristiano ronaldo; La Pulga =messi
+  Golden Bear =jack nicklaus; The Refrigerator =william perry; Prime Time =deion sanders; Sweetness =walter payton; The Splendid Splinter; The Iron Horse =lou gehrig
+  The Hoff; J.Lo =jennifer lopez; RiRi =rihanna; Gaga =lady gaga; T-Swift =taylor swift; Biebs; Bennifer; Brangelina; Diddy; Hova =jay-z; Yeezy =kanye
+firstnamesinger
+  Madonna; Cher; Adele; Rihanna; Prince; Beyonce; Shakira; Drake; Sting; Bono; Elvis; Usher; Brandy; Monica; Ciara; Aaliyah; Selena; Sade
+  Bjork; Enya; Seal; Lizzo; Lorde; Halsey; Sia; Pink =p!nk; Kesha; Rosalia; Anitta; Ozuna; Maluma; Shakira; Rauw; Tiesto; Moby; Avicii; Fergie
+  Shaggy; Pitbull; Eminem; Nelly; Akon; Ne-Yo; Tyga; Future; Logic; Khalid; Kehlani; Jhene; Normani; Tinashe; Dua =dua lipa
+  Olivia =olivia rodrigo; Ariana =ariana grande; Taylor =taylor swift; Billie =billie eilish; Britney =britney spears; Christina =christina aguilera
+  Mariah =mariah carey; Whitney =whitney houston; Janet =janet jackson; Michael =michael jackson; Celine =celine dion; Dolly =dolly parton
+  Reba =reba mcentire; Shania =shania twain; Selena Gomez; Demi =demi lovato; Miley =miley cyrus; Justin =justin bieber; Harry =harry styles
+  Zayn; Niall; Liam; Louis; Bruno =bruno mars; Ed =ed sheeran; Elton =elton john; Freddie =freddie mercury; Ozzy =ozzy osbourne; Bowie
+  Rosalia; Yuna; Shakira; Charli =charli xcx; Raye; Bebe; Tate =tate mcrae; SZA; Doja =doja cat; Chappell; Sabrina =sabrina carpenter; Tones and I
+uspresident
+  George Washington; John Adams; Thomas Jefferson; James Madison; James Monroe; John Quincy Adams; Andrew Jackson; Martin Van Buren
+  William Henry Harrison; John Tyler; James K. Polk; Zachary Taylor; Millard Fillmore; Franklin Pierce; James Buchanan; Abraham Lincoln
+  Andrew Johnson; Ulysses S. Grant; Rutherford B. Hayes; James Garfield; Chester A. Arthur; Grover Cleveland; Benjamin Harrison; William McKinley
+  Theodore Roosevelt; William Howard Taft; Woodrow Wilson; Warren G. Harding; Calvin Coolidge; Herbert Hoover; Franklin D. Roosevelt; Harry S. Truman
+  Dwight D. Eisenhower; John F. Kennedy; Lyndon B. Johnson; Richard Nixon; Gerald Ford; Jimmy Carter; Ronald Reagan; George H.W. Bush
+  Bill Clinton; George W. Bush; Barack Obama; Donald Trump; Joe Biden
+famouspresident
+  George Washington; John Adams; Thomas Jefferson; James Madison; James Monroe; John Quincy Adams; Andrew Jackson; Martin Van Buren
+  William Henry Harrison; John Tyler; James K. Polk; Zachary Taylor; Millard Fillmore; Franklin Pierce; James Buchanan; Abraham Lincoln
+  Andrew Johnson; Ulysses S. Grant; Rutherford B. Hayes; James Garfield; Chester A. Arthur; Grover Cleveland; Benjamin Harrison; William McKinley
+  Theodore Roosevelt; William Howard Taft; Woodrow Wilson; Warren G. Harding; Calvin Coolidge; Herbert Hoover; Franklin D. Roosevelt; Harry S. Truman
+  Dwight D. Eisenhower; John F. Kennedy; Lyndon B. Johnson; Richard Nixon; Gerald Ford; Jimmy Carter; Ronald Reagan; George H.W. Bush
+  Bill Clinton; George W. Bush; Barack Obama; Donald Trump; Joe Biden
+wrestling
+  Hulk Hogan; The Rock =dwayne johnson; Stone Cold Steve Austin =stone cold; John Cena; The Undertaker; Ric Flair; Andre the Giant; Randy Savage =macho man
+  Shawn Michaels; Bret Hart; Triple H; Kane; Mick Foley =mankind; Roddy Piper; Ultimate Warrior; Jake the Snake Roberts; Dusty Rhodes; Cody Rhodes
+  Roman Reigns; Seth Rollins; Dean Ambrose =jon moxley; Brock Lesnar; Batista; Edge; Christian; Chris Jericho; Kurt Angle; Eddie Guerrero; Rey Mysterio
+  CM Punk; Daniel Bryan =bryan danielson; AJ Styles; Kevin Owens; Sami Zayn; Finn Balor; Becky Lynch; Charlotte Flair; Sasha Banks =mercedes mone
+  Bayley; Ronda Rousey; Trish Stratus; Lita; Chyna; Sable; Bianca Belair; Rhea Ripley; Asuka; Liv Morgan; Jey Uso; Jimmy Uso; The Usos; Big E
+  Kofi Kingston; Xavier Woods; The New Day; Booker T; Goldberg; Sting; Kevin Nash; Scott Hall =razor ramon; Diesel; X-Pac; The Big Show
+  Mark Henry; Rikishi; Yokozuna; Ted DiBiase; Hacksaw Jim Duggan; Junkyard Dog; Bruno Sammartino; Gorgeous George; Jerry Lawler; Ricky Steamboat
+  Kenny Omega; Kazuchika Okada; Gunther; LA Knight; Drew McIntyre; Sheamus; Bobby Lashley; Logan Paul; Bad Bunny; MJF; Orange Cassidy; Jade Cargill

@@ -304,7 +304,7 @@
 
 /* ---- the reveal: who said what ---- */
 .barn-reveal {
-  max-height: 58dvh;
+  max-height: 48dvh;
   overflow-y: auto;
 }
 
@@ -339,8 +339,55 @@
   to { opacity: 1; transform: none; }
 }
 
+.barn-groups li.is-good {
+  background: #e6f7e4;
+  box-shadow: inset 4px 0 0 #2f8a3a;
+}
+
 .barn-groups li.is-wolf {
   background: #f1e4fa;
+  box-shadow: inset 4px 0 0 #7b4bb0;
+}
+
+.barn-groups li.is-bad {
+  background: #fde8e2;
+  box-shadow: inset 4px 0 0 #b0301a;
+}
+
+.barn-tag--good {
+  background: #9fe2ba;
+  color: #2a1d3a;
+}
+
+.barn-tag--bad {
+  background: #e84a2e;
+  color: #fff6d8;
+}
+
+.barn-verdict {
+  width: 100%;
+  margin: 0 0 8px;
+  padding: 6px 8px;
+  border: 3px solid #2a1d3a;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  text-align: left;
+  animation: group-in 0.3s steps(4) both;
+}
+
+.barn-verdict.is-good {
+  background: #e6f7e4;
+  color: #1f5e28;
+}
+
+.barn-verdict.is-bad {
+  background: #fde8e2;
+  color: #8a2312;
+}
+
+.barn-reveal .barn-groups {
+  max-height: 30vh;
+  overflow-y: auto;
 }
 
 .barn-group__head {
@@ -607,7 +654,18 @@
 .barn-pickers {
   display: flex;
   justify-content: center;
-  gap: 24px;
+  gap: 16px;
+}
+
+.barn-pickers .picker__frame {
+  width: 5.2em;
+}
+
+.barn-pickers__note {
+  margin: -4px 0 0;
+  font-size: 0.72rem;
+  opacity: 0.75;
+  text-align: center;
 }
 
 /* a scroll wheel (ScrollPicker.jsx): three values showing, the middle one picked */
@@ -999,6 +1057,267 @@
 @media (prefers-reduced-motion: reduce) {
   .barn-pop,
   .barn-danger__title {
+    animation: none;
+  }
+}
+
+/* ---- smaller cards: the meadow (and everyone's sheep) shows around them ---- */
+.barn > .daily-card,
+.barn > .daily__top,
+.barn .barn-modal__card {
+  width: min(400px, 90%);
+}
+
+.barn > .daily-card,
+.barn .barn-modal__card {
+  padding: 12px;
+  gap: 8px;
+}
+
+.barn .daily-card__prompt {
+  font-size: 1.2rem;
+}
+
+.barn .daily__title {
+  font-size: 1.6rem;
+}
+
+.barn-slam__label {
+  font-size: clamp(2.4rem, 11vw, 5.5rem);
+}
+
+@media (max-width: 600px) {
+  .barn > .daily-card,
+  .barn .barn-modal__card {
+    padding: 10px;
+    gap: 6px;
+  }
+  .barn .daily-card__prompt {
+    font-size: 1.05rem;
+  }
+  /* on a phone every card stays in the same place, up top under the title,
+     instead of moving to the middle (the slam) or the bottom (the scores,
+     the wolf); the sheep keep out from under it wherever it is */
+  .barn--low > .daily-card,
+  .barn-slam {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+}
+
+/* ---- Customize: the sheep you've picked, big, walking on the spot ---- */
+.barn-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 2px 0 10px;
+}
+
+.barn-preview__pen {
+  display: grid;
+  place-items: center;
+  width: 92px;
+  height: 72px;
+  border: 3px solid #2a1d3a;
+  background:
+    linear-gradient(#4cbc2c, #4cbc2c) bottom / 100% 14px no-repeat,
+    #a3d2f6;
+  box-shadow: inset 0 -14px 0 #3c9a23, 0 4px 0 #2a1d3a;
+}
+
+.screen .barn-preview .puff,
+.barn .barn-preview .puff {
+  width: 66px;
+  margin-top: 8px;
+  animation: barn-preview-in 0.3s steps(3) both;
+}
+
+@keyframes barn-preview-in {
+  from { transform: scale(0.5) translateY(6px); }
+  to { transform: none; }
+}
+
+.barn-preview__name {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.2;
+}
+
+.barn-preview__name small {
+  font-size: 0.75rem;
+  opacity: 0.75;
+}
+
+.barn-preview__name strong {
+  font-size: 1.3rem;
+}
+
+.screen .barn-colors button {
+  gap: 2px;
+}
+
+.barn-colors__name {
+  font-size: 0.55rem;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .barn-preview .puff {
+    animation: none;
+  }
+}
+
+/* ---- Customize on a phone: bigger words, four sheep a row ---- */
+@media (max-width: 600px) {
+  .barn-colors {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .barn-colors__name {
+    font-size: 0.75rem;
+  }
+  .barn-modal__card legend,
+  .barn .picker__label {
+    font-size: 0.95rem;
+  }
+  .barn-preview__name small {
+    font-size: 0.9rem;
+  }
+  .barn-preview__name strong {
+    font-size: 1.5rem;
+  }
+  .barn-pickers__note,
+  .barn-rules {
+    font-size: 0.85rem;
+  }
+}
+
+/* ---- survival: what the ones in danger are typing, live ---- */
+.barn-live {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.barn-live li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  border: 3px solid #2a1d3a;
+  background: #fff6d8;
+}
+
+.barn-live .puff {
+  width: 28px;
+  flex: none;
+}
+
+.barn-live__who {
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+.barn-live__text {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  font-weight: bold;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.barn-live__text.is-typing::after {
+  content: '';
+  display: inline-block;
+  width: 0.45em;
+  height: 0.9em;
+  margin-left: 2px;
+  vertical-align: -0.1em;
+  background: #2a1d3a;
+  animation: barn-caret 0.9s steps(1) infinite;
+}
+
+.barn-live li.is-in {
+  background: #e6f7e4;
+  color: #2f8a3a;
+}
+
+@keyframes barn-caret {
+  50% { opacity: 0; }
+}
+
+/* ---- the end: everyone's answers, round by round ---- */
+.barn-answers {
+  width: 100%;
+  border: 3px solid #2a1d3a;
+  background: #fffbe8;
+}
+
+.barn-answers summary {
+  padding: 6px 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.barn-answers > ol {
+  display: grid;
+  gap: 10px;
+  max-height: 40vh;
+  margin: 0;
+  padding: 0 10px 10px;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.barn-answers__prompt {
+  margin: 0 0 4px;
+  font-size: 0.85rem;
+}
+
+.barn-answers ul {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.barn-answers ul li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+}
+
+.barn-answers ul li.is-you {
+  font-weight: bold;
+}
+
+.barn-answers .puff {
+  width: 22px;
+  flex: none;
+}
+
+.barn-answers__who {
+  flex: 1;
+  opacity: 0.75;
+}
+
+.barn-answers em {
+  font-weight: normal;
+  opacity: 0.6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .barn-live__text.is-typing::after {
     animation: none;
   }
 }

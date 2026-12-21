@@ -1,0 +1,207 @@
+# Hand-researched answers, part A: the everyday questions.
+toast
+  Margarine; Apple butter; Almond butter; Cashew butter; Sunflower butter; Lemon curd; Ricotta; Mascarpone; Goat cheese; Feta; Hummus; Tahini; Smoked salmon =lox
+  Tuna; Sardines; Anchovies; Bacon; Ham; Tomato; Mushrooms; Spinach; Sliced banana =banana; Strawberries; Blueberries; Maple syrup; Agave; Golden syrup
+  Molasses; Biscoff spread =cookie butter; Sprinkles =hundreds and thousands =fairy bread; Dulce de leche; Condensed milk; Kaya =kaya jam; Pate; Liverwurst
+  Mayonnaise =mayo; Mustard; Ketchup; Salsa; Guacamole; Pesto; Olive oil; Garlic; Garlic butter; Sugar; Salt; Pepper; Everything bagel seasoning
+  Chili flakes =red pepper flakes; Sriracha; Hot sauce; Cottage cheese; Labneh; Skyr; Yogurt; Apple slices; Pear; Fig jam; Quince paste =membrillo
+  Clotted cream; Whipped cream; Chocolate chips; Peanut butter and jelly =pbj; Marshmallow fluff =fluff; Hagelslag =chocolate sprinkles; Ackee; Beans on toast
+  Spaghetti =spaghetti on toast; Kimchi; Sauerkraut; Radishes; Cucumber; Sprouts; Microgreens; Pickles; Gravy; Chili; Cinnamon
+pizza
+  Sausage; Mushrooms; Onions; Green peppers =bell peppers =peppers; Olives =black olives; Bacon; Ham; Pineapple; Extra cheese =cheese; Spinach; Tomatoes
+  Jalapenos; Chicken; Anchovies; Garlic; Basil; Mozzarella; Ricotta; Feta; Goat cheese; Parmesan; Gorgonzola; Artichokes; Sun-dried tomatoes; Arugula
+  Prosciutto; Salami; Meatballs; Ground beef =beef; Canadian bacon; Barbecue chicken =bbq chicken; Buffalo chicken; Red onion; Caramelized onions
+  Banana peppers; Pepperoncini; Hot honey; Pesto; Ranch; Corn; Eggplant; Zucchini; Broccoli; Kale; Potato; Egg; Shrimp; Clams; Tuna; Capers; Truffle
+  Figs; Pear; Walnuts; Pine nuts; Chorizo; Nduja; Soppressata; Capicola; Pulled pork; Steak; Philly cheesesteak; Taco meat; Kimchi; Paneer; Tandoori chicken
+  Green olives; Kalamata olives; Oregano; Chili flakes =red pepper flakes; Roasted red peppers; Cherry tomatoes; Burrata; Provolone; Cheddar; Blue cheese
+  Spicy honey; Mango; Peaches; Hot dogs; Pickles; Mac and cheese
+beach
+  Towel =beach towel; Sunscreen =sunblock; Umbrella; Sunglasses; Hat; Swimsuit; Cooler; Chair =beach chair; Bucket; Shovel =spade; Ball =beach ball
+  Book; Snacks; Water; Water bottle; Sandals =flip flops; Frisbee; Boogie board; Surfboard; Snorkel; Goggles; Sand toys; Kite; Blanket; Speaker
+  Phone; Camera; Magazine; Sandwiches; Fruit; Chips; Drinks; Lotion; Aloe; Hat; Visor; Cover-up; Tent =beach tent; Wagon; Radio; Volleyball; Paddleball
+  Skimboard; Kayak; Paddleboard; Life jacket; Floaties =arm floaties; Pool noodle; Inflatable raft =raft; Metal detector; Fishing pole; Bug spray
+  Lip balm; Hairbrush; Hair tie; Wet wipes; Trash bag; Plastic bag; Ziploc bags; Baby powder; Change of clothes; Hoodie; Picnic basket; Beer; Watermelon
+  Sunshade; Windbreaker; Sand castle molds; Crab net; Cards; Earbuds; Bluetooth speaker; Wallet; Keys; Cash
+breakfast
+  Eggs; Bacon; Pancakes; Waffles; Cereal; Toast; Oatmeal; French toast; Sausage; Bagel; Muffin; Yogurt; Fruit; Hash browns; Omelet; Croissant
+  Grits; Biscuits; Biscuits and gravy; Breakfast burrito; Breakfast sandwich; Granola; Smoothie; Donut; Danish; Cinnamon roll; Scone; English muffin
+  Eggs Benedict; Quiche; Frittata; Crepes; Porridge; Bagel and cream cheese; Avocado toast; Home fries; Corned beef hash; Scrambled eggs; Fried eggs
+  Poached eggs; Hard-boiled eggs; Ham; Steak and eggs; Chicken and waffles; Pop-Tarts; Toaster strudel; Coffee cake; Banana bread; Blueberry muffin
+  Acai bowl; Chia pudding; Overnight oats; Cottage cheese; Shakshuka; Huevos rancheros; Chilaquiles; Congee; Miso soup; Rice; Dosa; Idli; Poha
+  Paratha; Fruit salad; Grapefruit; Banana; Orange juice; Coffee; Tea; Milk; Hot chocolate; Breakfast tacos; Kippers; Black pudding; Baked beans
+  Beans on toast; Muesli; Cream of Wheat; Malt-O-Meal; Eggo waffles; Dutch baby; Johnnycakes; Scrapple; Pork roll; Spam; Lox
+rainy
+  Nap =take a nap; Bake cookies; Cook; Do a puzzle =jigsaw puzzle; Play cards; Paint; Draw; Write; Journal; Knit; Crochet; Sew; Do homework; Study
+  Organize; Clean the house; Laundry; Online shopping; Shop at the mall =go to the mall; Go to the movies; Museum; Aquarium; Bowling; Arcade
+  Indoor rock climbing; Trampoline park; Build a fort =blanket fort; Have a movie marathon; Binge-watch =binge a show; Call a friend; Facetime
+  Take a bath; Meditate; Yoga; Work out; Make hot chocolate; Drink coffee; Make soup; Listen to the rain; Read a book; Write letters; Scrapbook
+  Play an instrument; Sing; Dance; Do crafts; Play with Legos; Play with the dog; Cuddle the cat; Go to a cafe; Library; Go splashing =play in the rain
+  Walk in the rain; Wear rain boots; Use an umbrella; Make a playlist; Learn something new; Do a crossword; Sudoku; Play chess; Video call; Plan a trip
+farm
+  Cow; Pig; Chicken; Horse; Sheep; Goat; Duck; Turkey; Donkey; Rooster; Goose; Rabbit; Llama; Alpaca; Mule; Ox; Bull; Calf; Lamb; Piglet; Chick
+  Pony; Cat; Dog; Sheepdog; Barn cat; Mouse; Rat; Bee; Honeybee; Guinea fowl; Peacock; Quail; Pheasant; Emu; Ostrich; Yak; Buffalo; Water buffalo
+  Bison; Camel; Reindeer; Deer; Elk; Fish; Catfish; Tilapia; Trout; Hen; Heifer; Steer; Boar; Sow; Ram; Ewe; Billy goat; Nanny goat; Foal; Mare
+  Stallion; Kid; Duckling; Gosling; Pigeon; Dove; Ferret; Guinea pig; Hamster; Chinchilla; Mink; Snail; Cricket; Worm; Earthworm; Crow; Barn owl
+  Swallow; Possum; Raccoon; Fox; Coyote; Draft horse; Clydesdale; Holstein; Jersey cow; Angus; Highland cow; Zebu; Banteng
+lose
+  Keys; Phone; Wallet; Glasses =sunglasses; Remote; Socks; Pen; Hair tie; Earbuds =airpods =headphones; Charger; Umbrella; Gloves; Hat; Jacket
+  Water bottle; Lip balm =chapstick; ID; Credit card; Receipt; Bobby pins; Lighter; Money; Coins; Change; Pencil; Eraser; Homework; Book; Mind
+  Patience; Temper; Track of time; Weight; Sleep; Train of thought; Voice; Password; Car =my car in the parking lot; Contact lens; Earring; Ring
+  Watch; Jewelry; Tickets; Bus pass; Library card; Passport; Luggage; Mittens; Scarf; Retainer; Hearing aid; Guitar pick; Tupperware lids =lids
+  Car keys; House keys; Mail; Bills; Bookmark; Scissors; Tape; Tweezers; Nail clippers; TV remote; Game controller; Batteries; USB drive; Spoon
+  Friends; The game; Hair; Focus; Hope; Interest; Motivation; Bets; Balance; Sense of direction; Toothbrush
+pet
+  Parrot; Budgie =parakeet; Canary; Cockatiel; Cockatoo; Finch; Lovebird; Pigeon; Dove; Chicken; Duck; Goat; Pig =mini pig =pot-bellied pig; Pony
+  Donkey; Alpaca; Llama; Cow; Sheep; Gecko; Leopard gecko; Bearded dragon; Iguana; Chameleon; Tortoise; Axolotl; Newt; Salamander; Tarantula
+  Scorpion; Hermit crab; Snail; Ant farm =ants; Stick insect; Goldfish; Betta =betta fish; Guppy; Koi; Tetra; Angelfish; Shrimp; Crayfish
+  Sugar glider; Degu; Rabbit; Chinchilla; Hedgehog; Skunk; Raccoon; Fox; Monkey; Capuchin; Ball python; Corn snake; Boa; Tree frog; Toad
+  Cricket; Mantis; Millipede; Owl; Hawk; Crow; Raven; Kitten; Puppy; Bunny; Mice; Rats; Pet rock
+cold
+  Ice; Snow; Ice cream; Freezer; Fridge =refrigerator; Popsicle; Ice cube; Winter; Antarctica; Arctic; North Pole; South Pole; Iceberg; Glacier
+  Snowman; Icicle; Hail; Sleet; Frost; Cold drink; Lemonade; Iced tea; Iced coffee; Slushie; Snow cone; Frozen yogurt; Milk; Water; Beer; Soda
+  Ice pack; Cold shower; Pool; Ocean; Lake; Polar bear; Penguin; Seal; Walrus; Pluto; Space; Mountain top; Alaska; Siberia; Canada; Greenland
+  Iceland; Hands; Feet; Nose; Toes; Ears; Ice rink; Ski slope; Igloo; Cold feet; Cold shoulder; Air conditioner =ac; Fan; Breeze; Wind; Metal
+  Marble; Tile floor; Steel; Night; Desert at night; Dry ice; Liquid nitrogen; Cold cuts; Gazpacho; Sushi; Salad; Fruit; Watermelon; Grapes
+  Cucumber; Cold brew; Freezer pop; Ice pop; Sorbet; Gelato; Milkshake; Smoothie; Snowball; Snowflake; January; Heart =cold heart; Ghost; Corpse
+superpower
+  Flying =flight; Invisibility; Super strength =strength; Super speed =speed; Teleportation; Mind reading =telepathy; Time travel; X-ray vision
+  Shapeshifting; Healing; Immortality; Telekinesis; Laser eyes =heat vision; Freeze time =stop time; Breathing underwater; Talking to animals
+  Shrinking; Growing =giant; Stretching; Elasticity; Regeneration; Super hearing; Night vision; Wall crawling =climbing walls; Web slinging
+  Fire control =pyrokinesis; Ice powers; Weather control; Water control; Earth control; Electricity; Lightning; Force field; Mind control
+  Precognition =seeing the future; Clairvoyance; Super intelligence =genius; Photographic memory; Duplication =cloning; Phasing =walk through walls
+  Magnetism; Healing others; Luck; Danger sense =spider sense; Animal transformation; Invulnerability; Super jump; Sonic scream; Portals
+  Plant control; Light manipulation; Darkness; Gravity control; Time rewind; Power absorption; Power copying =mimicry; Omniscience; Omnipotence
+  Never sleeping; Speaking every language; Infinite money; Reality warping; Wishes
+headwear
+  Hat; Cap =baseball cap; Beanie; Helmet; Crown; Headband; Bandana; Scarf; Hood; Visor; Sunglasses; Glasses; Headphones; Earmuffs; Wig; Tiara
+  Hijab; Turban; Bonnet; Beret; Fedora; Cowboy hat; Top hat; Sombrero; Bucket hat; Hair clip; Bow =hair bow; Barrette; Headscarf; Veil
+  Durag; Shower cap; Swim cap; Hard hat; Hair net; Goggles; Bobby pins; Scrunchie; Hair tie; Flower crown; Hair band; Sweatband; Halo; Party hat
+  Graduation cap; Chef hat; Santa hat; Witch hat; Balaclava; Ski mask; Mask; Snorkel; Headlamp; Kippah =yarmulke; Fez; Beanie with pompom
+  Tam; Flat cap; Bowler hat; Fascinator; Head wrap; Headdress; Antlers; Cat ears; Ear warmers; VR headset; Sleep mask; Diadem; Circlet
+icecream
+  Vanilla; Chocolate; Strawberry; Mint chocolate chip =mint chip; Cookies and cream; Cookie dough; Rocky road; Butter pecan; Neapolitan; Coffee
+  Pistachio; Salted caramel; Caramel; Birthday cake; Cake batter; Moose tracks; Chocolate chip; Rum raisin; Black cherry; Cherry Garcia
+  Peanut butter cup; Coconut; Mango; Matcha =green tea; Lemon; Raspberry; Blueberry; Peach; Banana; Pumpkin; Eggnog; Peppermint; Cotton candy
+  Bubblegum; Superman; Spumoni; Tutti frutti; Dulce de leche; Black sesame; Ube; Taro; Red bean; Lavender; Honey lavender; Sweet cream
+  Brown butter; Maple walnut; Black walnut; Pralines and cream; French vanilla; Fudge brownie; Chocolate fudge; Double chocolate; White chocolate
+  Toffee; Butterscotch; Cheesecake; Strawberry cheesecake; Key lime; Rainbow sherbet =sherbet; Orange creamsicle; Cinnamon; Horchata; Chai
+  Tiramisu; Stracciatella; Hazelnut; Nutella; Phish Food; Chunky Monkey; Half Baked; S'mores; Coffee toffee; Earl Grey; Rose; Fig; Avocado
+classroom
+  Backpacks; Bulletin board; Smartboard; Markers; Crayons; Glue; Stapler; Tape; Pencil sharpener; Notebooks; Folders; Binders; Textbooks
+  Bookshelf; Posters; Alphabet; Calendar; Trash can; Recycling bin; Tissues; Hand sanitizer; Cubbies; Lockers; Coat hooks; Window; Door; Lights
+  Fan; Speaker; Intercom; Pencil cup; Highlighters; Colored pencils; Construction paper; Hole punch; Sticky notes; Dry erase markers; Chalk
+  Erasers; Bell; Fire extinguisher; Pledge flag; Fish tank; Class pet; Hamster; Plants; Rug; Beanbag; Reading corner; Tablets; Laptops; Headphones
+  Printer; Copier; Desk lamp; Teacher's desk; Grade book; Lesson plan; Worksheets; Homework; Tests; Report cards; Stickers; Gold stars; Rewards chart
+  Pointer; Abacus; Microscope; Skeleton; Periodic table; Timeline; Number line; Word wall; Easel; Paint; Playdough; Blocks; Puzzles
+holiday
+  Christmas; Halloween; Thanksgiving; Easter; New Year's =new years eve =new year; Valentine's Day; Fourth of July =independence day; Hanukkah
+  Passover; Rosh Hashanah; Yom Kippur; Purim; Sukkot; Diwali; Holi; Eid =eid al-fitr; Eid al-Adha; Ramadan; Kwanzaa; Lunar New Year =chinese new year
+  St. Patrick's Day; Mother's Day; Father's Day; Memorial Day; Labor Day; Veterans Day; Presidents' Day; Martin Luther King Jr. Day =mlk day
+  Juneteenth; Columbus Day =indigenous peoples day; Groundhog Day; Earth Day; Arbor Day; April Fools' Day; Cinco de Mayo; Day of the Dead =dia de los muertos
+  Mardi Gras; Good Friday; Ash Wednesday; Palm Sunday; Pentecost; Epiphany; All Saints' Day; Boxing Day; Canada Day; Bastille Day; Guy Fawkes Night
+  Oktoberfest; Mid-Autumn Festival; Vesak; Songkran; Nowruz; Lohri; Onam; Pongal; Navratri; Vaisakhi; Obon; Hogmanay; Burns Night; Anzac Day
+  Australia Day; Waitangi Day; Boxing Day; Leap Day; Pi Day; Star Wars Day; Black Friday; Cyber Monday; Tax Day; Election Day; Flag Day
+  Grandparents Day; Boss's Day; Secretary's Day; Halloween; Winter solstice =yule; Summer solstice; Lag BaOmer; Tu BiShvat; Shavuot
+flies
+  Bird; Plane =airplane; Helicopter; Kite; Butterfly; Bee; Fly; Mosquito; Bat; Drone; Rocket; Balloon =hot air balloon; Blimp; Jet; Glider
+  Paper airplane; Frisbee; Eagle; Hawk; Owl; Dragonfly; Ladybug; Moth; Wasp; Hornet; Firefly; Superman; Peter Pan; Tinker Bell; Dragon; Pegasus
+  Fairy; Angel; Witch; Broom; Magic carpet; Santa's sleigh; Reindeer; Spaceship; UFO; Satellite; Parachute; Hang glider; Paraglider; Seaplane
+  Space shuttle; Fighter jet; Flying squirrel; Flying fish; Sugar glider; Time =time flies; Seeds =dandelion seeds; Leaves; Sparks; Ash; Dust
+  Bubbles; Snowflakes; Pollen; Boomerang; Arrow; Bullet; Baseball; Football; Gnat; Housefly; Cicada; Locust; Crow; Pigeon; Seagull; Swan; Goose
+  Duck; Hummingbird; Parrot; Bald eagle; Falcon; Airship; Zeppelin; Gyrocopter; Jetpack; Iron Man; Buzz Lightyear; Dumbo; Mary Poppins
+fastfood
+  McDonald's; Burger King; Wendy's; Taco Bell; KFC; Subway; Chick-fil-A; Popeyes; Arby's; Sonic; Jack in the Box; Carl's Jr. =hardee's; In-N-Out
+  Five Guys; Shake Shack; Whataburger; Culver's; Dairy Queen; White Castle; Krystal; Checkers =rally's; Del Taco; Chipotle; Qdoba; Moe's
+  Panda Express; Pizza Hut; Domino's; Papa John's; Little Caesars; Wingstop; Buffalo Wild Wings; Raising Cane's; Zaxby's; Bojangles; Church's
+  El Pollo Loco; Long John Silver's; Captain D's; Jersey Mike's; Jimmy John's; Firehouse Subs; Potbelly; Panera; Starbucks; Dunkin'; Tim Hortons
+  Steak 'n Shake; Freddy's; Smashburger; Fatburger; Jollibee; Nando's; Pret A Manger; Greggs; Wimpy; Hungry Jack's; Red Rooster; A&W; Wienerschnitzel
+  Portillo's; Cook Out; Bojangles; Krispy Kreme; Cinnabon; Auntie Anne's; Sbarro; Blimpie; Quiznos; Taco John's; Taco Cabana; Rubio's; Baskin-Robbins
+bedtime
+  Brush teeth; Shower; Bath; Pajamas =put on pajamas; Read; Pray; Set an alarm; Turn off the lights; Lock the door; Wash face; Skincare; Floss
+  Check phone; Scroll social media; Watch TV; Drink water; Use the bathroom =pee; Kiss goodnight; Say goodnight; Bedtime story; Tuck in; Meditate
+  Stretch; Journal; Make tomorrow's to-do list; Pack lunch; Lay out clothes; Charge phone; Take medicine; Vitamins; Melatonin; Herbal tea; Snack
+  Close the curtains; Turn on a fan; White noise; Listen to music; Podcast; Take out contacts; Put in retainer; Moisturize; Lotion; Lip balm
+  Fluff pillows; Feed the cat; Let the dog out; Check the stove; Turn off the TV; Hug; Cuddle; Talk; Think about the day; Count sheep; Yawn
+  Night light; Sleep mask; Earplugs; Wind down; Set thermostat; Shut the door; Check on kids; Wrap hair =bonnet; Take off makeup
+drink
+  Water; Coffee; Tea; Soda =pop; Coke =coca-cola; Pepsi; Sprite; Lemonade; Orange juice; Apple juice; Milk; Chocolate milk; Hot chocolate; Smoothie
+  Milkshake; Iced tea; Beer; Wine; Margarita; Mojito; Martini; Sangria; Champagne; Whiskey; Vodka; Rum; Tequila; Gin; Sake; Cider; Kombucha
+  Energy drink; Red Bull; Monster; Gatorade =sports drink; Powerade; Sparkling water =seltzer; La Croix; Dr Pepper; Mountain Dew; Root beer
+  Ginger ale; Latte; Cappuccino; Espresso; Frappuccino; Cold brew; Chai; Matcha; Bubble tea =boba; Horchata; Agua fresca; Arnold Palmer
+  Sweet tea; Eggnog; Hot cider; Punch; Slushie; Pina colada; Daiquiri; Cosmopolitan; Old fashioned; Gin and tonic; Mimosa; Bloody Mary
+  Coconut water; Cranberry juice; Grape juice; Tomato juice; Protein shake; Yakult; Lassi; Thai iced tea; Vietnamese coffee; Mate =yerba mate
+round
+  Ball; Circle; Wheel; Coin; Plate; Clock; Pizza; Sun; Moon; Earth; Globe; Orange; Apple; Ring; Donut; Bagel; Cookie; Pancake; Button; Tire
+  Bubble; Balloon; Marble; Pearl; Eye; Pupil; Planet; Frisbee; CD; DVD; Record =vinyl record; Hula hoop; Bowl; Cup; Lid; Jar lid; Wreath
+  Dartboard; Target; Steering wheel; Doughnut; Pie; Tortilla; Cake; Cupcake; Grape; Cherry; Blueberry; Pea; Melon; Watermelon; Basketball
+  Soccer ball; Baseball; Tennis ball; Golf ball; Bowling ball; Beach ball; Polka dot; Manhole cover; Round table; Hockey puck; Compass
+  Wedding ring; Bracelet; Hoop earrings; Halo; Zero; Letter O; Dot; Period; Snow globe; Crystal ball; Lollipop; Gumball; Meatball; Egg yolk
+  Tomato; Onion; Peach; Plum; Lemon; Lime; Grapefruit; Coconut; Cantaloupe; Pumpkin; Cabbage; Radish; Bead; Pill; Cell; Atom; Bubble wrap bubbles
+backpack
+  Books; Notebook; Pencil case; Pencils; Pens; Laptop; Tablet; Charger; Phone; Lunch =lunchbox; Water bottle; Snacks; Folder; Binder; Calculator
+  Homework; Planner; Keys; Wallet; Headphones; Earbuds; Gym clothes; Jacket; Umbrella; Sunglasses; Glasses case; Hand sanitizer; Tissues
+  Gum; Mints; Lip balm; Hair ties; Deodorant; Band-aids; Medicine; Granola bar; Sandwich; Fruit; Apple; Chips; Permission slip; Library book
+  Ruler; Scissors; Glue stick; Highlighters; Markers; Crayons; Eraser; Sharpener; Sticky notes; Index cards; Textbook; Sketchbook; Paper
+  Hoodie; Socks; Shoes; Towel; Swimsuit; Flashlight; First aid kit; Map; Compass; Sleeping bag; Tent; Rope; Pocket knife; Camera; Passport
+  Tickets; ID; Bus pass; Money; Cash; Crumbs; Old receipts; Trash; Wrappers; Coins; USB drive; Mouse; Retainer case; Inhaler; EpiPen
+moviesnack
+  Popcorn; Candy; Soda; Nachos; Hot dog; M&M's; Skittles; Twizzlers; Red Vines; Junior Mints; Raisinets; Milk Duds; Sour Patch Kids; Gummy bears
+  Swedish Fish; Reese's Pieces; Peanut butter cups; Sno-Caps; Goobers; Whoppers; Mike and Ike; Dots; Jujubes; Buncha Crunch; Kit Kat; Snickers
+  Pretzels; Soft pretzel; Chicken tenders; Pizza; Fries; Mozzarella sticks; Slushie =icee; Ice cream; Dippin' Dots; Chocolate; Licorice; Nerds
+  Gummy worms; Chips; Trail mix; Cookies; Churros; Cotton candy; Caramel popcorn; Kettle corn; Cheese popcorn; Butter popcorn; Water; Beer
+  Wine; Burrito; Quesadilla; Wings; Pickle; Sour Punch Straws; Starburst; Hot Tamales; Mike and Ikes; Nibs; Butterfinger Bites; Whoppers
+yellow
+  Banana; Sun; Lemon; School bus; Taxi =cab; Corn; Pineapple; Butter; Cheese; Egg yolk; Sunflower; Daffodil; Dandelion; Duck =rubber duck
+  Chick; Canary; Bee; Bumblebee; Pikachu; SpongeBob; Minions; Big Bird; Tweety; Homer Simpson; The Simpsons; Pac-Man; Smiley face; Emoji
+  Highlighter; Pencil; Post-it =sticky note; Caution sign; Traffic light =yellow light; Hard hat; Raincoat; Rain boots; Mustard; Gold; Honey
+  Corn on the cob; Popcorn; Squash; Bell pepper; Grapefruit; Star fruit; Mango; Peach; Lemonade; Yellow jacket; Goldfinch; Lion =lion's mane
+  Sand; Hay; Straw; Wheat; Blond hair; Tennis ball; Sunflower seeds; Daisy center; Buttercup; Marigold; Tulip; Rose; Yellow brick road
+  Brazil flag; Ukraine flag; Lightning bolt; Cheerios box; McDonald's arch =golden arches; Shell logo; Snapchat; Sponge; Lemon drop; Peeps
+birthdaygift
+  Money =cash; Gift card; Clothes; Toy; Book; Video game; Jewelry; Perfume; Cologne; Flowers; Chocolate; Candy; Cake; Phone; Watch; Wallet
+  Purse; Bag; Shoes; Sneakers; Headphones; Earbuds; Speaker; Tablet; Laptop; Camera; Bike; Skateboard; Lego =legos; Doll; Stuffed animal
+  Board game; Puzzle; Art supplies; Makeup; Skincare; Candle; Mug; Picture frame; Photo album; Blanket; Pajamas; Socks; Sweater; Hoodie; Hat
+  Sunglasses; Concert tickets; Trip; Experience; Spa day; Massage; Dinner; Wine; Plant; Pet; Puppy; Kitten; Card; Balloon; Jersey; Ball; Drone
+  Smartwatch; Fitness tracker; Kindle; Game console; Gaming headset; Cookbook; Kitchen gadget; Tool set; Fishing rod; Golf clubs; Subscription
+bathroom
+  Toilet; Sink; Shower; Bathtub; Mirror; Toothbrush; Toothpaste; Soap; Towel; Toilet paper; Shampoo; Conditioner; Body wash; Razor; Shaving cream
+  Hairbrush; Comb; Hair dryer; Curling iron; Straightener; Makeup; Lotion; Deodorant; Floss; Mouthwash; Scale; Bath mat; Shower curtain; Rug
+  Trash can; Plunger; Toilet brush; Cleaning supplies; Medicine cabinet; Medicine; Band-aids; Cotton balls; Q-tips =cotton swabs; Tissues
+  Air freshener; Candle; Magazine; Book; Plant; Window; Fan =exhaust fan; Light; Outlet; Towel rack; Hooks; Robe; Loofah; Sponge; Bath toys
+  Rubber duck; Bubble bath; Bath bombs; Nail clippers; Tweezers; Perfume; Cologne; Contact lens case; Retainer; Hair ties; Bobby pins; Laundry hamper
+late
+  Traffic; Overslept; Alarm didn't go off; Car trouble =car broke down; Flat tire; Bus was late; Train delay; Weather; Snow; Rain; Accident
+  Construction; Lost keys; Couldn't find parking; Kids; Dog; Sick; Doctor appointment; Long line; Forgot something; Got lost; GPS; Wrong turn
+  Spilled coffee; Wardrobe malfunction; Nothing to wear; Hair; Makeup; Shower; Breakfast; Phone call; Emergency; Family emergency; Power outage
+  Road closed; Detour; Flight delayed; Missed the bus; Missed the train; Ran out of gas; Pulled over =got a ticket; Lost track of time; Time zone
+  Forgot =forgot about it; Daylight saving time; Babysitter; Feeding the baby; Locked out; Stuck in an elevator; Parade; Funeral; Late night
+sandwich
+  Ham; Turkey; Cheese; Peanut butter; Jelly; Tuna; Chicken; Roast beef; Salami; Bologna; Bacon; Lettuce; Tomato; Egg salad; Chicken salad
+  Pastrami; Corned beef; Meatballs; Pulled pork; Steak; Avocado; Hummus; Cucumber; Pickles; Onions; Peppers; Mayo; Mustard; Ketchup; Ranch
+  Pesto; Mozzarella; Provolone; Swiss; Cheddar; American cheese; Pepper jack; Brie; Prosciutto; Pepperoni; Capicola; Mortadella; Liverwurst
+  Sardines; Smoked salmon; Shrimp; Crab; Lobster; Fried chicken; Chicken cutlet; Eggplant parm; Falafel; Tofu; Tempeh; Egg; Fried egg; Banana
+  Nutella; Fluff; Honey; Sprouts; Spinach; Arugula; Coleslaw; Sauerkraut; Kimchi; Jalapenos; Olives; Roasted peppers; Bean sprouts; Spam
+park
+  Trees; Grass; Swings; Slide; Playground; Bench; Dogs; Kids; Pond; Ducks; Squirrels; Birds; Pigeons; Flowers; Picnic table; Path; Trail
+  Fountain; Statue; Jungle gym; Seesaw; Sandbox; Monkey bars; Basketball court; Tennis court; Soccer field; Baseball field; Skate park; Bike
+  Joggers; Walkers; Bikers; Families; Picnic; Frisbee; Kite; Ice cream truck; Food truck; Trash can; Restroom; Water fountain; Lamppost; Gazebo
+  Pavilion; Grill; Lake; Bridge; Stream; Geese; Swans; Rabbits; Butterflies; Bees; Leaves; Rocks; Hill; Splash pad; Carousel; Dog park
+  Couples; Yoga class; Musicians; Street performer; Concert; Festival; Farmers market; Hot dog stand; Rollerblades; Scooters; Strollers; Nannies
+chore
+  Dishes =wash the dishes; Laundry; Vacuum; Sweep; Mop; Dust; Take out the trash; Make the bed; Clean the bathroom; Cook; Mow the lawn
+  Rake leaves; Shovel snow; Water plants; Feed the pet; Walk the dog; Clean litter box; Fold clothes; Iron; Grocery shopping; Clean the kitchen
+  Wipe counters; Clean windows; Clean the fridge; Empty dishwasher; Load dishwasher; Set the table; Clear the table; Clean your room; Tidy up
+  Organize; Declutter; Clean the garage; Wash the car; Weed the garden; Garden; Trim hedges; Clean gutters; Change sheets; Change light bulbs
+  Scrub the toilet; Clean the oven; Pay bills; Sort mail; Recycling; Compost; Babysit; Pick up toys; Put away groceries; Polish silver; Defrost freezer
+noise
+  Dog; Car; Baby; Alarm; Phone; Horn; Siren; Thunder; Drum; Guitar; Piano; Trumpet; Bell; Doorbell; Clock; Radio; TV; Speaker; Vacuum
+  Blender; Lawn mower; Leaf blower; Chainsaw; Jackhammer; Drill; Hammer; Train; Plane; Motorcycle; Truck; Fireworks; Gun; Balloon popping
+  Rooster; Cow; Cat; Bird; Crow; Owl; Frog; Cricket; Bee; Mosquito; Lion; Wolf; Kettle; Microwave; Smoke detector; Washing machine; Dishwasher
+  Toilet; Fan; Air conditioner; Fridge; Wind; Rain; Waves; Waterfall; Kids; Crowd; Whistle; Snoring; Sneeze; Burp; Clapping; Stomach growling
+  Creaky floor; Door slamming; Car alarm; Ambulance; Fire truck; Ice cream truck; Garbage truck; Construction; Neighbors; Party; Bagpipes
+zoo
+  Bear; Giraffe; Rhinoceros; Hippopotamus; Cheetah; Leopard; Jaguar; Snow leopard; Orangutan; Baboon; Lemur; Gibbon; Red panda; Otter; Sea lion
+  Walrus; Polar bear; Grizzly bear; Wolf; Fox; Hyena; Warthog; Camel; Llama; Ostrich; Emu; Peacock; Parrot; Toucan; Eagle; Owl; Vulture
+  Komodo dragon; Iguana; Tortoise; Turtle; Python; Cobra; Rattlesnake; Frog; Tarantula; Okapi; Tapir; Anteater; Armadillo; Wallaby; Wombat
+  Kookaburra; Bison; Yak; Moose; Elk; Reindeer; Bat; Porcupine; Hedgehog; Capybara; Gazelle; Antelope; Wildebeest; Hyrax; Aardvark; Pangolin
+  Bongo; Gorilla; Mandrill; Gharial; Caiman; Pelican; Stork; Crane; Ibis; Puffin; Cassowary; Binturong; Fennec fox; Ocelot; Lynx; Bobcat; Puma

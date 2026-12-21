@@ -42,6 +42,7 @@ export const barnApi = {
   options: (code, options) => call(`/${code}/options`, options),
   start: (code) => call(`/${code}/start`, {}),
   answer: (code, text) => call(`/${code}/answer`, { text }),
+  typing: (code, text) => call(`/${code}/typing`, { text }),
   next: (code) => call(`/${code}/next`, {}),
   react: (code, key, emoji) => call(`/${code}/react`, { key, emoji }),
   again: (code) => call(`/${code}/again`, {}),

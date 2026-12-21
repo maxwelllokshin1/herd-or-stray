@@ -101,27 +101,33 @@ export async function syncBank(client, bank) {
        ON CONFLICT (id) DO UPDATE SET text = EXCLUDED.text, label = EXCLUDED.label, level = EXCLUDED.level`,
       [p.id, p.text, p.label, p.level],
     )
+    // one statement per prompt, not per answer: the bank has tens of thousands of them
+    const answers = new Map()
+    for (const a of p.answers) if (!answers.has(a.name)) answers.set(a.name, Math.max(1, a.count | 0))
     const ids = new Map()
-    for (const a of p.answers) {
+    if (answers.size) {
       // a new answer gets its starting count; an existing one keeps what plays added
       const { rows } = await client.query(
-        `INSERT INTO answers (prompt_id, name, count) VALUES ($1, $2, $3)
+        `INSERT INTO answers (prompt_id, name, count)
+         SELECT $1, name, count FROM unnest($2::text[], $3::int[]) AS t(name, count)
          ON CONFLICT (prompt_id, name) DO UPDATE SET source = 'bank'
-         RETURNING id`,
-        [p.id, a.name, Math.max(1, a.count | 0)],
+         RETURNING id, name`,
+        [p.id, [...answers.keys()], [...answers.values()]],
       )
-      ids.set(a.name, rows[0].id)
+      for (const r of rows) ids.set(r.name, r.id)
     }
     // spellings learned from players (and from the old AI referee) are kept;
     // the file wins where they clash
     await client.query(`DELETE FROM answer_spellings WHERE prompt_id = $1 AND kind IN ('name', 'alias', 'typo')`, [p.id])
     const unique = new Map()
     for (const s of spellingsOf(p)) if (s.spelling && !unique.has(s.spelling)) unique.set(s.spelling, s)
-    for (const s of unique.values()) {
+    if (unique.size) {
+      const list = [...unique.values()]
       await client.query(
-        `INSERT INTO answer_spellings (prompt_id, spelling, answer_id, kind) VALUES ($1, $2, $3, $4)
+        `INSERT INTO answer_spellings (prompt_id, spelling, answer_id, kind)
+         SELECT $1, spelling, answer_id, kind FROM unnest($2::text[], $3::int[], $4::text[]) AS t(spelling, answer_id, kind)
          ON CONFLICT (prompt_id, spelling) DO UPDATE SET answer_id = EXCLUDED.answer_id, kind = EXCLUDED.kind`,
-        [p.id, s.spelling, ids.get(s.answer), s.kind],
+        [p.id, list.map((s) => s.spelling), list.map((s) => ids.get(s.answer)), list.map((s) => s.kind)],
       )
     }
     await client.query('DELETE FROM broad_terms WHERE prompt_id = $1', [p.id])

@@ -1,0 +1,208 @@
+# Every country, for answer lists that must be complete (api/scripts/gen_expand.py).
+# name =other names | regions | capital =other capitals | nationality =others | tags
+# regions: AF Africa, EU Europe, AS Asia, ME Middle East, NA North America,
+#          CA Central America & Caribbean, SA South America, OC Oceania
+# tags: L landlocked, I island country, S (partly) in the Southern Hemisphere,
+#       Q on the equator, M has a king or queen (incl. Commonwealth realms)
+Algeria | AF | Algiers | Algerian |
+Angola | AF | Luanda | Angolan | S
+Benin | AF | Porto-Novo =Porto Novo =Cotonou | Beninese |
+Botswana | AF | Gaborone | Botswanan =Motswana =Batswana | L S
+Burkina Faso | AF | Ouagadougou | Burkinabe | L
+Burundi | AF | Gitega =Bujumbura | Burundian | L S
+Cabo Verde =Cape Verde | AF | Praia | Cape Verdean =Cabo Verdean | I
+Cameroon | AF | Yaounde | Cameroonian |
+Central African Republic =CAR | AF | Bangui | Central African | L
+Chad | AF | N'Djamena =Ndjamena | Chadian | L
+Comoros | AF | Moroni | Comorian | I S
+Democratic Republic of the Congo =DRC =DR Congo =Congo-Kinshasa =Zaire =Congo Kinshasa | AF | Kinshasa | Congolese | Q S
+Republic of the Congo =Congo =Congo-Brazzaville =Congo Brazzaville | AF | Brazzaville | | Q S
+Djibouti | AF | Djibouti City =Djibouti | Djiboutian |
+Egypt | AF ME | Cairo | Egyptian |
+Equatorial Guinea | AF | Malabo =Ciudad de la Paz | Equatoguinean =Equatorial Guinean | S
+Eritrea | AF | Asmara | Eritrean |
+Eswatini =Swaziland | AF | Mbabane =Lobamba | Swazi =Liswati | L S M
+Ethiopia | AF | Addis Ababa | Ethiopian | L
+Gabon | AF | Libreville | Gabonese | Q S
+Gambia =The Gambia | AF | Banjul | Gambian |
+Ghana | AF | Accra | Ghanaian =Ghanian |
+Guinea | AF | Conakry | Guinean |
+Guinea-Bissau =Guinea Bissau | AF | Bissau | Bissau-Guinean |
+Ivory Coast =Cote d'Ivoire | AF | Yamoussoukro =Abidjan | Ivorian |
+Kenya | AF | Nairobi | Kenyan | Q S
+Lesotho | AF | Maseru | Basotho =Mosotho | L S M
+Liberia | AF | Monrovia | Liberian |
+Libya | AF | Tripoli | Libyan |
+Madagascar | AF | Antananarivo =Tana | Malagasy =Madagascan | I S
+Malawi | AF | Lilongwe | Malawian | L S
+Mali | AF | Bamako | Malian | L
+Mauritania | AF | Nouakchott | Mauritanian |
+Mauritius | AF | Port Louis | Mauritian | I S
+Morocco | AF | Rabat | Moroccan | M
+Mozambique | AF | Maputo | Mozambican | S
+Namibia | AF | Windhoek | Namibian | S
+Niger | AF | Niamey | Nigerien | L
+Nigeria | AF | Abuja =Lagos | Nigerian |
+Rwanda | AF | Kigali | Rwandan | L S
+Sao Tome and Principe =Sao Tome | AF | Sao Tome | Santomean =Sao Tomean | I Q
+Senegal | AF | Dakar | Senegalese |
+Seychelles | AF | Victoria | Seychellois | I S
+Sierra Leone | AF | Freetown | Sierra Leonean |
+Somalia | AF | Mogadishu | Somali =Somalian | Q S
+South Africa | AF | Pretoria =Cape Town =Bloemfontein | South African | S
+South Sudan | AF | Juba | South Sudanese | L
+Sudan | AF | Khartoum | Sudanese |
+Tanzania | AF | Dodoma =Dar es Salaam | Tanzanian | S
+Togo | AF | Lome | Togolese |
+Tunisia | AF | Tunis | Tunisian |
+Uganda | AF | Kampala | Ugandan | L Q S
+Zambia | AF | Lusaka | Zambian | L S
+Zimbabwe | AF | Harare | Zimbabwean | L S
+Albania | EU | Tirana | Albanian |
+Andorra | EU | Andorra la Vella | Andorran | L M
+Austria | EU | Vienna | Austrian | L
+Belarus | EU | Minsk | Belarusian =Belarusian =Byelorussian | L
+Belgium | EU | Brussels | Belgian | M
+Bosnia and Herzegovina =Bosnia | EU | Sarajevo | Bosnian =Herzegovinian |
+Bulgaria | EU | Sofia | Bulgarian |
+Croatia | EU | Zagreb | Croatian =Croat |
+Cyprus | EU AS ME | Nicosia | Cypriot | I
+Czech Republic =Czechia | EU | Prague | Czech | L
+Denmark | EU | Copenhagen | Danish =Dane | M
+Estonia | EU | Tallinn | Estonian |
+Finland | EU | Helsinki | Finnish =Finn |
+France | EU | Paris | French =Frenchman |
+Germany | EU | Berlin | German |
+Greece | EU | Athens | Greek |
+Hungary | EU | Budapest | Hungarian | L
+Iceland | EU | Reykjavik | Icelandic =Icelander | I
+Ireland =Republic of Ireland | EU | Dublin | Irish | I
+Italy | EU | Rome | Italian |
+Kosovo | EU | Pristina | Kosovar =Kosovan | L
+Latvia | EU | Riga | Latvian |
+Liechtenstein | EU | Vaduz | Liechtensteiner | L M
+Lithuania | EU | Vilnius | Lithuanian |
+Luxembourg | EU | Luxembourg City =Luxembourg | Luxembourgish =Luxembourger =Luxembourgean | L M
+Malta | EU | Valletta | Maltese | I
+Moldova | EU | Chisinau | Moldovan | L
+Monaco | EU | Monaco | Monegasque =Monacan | M
+Montenegro | EU | Podgorica | Montenegrin |
+Netherlands =Holland =The Netherlands | EU | Amsterdam =The Hague | Dutch =Dutchman =Netherlander | M
+North Macedonia =Macedonia | EU | Skopje | Macedonian =North Macedonian | L
+Norway | EU | Oslo | Norwegian | M
+Poland | EU | Warsaw | Polish =Pole |
+Portugal | EU | Lisbon | Portuguese |
+Romania | EU | Bucharest | Romanian |
+Russia =Russian Federation | EU AS | Moscow | Russian |
+San Marino | EU | San Marino | Sammarinese | L
+Serbia | EU | Belgrade | Serbian =Serb | L
+Slovakia | EU | Bratislava | Slovak =Slovakian | L
+Slovenia | EU | Ljubljana | Slovenian =Slovene |
+Spain | EU | Madrid | Spanish =Spaniard | M
+Sweden | EU | Stockholm | Swedish =Swede | M
+Switzerland | EU | Bern =Berne | Swiss | L
+Ukraine | EU | Kyiv =Kiev | Ukrainian |
+United Kingdom =UK =Great Britain =Britain =U.K. | EU | London | British =Brit | I M
+Vatican City =Vatican =Holy See | EU | Vatican City =Vatican | Vatican | L M
+Afghanistan | AS | Kabul | Afghan =Afghani | L
+Armenia | AS EU | Yerevan | Armenian | L
+Azerbaijan | AS EU | Baku | Azerbaijani =Azeri |
+Bahrain | AS ME | Manama | Bahraini | I M
+Bangladesh | AS | Dhaka =Dacca | Bangladeshi |
+Bhutan | AS | Thimphu | Bhutanese | L M
+Brunei | AS | Bandar Seri Begawan | Bruneian | M
+Cambodia | AS | Phnom Penh | Cambodian =Khmer | M
+China | AS | Beijing =Peking | Chinese |
+Georgia | AS EU | Tbilisi | Georgian |
+India | AS | New Delhi =Delhi | Indian |
+Indonesia | AS OC | Jakarta =Nusantara | Indonesian | I Q S
+Iran =Persia | AS ME | Tehran | Iranian =Persian |
+Iraq | AS ME | Baghdad | Iraqi |
+Israel | AS ME | Jerusalem =Tel Aviv | Israeli |
+Japan | AS | Tokyo | Japanese | I M
+Jordan | AS ME | Amman | Jordanian | M
+Kazakhstan | AS EU | Astana =Nur-Sultan =Almaty | Kazakh =Kazakhstani | L
+Kuwait | AS ME | Kuwait City | Kuwaiti | M
+Kyrgyzstan =Kyrgyz Republic | AS | Bishkek | Kyrgyz =Kyrgyzstani | L
+Laos | AS | Vientiane | Lao =Laotian | L
+Lebanon | AS ME | Beirut | Lebanese |
+Malaysia | AS | Kuala Lumpur =Putrajaya | Malaysian | M
+Maldives | AS | Male | Maldivian | I Q S
+Mongolia | AS | Ulaanbaatar =Ulan Bator | Mongolian =Mongol | L
+Myanmar =Burma | AS | Naypyidaw =Nay Pyi Taw =Yangon =Rangoon | Burmese =Myanmar |
+Nepal | AS | Kathmandu | Nepali =Nepalese | L
+North Korea | AS | Pyongyang | North Korean |
+Oman | AS ME | Muscat | Omani | M
+Pakistan | AS | Islamabad | Pakistani |
+Palestine | AS ME | Ramallah =East Jerusalem | Palestinian |
+Philippines =The Philippines | AS | Manila | Filipino =Filipina =Philippine | I
+Qatar | AS ME | Doha | Qatari | M
+Saudi Arabia | AS ME | Riyadh | Saudi =Saudi Arabian | M
+Singapore | AS | Singapore | Singaporean | I
+South Korea =Korea | AS | Seoul | South Korean =Korean |
+Sri Lanka =Ceylon | AS | Sri Jayawardenepura Kotte =Kotte =Colombo | Sri Lankan | I
+Syria | AS ME | Damascus | Syrian |
+Taiwan | AS | Taipei | Taiwanese | I
+Tajikistan | AS | Dushanbe | Tajik =Tajikistani | L
+Thailand =Siam | AS | Bangkok | Thai | M
+Timor-Leste =East Timor =Timor Leste | AS OC | Dili | Timorese =East Timorese | I S
+Turkey =Turkiye | AS EU ME | Ankara | Turkish =Turk |
+Turkmenistan | AS | Ashgabat | Turkmen | L
+United Arab Emirates =UAE =Emirates | AS ME | Abu Dhabi | Emirati | M
+Uzbekistan | AS | Tashkent | Uzbek =Uzbekistani | L
+Vietnam =Viet Nam | AS | Hanoi | Vietnamese |
+Yemen | AS ME | Sanaa =Sana'a | Yemeni =Yemenite |
+Canada | NA | Ottawa | Canadian | M
+Mexico | NA CA | Mexico City | Mexican |
+United States =USA =US =America =United States of America =U.S. =U.S.A. | NA | Washington, D.C. =Washington DC =Washington | American |
+Antigua and Barbuda =Antigua | CA NA | Saint John's =St. John's | Antiguan =Barbudan | I M
+Bahamas =The Bahamas | CA NA | Nassau | Bahamian | I M
+Barbados | CA NA | Bridgetown | Barbadian =Bajan | I
+Belize | CA NA | Belmopan | Belizean | M
+Costa Rica | CA NA | San Jose | Costa Rican =Tico |
+Cuba | CA NA | Havana | Cuban | I
+Dominica | CA NA | Roseau | Dominican | I
+Dominican Republic | CA NA | Santo Domingo | | I
+El Salvador | CA NA | San Salvador | Salvadoran =Salvadorean |
+Grenada | CA NA | Saint George's =St. George's | Grenadian | I M
+Guatemala | CA NA | Guatemala City | Guatemalan |
+Haiti | CA NA | Port-au-Prince =Port au Prince | Haitian | I
+Honduras | CA NA | Tegucigalpa | Honduran |
+Jamaica | CA NA | Kingston | Jamaican | I M
+Nicaragua | CA NA | Managua | Nicaraguan |
+Panama | CA NA | Panama City | Panamanian |
+Saint Kitts and Nevis =St. Kitts and Nevis =Saint Kitts =St Kitts | CA NA | Basseterre | Kittitian =Nevisian | I M
+Saint Lucia =St. Lucia =St Lucia | CA NA | Castries | Saint Lucian =St. Lucian | I M
+Saint Vincent and the Grenadines =St. Vincent =Saint Vincent | CA NA | Kingstown | Vincentian | I M
+Trinidad and Tobago =Trinidad | CA NA | Port of Spain | Trinidadian =Tobagonian =Trini | I
+Argentina | SA | Buenos Aires | Argentine =Argentinian | S
+Bolivia | SA | Sucre =La Paz | Bolivian | L S
+Brazil | SA | Brasilia | Brazilian | Q S
+Chile | SA | Santiago | Chilean | S
+Colombia | SA | Bogota | Colombian | Q S
+Ecuador | SA | Quito | Ecuadorian =Ecuadorean | Q S
+Guyana | SA | Georgetown | Guyanese |
+Paraguay | SA | Asuncion | Paraguayan | L S
+Peru | SA | Lima | Peruvian | S
+Suriname =Surinam | SA | Paramaribo | Surinamese |
+Uruguay | SA | Montevideo | Uruguayan | S
+Venezuela | SA | Caracas | Venezuelan |
+Australia | OC | Canberra | Australian =Aussie | I S M
+Fiji | OC | Suva | Fijian | I S
+Kiribati | OC | South Tarawa =Tarawa | I-Kiribati =Kiribatian | I Q S
+Marshall Islands | OC | Majuro | Marshallese | I
+Micronesia =Federated States of Micronesia | OC | Palikir | Micronesian | I
+Nauru | OC | Yaren | Nauruan | I S
+New Zealand =Aotearoa | OC | Wellington | New Zealander =Kiwi | I S M
+Palau | OC | Ngerulmud =Melekeok | Palauan | I
+Papua New Guinea =PNG | OC | Port Moresby | Papua New Guinean =Papuan | I S M
+Samoa | OC | Apia | Samoan | I S
+Solomon Islands | OC | Honiara | Solomon Islander | I S M
+Tonga | OC | Nuku'alofa =Nukualofa | Tongan | I S M
+Tuvalu | OC | Funafuti | Tuvaluan | I S M
+Vanuatu | OC | Port Vila | Ni-Vanuatu =Vanuatuan | I S
+# the parts of the UK, often called countries
+England | EU | London | English =Englishman | M
+Scotland | EU | Edinburgh | Scottish =Scot =Scots | M
+Wales | EU | Cardiff | Welsh =Welshman | M
+Northern Ireland | EU | Belfast | Northern Irish | M

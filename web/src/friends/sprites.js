@@ -4,7 +4,7 @@
 // one strip of frames (a sprite sheet), cropped to the drawn pixels, which CSS
 // plays (see .sprite in SkyView.css).
 //
-//   sheep: idle, walking, sniff, eating        wolf: running
+//   sheep: idle, walking, sniff, eating        wolf: running, and fat (thin to fat, one frame each)
 import { useSyncExternalStore } from 'react'
 import { boundsOf, framesIn } from '../scene/spriteFolders'
 import { SHEEP_COLORS } from './puffs'
@@ -27,7 +27,7 @@ function strip(frames, box) {
 
 const sheetOf = (c, n, box) => ({ url: c.toDataURL(), n, w: box.w, h: box.h })
 
-// { sheep: { colour: { idle, walking, eating } }, wolf: { running } } where each is { url, n, w, h }
+// { sheep: { colour: { idle, walking, eating } }, wolf: { running, fat: [thin..fat] } } where each is { url, n, w, h }
 let sprites = null
 const listeners = new Set()
 
@@ -41,7 +41,15 @@ async function load() {
     }
     const running = await framesIn(files, 'wolf/running')
     const wolfBox = boundsOf(running)
-    sprites = { sheep: out, wolf: { running: sheetOf(strip(running, wolfBox), running.length, wolfBox) } }
+    const fatness = await framesIn(files, 'wolf/fatness')
+    const fatBox = boundsOf(fatness)
+    sprites = {
+      sheep: out,
+      wolf: {
+        running: sheetOf(strip(running, wolfBox), running.length, wolfBox),
+        fat: fatness.map((f) => sheetOf(strip([f], fatBox), 1, fatBox)),
+      },
+    }
     listeners.forEach((l) => l())
   } catch (err) {
     console.error('[flock] could not load the sprites:', err)

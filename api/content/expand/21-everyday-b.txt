@@ -1,0 +1,303 @@
+# Hand-researched answers, part B.
+wheels
+  Car; Bike =bicycle; Truck; Bus; Skateboard; Train; Motorcycle; Scooter; Wagon; Stroller; Wheelchair; Shopping cart; Suitcase; Office chair
+  Roller skates; Rollerblades; Tricycle; Unicycle; Wheelbarrow; Lawn mower; Tractor; Plane =airplane; Golf cart; Go-kart; Van; SUV; Taxi
+  Ambulance; Fire truck; Police car; Garbage truck; Dump truck; Bulldozer; Cement mixer; Forklift; Trailer; RV; Camper; Limo; Hearse; Jeep
+  Segway; Hoverboard; Moped; ATV =four wheeler; Dirt bike; Tank; Cannon; Chariot; Carriage; Stagecoach; Covered wagon; Rickshaw; Tuk-tuk
+  Cart; Dolly; Hand truck; Baby walker; Toy car; Hot Wheels; Pram; Crib; Hospital bed; Gurney; Desk chair; Cooler; Grill; Piano; Mop bucket
+  Hamster wheel; Ferris wheel; Roulette wheel; Pizza cutter; Tape measure; Pottery wheel; Spinning wheel; Mouse =computer mouse; Trolley; Tram
+plugin
+  Phone charger =charger; Lamp; TV; Computer; Laptop; Toaster; Microwave; Fridge =refrigerator; Hair dryer; Blender; Coffee maker; Vacuum
+  Fan; Heater; Air conditioner; Washing machine; Dryer; Dishwasher; Oven; Stove; Kettle; Iron; Curling iron; Straightener; Electric toothbrush
+  Razor; Speaker; Radio; Alarm clock; Printer; Router; Modem; Game console; Christmas lights; Night light; Space heater; Electric blanket
+  Heating pad; Mixer; Food processor; Slow cooker =crockpot; Instant Pot; Air fryer; Rice cooker; Waffle iron; Toaster oven; Electric car; Tesla
+  Power strip; Extension cord; Monitor; Tablet; Smartwatch; Headphones; Sewing machine; Treadmill; Aquarium filter; Humidifier; Dehumidifier
+  Air purifier; Diffuser; Power tools; Drill; Saw; Leaf blower; Pressure washer; Guitar amp; Keyboard; Electric guitar; Freezer; Garage door
+stripes
+  Zebra; Tiger; Candy cane; Flag =american flag; Barber pole; Referee shirt; Bee; Skunk; Raccoon tail; Chipmunk; Shirt; Socks; Prison uniform
+  Crosswalk; Road; Parking lot; Sweater; Scarf; Tie; Pajamas; Rugby shirt; Sailor shirt; Beach towel; Umbrella; Awning; Circus tent; Pinstripe suit
+  Bumblebee; Clownfish; Okapi; Striped bass; Tabby cat; Snake =coral snake; Wasp; Hornet; Yellow jacket; Lemur tail =ring-tailed lemur
+  Rainbow; Watermelon; Zucchini; Mint candy; Peppermint; Lollipop; Toothpaste; Hockey jersey; Soccer jersey; Racing car; Adidas logo; Waldo
+  Beetlejuice; Dennis the Menace; Cat in the Hat hat; Freddy Krueger sweater; Wallpaper; Curtains; Rug; Barcode; Mattress; Tent; Deck chair
+  Bacon; Neapolitan ice cream; Layer cake; Mallard; Badger; Numbat; Bongo; Thylacine; Striped hyena; Sergeant major fish; Angelfish
+sticky
+  Glue; Tape; Honey; Syrup =maple syrup; Gum; Candy; Caramel; Jam; Peanut butter; Sap; Tree sap; Taffy; Cotton candy; Sticky note =post-it
+  Stickers; Velcro; Duct tape; Glue stick; Super glue; Rubber cement; Slime; Molasses; Marshmallow; Fluff; Frosting; Toffee; Lollipop
+  Jelly; Rice =sticky rice; Dough; Cinnamon roll; Sticky buns; Popsicle; Melted ice cream; Spilled soda; Spider web; Fly paper; Lint roller
+  Band-aid; Mud; Clay; Tar; Wax; Lip gloss; Hair gel; Hairspray; Sunscreen; Sweat; Hands; Floor; Movie theater floor; Gecko feet; Snail
+  Toad tongue; Gummy bears; Fruit snacks; Fruit roll-up; Dates; Figs; Raisins; Barbecue sauce; Wings; Ribs; Situation; Keyboard; Sticky hand
+melts
+  Ice; Ice cream; Snow; Butter; Chocolate; Cheese; Candle =wax; Snowman; Popsicle; Icicle; Glacier; Crayon; Plastic; Metal; Gold; Silver
+  Iron; Steel; Lava; Rock; Glass; Sugar; Marshmallow; Gummy bears; Jell-O; Frosting; Lip balm; Lipstick; Coconut oil; Shea butter; Lard
+  Ice cube; Iceberg; Polar ice caps; Frost; Hail; Snowflake; Sleet; Heart; Wicked Witch; Frosty the Snowman; Olaf; Snow cone; Slushie
+  Solder; Lead; Tin; Copper; Aluminum; Wax seal; Hot glue; Chapstick; Fudge; Caramel; Gelato; Sorbet; Mozzarella; Nacho cheese; Cheese slice
+  Makeup; Mascara; Eyeliner; Asphalt; Tar; Rubber; Vinyl record; Phone in the sun; Cell phone case; Crayons in a car; Ice sculpture; Butter sculpture
+shell
+  Turtle; Snail; Crab; Lobster; Clam; Oyster; Mussel; Scallop; Egg; Nut; Peanut; Walnut; Pistachio; Coconut; Tortoise; Armadillo; Shrimp
+  Hermit crab; Conch; Sea urchin; Nautilus; Abalone; Barnacle; Beetle; Cicada; Crayfish =crawfish; Sea snail; Cowrie; Whelk; Periwinkle
+  Taco =taco shell; Pie crust; Seed; Sunflower seed; Pumpkin seed; Almond; Pecan; Hazelnut; Brazil nut; Acorn; Chestnut; Macadamia
+  Bullet; Artillery shell; Shotgun shell; Computer =command shell; Pasta shells; Ice cream cone; Turtle shell; Bomb; Tank; Spaceship
+  Horseshoe crab; Chiton; Limpet; Cockle; Geoduck; Sand dollar; Ammonite; Tortilla bowl; Cannoli; Pupa =chrysalis; Ladybug; Pill bug =roly-poly
+ireland
+  Shamrock =clover; Leprechaun; St. Patrick's Day; Green; Potatoes; Guinness; Irish whiskey =whiskey; Dublin; Pot of gold; Rainbow; Red hair
+  Four-leaf clover; Luck of the Irish =luck; Irish dancing =riverdance; Bagpipes; Fiddle; Celtic music; Celtic cross; Pubs =pub; Beer
+  Rain; Sheep; Cliffs of Moher; Blarney Stone; Castles; Rolling hills; Emerald Isle; Corned beef and cabbage; Irish stew; Soda bread
+  Shepherd's pie; Irish coffee; Baileys; Jameson; U2; The Cranberries; Enya; Hozier; Conor McGregor; Gaelic =irish language; Hurling
+  Rugby; Gaelic football; Belfast; Cork; Galway; Limerick; Northern Ireland; The Troubles; St. Patrick; Accents =irish accent; Harp; Claddagh ring
+  Aran sweater; Wool; Tin whistle; Bodhran; Banshee; Fairies; Druids; Giant's Causeway; Ring of Kerry; Potato famine; James Joyce; Oscar Wilde
+  Irish setter; Irish wolfhound; Paddy; Pints; Tea; Black pudding; Full Irish breakfast; Colcannon; Boxty; Saoirse Ronan; Liam Neeson; Bono
+vacationforget
+  Toothbrush; Toothpaste; Charger =phone charger; Sunscreen; Underwear; Socks; Swimsuit; Pajamas; Medication =medicine; Passport; ID; Glasses
+  Contacts; Sunglasses; Hairbrush; Deodorant; Razor; Shampoo; Conditioner; Adapter =travel adapter; Headphones; Jacket; Umbrella; Hat
+  Comfortable shoes; Flip flops; Wallet; Credit card; Cash; Tickets; Boarding pass; Hotel reservation; Camera; Batteries; Book; Snacks
+  Pillow =travel pillow; Earplugs; Sleep mask; Makeup; Hair tie; Floss; Lotion; Lip balm; Bug spray; First aid kit; Band-aids; Toiletries
+  Retainer; Hearing aid batteries; Insurance card; Keys; Laptop charger; Power bank; Water bottle; Belt; Tie; Dress shoes; Kids' toys; Diapers
+teethnotanimal
+  Comb; Saw; Zipper; Gear; Fork; Rake; Key; Lawn mower; Chainsaw; Shark tooth necklace =necklace; Dentures; Skull; Doll; Jack-o'-lantern
+  Pumpkin; Halloween mask; Vampire fangs; Wind-up teeth =chattering teeth; Stapler; Trap =bear trap; Tape dispenser; Grater; Cog
+  Sprocket; Bike chain; Gear wheel; Pinking shears; Bread knife; Hacksaw; Jigsaw; Circular saw; Hair clip =claw clip; Velcro; Pliers
+  Wrench; Clamp; Garlic press; Leaf =serrated leaf; Mountain range; Excavator bucket; Bulldozer; Snowplow; Tiller; Harrow; Steak knife
+  Venus flytrap; Ice skates =figure skate; Crown; Bottle cap; Law =a law with teeth; Wind =biting wind; Pac-Man; Robot; Nutcracker
+keys
+  Piano; Keyboard =computer keyboard; Car; House; Door; Lock; Padlock; Laptop; Typewriter; Calculator; Phone; Organ; Accordion; Synthesizer
+  Map =map key; Legend; Safe; Locker; Mailbox; Hotel room; Diary; Treasure chest; Jail cell; Janitor; Landlord; Security guard; Florida Keys
+  Clarinet; Flute; Saxophone; Oboe; Bassoon; Piccolo; Remote control; ATM; Cash register; Microwave; Keypad; Car fob; Answer key; Music =key signature
+  Glockenspiel; Xylophone; Marimba; Celesta; Harpsichord; Clavichord; Melodica; Keytar; Concertina; Bicycle lock; Filing cabinet; Gun safe
+  Handcuffs; Jewelry box; Music box; Wind-up toy; Clock; Grandfather clock; Roller skates =skate key; Sardine can; Desk; Car trunk; Castle
+buttons
+  Shirt; Remote =remote control; Keyboard; Phone; Calculator; Elevator; Coat; Jacket; Game controller; Microwave; Cardigan; Jeans; Vest
+  Cash register; ATM; Vending machine; Arcade machine; Pinball machine; Cockpit; Airplane; Spaceship; Car dashboard; Steering wheel
+  Washing machine; Dryer; Dishwasher; Oven; Blender; Coffee maker; Stove; Radio; Stereo; Mixing board; DJ booth; Accordion; Keypad
+  Doorbell; Intercom; Alarm system; Thermostat; Security panel; Slot machine; Jukebox; Typewriter; Camera; TV; Computer mouse; Telephone
+  Pea coat; Blazer; Overalls; Sweater; Pillow; Couch; Teddy bear; Gingerbread man; Snowman; Clown costume; Uniform; Military jacket; Suit
+  Duvet cover; Purse; Baby onesie; Polo shirt; Pajamas; Space shuttle; Nuclear control panel; Video game; Fax machine; Copier; Printer
+hardopen
+  Jar =pickle jar; Pickle jar; Bottle; Pill bottle =childproof bottle; Plastic packaging =clamshell packaging; Ketchup packet; Chip bag; Coconut
+  Oyster; Clam; Lobster; Crab; Walnut; Pistachio; Can; Paint can; Safe; Lock; Door; Window; Stuck drawer; Car door; Trunk; Locker; Gate
+  Present =gift wrap; Envelope; Package; Box; Tape; Zipper; Wine bottle; Champagne; Soda bottle; Medicine; Battery pack; Toy packaging
+  Mind; Heart; Eyes =eyes in the morning; Mouth; Fist; Parachute; Umbrella; Lawn chair; Tent; Folding table; Stroller; Pomegranate; Durian
+  Pineapple; Brazil nut; Macadamia nut; Shell; Clam shell; Cheese packaging; String cheese; Yogurt cup; Milk carton; Cereal bag; Seal
+  Bank account; Laptop; Phone case; SIM tray; Watch back; Toothpaste cap; Glue bottle; Nail polish; Spray paint; Old book; Jammed printer
+smell
+  Fresh bread =bread; Coffee; Cookies =baking cookies; Rain; Flowers; Roses; Fresh-cut grass =grass; Bacon; Popcorn; Candles; Vanilla
+  Lavender; Cinnamon; Pine =christmas tree; Ocean =sea air; Campfire; Clean laundry =laundry; Baby =baby powder; New car; Perfume; Cologne
+  Chocolate; Pizza; Barbecue; Lemon; Orange; Mint; Peppermint; Pumpkin spice; Apple pie; Garlic; Onions frying; Gasoline; Sharpie; Books
+  Old books; Leather; Sunscreen; Coconut; Jasmine; Lilac; Honeysuckle; Gardenia; Sandalwood; Eucalyptus; Wood; Sawdust; Cedar; Fresh air
+  Snow; Petrichor; Dog; Cat; Puppy breath; Mom's cooking; Thanksgiving dinner; Turkey; Cotton candy; Caramel; Waffles; Pancakes; Cinnamon rolls
+  Freshly cleaned house; Soap; Shampoo; Bleach; Play-Doh; Crayons; Bonfire; Fireplace; Grandma's house; Hotel lobby; Bakery; Tomato plants
+dreamjob
+  Astronaut; Doctor; Veterinarian =vet; Teacher; Firefighter; Police officer; Pilot; Actor; Singer; Pro athlete =athlete; Football player
+  Basketball player; Soccer player; Baseball player; YouTuber; Influencer; Streamer; Gamer; Video game designer; Artist; Dancer; Ballerina
+  Chef; Baker; Scientist; Marine biologist; Zookeeper; Paleontologist; Archaeologist; Detective; Spy; Secret agent; Lawyer; President
+  Princess; Superhero; Rock star; Pop star; Musician; DJ; Rapper; Movie director; Writer; Author; Photographer; Fashion designer; Model
+  Race car driver; Train conductor; Ninja; Pirate; Cowboy; Magician; Clown; Wrestler; Gymnast; Olympian; Explorer; Inventor; Engineer; Architect
+  Nurse; Surgeon; Dentist; Hairdresser; Makeup artist; Ice cream truck driver; Candy maker; Toy maker; Lifeguard; Animal trainer; Dog walker
+lie
+  Age; Weight; Height; Salary =money; Income; Being busy; Being fine =i'm fine; Being sick; Traffic; Homework; Being on the way =on my way
+  Reading the terms =terms and conditions; Their experience =resume; Relationships; Their past; Number of partners; Cheating; Where they were
+  Who they were with; Eating; Diet; Exercise; Smoking; Drinking; Grades; Test scores; Liking a gift; Loving dinner =the food; Hair color
+  Plastic surgery; Botox; Their name; Their job; Their car; Their house; Vacation; Social media; Photos =filters; Followers; Height on dating apps
+  Being late; Forgetting; Breaking something; Stealing; Santa Claus; Tooth Fairy; Easter Bunny; Feeling sick =calling in sick; Sleep; Taxes
+cry
+  Sad; Hurt =pain; Movie =sad movie; Breakup; Death =someone died; Funeral; Wedding; Onions; Happiness =happy tears; Laughing; Baby born
+  Graduation; Homesick; Lonely; Stress; Frustration; Anger; Fear; Scared; Tired; Hungry; Pet died; Injury; Stubbed toe; Rejection; Getting fired
+  Failing a test; Bad grade; Proposal; Reunion; Music =sad song; Book =sad book; Commercial; Allergies; Eye drops; Smoke; Wind; Pepper spray
+  Teething; Shots =getting a shot; Diaper; Nightmare; Overwhelmed; Anxiety; Grief; Divorce; Missing someone; Moving away; Goodbyes; Gratitude
+  Nostalgia; Pride; Relief; Winning; Losing =lost a game; Anthem; Surprise party; Gift; Sunsets; Hormones; Pregnancy; Labor; Haircut
+undercouch
+  Dust; Dust bunnies; Crumbs; Coins =change; Remote; Socks; Toys; Lego; Pet hair; Cat; Dog toy; Popcorn; Chips; Candy wrappers; Wrappers
+  Pens; Pencils; Hair ties; Bobby pins; Earbuds; Phone; Charger; Keys; Lost earring; Jewelry; Paper; Receipts; Mail; Magazines; Books; Shoes
+  Slippers; Blanket; Pillow; Cushion; Game controller; Puzzle piece; Board game pieces; Dice; Marbles; Ball; Tennis ball; Bottle cap; Straw
+  Fork; Spoon; Cereal; Goldfish crackers; Cheerios; Fruit snacks; Mouse; Spider; Cobwebs; Bugs; Old food; Pizza crust; Gum; Money; Cash
+  Glasses; Sunglasses; Lip balm; Hair clip; Sock monster; Missing homework; Cat toy; Nerf darts; Hot Wheels; Doll shoes; Crayons
+junkdrawer
+  Batteries; Rubber bands; Pens; Scissors; Tape; Takeout menus; Keys; Twist ties; Matches; Lighter; Birthday candles; Paper clips; Coupons
+  Screwdriver; Flashlight; Thumbtacks; Glue; Super glue; Sticky notes; Notepad; Receipts; Instruction manuals; Warranties; Spare buttons
+  Sewing kit; Chopsticks; Soy sauce packets; Ketchup packets; Plastic utensils; Straws; Measuring tape; Zip ties; String; Chargers; Cords
+  Old phone; Gum; Mints; Coins; Stamps; Envelopes; Gift cards; Business cards; Rubber stamps; Stapler; Staples; Pencil; Marker; Sharpie
+  Hammer; Nails; Screws; Allen wrench; Bottle opener; Corkscrew; Light bulb; Fuse; Hair ties; Sunglasses; Old keys; Magnets; Bag clips
+  Candles; Tea lights; Calculator; USB drive; Earbuds; Nail clippers; Tweezers; Band-aids; Clothespins; Dog treats; Coupons; Old photos
+afraid
+  Spiders; Snakes; Heights; Dark; Clowns; Death; Public speaking; Needles; Flying; Sharks; Dogs; Bees; Ghosts; Monsters; Failure; Rejection
+  Being alone; Small spaces =claustrophobia; Crowds; Water =drowning; Deep water; Ocean; Thunder; Lightning; Storms; Fire; Doctors; Dentist
+  Blood; Germs; Sickness; Cancer; Rats; Mice; Cockroaches; Bugs; Birds; Moths; Wasps; Elevators; Driving; Bridges; Clowns; Dolls; Zombies
+  Aliens; Strangers; Commitment; Change; Growing old =aging; Losing a job; Spiders; Bats; Wolves; Bears; Lions; Alligators; Holes =trypophobia
+  Mirrors; Basements; Attics; Haunted houses; Horror movies; Darkness; Nightmares; Getting lost; Embarrassment; Snakes; Exams; Bosses; Math
+cantsleep
+  Count sheep; Read; Watch TV; Scroll on phone; Drink warm milk; Tea; Meditate; Listen to music; White noise; Podcast; Take melatonin
+  Sleeping pills; Toss and turn; Get up and walk around; Snack; Eat; Stretch; Yoga; Deep breathing; Journal; Write; Think; Overthink; Worry
+  Stare at the ceiling; Play games; Video games; Text friends; Online shopping; Clean; Do laundry; Work; Check email; Take a bath; Shower
+  Change positions; Flip the pillow; Turn on a fan; Open a window; Adjust thermostat; Sleep on the couch; Cuddle; Pray; Listen to rain sounds
+  ASMR; Audiobook; Count backwards; Sing; Hum; Drink water; Pee =use the bathroom; Pet the cat; Look out the window; Stargaze; Cry
+horns
+  Rhino =rhinoceros; Bull; Goat; Ram; Cow; Bison; Buffalo; Antelope; Gazelle; Impala; Kudu; Oryx; Ibex; Markhor; Yak; Water buffalo; Wildebeest
+  Gnu; Okapi; Giraffe =ossicones; Triceratops; Narwhal =unicorn whale; Unicorn; Devil; Minotaur; Satyr; Jackalope; Rhinoceros beetle; Stag beetle
+  Horned lizard; Horned toad; Chameleon =jackson's chameleon; Horned viper; Mountain goat; Bighorn sheep; Mouflon; Dall sheep; Musk ox
+  Pronghorn; Springbok; Eland; Bongo; Nyala; Sable antelope; Addax; Blackbuck; Saiga; Chamois; Takin; Gaur; Banteng; Zebu; Longhorn
+  Highland cow; Ankole cow; Moose =antlers; Deer; Elk; Caribou; Reindeer; Horned owl; Great horned owl; Horned frog; Horned puffin; Rhinoceros iguana
+pit
+  Peach; Cherry; Plum; Avocado; Mango; Olive; Apricot; Nectarine; Date; Lychee; Prune; Pluot; Apriplum; Plumcot; Longan; Rambutan; Jujube
+  Loquat; Mamey =mamey sapote; Sapote; Cherimoya; Persimmon; Mirabelle; Damson; Greengage; Sloe; Acerola; Chokecherry; Sour cherry; Rainier cherry
+  Bing cherry; Black cherry; Nance; Marula; Coco plum; Ackee; Jocote; Hog plum; Ume; Cornelian cherry; Sea buckthorn; Elderberry; Medlar
+  Dragon plum; Spanish lime =mamoncillo; Pulasan; Durian; Jackfruit; Bael; Wood apple; Tamarind; Coconut; Almond; Pecan; Walnut; Nutmeg
+  Chokeberry; Saskatoon; Satsuma plum; Flat peach =donut peach; White peach; Clingstone peach; Kalamata olive; Medjool date
+blow
+  Trumpet; Flute; Clarinet; Saxophone; Trombone; Tuba; Harmonica; Recorder; Oboe; Bassoon; French horn; Bagpipes; Kazoo; Piccolo; Cornet
+  Flugelhorn; Euphonium; Baritone; Sousaphone; Bugle; Didgeridoo; Pan flute; Ocarina; Whistle; Tin whistle; Penny whistle; Melodica
+  Conch shell; Shofar; Alphorn; Vuvuzela; Accordion; Bandoneon; Bass clarinet; English horn; Cor anglais; Fife; Shakuhachi; Bansuri
+  Duduk; Zurna; Sheng; Bagpipe chanter; Crumhorn; Sackbut; Serpent; Mellophone; Contrabassoon; Alto sax; Tenor sax; Soprano sax; Lur
+  Nose flute; Jaw harp; Mouth organ; Slide whistle; Party horn; Blow horn; Air horn; Hunting horn; Post horn; Cornetto; Shawm; Hulusi; Khene
+icesport
+  Hockey =ice hockey; Figure skating; Speed skating; Curling; Bobsled; Luge; Skeleton; Ice dancing; Broomball; Ice fishing; Ringette; Bandy
+  Short track; Synchronized skating; Pairs skating; Ice climbing; Ice racing; Ice speedway; Ice yachting; Ice sailing; Ice stock sport
+  Kite skating; Crashed Ice =ice cross downhill; Ice golf; Ice polo; Ice swimming; Snow kiting; Ice canoeing; Sledge hockey =para hockey
+  Pond hockey; Long track; Marathon skating; Freestyle skating; Barrel jumping; Ice karting; Skijoring; Ice bowling; Shinny; Ice tobogganing
+  Ice motocross; Ice cart racing; Ice surfing; Stock car on ice; Toboggan; Sledding; Ice skating; Skating; Ice diving; Ice-boat racing
+notsweet
+  Lemon; Lime; Grapefruit; Avocado; Tomato; Olive; Cranberry; Tamarind; Sour cherry; Gooseberry; Rhubarb; Quince; Crabapple; Kumquat
+  Pomelo; Bitter melon; Noni; Durian; Breadfruit; Plantain; Green banana; Cucumber; Eggplant; Pepper; Bell pepper; Chili pepper; Squash
+  Zucchini; Pumpkin; Okra; Green beans; Pea pod; Corn; Coconut; Jackfruit =young jackfruit; Calamansi; Yuzu; Citron; Bergamot; Sloe
+  Chokeberry =aronia; Chokecherry; Bilberry; Sea buckthorn; Barberry; Currant; Red currant; Black currant; Green apple =granny smith
+  Starfruit; Green mango; Unripe banana; Ackee; Medlar; Olive; Caper berry; Sumac; Juniper berry; Amla =indian gooseberry; Bael; Persimmon =unripe persimmon
+  Tomatillo; Cape gooseberry; Physalis; Finger lime; Kaffir lime; Key lime; Sour orange =seville orange; Wood apple; Monstera
+noball
+  Swimming; Running =track; Gymnastics; Boxing; Wrestling; Skiing; Snowboarding; Ice skating; Figure skating; Surfing; Cycling; Archery
+  Fencing; Karate; Judo; Taekwondo; Hockey =ice hockey; Badminton; Curling; Diving; Rowing; Sailing; Kayaking; Canoeing; Skateboarding; Rock climbing
+  Weightlifting; Powerlifting; Bodybuilding; Horse racing; Equestrian; Show jumping; Dressage; Rodeo; Bull riding; Auto racing =nascar; Formula 1
+  Motocross; BMX; Triathlon; Marathon; Decathlon; High jump; Long jump; Pole vault; Javelin; Shot put; Discus; Hammer throw; Hurdles; Speed skating
+  Biathlon; Bobsled; Luge; Skeleton; Ski jumping; Darts; Shooting; Trap shooting; Sumo; Mixed martial arts =mma; Kickboxing; Muay Thai
+  Jiu-jitsu; Parkour; Ultimate frisbee =frisbee; Disc golf; Paragliding; Skydiving; Bungee jumping; Water skiing; Wakeboarding; Kitesurfing
+  Ringette; Ice dancing; Synchronized swimming =artistic swimming; Trampoline; Climbing; Orienteering; Dog sledding; Esports; Chess
+tailnotanimal
+  Kite; Comet; Airplane; Coin =heads or tails; Shirt =shirt tail; Tuxedo =tailcoat; Ponytail; Pigtails; Braid; Tadpole; Rocket; Jet; Helicopter
+  Story =tall tale; Tornado; Hurricane; Dress =train; Wedding dress; Banner; Pennant; Flag; Rope; Tail light; Car; Truck; Line; End of a line
+  Mermaid; Dragon; Devil; Unicorn; Kite string; Sperm cell; Musical note =note stem; Letter Q; Letter Y; Letter g; Tail pipe; Tailgate; Tail fin
+  Blimp; Glider; Missile; Arrow; Firework; Shooting star; Meteor; Bell curve =long tail; Graph; Spiral galaxy; Cocktail; Fishtail braid
+  Chameleon toy; Stuffed animal; Pin the tail on the donkey; Costume; Ghost; Puppet; Space shuttle; Hair =rat tail; Mullet; Tailspin
+nolegs
+  Snake; Fish; Worm =earthworm; Slug; Snail; Whale; Dolphin; Shark; Eel; Jellyfish; Leech; Starfish =sea star; Sea urchin
+  Sea cucumber; Sea anemone; Coral; Sponge; Clam; Oyster; Mussel; Scallop; Squid; Seal; Sea lion; Walrus; Manatee; Dugong; Orca; Narwhal
+  Beluga; Porpoise; Stingray; Manta ray; Seahorse; Caecilian; Legless lizard; Glass lizard; Slow worm; Blind worm; Amphisbaena; Tapeworm
+  Roundworm; Flatworm; Planarian; Nematode; Lamprey; Hagfish; Maggot; Grub; Tadpole; Plankton; Amoeba; Paramecium
+  Python; Cobra; Viper; Anaconda; Boa; Rattlesnake; Mamba; Garter snake; Clownfish; Goldfish; Salmon; Tuna; Catfish; Barnacle; Nudibranch
+underground
+  Potato; Carrot; Onion; Garlic; Radish; Beet; Turnip; Parsnip; Sweet potato; Yam; Ginger; Turmeric; Cassava; Taro; Jicama; Rutabaga; Leek
+  Shallot; Daikon; Celeriac; Horseradish; Wasabi; Jerusalem artichoke =sunchoke; Burdock; Salsify; Lotus root; Water chestnut
+  Peanut; Malanga; Yuca; Arrowroot; Galangal; Oca; Ulluco; Mashua; Yacon; Skirret; Chervil root; Parsley root; Black salsify; Konjac
+  Tiger nut; Chinese artichoke =crosne; Earth nut; Truffle; Radicchio root; Ginseng; Licorice root; Maca; Kudzu root; Pignut; Potato onion
+  Scallion bulb; Spring onion; Red onion; Fennel bulb; Beetroot; Golden beet; Purple carrot; New potato; Fingerling; Red potato; Russet
+foodcolor
+  Orange; Lime; Lemon; Cherry; Peach; Plum; Grape; Olive; Mustard; Chocolate; Caramel; Cream; Butter; Honey; Coffee; Mocha; Cinnamon; Ginger
+  Mint; Avocado; Pistachio; Lavender; Eggplant; Tomato; Raspberry; Strawberry; Blueberry; Cranberry; Apricot; Tangerine; Mango; Banana
+  Pumpkin; Wine =burgundy; Champagne; Salmon; Shrimp; Chestnut; Hazelnut; Almond; Walnut; Wheat; Oatmeal
+  Cocoa; Cappuccino; Espresso; Toffee; Butterscotch; Vanilla; Bubblegum; Cotton candy; Licorice; Watermelon; Kiwi; Pear; Apple green =apple
+  Melon; Cantaloupe; Papaya; Persimmon; Fig; Mulberry; Blackberry; Lilac; Saffron; Paprika; Curry; Turmeric; Chili; Cayenne; Sage; Basil
+  Matcha; Pea =pea green; Celery; Seaweed; Spinach; Beet; Rhubarb; Egg =eggshell; Ivory; Peanut; Sesame; Biscuit; Cookie
+blackwhite
+  Killer whale =orca; Dalmatian; Holstein cow; Oreo cow =belted galloway; Magpie; Pied wagtail; Black-and-white warbler
+  Malayan tapir; Colobus monkey; Ruffed lemur =black-and-white ruffed lemur; Indri; Giant panda; Honey badger; Zorilla; Striped polecat
+  Panda bear; Siberian husky; Border collie; Boston terrier; Shih tzu; Tuxedo cat; Cow =dairy cow; Pied crow; Puffin; Penguin; Emperor penguin
+  Gentoo penguin; Avocet; Oystercatcher; Black-necked stilt; Lapwing; Woodpecker; Downy woodpecker; Chickadee; Bald eagle; Osprey; Gull
+  Pied kingfisher; Skunk; Badger; Zebra; Zebra shark; Moorish idol; Dolphin =commerson's dolphin
+  Orca; Lemur; Sheep =jacob sheep; Dutch rabbit; Rabbit; Guinea pig; Hamster; Rat =hooded rat; Chicken =silver laced wyandotte
+  Dairy goat; Pig =hampshire pig; Horse =pinto; Pony; Spotted eagle ray; Kingsnake =california kingsnake; Sea krait
+catch
+  Cold; Flu; Fish; Bus; Train; Plane; Flight; Frisbee; Football; Baseball; Butterfly; Firefly; Bug; Wave; Breath; Fire; Feelings; Thief; Criminal
+  Eye =catch someone's eye; Ride; Mistake; Typo; Bouquet; Snowflake; Raindrops; Rain; Sun =catch some rays; Z's =catch some sleep; Break
+  Drift; Cold feet; Glimpse; Sight; Show; Movie; Game; Episode; Up =catch up; Wind; Joke; Lie; Liar; Lightning bug; Pokemon; Mouse; Rat; Crab
+  Lobster; Shrimp; Bird; Frog; Lizard; Cheater; Hiccups; Virus; Chill; Fever; Germs; Infection; Grenade; Keys; Phone; Falling object; Baby
+  Interest; Attention; Vibe; Feelings; Second wind; Shadow; Beat =catch the beat; Rhythm; Name; Accent; Drift; Break; Light
+flightless
+  Penguin; Ostrich; Emu; Kiwi; Cassowary; Dodo; Rhea; Kakapo; Takahe; Weka; Moa; Elephant bird; Great auk; Chicken =chickens can barely fly
+  Steamer duck; Flightless cormorant =galapagos cormorant; Inaccessible Island rail; Kagu; Turkey =domestic turkey; Duck =domestic duck
+  Emperor penguin; King penguin; Adelie penguin; Gentoo penguin; Little penguin; Rockhopper penguin; Macaroni penguin; Chinstrap penguin
+  Humboldt penguin; African penguin; Magellanic penguin; Galapagos penguin; Yellow-eyed penguin; Snares penguin; Fiordland penguin; Royal penguin
+  Little spotted kiwi; Great spotted kiwi; Brown kiwi; Tokoeka; Lesser rhea; Darwin's rhea; Southern cassowary; Dwarf cassowary; Somali ostrich
+  Terror bird; Moa-nalo; Solitaire =rodrigues solitaire; Aptornis; Henderson crake; Lord Howe woodhen; Guam rail; Okinawa rail
+  Silkie chicken; Kakapo parrot; Penguin chick; Owl parrot; Gastornis; Dromornis =thunder bird; Mihirung
+watermammal
+  Sea otter; River otter; Harbor seal; Elephant seal; Leopard seal; Monk seal; Fur seal; Steller sea lion; California sea lion; Blue whale
+  Humpback whale; Sperm whale; Gray whale; Right whale; Bowhead whale; Minke whale; Fin whale; Sei whale; Pilot whale; False killer whale
+  Bottlenose dolphin; Spinner dolphin; Amazon river dolphin =pink dolphin; Boto; Ganges river dolphin; Vaquita; Dall's porpoise; Harbor porpoise
+  Water shrew; Desman; Nutria =coypu; Capybara; Water opossum =yapok; Water rat; Rakali; Fishing cat; Sea cow; Steller's sea cow
+  Amazonian manatee; West Indian manatee; Hippopotamus; Pygmy hippo; Mink; Marsh mongoose; Otter shrew; Baiji; Tucuxi; Irrawaddy dolphin
+  Hector's dolphin; Risso's dolphin; Commerson's dolphin; Beaked whale; Cuvier's beaked whale; Baird's beaked whale; Hooded seal; Ringed seal
+  Bearded seal; Harp seal; Weddell seal; Crabeater seal; Ross seal; Grey seal; Caspian seal; Baikal seal; Spotted seal; Ribbon seal
+blue
+  Navy; Royal blue; Sky blue; Baby blue; Teal; Turquoise; Aqua; Cyan; Cobalt; Sapphire; Indigo; Azure; Cerulean; Periwinkle; Powder blue
+  Midnight blue; Ice blue; Steel blue; Denim; Electric blue; Ultramarine; Prussian blue; Peacock blue; Robin's egg blue =tiffany blue; Cornflower
+  Slate blue; Light blue; Dark blue; Ocean blue; Sea blue; Marine blue; Admiral blue; Air Force blue; Carolina blue; Columbia blue; Duke blue
+  Oxford blue; Yale blue; Egyptian blue; Persian blue; Lapis lazuli =lapis; Klein blue =international klein blue; Bondi blue; Majorelle blue
+  Dodger blue; Alice blue; Delft blue; Wedgwood blue; Blue jay; Bluebell; Lavender blue; Blue-gray; Slate; Petrol blue; Prussian; Sky
+  Arctic blue; Glacier blue; Capri blue; Pacific blue; Caribbean blue; Ink blue; Blueberry; Blue raspberry; Space blue; Phthalo blue; Smalt
+oceanbottom
+  Sand; Rocks; Shells =seashells; Coral; Shipwreck; Treasure; Seaweed; Kelp; Crab; Lobster; Starfish; Sea urchin; Sea cucumber; Octopus; Clams
+  Oysters; Pearls; Anglerfish; Flounder; Halibut; Stingray; Eel; Shark; Sunken ship; Titanic; Anchor; Trash; Plastic; Tires; Bones; Whale bones
+  Fossils; Volcano =underwater volcano; Hydrothermal vent; Trench =mariana trench; Mud; Silt; Sediment; Oil; Pipeline; Cables =internet cables
+  Submarine; Mines; Planes =sunken plane; Cars; Gold coins; Bottles; Cannon; Statues; Atlantis; Ruins; Sponges; Anemones; Tube worms; Giant squid
+  Sea pig; Isopod; Dumbo octopus; Gulper eel; Viperfish; Brittle star; Sea lily; Nodules =manganese nodules; Methane ice; Sea snails; Krill
+skynotbird
+  Plane =airplane; Clouds; Sun; Moon; Stars; Helicopter; Kite; Balloon; Hot air balloon; Blimp; Drone; Rainbow; Lightning; Rain; Snow; Hail
+  Rocket; Satellite; Space station; Planet; Comet; Meteor; Shooting star; Aurora =northern lights; Fireworks; Smoke; Pollution; Smog; Fog
+  Parachute; Skydiver; Hang glider; Paraglider; Glider; Jet; Contrail; Butterfly; Bee; Bat; Bugs; Dragonfly; UFO; Spaceship; Mars; Venus; Jupiter
+  Galaxy; Milky Way; Constellation; Big Dipper; Orion; Sunset; Sunrise; Moonlight; Eclipse; Wind; Dust; Ash; Leaves; Seeds; Pollen; Frisbee
+  Paper airplane; Superman; Santa; Angels; Heaven; Thunder; Tornado; Hurricane; Mist; Haze; Halo; Sun dog; Space shuttle; Zeppelin; Plane banner
+canned
+  Soup; Beans; Tuna; Corn; Peas; Green beans; Tomatoes; Tomato sauce; Tomato paste; Chili; Spam; Sardines; Salmon; Chicken; Crab; Clams
+  Anchovies; Oysters; Peaches; Pears; Pineapple; Fruit cocktail; Mandarin oranges; Cranberry sauce; Pumpkin; Cherries; Applesauce; Olives
+  Mushrooms; Carrots; Potatoes; Beets; Spinach; Artichokes; Hearts of palm; Water chestnuts; Bamboo shoots; Baby corn; Sauerkraut; Jalapenos
+  Chickpeas; Black beans; Kidney beans; Refried beans; Baked beans; Lentils; Coconut milk; Evaporated milk; Condensed milk; Ravioli; SpaghettiOs
+  Vienna sausages; Corned beef; Hash; Pie filling; Frosting; Cat food; Dog food; Soda; Beer; Coffee; Nuts; Peanuts; Cashews; Pringles; Gravy
+  Enchilada sauce; Green chiles; Salsa; Coconut cream; Yams; Sweet potatoes; Mixed vegetables; Succotash; Collard greens; Hominy; Black-eyed peas
+purple
+  Barney; Grimace; Thanos; Violet =violet beauregarde; Prince =purple rain; Purple Heart; Royalty =robes; Ube; Purple sweet potato; Acai
+  Purple carrot; Purple potato; Red onion; Red cabbage; Purple cauliflower; Concord grapes; Elderberries; Figs; Mulberries; Passion fruit
+  Dragon fruit =pitaya; Mangosteen; Wisteria; Iris; Orchid; Pansy; Hyacinth; Heather; Crocus; Petunia; Allium; Clematis; Thistle; Jacaranda
+  Amethyst; Tanzanite; Purple Gatorade; Grape soda; Grape jelly; Kool-Aid; Taro bubble tea; Purple crayon; Highlighter; Hair dye; Lipstick
+  Nail polish; Eyeshadow; Bruise; Lips =cold lips; Twitch logo; Yahoo logo; Cadbury; Crown Royal bag; Lakers jersey; Vikings jersey; Ravens
+  Purple martin; Purple finch; Octopus; Sea urchin; Jellyfish; Starfish; Gallinule; Violet-backed starling; Neptune; Nebula; Sunset; Dusk
+uniform
+  Police officer; Firefighter; Soldier; Nurse; Doctor =scrubs; Chef; Pilot; Flight attendant; Mail carrier; Waiter; Waitress; Cashier
+  Security guard; Janitor; Military; Navy; Marine; Sailor; Airman; Astronaut; Athlete; Football player; Baseball player; Referee; Umpire
+  Coach; Student =school uniform; Scout; Judge =robe; Priest; Nun; Butler; Maid; Housekeeper; Hotel concierge; Bellhop; Doorman; Valet
+  Fast food worker; Barista; Train conductor; Bus driver; Paramedic =emt; Park ranger; Forest ranger; Lifeguard; Zookeeper; Mechanic
+  Delivery driver; UPS driver; FedEx driver; Sanitation worker; Construction worker; Electrician; Plumber; Dental hygienist; Pharmacist
+  Lab technician; Surgeon; Prison guard =correctional officer; Customs officer; Border patrol; TSA agent; Bank teller; Casino dealer; Jockey
+  Mascot; Cheerleader; Band member =marching band; Choir singer; Usher; Ticket taker; Crossing guard; Mall cop; Bouncer; Royal guard
+spoon
+  Soup; Cereal; Ice cream; Yogurt; Pudding; Oatmeal; Jell-O; Applesauce; Cottage cheese; Chili; Stew; Rice; Porridge; Grits; Mashed potatoes
+  Custard; Mousse; Creme brulee; Tiramisu; Trifle; Parfait; Smoothie bowl; Acai bowl; Chia pudding; Gelato; Sorbet; Sundae; Milkshake
+  Baby food; Peas; Corn; Beans; Baked beans; Lentils; Dal; Curry; Risotto; Congee; Ramen broth; Pho broth; Gazpacho; Clam chowder; Bisque
+  Grapefruit; Kiwi; Avocado; Watermelon; Melon; Cantaloupe; Fruit salad; Mac and cheese; Fried rice; Bibimbap; Paella; Tapioca; Rice pudding
+  Flan; Panna cotta; Frozen yogurt; Cobbler; Crumble; Pie a la mode; Nutella; Peanut butter; Honey; Medicine; Cough syrup; Sugar; Gravy
+racket
+  Tennis; Badminton; Squash; Racquetball; Table tennis =ping pong; Pickleball =paddle; Padel; Platform tennis =paddle tennis; Real tennis
+  Rackets =racquets; Soft tennis; Speedminton =crossminton; Beach tennis; Frescobol; Hardball squash
+  Paddleball; Spec tennis; Touchtennis; Pop tennis; Stick tennis; Ball badminton; Tamburello
+  Squash 57 =racketlon; Racketlon; Wheelchair tennis; Blind tennis; Short tennis; Mini tennis; Cardio tennis; Beach badminton; Air badminton
+pouch
+  Kangaroo; Koala; Wallaby; Wombat; Opossum =possum; Tasmanian devil; Sugar glider; Bandicoot; Quokka; Numbat; Bilby; Cuscus; Pademelon
+  Quoll; Tree kangaroo; Wallaroo; Bettong; Potoroo; Dunnart; Antechinus; Marsupial mole; Kowari; Phascogale; Glider =flying phalanger
+  Ringtail possum; Brushtail possum; Honey possum; Pygmy possum; Feathertail glider; Thylacine =tasmanian tiger; Planigale; Ningaui
+  Mulgara; Monito del monte; Shrew opossum; Water opossum =yapok; Seahorse; Pelican; Hamster =cheek pouches; Chipmunk; Gopher =pocket gopher
+  Pouched rat; Echidna; Spiny anteater; Diprotodon; Red kangaroo; Grey kangaroo; Rock wallaby; Swamp wallaby; Forester kangaroo
+greenveg
+  Broccoli; Spinach; Lettuce; Kale; Peas; Green beans; Celery; Cucumber; Zucchini; Asparagus; Brussels sprouts; Cabbage; Green pepper =bell pepper
+  Avocado; Okra; Artichoke; Bok choy; Arugula; Swiss chard; Collard greens; Leek; Green onion =scallions; Edamame; Snow peas; Sugar snap peas
+  Romaine; Iceberg lettuce; Watercress; Endive; Escarole; Mustard greens; Turnip greens; Dandelion greens; Broccolini; Broccoli rabe =rapini
+  Fennel; Kohlrabi; Tomatillo; Jalapeno; Poblano; Serrano; Green chili; Anaheim pepper; Shishito; Padron peppers; Bitter melon; Chayote
+  Fava beans; Lima beans; Runner beans; Pea shoots; Microgreens; Sprouts; Alfalfa; Herbs; Parsley; Cilantro; Basil; Chives
+  Romanesco; Napa cabbage; Savoy cabbage; Green cabbage; Lettuce hearts; Butter lettuce; Gai lan =chinese broccoli; Choy sum; Water spinach
+  Moringa; Nopales =cactus; Sea beans =samphire; Seaweed; Green tomato; Green zucchini; Calabacita; Acorn squash
+eggsnotbird
+  Snake; Turtle; Frog; Fish; Lizard; Crocodile; Alligator; Platypus; Echidna; Spider; Insect; Butterfly; Ant; Bee; Octopus; Squid
+  Shark =some sharks; Salmon; Toad; Salamander; Newt; Tortoise; Iguana; Gecko; Chameleon; Komodo dragon; Sea turtle; Dinosaur; Ladybug
+  Mosquito; Fly; Cockroach; Termite; Moth; Caterpillar =moth eggs; Snail; Slug; Starfish; Jellyfish; Coral; Lobster; Crab; Shrimp; Tick
+  Lice; Flea; Bedbug; Worm; Earthworm; Leech; Clownfish; Seahorse; Goldfish; Catfish; Trout; Cod; Sturgeon =caviar; Herring; Skate =mermaid's purse
+  Python; Cobra; Viper; Gila monster; Monitor lizard; Axolotl; Caecilian; Tuatara; Horseshoe crab; Sea urchin; Clam; Oyster
+redinside
+  Watermelon; Strawberry; Raspberry; Cherry; Pomegranate; Dragon fruit =red dragon fruit; Blood orange; Pink grapefruit =grapefruit; Guava
+  Papaya; Plum =red plum; Cranberry; Red currant; Mulberry; Pink guava; Cactus pear =prickly pear; Tamarillo
+  Red apple =pink lady; Redlove apple; Pink pearl apple; Red-fleshed apple; Pitaya; Fig; Pink lemon; Cara cara orange
+  Pluot; Plumcot; Grapefruit; Pomelo =pink pomelo; Sapote =mamey; Goji berry; Barberry; Lingonberry; Salmonberry
+  Thimbleberry; Wild strawberry; Boysenberry; Loganberry; Elderberry; Cherry tomato; Tomato; Rose apple; Bignay; Acerola; Strawberry guava

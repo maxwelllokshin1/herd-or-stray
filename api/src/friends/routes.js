@@ -79,6 +79,11 @@ async function worldCounts(promptId) {
   return Object.fromEntries(rows.map((r) => [r.id, r.count]))
 }
 
+async function answerName(answerId) {
+  const { rows } = await pool.query('SELECT name FROM answers WHERE id = $1', [answerId])
+  return rows[0]?.name ?? null
+}
+
 /** Answers given and liked in a barn, into the worldwide counts (see the top). */
 async function tally(list) {
   for (const { playerId, promptId, answerId, kind } of list) {
@@ -108,7 +113,7 @@ export let barns = null
 
 /** Starts friends mode: the barns saved before a restart come back, and the clock starts. */
 export async function startBarns() {
-  barns = createBarns({ pickQuestions, judge, worldCounts, tally, store, blocked: await readBlocked() })
+  barns = createBarns({ pickQuestions, judge, worldCounts, answerName, tally, store, blocked: await readBlocked() })
   await pool.query(`DELETE FROM barns WHERE updated_at < now() - make_interval(hours => $1)`, [KEEP_HOURS])
   const { rows } = await pool.query('SELECT state FROM barns')
   barns.restore(rows.map((r) => r.state))
@@ -179,6 +184,6 @@ barnRoutes.get('/:code', async (req, res) => {
   }
 })
 
-for (const action of ['join', 'leave', 'color', 'options', 'start', 'answer', 'next', 'react', 'again']) {
+for (const action of ['join', 'leave', 'color', 'options', 'start', 'answer', 'typing', 'next', 'react', 'again']) {
   barnRoutes.post(`/:code/${action}`, handle((a) => barns[action](a)))
 }

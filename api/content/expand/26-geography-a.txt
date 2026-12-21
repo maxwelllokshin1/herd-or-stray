@@ -1,0 +1,247 @@
+# Hand-researched answers: geography, part A. Flag, border and language lists aim to be complete.
+borderfrance
+  Belgium; Luxembourg; Germany; Switzerland; Italy; Monaco; Spain; Andorra; Brazil; Suriname; Netherlands
+borderchina
+  Russia; Mongolia; Kazakhstan; Kyrgyzstan; Tajikistan; Afghanistan; Pakistan; India; Nepal; Bhutan; Myanmar =burma; Laos; Vietnam; North Korea
+borderrussia
+  Norway; Finland; Estonia; Latvia; Lithuania; Poland; Belarus; Ukraine; Georgia; Azerbaijan; Kazakhstan; China
+  Mongolia; North Korea; Japan; United States =usa
+worldcup
+  Brazil; Germany =west germany; Italy; Argentina; France; Uruguay; England; Spain
+portuguese
+  Portugal; Brazil; Angola; Mozambique; Cabo Verde =cape verde; Guinea-Bissau; Sao Tome and Principe =sao tome; Timor-Leste =east timor
+  Equatorial Guinea; Macau; Goa
+spanishspeaking
+  Spain; Mexico; Colombia; Argentina; Peru; Venezuela; Chile; Ecuador; Guatemala; Cuba; Bolivia; Dominican Republic; Honduras; Paraguay
+  El Salvador; Nicaragua; Costa Rica; Panama; Uruguay; Puerto Rico; Equatorial Guinea; Western Sahara; Andorra
+frenchspeaking
+  France; Belgium; Switzerland; Luxembourg; Monaco; Canada; Haiti; Senegal; Ivory Coast =cote d'ivoire; Cameroon; Democratic Republic of the Congo =drc
+  Republic of the Congo =congo; Gabon; Mali; Niger; Chad; Burkina Faso; Guinea; Benin; Togo; Madagascar; Rwanda; Burundi; Djibouti; Comoros
+  Seychelles; Vanuatu; Central African Republic; Equatorial Guinea; Mauritius; Morocco; Algeria; Tunisia
+  Lebanon; Quebec; French Guiana; Martinique; Guadeloupe; Reunion; New Caledonia; French Polynesia =tahiti
+englishcountry
+  United States =usa; United Kingdom =uk; Canada; Australia; New Zealand; Ireland; India; Pakistan; Nigeria; South Africa; Philippines; Singapore
+  Kenya; Ghana; Jamaica; Bahamas; Barbados; Belize; Guyana; Trinidad and Tobago; Malta; Uganda; Tanzania; Zambia; Zimbabwe; Botswana; Namibia
+  Cameroon; Sierra Leone; Liberia; Gambia; Malawi; Lesotho; Eswatini =swaziland; Rwanda; Sudan; South Sudan; Fiji; Papua New Guinea; Samoa; Tonga
+  Kiribati; Tuvalu; Nauru; Vanuatu; Solomon Islands; Marshall Islands; Micronesia; Palau; Antigua and Barbuda; Dominica; Grenada; Saint Lucia
+  Saint Kitts and Nevis; Saint Vincent and the Grenadines; Mauritius; Seychelles; England; Scotland; Wales; Northern Ireland; Puerto Rico; Hong Kong
+flagstars
+  Canada; Japan; Switzerland; Denmark; Poland; Indonesia; Monaco; Austria; Peru; Turkey; Tunisia; Singapore; Bahrain; Qatar; Latvia; Malta; Georgia
+  England; Tonga; Greenland; Hong Kong; Lebanon; Northern Cyprus
+flagcross
+  Denmark; Norway; Sweden; Finland; Iceland; Switzerland; United Kingdom =uk =union jack; England; Scotland; Greece; Georgia
+  Dominican Republic; Tonga; Malta; Jamaica; Burundi; Australia =union jack; New Zealand =union jack; Fiji; Tuvalu
+  Dominica; Faroe Islands; Aland; Slovakia; Serbia; Portugal; Northern Ireland; Hungary; Martinique
+flagsun
+  Argentina; Uruguay; Japan; Bangladesh; Kazakhstan; Kyrgyzstan; Malawi; Namibia; Rwanda; Philippines; Taiwan; Nepal; Antigua and Barbuda
+  Kiribati; Niger; North Macedonia; Ecuador; Bolivia; Peru; Costa Rica; Kurdistan
+flagstar
+  United States =usa; China; Vietnam; Brazil; Australia; New Zealand; Chile; Cuba; Puerto Rico; Israel; Turkey; Pakistan; Algeria; Tunisia
+  Morocco; Ghana; Senegal; Cameroon; Somalia; Ethiopia; Burkina Faso; Togo; Liberia; Panama; Venezuela; Honduras; Syria; Jordan; Myanmar
+  Malaysia; Singapore; Philippines; Uzbekistan; Turkmenistan; Tajikistan; Azerbaijan; North Korea; Bosnia and Herzegovina; Kosovo; Mozambique
+  Zimbabwe; Angola; Democratic Republic of the Congo =drc; Djibouti; Guinea-Bissau; Cabo Verde =cape verde; Comoros; Equatorial Guinea
+  Sao Tome and Principe; Micronesia; Marshall Islands; Samoa; Solomon Islands; Tuvalu; Papua New Guinea; Nauru; Grenada; Saint Kitts and Nevis
+  Dominica; Suriname; Burundi; Central African Republic; Timor-Leste =east timor; Mauritania; Libya; Iraq; Cook Islands; European Union =eu
+flaganimal
+  Mexico; Albania; Egypt; Zambia; Uganda; Dominica; Kiribati; Papua New Guinea
+  Sri Lanka; Bhutan; Wales; Montenegro; Serbia; Moldova; Ecuador; Bolivia; Guatemala; Spain
+  Kazakhstan; Zimbabwe; Fiji; Andorra; American Samoa; Bermuda; Cayman Islands
+  Saint Helena; Falkland Islands; British Virgin Islands; Gibraltar; Mongolia
+  Germany; Austria; Poland
+countrycapitalsame
+  Mexico =mexico city; Guatemala =guatemala city; Panama =panama city; Kuwait =kuwait city; Singapore; Monaco; Luxembourg; San Marino; Vatican City
+  Djibouti; Andorra =andorra la vella; Brazil =brasilia; Tunisia =tunis; Algeria =algiers; Sao Tome and Principe =sao tome; Guinea-Bissau =bissau
+  El Salvador =san salvador; Belize =belize city; Kuwait
+olympics
+  Athens; Paris; St. Louis; London; Stockholm; Antwerp; Amsterdam; Los Angeles; Berlin; Helsinki; Melbourne; Rome; Tokyo; Mexico City; Munich
+  Montreal; Moscow; Seoul; Barcelona; Atlanta; Sydney; Beijing; Rio de Janeiro =rio; Chamonix; St. Moritz; Lake Placid; Garmisch-Partenkirchen
+  Oslo; Cortina d'Ampezzo; Squaw Valley =palisades tahoe; Innsbruck; Grenoble; Sapporo; Sarajevo; Calgary; Albertville; Lillehammer; Nagano
+  Salt Lake City; Turin =torino; Vancouver; Sochi; Pyeongchang; Milan =milano; Brisbane; Nanjing; Singapore; Lausanne
+sea
+  Pacific Ocean =pacific; Atlantic Ocean =atlantic; Indian Ocean; Arctic Ocean; Southern Ocean =antarctic ocean; Mediterranean Sea; Caribbean Sea
+  Red Sea; Black Sea; Dead Sea; Caspian Sea; North Sea; Baltic Sea; Arabian Sea; South China Sea; East China Sea; Yellow Sea; Sea of Japan
+  Coral Sea; Tasman Sea; Bering Sea; Sargasso Sea; Aegean Sea; Adriatic Sea; Ionian Sea; Tyrrhenian Sea; Ligurian Sea; Alboran Sea; Sea of Marmara
+  Sea of Azov; Irish Sea; Celtic Sea; Norwegian Sea; Barents Sea; White Sea; Kara Sea; Laptev Sea; Beaufort Sea; Chukchi Sea; Greenland Sea
+  Labrador Sea; Weddell Sea; Ross Sea; Bismarck Sea; Solomon Sea; Philippine Sea; Celebes Sea; Sulu Sea; Java Sea; Banda Sea; Timor Sea
+  Arafura Sea; Andaman Sea; Laccadive Sea; Sea of Okhotsk; Salish Sea; Wadden Sea; Sea of Galilee; Salton Sea; Aral Sea; Inland Sea =seto inland sea
+river
+  Nile; Amazon; Mississippi; Yangtze; Missouri; Thames; Seine; Danube; Rhine; Ganges; Volga; Colorado; Hudson; Rio Grande; Columbia; Ohio
+  Mekong; Yellow River =huang he; Congo; Niger; Zambezi; Indus; Brahmaputra; Euphrates; Tigris; Jordan; Tiber; Po; Loire; Rhone; Elbe; Oder
+  Vistula; Dnieper; Don; Ural; Ob; Yenisei; Lena; Amur; Irrawaddy; Murray; Darling; Mackenzie; Yukon; St. Lawrence; Snake; Arkansas; Red River
+  Tennessee; Potomac; Delaware; Susquehanna; Savannah; Chattahoochee; Sacramento; Platte; Orinoco; Parana; Uruguay River; Magdalena; Sao Francisco
+  Shannon; Liffey; Severn; Trent; Tyne; Clyde; Tagus; Douro; Ebro; Guadalquivir; Arno; Neva; Moselle; Main; Limpopo; Orange River; Okavango
+mountain
+  Mount Everest =everest; K2; Kilimanjaro; Mont Blanc; Matterhorn; Denali =mount mckinley; Mount Fuji =fuji; Mount Rushmore; Mount Kenya; Mount Olympus
+  Aconcagua; Elbrus; Vinson Massif; Mount Kosciuszko; Mount Rainier; Mount St. Helens; Pikes Peak; Mount Whitney; Mount Hood; Mount Shasta
+  Mount Washington; Mount Mitchell; Longs Peak; Mount Elbert; Grand Teton; Half Dome; El Capitan; Mount Sinai; Mount Ararat; Mount Etna; Vesuvius
+  Kangchenjunga; Lhotse; Makalu; Cho Oyu; Annapurna; Nanga Parbat; Dhaulagiri; Manaslu; Mount Cook =aoraki; Table Mountain; Sugarloaf Mountain
+  Eiger; Jungfrau; Ben Nevis; Snowdon =yr wyddfa; Mount Logan; Mount Robson; Popocatepetl; Chimborazo; Cotopaxi; Huascaran; Mount Kailash
+  Mount Ararat; Mount Olympus; Uluru =ayers rock; Mount Vesuvius; Stone Mountain; Mount Marcy; Mount Katahdin; Mount Baker; Mount Kinabalu; Mauna Kea
+island
+  Hawaii; Maui; Oahu; Kauai; Greenland; Iceland; Ireland; Great Britain; Madagascar; Borneo; Sumatra; Java; Bali; Sri Lanka; Japan; Honshu; Hokkaido
+  Taiwan; Cuba; Jamaica; Puerto Rico; Hispaniola; Bahamas; Bermuda; Aruba; Barbados; Trinidad; Tasmania; New Zealand; Fiji; Tahiti; Bora Bora
+  Galapagos; Easter Island; Sicily; Sardinia; Corsica; Crete; Santorini; Mykonos; Cyprus; Malta; Capri; Ibiza; Mallorca; Tenerife; Gran Canaria
+  Isle of Man; Isle of Wight; Skye; Long Island; Manhattan; Staten Island; Nantucket; Martha's Vineyard; Alcatraz; Ellis Island; Key West
+  Vancouver Island; Newfoundland; Baffin Island; Prince Edward Island; Cape Breton; Phuket; Koh Samui; Singapore; Hong Kong; Zanzibar; Mauritius
+  Seychelles; Maldives; Komodo; Lombok; Sulawesi; New Guinea; Luzon; Mindanao; Okinawa; Jeju; Sakhalin; Svalbard; Faroe Islands; Lanzarote
+desert
+  Sahara; Gobi; Mojave; Sonoran; Chihuahuan; Great Basin; Kalahari; Namib; Atacama; Arabian; Antarctic; Arctic; Great Victoria; Great Sandy
+  Simpson; Gibson; Tanami; Taklamakan; Thar; Kyzylkum; Karakum; Dasht-e Kavir; Dasht-e Lut; Syrian Desert; Negev; Sinai; Rub' al Khali =empty quarter
+  Nubian; Libyan Desert; Western Desert; Eastern Desert; Danakil; Ogaden; Patagonian; Monte; Sechura; La Guajira; Painted Desert; Black Rock Desert
+  Colorado Desert; Death Valley; Owyhee; Red Desert; Great Salt Lake Desert; Yuma; Strzelecki; Little Sandy; Sturt Stony; Pinnacles; Wahiba Sands
+  Ad-Dahna; Nefud; Badain Jaran; Tengger; Ordos; Ladakh =cold desert; Cholistan; Registan; Kharan; Dasht-e Margo; Accona; Bardenas Reales; Tabernas
+europecity
+  Paris; London; Rome; Berlin; Madrid; Barcelona; Amsterdam; Vienna; Prague; Budapest; Lisbon; Athens; Dublin; Brussels; Copenhagen; Stockholm
+  Oslo; Helsinki; Warsaw; Krakow; Munich; Hamburg; Frankfurt; Cologne; Milan; Venice; Florence; Naples; Turin; Zurich; Geneva; Bern; Lyon
+  Marseille; Nice; Bordeaux; Toulouse; Seville; Valencia; Granada; Porto; Edinburgh; Glasgow; Manchester; Liverpool; Birmingham; Bristol; Oxford
+  Cambridge; Rotterdam; The Hague; Antwerp; Bruges; Ghent; Salzburg; Innsbruck; Moscow; St. Petersburg; Kyiv =kiev; Lviv; Bucharest; Sofia
+  Belgrade; Zagreb; Ljubljana; Bratislava; Riga; Tallinn; Vilnius; Reykjavik; Istanbul; Dubrovnik; Split; Valletta; Monaco; Luxembourg; Bilbao
+  Malaga; Gothenburg; Bergen; Aarhus; Gdansk; Wroclaw; Brno; Cluj-Napoca; Thessaloniki; Belfast; Cardiff; Cork; Galway; Lucerne; Basel; Dresden
+asiacity
+  Tokyo; Beijing; Shanghai; Hong Kong; Seoul; Bangkok; Singapore; Mumbai =bombay; Delhi =new delhi; Dubai; Manila; Jakarta; Kuala Lumpur; Hanoi
+  Ho Chi Minh City =saigon; Taipei; Osaka; Kyoto; Busan; Shenzhen; Guangzhou; Chengdu; Chongqing; Wuhan; Xi'an; Hangzhou; Nanjing; Tianjin
+  Bangalore =bengaluru; Chennai; Kolkata =calcutta; Hyderabad; Jaipur; Agra; Goa; Karachi; Lahore; Islamabad; Dhaka; Kathmandu; Colombo; Male
+  Yangon; Phnom Penh; Vientiane; Chiang Mai; Phuket; Pattaya; Cebu; Bali =denpasar; Surabaya; Penang =george town; Macau; Ulaanbaatar; Almaty
+  Tashkent; Samarkand; Tehran; Baghdad; Riyadh; Jeddah; Mecca; Medina; Doha; Abu Dhabi; Muscat; Kuwait City; Jerusalem; Tel Aviv; Beirut; Amman
+  Damascus; Ankara; Istanbul; Tbilisi; Yerevan; Baku; Kabul; Thimphu; Hiroshima; Nagasaki; Yokohama; Sapporo; Nagoya; Incheon; Da Nang; Hue
+uscity
+  New York =nyc; Los Angeles =la; Chicago; Houston; Phoenix; Philadelphia; San Antonio; San Diego; Dallas; San Jose; Austin; Jacksonville
+  Fort Worth; Columbus; Charlotte; Indianapolis; San Francisco; Seattle; Denver; Washington, D.C. =dc; Nashville; Oklahoma City; El Paso; Boston
+  Portland; Las Vegas; Detroit; Memphis; Louisville; Baltimore; Milwaukee; Albuquerque; Tucson; Fresno; Sacramento; Kansas City; Mesa; Atlanta
+  Omaha; Colorado Springs; Raleigh; Long Beach; Virginia Beach; Miami; Oakland; Minneapolis; Tulsa; Tampa; Arlington; New Orleans; Wichita
+  Cleveland; Bakersfield; Aurora; Anaheim; Honolulu; Santa Ana; Riverside; Corpus Christi; Lexington; Henderson; Stockton; Saint Paul; Cincinnati
+  Pittsburgh; St. Louis; Greensboro; Anchorage; Plano; Lincoln; Orlando; Irvine; Newark; Durham; Chula Vista; Toledo; Fort Wayne; Buffalo; Salt Lake City
+landmark
+  Eiffel Tower; Statue of Liberty; Great Wall of China; Taj Mahal; Colosseum; Big Ben; Pyramids of Giza; Machu Picchu; Christ the Redeemer
+  Golden Gate Bridge; Mount Rushmore; Stonehenge; Sydney Opera House; Leaning Tower of Pisa; Grand Canyon; Petra; Acropolis =parthenon; Angkor Wat
+  Burj Khalifa; Empire State Building; Times Square; Niagara Falls; Hollywood Sign; Space Needle; Gateway Arch; Lincoln Memorial; White House
+  Washington Monument; Buckingham Palace; Tower Bridge; Tower of London; London Eye; Arc de Triomphe; Louvre; Notre-Dame; Sagrada Familia
+  Brandenburg Gate; Neuschwanstein Castle; Kremlin; Red Square; Saint Basil's Cathedral; Forbidden City; Tiananmen Square; Mount Fuji
+  Chichen Itza; Easter Island statues =moai; Sphinx; Alhambra; Trevi Fountain; Vatican =st. peter's basilica; Sistine Chapel; Hagia Sophia
+  Blue Mosque; Petronas Towers; Marina Bay Sands; Uluru; Golden Temple; Gateway of India; Victoria Falls; Table Mountain; Kilimanjaro; CN Tower
+  Alamo; Liberty Bell; Hoover Dam; Old Faithful; Las Vegas Strip; Brooklyn Bridge; Central Park; Pentagon; Capitol Building; Cliffs of Moher
+canada
+  Toronto; Montreal; Vancouver; Calgary; Edmonton; Ottawa; Winnipeg; Quebec City; Hamilton; Halifax; Victoria; Saskatoon; Regina; St. John's
+  Kitchener; Waterloo; London =london ontario; Windsor; Oshawa; Barrie; Kingston; Guelph; Sudbury; Thunder Bay; Sault Ste. Marie; Niagara Falls
+  St. Catharines; Mississauga; Brampton; Markham; Vaughan; Richmond Hill; Oakville; Burlington; Surrey; Burnaby; Richmond; Kelowna; Kamloops
+  Nanaimo; Prince George; Red Deer; Lethbridge; Medicine Hat; Fort McMurray; Grande Prairie; Banff; Jasper; Whistler; Charlottetown; Moncton
+  Saint John; Fredericton; Sydney =sydney nova scotia; Dartmouth; Gatineau; Laval; Longueuil; Sherbrooke; Trois-Rivieres; Saguenay; Levis
+  Whitehorse; Yellowknife; Iqaluit; Churchill; Brandon; Prince Albert; Moose Jaw; Peterborough; Belleville; Cornwall; Timmins; North Bay
+australia
+  Sydney; Melbourne; Brisbane; Perth; Adelaide; Canberra; Hobart; Darwin; Gold Coast; Newcastle; Wollongong; Geelong; Cairns; Townsville
+  Toowoomba; Ballarat; Bendigo; Launceston; Mackay; Rockhampton; Bunbury; Bundaberg; Albury; Wagga Wagga; Hervey Bay; Mildura; Shepparton
+  Port Macquarie; Gladstone; Tamworth; Orange; Dubbo; Geraldton; Kalgoorlie; Alice Springs; Broome; Mount Gambier; Whyalla; Port Augusta
+  Coffs Harbour; Byron Bay; Noosa; Sunshine Coast; Fremantle; Parramatta; Penrith; Bathurst; Lismore; Devonport; Burnie; Katherine; Mandurah
+  Wodonga; Warrnambool; Port Hedland; Karratha; Esperance; Albany; Mount Isa; Cooktown; Coober Pedy; Kununurra; Ipswich; Logan; Cessnock; Goulburn
+mexico
+  Mexico City; Guadalajara; Monterrey; Cancun; Tijuana; Puebla; Acapulco; Puerto Vallarta; Cabo San Lucas; Oaxaca; Merida; Playa del Carmen
+  Tulum; Juarez =ciudad juarez; Leon; Queretaro; San Luis Potosi; Aguascalientes; Chihuahua; Hermosillo; Culiacan; Mazatlan; Durango; Zacatecas
+  Morelia; Toluca; Cuernavaca; Veracruz; Xalapa; Villahermosa; Campeche; Chetumal; Tuxtla Gutierrez; San Cristobal de las Casas; Tampico
+  Saltillo; Torreon; Reynosa; Matamoros; Nuevo Laredo; Mexicali; Ensenada; La Paz; San Jose del Cabo; Los Mochis; Guanajuato; San Miguel de Allende
+  Taxco; Cozumel; Isla Mujeres; Valladolid; Puerto Escondido; Huatulco; Ixtapa; Zihuatanejo; Manzanillo; Colima; Tepic; Sayulita; Tlaxcala; Pachuca
+france
+  Paris; Marseille; Lyon; Toulouse; Nice; Nantes; Strasbourg; Montpellier; Bordeaux; Lille; Rennes; Reims; Le Havre; Saint-Etienne; Toulon
+  Grenoble; Dijon; Angers; Nimes; Villeurbanne; Clermont-Ferrand; Le Mans; Aix-en-Provence; Brest; Tours; Amiens; Limoges; Annecy; Perpignan
+  Metz; Besancon; Orleans; Rouen; Mulhouse; Caen; Nancy; Avignon; Cannes; Antibes; Saint-Tropez; Monaco =monte carlo; Chamonix; Lourdes
+  Versailles; Calais; Dunkirk; Saint-Malo; Biarritz; Bayonne; Pau; Carcassonne; Arles; Colmar; Chartres; Poitiers; La Rochelle; Ajaccio; Bastia
+  Cognac; Epernay; Vichy; Deauville; Giverny; Honfleur; Menton; Grasse; Bayeux; Cherbourg; Lorient; Vannes; Quimper; Troyes; Beaune; Chablis
+spain
+  Madrid; Barcelona; Seville; Valencia; Malaga; Bilbao; Granada; Zaragoza; Palma =palma de mallorca; Las Palmas; Alicante; Cordoba; Valladolid
+  Vigo; Gijon; A Coruna; Vitoria-Gasteiz; Elche; Oviedo; Santa Cruz de Tenerife; Badalona; Cartagena; Murcia; Pamplona; San Sebastian =donostia
+  Santander; Salamanca; Toledo; Segovia; Avila; Burgos; Leon; Santiago de Compostela; Cadiz; Jerez; Marbella; Ronda; Benidorm; Ibiza; Girona
+  Tarragona; Lleida; Logrono; Huesca; Teruel; Cuenca; Caceres; Merida; Badajoz; Almeria; Jaen; Huelva; Castellon; Albacete; Ciudad Real; Lugo
+  Ourense; Pontevedra; Leon; Zamora; Palencia; Soria; Guadalajara; Melilla; Ceuta; Sitges; Torremolinos; Nerja; Lloret de Mar; Figueres
+germany
+  Berlin; Munich; Hamburg; Frankfurt; Cologne; Stuttgart; Dusseldorf; Dortmund; Essen; Leipzig; Bremen; Dresden; Hanover; Nuremberg; Duisburg
+  Bochum; Wuppertal; Bielefeld; Bonn; Munster; Karlsruhe; Mannheim; Augsburg; Wiesbaden; Monchengladbach; Gelsenkirchen; Aachen; Kiel; Chemnitz
+  Halle; Magdeburg; Freiburg; Krefeld; Mainz; Lubeck; Erfurt; Rostock; Kassel; Potsdam; Heidelberg; Regensburg; Wurzburg; Ingolstadt; Ulm
+  Wolfsburg; Gottingen; Trier; Jena; Weimar; Rothenburg; Bamberg; Passau; Garmisch-Partenkirchen; Baden-Baden; Konstanz; Lindau; Fussen
+  Oberammergau; Berchtesgaden; Koblenz; Saarbrucken; Schwerin; Stralsund; Flensburg; Oldenburg; Osnabruck; Paderborn; Siegen; Tubingen
+japan
+  Tokyo; Osaka; Kyoto; Yokohama; Nagoya; Sapporo; Kobe; Fukuoka; Hiroshima; Nagasaki; Nara; Sendai; Kawasaki; Saitama; Chiba; Kitakyushu
+  Sakai; Niigata; Hamamatsu; Kumamoto; Sagamihara; Shizuoka; Okayama; Kagoshima; Hachioji; Himeji; Utsunomiya; Matsuyama; Kanazawa; Nikko
+  Hakone; Kamakura; Takayama; Okinawa =naha; Naha; Hakodate; Otaru; Asahikawa; Kushiro; Aomori; Akita; Morioka; Yamagata; Fukushima; Mito
+  Maebashi; Kofu; Nagano; Gifu; Tsu; Otsu; Wakayama; Tottori; Matsue; Yamaguchi; Tokushima; Takamatsu; Kochi; Saga; Oita; Miyazaki; Beppu
+  Ise; Karuizawa; Shibuya; Shinjuku; Harajuku; Ginza; Akihabara; Roppongi; Odaiba; Asakusa; Kyushu; Hokkaido; Kawaguchi; Funabashi; Toyota
+ukcity
+  London; Manchester; Birmingham; Liverpool; Leeds; Glasgow; Edinburgh; Bristol; Sheffield; Newcastle; Cardiff; Belfast; Nottingham; Leicester
+  Coventry; Bradford; Southampton; Portsmouth; Brighton; Plymouth; Oxford; Cambridge; York; Bath; Canterbury; Chester; Durham; Exeter; Norwich
+  Aberdeen; Dundee; Inverness; Stirling; Perth; Swansea; Newport; Derry =londonderry; Lisburn; Armagh; Wolverhampton; Stoke-on-Trent; Derby
+  Sunderland; Hull =kingston upon hull; Reading; Milton Keynes; Northampton; Luton; Bournemouth; Ipswich; Peterborough; Gloucester; Worcester
+  Hereford; Lincoln; Lancaster; Carlisle; Salisbury; Winchester; Wells; St Albans; Chelmsford; Lichfield; Ripon; Truro; Wakefield; Salford
+  St Andrews; St Davids; Bangor; Wrexham; Preston; Blackpool; Bolton; Stockport; Middlesbrough; Swindon; Cheltenham; Stratford-upon-Avon
+currency
+  Dollar =us dollar; Euro; Pound =pound sterling; Yen; Yuan =renminbi; Rupee; Peso; Franc =swiss franc; Ruble =rouble; Won; Real; Rand
+  Krona; Krone; Lira; Dinar; Dirham; Riyal; Rial; Shekel; Baht; Ringgit; Rupiah; Dong; Kip; Riel; Kyat; Taka; Afghani; Tenge; Som; Somoni
+  Manat; Lari; Dram; Hryvnia; Zloty; Forint; Koruna; Leu; Lev; Denar; Mark =convertible mark; Kuna; Tolar; Lats; Litas; Kroon; Drachma
+  Peseta; Escudo; Guilder; Deutsche Mark; Schilling; Markka; Punt; Naira; Cedi; Shilling; Birr; Kwacha; Kwanza; Pula; Loti; Lilangeni; Ariary
+  Dalasi; Leone; Ouguiya; Nakfa; Pataca; Pa'anga; Tala; Vatu; Kina; Rufiyaa; Ngultrum; Tugrik; Bolivar; Sol; Boliviano; Guarani; Colon
+  Cordoba; Lempira; Quetzal; Balboa; Gourde; Florin; Bitcoin; Ethereum; Doubloon; Denarius; Sestertius; Ducat; Florin; Shilling; Penny; Farthing
+lake
+  Lake Superior; Lake Michigan; Lake Huron; Lake Erie; Lake Ontario; Great Salt Lake; Lake Tahoe; Crater Lake; Lake Victoria; Lake Tanganyika
+  Lake Malawi =lake nyasa; Lake Baikal; Caspian Sea; Lake Titicaca; Loch Ness; Lake Geneva =lac leman; Lake Como; Lake Garda; Lake Constance
+  Lake Lucerne; Lake Zurich; Lake Maggiore; Lake Balaton; Lake Ladoga; Lake Onega; Lake Bled; Lake Ohrid; Lake Chad; Lake Turkana; Lake Kivu
+  Lake Volta; Lake Nasser; Lake Mead; Lake Powell; Lake Okeechobee; Lake Champlain; Lake George; Lake Placid; Lake Winnebago; Lake Winnipeg
+  Great Bear Lake; Great Slave Lake; Lake Athabasca; Lake Louise; Moraine Lake; Lake of the Woods; Lake Nicaragua; Lake Atitlan; Lake Toba
+  Dal Lake; Inle Lake; Tonle Sap; Lake Biwa; Lake Taupo; Lake Wanaka; Lake Eyre; Dead Sea; Sea of Galilee; Lake Van; Issyk-Kul; Aral Sea
+  Lake Windermere; Lough Neagh; Loch Lomond; Plitvice Lakes; Lake Hallstatt; Konigssee; Lake Pontchartrain; Lake Lanier; Lake of the Ozarks
+waterfall
+  Niagara Falls =niagara; Victoria Falls; Angel Falls; Iguazu Falls =iguacu; Yosemite Falls; Multnomah Falls; Havasu Falls; Gullfoss; Skogafoss
+  Seljalandsfoss; Dettifoss; Godafoss; Rhine Falls; Plitvice; Krka; Kaieteur Falls; Sutherland Falls; Huka Falls; Wallaman Falls; Jim Jim Falls
+  Tugela Falls; Murchison Falls; Blue Nile Falls; Kalambo Falls; Ruacana Falls; Khone Falls; Ban Gioc =detian falls; Huangguoshu Falls; Kegon Falls
+  Nachi Falls; Jog Falls; Dudhsagar Falls; Athirappilly Falls; Bridal Veil Falls; Horsetail Falls; Snoqualmie Falls; Shoshone Falls; Burney Falls
+  Palouse Falls; Akaka Falls; Wailua Falls; Rainbow Falls; Ruby Falls; Cumberland Falls; Amicalola Falls; Taughannock Falls; Kaaterskill Falls
+  Montmorency Falls; Takakkaw Falls; Helmcken Falls; Della Falls; Virginia Falls; Hamilton; Gocta Falls; Salto del Laja; Kaiteur
+nationalpark
+  Yellowstone; Yosemite; Grand Canyon; Zion; Glacier; Great Smoky Mountains; Rocky Mountain; Acadia; Arches; Bryce Canyon; Grand Teton; Olympic
+  Everglades; Joshua Tree; Death Valley; Sequoia; Kings Canyon; Redwood; Denali; Mount Rainier; Shenandoah; Badlands; Canyonlands; Capitol Reef
+  Mesa Verde; Big Bend; Crater Lake; Glacier Bay; Hawaii Volcanoes; Haleakala; Carlsbad Caverns; Mammoth Cave; Petrified Forest; Saguaro
+  White Sands; Great Sand Dunes; Black Canyon of the Gunnison; Indiana Dunes; Cuyahoga Valley; Hot Springs; Wind Cave; Theodore Roosevelt
+  Voyageurs; Isle Royale; Congaree; Biscayne; Dry Tortugas; Channel Islands; Pinnacles; Lassen Volcanic; North Cascades; Great Basin; Gateway Arch
+  Banff; Jasper; Yoho; Kootenay; Gros Morne; Cape Breton Highlands; Kruger; Serengeti; Masai Mara; Ngorongoro; Etosha; Chobe; Kakadu; Fiordland
+  Torres del Paine; Iguazu; Galapagos; Lake District; Peak District; Snowdonia; Cairngorms; Plitvice Lakes; Swiss National Park; Sagarmatha; Komodo
+castle
+  Buckingham Palace; Windsor Castle; Neuschwanstein Castle; Versailles =palace of versailles; Edinburgh Castle; Tower of London; Kensington Palace
+  Balmoral Castle; Hampton Court Palace; Blenheim Palace; Warwick Castle; Leeds Castle; Dover Castle; Alnwick Castle; Bamburgh Castle; Conwy Castle
+  Caernarfon Castle; Cardiff Castle; Stirling Castle; Eilean Donan; Urquhart Castle; Blarney Castle; Kilkenny Castle; Bunratty Castle
+  Mont-Saint-Michel; Chateau de Chambord; Chenonceau; Fontainebleau; Louvre; Alhambra; Alcazar of Segovia; Royal Palace of Madrid; Pena Palace
+  Schonbrunn Palace; Hofburg; Belvedere; Hohenzollern Castle; Heidelberg Castle; Prague Castle; Bran Castle =dracula's castle; Peles Castle
+  Wawel Castle; Malbork Castle; Kremlin; Winter Palace =hermitage; Peterhof; Topkapi Palace; Forbidden City; Himeji Castle; Osaka Castle
+  Potala Palace; Mysore Palace; Amber Fort; Red Fort; Hearst Castle; Biltmore; Iolani Palace; Cinderella Castle; Sleeping Beauty Castle; Hogwarts
+safari
+  Lion; Elephant; Giraffe; Zebra; Rhino; Hippo; Cheetah; Leopard; Buffalo =cape buffalo; Wildebeest; Gazelle; Impala; Warthog; Hyena; Baboon
+  Crocodile; Ostrich; Flamingo; Vulture; Wild dog =african wild dog =painted wolf; Jackal; Kudu; Eland; Oryx; Springbok; Topi; Hartebeest; Waterbuck
+  Sable antelope; Roan antelope; Nyala; Bushbuck; Dik-dik; Klipspringer; Steenbok; Gerenuk; Serval; Caracal; Honey badger; Meerkat; Mongoose
+  Aardvark; Pangolin; Porcupine; Bat-eared fox; Vervet monkey; Colobus monkey; Chimpanzee; Gorilla; Secretary bird; Marabou stork; Hornbill
+  Lilac-breasted roller; Kori bustard; Martial eagle; Fish eagle; Guinea fowl; Shoebill; Crowned crane; Weaver bird; Oxpecker; Hyrax; Okapi
+famousstreet
+  Broadway; Fifth Avenue; Wall Street; Hollywood Boulevard; Sunset Boulevard; Rodeo Drive; Pennsylvania Avenue; Las Vegas Strip =the strip
+  Bourbon Street; Beale Street; Lombard Street; Route 66; Michigan Avenue =magnificent mile; Champs-Elysees; Abbey Road; Downing Street
+  Oxford Street; Baker Street; Carnaby Street; Portobello Road; Regent Street; Piccadilly; The Mall; Fleet Street; Whitehall; Savile Row
+  Las Ramblas =la rambla; Via del Corso; Via Appia =appian way; Unter den Linden; Kurfurstendamm; Nevsky Prospekt; Arbat; Grafton Street
+  Royal Mile; Orchard Road; Nathan Road; Shibuya Crossing; Omotesando; Ginza; Khao San Road; Chandni Chowk; Istiklal Avenue; Avenida Paulista
+  Avenida 9 de Julio; Copacabana promenade; Paseo de la Reforma; Calle Ocho; Haight-Ashbury; Main Street; Sesame Street; Elm Street; Privet Drive
+  Penny Lane; Coronation Street; Wisteria Lane; Diagon Alley; Easy Street; Music Row; Ocean Drive; Duval Street; Lake Shore Drive; Abbot Kinney
+volcano
+  Mount Vesuvius =vesuvius; Mount Etna; Mount St. Helens; Kilauea; Mauna Loa; Mauna Kea; Mount Fuji; Krakatoa; Mount Pinatubo; Mount Tambora
+  Eyjafjallajokull; Hekla; Stromboli; Popocatepetl; Paricutin; Cotopaxi; Chimborazo; Mount Kilimanjaro; Mount Rainier; Mount Hood; Mount Shasta
+  Mount Baker; Lassen Peak; Mount Mazama =crater lake; Yellowstone =yellowstone caldera; Mount Pelee; Soufriere Hills; Nyiragongo; Erebus =mount erebus
+  Ojos del Salado; Villarrica; Arenal; Masaya; Fuego; Pacaya; Santa Maria; Taal; Mayon; Merapi; Bromo; Rinjani; Agung; Sakurajima; Aso
+  Unzen; Ruapehu; Tongariro; Taranaki; White Island =whakaari; Ararat; Elbrus; Kliuchevskoi; Bezymianny; Tolbachik; Thera =santorini; Teide
+  Surtsey; Laki; Grimsvotn; Katla; Cumbre Vieja; Hunga Tonga; Nevado del Ruiz; Galeras; Tungurahua; Sabancaya; Misti; Lascar; Novarupta; Augustine
+famousbridge
+  Golden Gate Bridge; Brooklyn Bridge; Tower Bridge; London Bridge; Sydney Harbour Bridge; Rialto Bridge; Ponte Vecchio; Bridge of Sighs
+  Charles Bridge; Chain Bridge =szechenyi chain bridge; Pont Neuf; Pont Alexandre III; Millau Viaduct; Akashi Kaikyo Bridge; Seven Mile Bridge
+  Mackinac Bridge; Verrazzano-Narrows Bridge; George Washington Bridge; Manhattan Bridge; Williamsburg Bridge; Bay Bridge; Chesapeake Bay Bridge
+  Lake Pontchartrain Causeway; Sunshine Skyway; Royal Gorge Bridge; New River Gorge Bridge; Hoover Dam Bridge; Capilano Suspension Bridge
+  Confederation Bridge; Forth Bridge; Clifton Suspension Bridge; Severn Bridge; Humber Bridge; Millennium Bridge; Westminster Bridge; Ha'penny Bridge
+  Oresund Bridge; Bosphorus Bridge; Stari Most =mostar bridge; Danyang-Kunshan Bridge; Hong Kong-Zhuhai-Macau Bridge; Helix Bridge; Banpo Bridge
+  Sydney Harbour; Khaju Bridge; Si-o-se-pol; Howrah Bridge; Pamban Bridge; Golden Bridge =cau vang; Tsing Ma Bridge; Rainbow Bridge; Kintai Bridge
+mediterranean
+  Spain; France; Monaco; Italy; Malta; Slovenia; Croatia; Bosnia and Herzegovina; Montenegro; Albania; Greece; Turkey; Cyprus; Syria; Lebanon
+  Israel; Palestine; Egypt; Libya; Tunisia; Algeria; Morocco; Gibraltar; Northern Cyprus; Akrotiri and Dhekelia
+pacific
+  United States =usa; Canada; Mexico; Guatemala; El Salvador; Honduras; Nicaragua; Costa Rica; Panama; Colombia; Ecuador; Peru; Chile
+  Russia; Japan; China; North Korea; South Korea; Taiwan; Philippines; Vietnam; Cambodia; Thailand; Malaysia; Brunei; Indonesia
+  Timor-Leste; Papua New Guinea; Australia; New Zealand; Fiji; Samoa; Tonga; Tuvalu; Kiribati; Nauru; Marshall Islands; Micronesia; Palau
+  Solomon Islands; Vanuatu; Singapore; Hawaii; Guam; French Polynesia; New Caledonia; Cook Islands; Niue; American Samoa

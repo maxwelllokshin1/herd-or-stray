@@ -1,0 +1,385 @@
+# Hand-researched answers: categories, brands, entertainment.
+shape
+  Circle; Square; Triangle; Rectangle; Oval; Star; Heart; Diamond =rhombus; Pentagon; Hexagon; Octagon; Trapezoid =trapezium; Parallelogram
+  Heptagon; Nonagon; Decagon; Dodecagon; Crescent; Cross; Arrow; Spiral; Ellipse; Semicircle; Quadrilateral; Polygon; Kite; Cube; Sphere; Cone
+  Cylinder; Pyramid; Prism; Cuboid; Torus =donut; Tetrahedron; Octahedron; Dodecahedron; Icosahedron; Hemisphere; Ring =annulus; Square pyramid
+  Equilateral triangle; Isosceles triangle; Scalene triangle; Right triangle; Teardrop; Shield; Trefoil; Quatrefoil; Lune; Sector; Segment
+  Chevron; Lightning bolt; Moon; Cloud; Infinity; Pentagram; Hexagram; Star of David; Arch; Zigzag; Wave; Squiggle; Blob; Rounded rectangle
+space
+  Planet; Star; Moon; Sun; Comet; Asteroid; Meteor; Galaxy; Black hole; Nebula; Satellite; Rocket; Astronaut; Space station; Milky Way
+  Mercury; Venus; Earth; Mars; Jupiter; Saturn; Uranus; Neptune; Pluto; Ceres; Eris; Makemake; Haumea; Andromeda; Supernova; Quasar; Pulsar
+  Neutron star; White dwarf; Red giant; Brown dwarf; Exoplanet; Dark matter; Dark energy; Cosmic rays; Solar wind; Asteroid belt; Kuiper belt
+  Oort cloud; Constellation; Big Dipper; Orion; Hubble; James Webb telescope; Space junk; UFO; Aliens; Vacuum; Radiation; Stardust; Gas giant
+  Ice giant; Rings =saturn's rings; Great Red Spot; Crater; Wormhole; Big Bang; Light-year; Sputnik; Voyager; ISS; Mars rover; Aurora; Eclipse
+dance
+  Ballet; Hip hop; Jazz; Tap; Contemporary; Modern; Salsa; Tango; Waltz; Swing; Ballroom; Breakdancing =breaking; Line dancing; Square dance
+  Belly dance; Flamenco; Irish dance; Bollywood; Krumping; Popping; Locking; Voguing; Twerking; Shuffle; Moonwalk; Floss; Macarena; Electric slide
+  Cha-cha; Rumba; Samba; Merengue; Bachata; Foxtrot; Quickstep; Jive; Lindy hop; Charleston; Polka; Clogging; Step dancing; Stomp; Haka; Hula
+  Kathak; Bharatanatyam; Odissi; Kuchipudi; Bhangra; Garba; Kizomba; Zouk; Kpop dance; Capoeira; Pole dance; Lyrical; Acro; Cheer; Poms
+  Folk dance; Morris dance; Maypole dance; Highland dance; Ceilidh; Sevillanas; Fandango; Bolero; Mambo; Lambada; Cumbia; Reggaeton; Dancehall
+  Afrobeats dance; Gwara gwara; Shoki; Azonto; Pantsula; Gumboot dance; Butoh; Kabuki dance; Dragon dance; Lion dance; Cossack dance =hopak
+reptile
+  Snake; Lizard; Turtle; Tortoise; Crocodile; Alligator; Gecko; Iguana; Chameleon; Komodo dragon; Gila monster; Bearded dragon; Anole; Skink
+  Monitor lizard; Tuatara; Caiman; Gharial; Python; Cobra; Rattlesnake; Boa constrictor; Anaconda; Viper; Sea turtle; Box turtle; Snapping turtle
+  Leatherback; Loggerhead; Green sea turtle; Hawksbill; Galapagos tortoise; Aldabra tortoise; Gopher tortoise; Sea snake; Horned lizard
+  Frilled lizard; Thorny devil; Basilisk lizard =jesus christ lizard; Flying dragon =draco lizard; Glass lizard; Slow worm; Blue-tongued skink
+  Leopard gecko; Crested gecko; Tokay gecko; Uromastyx; Tegu; Savannah monitor; Water dragon; Collared lizard; Chuckwalla; Marine iguana
+  Mamba; King cobra; Garter snake; Corn snake; Ball python; Milk snake; Copperhead; Cottonmouth; Coral snake; Kingsnake; Racer; Painted turtle
+  Red-eared slider; Musk turtle; Mud turtle; Softshell turtle; Alligator snapping turtle; Spiny lizard; Fence lizard; Whiptail; Dinosaur; Pterosaur
+boardgame
+  Monopoly; Scrabble; Chess; Checkers; Clue =cluedo; Sorry!; Candy Land; Chutes and Ladders; Trouble; Risk; Battleship; Connect Four
+  The Game of Life =life; Operation; Guess Who; Mouse Trap; Pictionary; Trivial Pursuit; Catan =settlers of catan; Ticket to Ride; Pandemic
+  Carcassonne; Codenames; Dominion; Azul; Splendor; Wingspan; Gloomhaven; Terraforming Mars; 7 Wonders; Agricola; Puerto Rico; Power Grid
+  Twilight Imperium; Scythe; Root; Everdell; Cascadia; Kingdomino; Patchwork; Dixit; Mysterium; King of Tokyo; Betrayal at House on the Hill
+  Backgammon; Go; Mahjong; Parcheesi; Ludo; Mancala; Chinese checkers; Othello =reversi; Stratego; Mastermind; Yahtzee; Boggle; Upwords
+  Hungry Hungry Hippos; Don't Break the Ice; Perfection; Hi Ho Cherry-O; Cranium; Scattergories; Taboo; Balderdash; Apples to Apples; Hedbanz
+  Shogi; Xiangqi; Nine Men's Morris; Senet; Snakes and ladders; Pente; Blokus; Qwirkle; Sequence; Rummikub; Labyrinth; HeroQuest; Axis and Allies
+hat
+  Baseball cap; Cowboy hat; Sombrero; Fez; Beret; Fedora; Bowler =derby; Top hat; Panama; Trilby; Boater; Stetson; Ten-gallon hat; Bucket hat
+  Beanie; Toque; Bobble hat; Balaclava; Ushanka; Trapper hat; Deerstalker; Newsboy cap; Flat cap; Ivy cap; Kangol; Pork pie; Homburg; Cloche
+  Fascinator; Pillbox hat; Sun hat; Floppy hat; Straw hat; Conical hat =non la; Pith helmet; Safari hat; Campaign hat; Bush hat; Akubra; Slouch hat
+  Tricorn; Bicorne; Busby; Bearskin; Shako; Kepi; Garrison cap; Beret; Mitre; Zucchetto; Biretta; Kippah; Turban; Taqiyah; Kufi; Shtreimel
+  Chef's hat =toque blanche; Hard hat; Visor; Snapback; Trucker hat; Fitted cap; Dad hat; Beanie with propeller; Jester hat; Witch hat; Wizard hat
+  Party hat; Dunce cap; Santa hat; Sailor hat; Captain's hat; Nurse's cap; Graduation cap =mortarboard; Tam; Glengarry; Balmoral; Montera; Sola topi
+bstart
+  Bear; Bee; Bat; Beaver; Bison; Buffalo; Baboon; Badger; Beetle; Butterfly; Bobcat; Bull; Bunny; Barracuda; Bass; Beluga; Blue whale; Bald eagle
+  Blue jay; Blackbird; Bluebird; Budgie; Bulldog; Beagle; Boxer; Basset hound; Bloodhound; Border collie; Bongo; Bonobo; Binturong; Bandicoot
+  Barn owl; Barnacle; Basilisk; Bearded dragon; Bed bug; Bilby; Blobfish; Boa; Booby; Bowerbird; Bream; Brown bear; Bumblebee; Bunting; Bushbaby
+  Buzzard; Burro; Bullfrog; Black bear; Black widow; Blue tang; Bonefish; Bottlenose dolphin; Bactrian camel; Barbary macaque; Brahman; Bichon frise
+icesport
+  Ice hockey =hockey; Ice dance; Speed skating =long track speed skating; Short track speed skating; Bandy; Ringette; Broomball; Curling; Bobsleigh
+  Luge; Skeleton; Figure skating; Synchronized skating; Pair skating; Ice stock; Eisstockschiessen; Crokicurl; Ice cross; Ice climbing; Ice racing
+racket
+  Squash; Racquetball; Badminton; Tennis; Table tennis; Pickleball; Padel; Platform tennis; Real tennis =court tennis; Rackets; Speedminton
+  Crossminton; Beach tennis; Frescobol; Soft tennis; Paddle tennis; Racketlon; Tamburello; Ball badminton; Jai alai; Pelota; Lacrosse; Hurling
+vaccine
+  Hepatitis; Haemophilus influenzae =hib; Pneumococcal disease; Meningococcal disease; Cervical cancer =hpv; Shingles =herpes zoster
+  Swine flu; Bird flu; Polio =poliomyelitis; Chickenpox; Smallpox; Covid; Rabies; Anthrax; Dengue fever; Malaria; Ebola; Mpox
+shakespeare
+  Sonnets =the sonnets; Venus and Adonis; The Rape of Lucrece; The Phoenix and the Turtle; Sir Thomas More; Double Falsehood; Love's Labour's Won
+breakfastworld
+  Full Irish breakfast; Ulster fry; Scottish breakfast; Welsh breakfast; Smorgasbord; Dutch hagelslag; German brotchen; Weisswurst breakfast; Muesli
+  Bircher muesli; Croissant and cafe; Tartine; Pain au chocolat; Churros con chocolate; Tostada con tomate =pan con tomate; Spanish tortilla
+  Pastel de nata; Turkish breakfast =kahvalti; Simit; Menemen; Shakshuka; Ful medames; Foul; Ta'ameya; Labneh; Manakish; Za'atar bread
+  Kahvalti; Sabich; Malawach; Jachnun; Bourekas; Hummus breakfast; Halva; Khachapuri; Syrniki; Kasha; Blini; Tvorog; Oladi; Kolaches
+  Japanese breakfast; Tamago kake gohan; Onigiri; Natto rice; Grilled fish; Korean breakfast; Juk; Kimchi; Gyeran-mari; Congee; Youtiao
+  Jianbing; Baozi; Soy milk; Dim sum; Char siu bao; Pineapple bun; Kaya toast; Roti canai; Nasi lemak; Pho; Banh mi; Xoi; Lugaw; Tapsilog
+  Longsilog; Pandesal; Champorado; Idli sambar; Masala dosa; Upma; Poha; Aloo paratha; Puri bhaji; Chole bhature; Medu vada; Appam; Puttu
+  Mandazi; Chapati and chai; Injera; Fit-fit; Akara; Ogi; Koko; Pap; Mieliepap; Rusks; Vetkoek; Beans and plantain; Mangu; Mangu con los tres golpes
+  Gallo pinto; Huevos divorciados; Molletes; Tamales; Arepas; Pan de bono; Calentado; Tacacho; Pao de queijo; Tapioca crepe; Medialunas
+clothingbrand
+  Gucci; Prada; Dior; Hermes; Balenciaga; Saint Laurent =ysl; Givenchy; Valentino; Fendi; Bottega Veneta; Celine; Loewe; Miu Miu; Off-White
+  Stone Island; Moncler; Canada Goose; Arc'teryx; Carhartt; Dickies; Levi's; Wrangler; Lee; Diesel; True Religion; Ed Hardy; Von Dutch; Bape
+  Stussy; Palace; Kith; Fear of God; Essentials; Supreme; Aime Leon Dore; Nike; Jordan; Adidas; Puma; Reebok; New Balance; Asics; Under Armour
+  Lululemon; Alo Yoga; Gymshark; Fabletics; Athleta; Outdoor Voices; Champion; Fila; Kappa; Umbro; Le Coq Sportif; Ellesse; Sergio Tacchini
+  Lacoste; Fred Perry; Ralph Lauren =polo; Tommy Hilfiger; Calvin Klein; Hugo Boss; Armani; Versace; Dolce and Gabbana; Burberry; Barbour
+  Ted Baker; Paul Smith; Vivienne Westwood; Alexander McQueen; Stella McCartney; Chloe; Kenzo; Acne Studios; Ganni; Reformation; Aritzia
+  Shein; Temu; Primark; Topshop; Asos; Boohoo; PrettyLittleThing; Urban Outfitters; Anthropologie; Free People; Madewell; J.Crew; Gap; Banana Republic
+  Express; Aeropostale; Abercrombie; Hollister; American Eagle; Pacsun; Zumiez; Hot Topic; Forever 21; Uniqlo; Muji; Mango; Bershka; Pull&Bear
+toybrand
+  Lego; Mattel; Hasbro; Fisher-Price; Barbie; Hot Wheels; Nerf; Play-Doh; Playmobil; Melissa & Doug; VTech; LeapFrog; Little Tikes; Step2
+  Crayola; Mega Bloks; K'Nex; Lincoln Logs; Tonka; Matchbox; Radio Flyer; Polly Pocket; American Girl; Bratz; LOL Surprise; My Little Pony
+  Transformers; G.I. Joe; Monopoly; Funko; Squishmallows; Beanie Babies; Ty; Build-A-Bear; Tamagotchi; Furby; Bandai; Takara Tomy; Sega
+  Nintendo; PlayStation; Xbox; Spin Master; Paw Patrol; Hatchimals; Bakugan; Zuru; Moose Toys; Shopkins; Jakks Pacific; MGA; Schleich
+  Hape; Brio; Thomas & Friends; Ravensburger; Spirograph; Etch A Sketch; Slinky; Magna-Tiles; Rubik's Cube; Yo-yo =duncan; Wham-O; Frisbee
+  Hula Hoop; Super Soaker; Little People; Cabbage Patch Kids; Care Bears; Strawberry Shortcake; Teenage Mutant Ninja Turtles; Power Rangers; Pokemon
+magictrick
+  Sawing a person in half; Pulling a rabbit out of a hat; Card trick =pick a card; Disappearing coin; Levitation; Escape act =houdini escape
+  Linking rings; Cups and balls; Bending spoons; Mind reading; Making something disappear; Vanishing elephant; Floating card; Card through glass
+  Rope trick =cut and restored rope; Indian rope trick; Ball and vase; Scarf from sleeve =endless scarves; Coin behind the ear; Three-card monte
+  Zig zag lady; Metamorphosis =substitution trunk; Bullet catch; Straitjacket escape; Water torture cell; Walking through walls; Card in the wallet
+  Torn and restored newspaper; Torn and restored card; Self-working card trick; Ambitious card; Triumph; Card shuffle; Card force; Sleight of hand
+  Pulling a coin from a nose; Thumb tip; Dove from a hat; Flower from a wand; Vanishing cane; Appearing cane; Glass through table; Salt pour
+  Rising card; Pencil through a coin; Cigarette through quarter; Coins across; Matrix; Chop cup; Multiplying balls; Sponge balls; Flash paper
+famousship
+  HMS Victory =victory; Lusitania; Queen Elizabeth 2 =qe2; Oasis of the Seas; Icon of the Seas; Wonder of the Seas; Symphony of the Seas
+  Carnival Triumph; Costa Concordia; Exxon Valdez; Amoco Cadiz; Torrey Canyon; SS Great Britain; SS Great Eastern; Great Western; SS United States
+  Normandie; Rex; Mauretania; Olympic; Californian; Empress of Ireland; Andrea Doria; Wilhelm Gustloff; Bismarck; Tirpitz; Graf Spee; Hood
+  Prince of Wales; Repulse; USS Missouri; USS Iowa; USS Indianapolis; USS Maine; USS Nimitz; USS Gerald R. Ford; USS Midway; USS Intrepid
+  USS Hornet; USS Yorktown; USS Lexington; USS Cole; USS Pueblo; Akagi; Kaga; Musashi; Aurora =cruiser aurora; Potemkin; Kursk; Red October
+  Nautilus =uss nautilus; Hunley; Thresher; Scorpion; Vasa; Mary Rose; Golden Hind; Revenge =queen anne's revenge; Whydah; Adventure Galley
+  Fancy; Black Pearl; Flying Dutchman; Jolly Roger; Hispaniola; Nostromo; Millennium Falcon; Serenity; Enterprise; Orca; Poseidon; Minnow =s.s. minnow
+  Love Boat; Thousand Sunny; Argo; Kon-Tiki; Ra II; Hokule'a; Amistad; Clotilda; Bluenose; Cutty Sark; Thermopylae; Sea Witch; Pride of Baltimore
+holidayworld
+  Christmas; Diwali; Hanukkah; Eid al-Fitr; Eid al-Adha; Ramadan; Lunar New Year; Holi; Easter; Passover; Rosh Hashanah; Yom Kippur; Kwanzaa
+  Thanksgiving; Halloween; Day of the Dead; Carnival; Mardi Gras; Oktoberfest; Songkran; Nowruz; Vesak; Obon; Chuseok; Mid-Autumn Festival
+  Dragon Boat Festival; Lantern Festival; Qingming; Tet; Loy Krathong; Navratri; Durga Puja; Ganesh Chaturthi; Raksha Bandhan; Onam; Pongal
+  Makar Sankranti; Lohri; Baisakhi; Guru Nanak Jayanti; Mawlid; Ashura; Lailat al-Qadr; Purim; Sukkot; Shavuot; Simchat Torah; Tu BiShvat
+  Epiphany =three kings day; Saint Lucia Day; Saint Nicholas Day; Boxing Day; Hogmanay; Burns Night; St. David's Day; St. George's Day; Bastille Day
+  Canada Day; Australia Day; Anzac Day; Waitangi Day; Independence Day; Labour Day; May Day; Victory Day; Constitution Day; King's Birthday
+  Children's Day; Golden Week; Coming of Age Day; Setsubun; Tanabata; Hina Matsuri; Midsummer; Walpurgis Night; Martinmas; Whitsun; Pentecost
+  Losar; Tsagaan Sar; Inti Raymi; Festa Junina; Yule; Samhain; Beltane; Imbolc; Lughnasadh; Ostara; Mabon; Litha; Juneteenth; Emancipation Day
+sportpositions
+  Quarterback; Running back; Wide receiver; Tight end; Center; Guard; Tackle; Linebacker; Cornerback; Safety; Kicker; Punter; Long snapper
+  Defensive end; Nose tackle; Fullback; Halfback; Pitcher; Catcher; First base; Second base; Third base; Shortstop; Left field; Center field
+  Right field; Designated hitter; Point guard; Shooting guard; Small forward; Power forward; Goalkeeper =goalie; Defender; Midfielder; Striker
+  Forward; Winger; Sweeper; Center back; Full back; Wing back; Defensive midfielder; Attacking midfielder; Left wing; Right wing; Defenseman
+  Prop; Hooker; Lock; Flanker; Number eight; Scrum-half; Fly-half; Centre; Wing; Fullback =rugby fullback; Setter; Libero; Outside hitter
+  Middle blocker; Opposite hitter; Bowler; Batsman; Wicketkeeper; Fielder; Slip; Gully; Point; Cover; Midwicket; Square leg; Captain; Coxswain
+  Stroke; Bow; Seeker; Keeper; Chaser; Beater; Pivot =handball pivot; Left back; Right back; Hole set; Driver; Utility player; Bench warmer
+yoga
+  Downward dog =downward facing dog; Child's pose; Warrior =warrior one; Warrior two; Warrior three; Tree pose; Mountain pose; Cobra; Cat-cow
+  Corpse pose =savasana; Lotus; Bridge; Plank; Triangle; Boat pose; Crow pose; Pigeon pose; Camel pose; Cobbler's pose =bound angle; Chair pose
+  Upward dog; Half moon; Extended side angle; Reverse warrior; Goddess pose; Garland pose =malasana; Happy baby; Wheel =upward bow; Headstand
+  Shoulder stand; Plow pose; Fish pose; Bow pose; Locust pose; Sphinx pose; Eagle pose; Dancer pose; King pigeon; Lizard pose; Frog pose
+  Firefly pose; Side plank; Four-limbed staff =chaturanga; Staff pose; Seated forward bend; Standing forward bend; Wide-legged forward bend
+  Pyramid pose; Low lunge; High lunge; Crescent lunge; Gate pose; Easy pose; Hero pose; Reclining hero; Legs up the wall; Supine twist
+  Sun salutation; Moon salutation; Scorpion pose; Peacock pose; Eight-angle pose; Compass pose; Bird of paradise; Flying pigeon; Side crow; Puppy pose
+fruitletter
+  Peach; Pear; Pineapple; Plum; Papaya; Passion fruit; Pomegranate; Persimmon; Prune; Pomelo; Plantain; Pawpaw; Physalis; Pitaya; Prickly pear
+  Pluot; Plumcot; Pepino; Pulasan; Pitanga; Pequi; Pumpkin; Pepper; Pink lady; Pink grapefruit; Purple grape
+  Pineberry; Persian lime; Ponkan; Pear apple =asian pear; Passionfruit; Pink guava; Pomegranate seeds; Pippin; Poha berry; Palm fruit; Pupunha
+vegletter
+  Carrot; Cabbage; Cauliflower; Celery; Corn; Cucumber; Collard greens; Chard; Chickpea; Chives; Cilantro; Celeriac; Cassava; Chayote; Chili pepper
+  Cherry tomato; Courgette; Cress; Chicory; Cardoon; Celtuce; Choy sum; Chinese cabbage; Crookneck squash; Cayenne pepper; Capsicum; Chestnut
+  Chanterelle; Cremini; Cos lettuce; Custard squash; Calabaza; Callaloo; Cavolo nero; Corn salad; Crosne; Chinese broccoli; Chinese eggplant
+foodletter
+  Spaghetti; Sushi; Salad; Sandwich; Soup; Steak; Salmon; Sausage; Shrimp; Strawberry; Spinach; Squash; Sweet potato; Scrambled eggs; Stew
+  Samosa; Sashimi; Shawarma; Souvlaki; Schnitzel; Sauerkraut; Scone; Shortbread; Sorbet; Sundae; Smoothie; S'mores; Sourdough; Salsa; Sardines
+  Scallops; Squid; Sea bass; Snapper; Sole; Sweetcorn; Snow peas; Sprouts; Shallot; Swiss chard; Sesame; Sunflower seeds; Saltines; Sliders
+  Sloppy Joe; Stuffing; Succotash; Shepherd's pie; Stroganoff; Stir-fry; Spring rolls; Satay; Soba; Spam; Salami; Swiss cheese; Stilton
+animalletterc
+  Cat; Cow; Camel; Cheetah; Chimpanzee; Chicken; Crocodile; Cobra; Coyote; Crab; Crow; Chipmunk; Caterpillar; Cockroach; Cricket; Cougar
+  Capybara; Chinchilla; Chameleon; Cardinal; Canary; Condor; Crane; Cod; Catfish; Clam; Clownfish; Coral; Cuttlefish; Caribou; Cassowary
+  Chihuahua; Collie; Corgi; Cocker spaniel; Cockatoo; Cockatiel; Cormorant; Cuckoo; Curlew; Caracal; Civet; Coati; Colobus; Capuchin; Caiman
+  Centipede; Cicada; Copperhead; Cottonmouth; Coelacanth; Cuscus; Crayfish; Crappie; Carp; Chinook salmon; Chickadee; Calf; Colt; Cub; Cygnet
+animalletterm
+  Monkey; Mouse; Moose; Mole; Mule; Meerkat; Manatee; Mosquito; Moth; Macaw; Magpie; Mallard; Mink; Mongoose; Marmot; Mandrill; Macaque
+  Marmoset; Manta ray; Marlin; Mackerel; Mussel; Millipede; Mantis; Mayfly; Mammoth; Mastodon; Mastiff; Maltese; Mare; Markhor; Mara; Margay
+  Marten; Muskox =musk ox; Muskrat; Mockingbird; Moorhen; Myna; Merlin; Mudskipper; Moray eel; Mahi-mahi; Minnow; Monitor lizard; Mamba
+  Moccasin; Mollusk; Medusa =jellyfish; Moorish idol; Mountain goat; Mountain lion; Mule deer; Mustang; Mouflon; Muntjac; Mudpuppy; Monarch butterfly
+animallettert
+  Tamarin; Tapir; Tarsier; Tasmanian devil; Tenrec; Thylacine; Takin; Tahr; Tayra; Tree kangaroo; Tree frog; Tuatara; Tortoise; Terrapin
+  Taipan; Tiger snake; Thorny devil; Tegu; Tokay gecko; Toucan; Turkey; Tern; Thrush; Tit; Towhee; Tanager; Teal; Turaco; Trogon; Tui
+  Tarpon; Tuna; Trout; Tilapia; Turbot; Tang; Triggerfish; Tetra; Tadpole; Tick; Termite; Tarantula; Tsetse fly; Thrips; Tiger beetle; Tapeworm
+  Tiger shark; Thresher shark; Tasmanian tiger; Timber wolf; Tibetan mastiff; Terrier; Tabby; Toy poodle; Turkish Van; Trumpeter swan; Tomcat
+animallettere
+  Elephant; Eagle; Eel; Emu; Elk; Echidna; Earthworm; Egret; Eland; Ermine; Eider; Emperor penguin; Electric eel; Elephant seal; Elephant shrew
+  Emerald tree boa; Eastern brown snake; Eastern bluebird; Earwig; Emperor tamarin; Ewe; Ethiopian wolf; Eurasian lynx; Edible frog; Egyptian Mau
+  Elver; English bulldog; English setter; English sheepdog; Eclectus parrot; Eurasier; Escolar; Eagle owl; Eagle ray; Ensatina; Eft; Equus
+  Eohippus; Elasmosaurus; Edmontosaurus; Eastern gray squirrel; Eastern cottontail; Elephant bird; Elk hound =elkhound; Entlebucher; Emperor moth
+animalletterh
+  Horse; Hippo =hippopotamus; Hyena; Hamster; Hedgehog; Hawk; Hummingbird; Heron; Hen; Hare; Honeybee; Hornet; Harbor seal; Humpback whale
+  Hammerhead shark; Halibut; Herring; Haddock; Hake; Hermit crab; Horseshoe crab; Hagfish; Hogfish; Hoopoe; Hornbill; Harpy eagle; Harrier
+  Hoatzin; Honeyeater; House sparrow; Herring gull; Husky; Hound; Havanese; Harlequin duck; Howler monkey; Hartebeest; Hog; Highland cow
+  Hippogriff; Horned lizard; Hognose snake; Housefly; Horsefly; Hoverfly; Honey badger; Hyrax; Huia; Hutia; Heifer; Hatchling; Himalayan cat
+citybyletter
+  Berlin; Boston; Barcelona; Bangkok; Beijing; Brussels; Budapest; Buenos Aires; Baltimore; Birmingham; Bristol; Bordeaux; Bologna; Bern; Basel
+  Belgrade; Bucharest; Bratislava; Bangalore; Brisbane; Bogota; Belfast; Bilbao; Bonn; Bremen; Bergen; Bruges; Brighton; Bath; Bradford
+  Buffalo; Boise; Baton Rouge; Birmingham =birmingham alabama; Burbank; Berkeley; Bakersfield; Boulder; Billings; Bismarck; Bellevue; Brooklyn
+  Bronx; Beverly Hills; Bali; Busan; Bandung; Bhopal; Benghazi; Baghdad; Beirut; Baku; Bishkek; Bamako; Bangui; Banjul; Bissau; Brazzaville
+tvfamily
+  The Simpsons; The Griffins =family guy; The Bradys =the brady bunch; The Cleavers =leave it to beaver; The Munsters; The Addams Family; The Jeffersons
+  The Huxtables =the cosby show; The Tanners =full house; The Bundys =married with children; The Conners =roseanne; The Pritchetts =modern family
+  The Dunphys; The Bankses =fresh prince; The Winslows =family matters; The Seavers =growing pains; The Keatons =family ties; The Taylors =home improvement
+  The Barones =everybody loves raymond; The Belchers =bob's burgers; The Hills =king of the hill; The Smiths =american dad; The Heffernans
+  The Flintstones; The Jetsons; The Partridge Family; The Waltons; The Ingalls =little house on the prairie; The Sopranos; The Roys =succession
+  The Pearsons =this is us; The Gilmores =gilmore girls; The Bluths =arrested development; The Gallaghers =shameless; The Duttons =yellowstone
+  The Kardashians; The Osbournes; The Duggars; The Johnsons =black-ish; The Goldbergs; The Hecks =the middle; The Cunninghams =happy days
+  The Petersons; The Fishers =six feet under; The Byers =stranger things; The Crawleys =downton abbey; The Rose family =schitt's creek
+  The Bravermans =parenthood; The Camdens =7th heaven; The Lopezes; The Romanos; The Ricardos =i love lucy; The Nelsons =ozzie and harriet
+  The Evanses =good times; The Huangs =fresh off the boat; The Wheelers; The Loud family =the loud house; The Pickles =rugrats; The Proud Family
+sitcom
+  Friends; Seinfeld; The Office; Parks and Recreation; Brooklyn Nine-Nine; The Big Bang Theory; How I Met Your Mother; Modern Family; Frasier
+  Cheers; I Love Lucy; Everybody Loves Raymond; Two and a Half Men; Arrested Development; It's Always Sunny in Philadelphia; Community
+  30 Rock; Scrubs; Malcolm in the Middle; That '70s Show; Full House; Family Matters; The Fresh Prince of Bel-Air; Married... with Children
+  Home Improvement; Roseanne; The Cosby Show; Family Ties; Growing Pains; Happy Days; Laverne & Shirley; M*A*S*H; Taxi; Mork & Mindy
+  The Golden Girls; Night Court; Wings; Mad About You; Will & Grace; Spin City; 3rd Rock from the Sun; Just Shoot Me; King of Queens
+  Schitt's Creek; Ted Lasso; Abbott Elementary; What We Do in the Shadows; The Good Place; New Girl; Superstore; Black-ish; The Middle
+  The Goldbergs; Fresh Off the Boat; Silicon Valley; Veep; Curb Your Enthusiasm; Fawlty Towers; Only Fools and Horses; Blackadder; Mr. Bean
+  The IT Crowd; Peep Show; Gavin & Stacey; Father Ted; Derry Girls; Kim's Convenience; Letterkenny; Corner Gas; Ghosts; Young Sheldon
+  Mom; The Bernie Mac Show; Everybody Hates Chris; Martin; Living Single; Sister, Sister; Moesha; The Jeffersons; Good Times; Sanford and Son
+  Gilligan's Island; The Brady Bunch; Bewitched; I Dream of Jeannie; The Andy Griffith Show; The Dick Van Dyke Show; Leave It to Beaver; Hacks
+gameshowtv
+  Jeopardy!; Wheel of Fortune; The Price Is Right; Family Feud; Who Wants to Be a Millionaire; Deal or No Deal; Let's Make a Deal; The Weakest Link
+  Survivor; Big Brother; The Amazing Race; American Idol; The Voice; America's Got Talent; Shark Tank; Hollywood Squares; Match Game; Password
+  Pyramid =$100,000 pyramid; The Newlywed Game; The Dating Game; Card Sharks; Press Your Luck; Supermarket Sweep; Double Dare; Legends of the Hidden Temple
+  Wipeout; American Ninja Warrior; Minute to Win It; Cash Cab; Are You Smarter than a 5th Grader; 1 vs. 100; The Chase; Tipping Point
+  Pointless; Countdown; QI; Mastermind; University Challenge; Blockbusters; Catchphrase; Bullseye; Total Wipeout; The Crystal Maze; Takeshi's Castle
+  Fear Factor; Hell's Kitchen; MasterChef; Chopped; Top Chef; The Great British Bake Off; Nailed It!; Love Island; The Bachelor; The Bachelorette
+  Squid Game: The Challenge; Beast Games; Lingo; Name That Tune; Celebrity Family Feud; Hot Ones; Whose Line Is It Anyway; Taskmaster; The Floor
+starwars
+  Luke Skywalker; Darth Vader =anakin skywalker; Han Solo; Princess Leia; Yoda; Obi-Wan Kenobi; Chewbacca; R2-D2; C-3PO; Emperor Palpatine
+  Boba Fett; Jango Fett; Jabba the Hutt; Lando Calrissian; Padme Amidala; Qui-Gon Jinn; Mace Windu; Count Dooku; Darth Maul; General Grievous
+  Rey; Finn; Poe Dameron; Kylo Ren; BB-8; Snoke; General Hux; Captain Phasma; Rose Tico; Maz Kanata; Jyn Erso; Cassian Andor; K-2SO; Chirrut Imwe
+  Grogu =baby yoda; The Mandalorian =din djarin; Ahsoka Tano; Captain Rex; Asajj Ventress; Cad Bane; Bo-Katan; Moff Gideon; Greef Karga; IG-11
+  Ewoks =wicket; Admiral Ackbar; Wedge Antilles; Biggs Darklighter; Grand Moff Tarkin; Watto; Sebulba; Jar Jar Binks; Nute Gunray; Shmi Skywalker
+  Owen Lars; Beru Lars; Greedo; Bossk; Dengar; IG-88; Nien Nunb; Mon Mothma; Bail Organa; Saw Gerrera; Orson Krennic; Thrawn; Ezra Bridger
+  Kanan Jarrah; Hera Syndulla; Sabine Wren; Zeb; Chopper; Cal Kestis; Starkiller; Darth Revan; Darth Plagueis; Savage Opress; Kit Fisto; Plo Koon
+disneyprincess
+  Snow White; Cinderella; Aurora =sleeping beauty; Ariel; Belle; Jasmine; Pocahontas; Mulan; Tiana; Rapunzel; Merida; Moana; Raya; Elsa; Anna
+  Asha; Vanellope; Esmeralda; Megara =meg; Jane Porter; Kida; Giselle; Sofia the First; Elena of Avalor; Princess Eilonwy; Maid Marian; Nala
+  Kiara; Nakoma; Mirabel; Tinker Bell; Alice; Wendy; Mary Poppins; Princess Leia; Odette =swan princess; Anastasia; Fiona; Mal; Audrey; Evie
+  Mirabel Madrigal; Isabela Madrigal; Luisa Madrigal; Sinea; Joy; Riley; Mei Lee; Lilo; Nani; Penny; Ellie; Dory; Jessie; Bo Peep; Ruby
+dogjob
+  Guide dog =seeing eye dog; Police dog =k9; Search and rescue; Sniffer dog =detection dog; Therapy dog; Service dog; Herding dog =sheepdog
+  Guard dog; Sled dog; Hunting dog; Bomb-sniffing dog; Drug-sniffing dog; Cadaver dog; Hearing dog; Seizure alert dog; Diabetic alert dog
+  Emotional support dog; Military dog; Avalanche dog; Water rescue dog; Truffle hunting dog; Bed bug detection dog; Cancer-sniffing dog
+  Farm dog; Livestock guardian; Retriever =bird dog; Pointer; Tracking dog; Bloodhound tracker; Mascot; Movie star =actor; Model; Fire station dog
+  Watchdog; Companion; Cart pulling; Skijoring; Ratting =rat catcher; Courthouse dog; Reading dog; Airport beagle; Conservation dog; Border patrol
+  Mobility assistance; Autism service dog; PTSD service dog; Mushing; Show dog; Agility dog; Weight pulling; Dock diving; Frisbee dog; Lifeguard dog
+jobtitle
+  Software engineer; Civil engineer; Mechanical engineer; Electrical engineer; Chemical engineer; Aerospace engineer; Biomedical engineer
+  Environmental engineer; Industrial engineer; Structural engineer; Petroleum engineer; Nuclear engineer; Network engineer; Data engineer
+  DevOps engineer; Sound engineer =audio engineer; Recording engineer; Train engineer =locomotive engineer; Flight engineer; Sales engineer
+  Manager; General manager; Project manager; Product manager; Office manager; Store manager; Restaurant manager; Hotel manager; Account manager
+  Marketing manager; Sales manager; Operations manager; HR manager; Finance manager; IT manager; Program manager; Brand manager; Social media manager
+  Community manager; Property manager; Branch manager; Bank manager; Plant manager; Warehouse manager; Stage manager; Tour manager; Band manager
+  Talent manager; Team manager; Case manager; Facilities manager; Event manager; Content manager; Engineering manager; Construction manager
+  Quality engineer; Robotics engineer; Machine learning engineer; Security engineer; Field engineer; Geotechnical engineer; Mining engineer
+doctorjob
+  Pediatrician; Surgeon; Dentist; Cardiologist; Dermatologist; Neurologist; Oncologist; Psychiatrist; Radiologist; Anesthesiologist; Orthopedist
+  Ophthalmologist =eye doctor; Optometrist; Gynecologist; Obstetrician =ob-gyn; Urologist; Endocrinologist; Gastroenterologist; Pulmonologist
+  Nephrologist; Rheumatologist; Allergist; Immunologist; Hematologist; Pathologist; Podiatrist =foot doctor; Chiropractor; ENT =ear nose and throat
+  Otolaryngologist; Family doctor =gp =general practitioner; Internist; Emergency doctor =er doctor; Neurosurgeon; Plastic surgeon; Cardiac surgeon
+  Orthodontist; Periodontist; Endodontist; Oral surgeon; Veterinarian =vet; Geriatrician; Neonatologist; Sports medicine doctor; Hospitalist
+  Infectious disease specialist; Intensivist; Palliative care doctor; Pain specialist; Sleep doctor; Psychologist; Physiatrist; Osteopath
+  Witch doctor; Doctor Who; Doctor Strange; Doctor Octopus; Dr. Seuss; Dr. Phil; Dr. Pepper; Doctor of philosophy =phd; Spin doctor; Tree doctor
+firefightergear
+  Turnout gear =bunker gear; Fire hose nozzle =nozzle; SCBA =breathing apparatus; Hood; Fire-resistant hood; Hose reel; Fire engine; Ladder truck
+  Aerial ladder; Bucket =aerial platform; Pumper; Tanker; Ambulance; Water tank; Hydrant wrench; Spanner wrench; Pry bar; Sledgehammer; Ram
+  Battering ram; Hydraulic cutter; Spreader; Cribbing; Saw; Rotary saw; Ventilation fan; Smoke ejector; Pike pole; Pick-head axe; Flat-head axe
+  Rope bag; Harness; Carabiner; Life net; Safety net; Stretcher; Backboard; Defibrillator =aed; Trauma kit; Medical bag; Water can; Chimney brush
+  PASS device; Two-way radio; Walkie-talkie; Bell; Horn; Lights; Siren; Map book; GPS; Drone; Fire retardant; Helicopter; Water bomber plane
+policegear
+  Gun =pistol =firearm; Badge; Handcuffs; Radio; Baton =nightstick; Taser; Pepper spray; Flashlight; Bulletproof vest =body armor; Body camera
+  Notebook; Pen; Ticket book; Citation book; Whistle; Keys; Utility belt =duty belt; Holster; Extra magazine =ammunition; Gloves; Latex gloves
+  First aid kit; Tourniquet; Naloxone =narcan; Breathalyzer; Radar gun; Laser gun; Cell phone; ID card; Hat; Uniform; Boots; Sunglasses
+  Knife; Multitool; Zip ties =flex cuffs; Evidence bags; Crime scene tape; Fingerprint kit; Tablet; Laptop; Patrol car =squad car; Shotgun; Rifle
+  K9 =police dog; Spit hood; Shield; Helmet; Gas mask; Riot gear; Bean bag gun; Spotlight; Traffic cones; Flares; Road spikes =spike strip; Donut
+hospitaltool
+  Otoscope; Ophthalmoscope; Reflex hammer; Tourniquet; Glucometer =glucose meter; Lancet; IV pole; IV bag; Infusion pump; Suction; Nebulizer
+  Oxygen mask; Nasal cannula; Ventilator; ECG machine =ekg; Heart monitor; Vital signs monitor; Hospital bed; Gurney =stretcher; Walker; Crutches
+  Sling; Splint; Cast; Ice pack; Heating pad; Specimen cup; Blood draw kit =vacutainer; Needle; Sharps container; Biohazard bag; Hand soap
+  Gown; Face shield; Goggles; N95 mask; Hair net; Shoe covers; Chart =patient chart; Tablet; Pager; Phone; Bandage scissors; Hemostat; Forceps
+  Scalpel; Sutures; Staples; Steri-strips; Saline; Medicine cup; Pill crusher; Pill cutter; Thermometer cover; Bed alarm; Call light; Lift =hoyer lift
+sportterm
+  Let; Break =service break; Break point; Match point; Set point; Game point; Rally; Baseline; Service line; Drop shot; Overhead; Topspin
+  Backspin; Slice =slice shot; Ace; Unforced error; Love game; Bagel; Golden set; Hawk-Eye; Line judge; Umpire; Ball kid; Wimbledon; US Open
+  Australian Open; French Open =roland garros; Davis Cup; Doubles; Singles; Mixed doubles; Volley; Half volley; Approach shot; Passing shot
+  Condor; Double bogey; Triple bogey; Dogleg; Divot; Pin =flag; Hole; Green fee; Handicap; Scratch golfer; Links; Water hazard; Sand trap
+  Driving range; Back nine; Front nine; Clubhouse; Nineteenth hole; Wedge; Pitching wedge; Sand wedge; Driver; Hybrid; Draw; Fade; Shank
+  Yips; Gimme; Mulligan; Up and down; Lay up; Tee box; Ryder Cup; Masters; Green jacket; Birdie putt; Eagle putt; Stroke play; Match play
+chessterm
+  Checkmate; Check; Stalemate; King; Queen; Rook =castle; Bishop; Knight; Pawn; Castling; En passant; Promotion; Gambit; Opening; Endgame
+  Middlegame; Fork; Pin; Skewer; Discovered check; Double check; Zugzwang; Fianchetto; Sicilian Defense; Queen's Gambit; Ruy Lopez; Grandmaster
+  Elo; Rank; File; Diagonal; Draw; Resign; Blitz; Bullet; Tempo; Sacrifice; Blunder; Smothered mate; Back-rank mate; Scholar's mate; Fool's mate
+  Checker =checkers piece; King me; Jump; Double jump; Dice; Token; Meeple; Card; Board; Spinner; Hourglass =timer; Game piece; Pawn =game pawn
+  Houses =monopoly houses; Hotel; Thimble; Top hat; Race car; Go =pass go; Jail; Free parking; Property; Scrabble tile; Triple word score
+latinphrase
+  Carpe diem; E pluribus unum; Veni, vidi, vici; Et cetera =etc; Ad hoc; Bona fide; Quid pro quo; Status quo; Per se; Vice versa; Alma mater
+  Ad nauseam; Alter ego; Mea culpa; Persona non grata; Pro bono; Tabula rasa; Terra firma; Magnum opus; Modus operandi; Habeas corpus
+  In vitro; In vivo; Ipso facto; De facto; De jure; Caveat emptor; Cogito, ergo sum; Semper fidelis =semper fi; Tempus fugit; Memento mori
+  Ad infinitum; Ante meridiem =am; Post meridiem =pm; Post mortem; Pro tempore =pro tem; Rigor mortis; Sine qua non; Summa cum laude; Magna cum laude
+  Cum laude; Curriculum vitae =cv; Deus ex machina; Et tu, Brute; Exempli gratia =e.g.; Id est =i.e.; In memoriam; Non sequitur; Nota bene
+  Per capita; Per annum; Prima facie; Quod erat demonstrandum =qed; Requiescat in pace =rip; Sic; Sui generis; Veritas; Vox populi; Ad astra
+  Amor vincit omnia; Ars longa, vita brevis; Audentes fortuna iuvat; Citius, altius, fortius; Corpus delicti; Dies irae; Ergo; Ex libris; Lorem ipsum
+knot
+  Square knot =reef knot; Bowline; Clove hitch; Half hitch; Two half hitches; Slip knot; Overhand knot; Figure eight; Sheet bend; Granny knot
+  Taut-line hitch; Trucker's hitch; Timber hitch; Rolling hitch; Cleat hitch; Prusik; Butterfly knot =alpine butterfly; Double fisherman's
+  Fisherman's knot; Improved clinch knot; Palomar knot; Uni knot; Blood knot; Surgeon's knot; Constrictor knot; Monkey's fist; Noose
+  Hangman's knot; Sheepshank; Carrick bend; Bowline on a bight; Water knot; Zeppelin bend; Highwayman's hitch; Cow hitch =girth hitch; Lark's head
+  Windsor knot; Half Windsor; Four-in-hand; Pratt knot; Bow tie; Shoelace knot =bow; Double knot; Bunny ears; Celtic knot; Chinese knot; Gordian knot
+  Hair knot =top knot; Love knot; Friendship knot; Pretzel knot; Turk's head; Diamond knot; Matthew Walker knot; Stopper knot; Barrel knot
+skatetrick
+  Ollie; Kickflip; Heelflip; Shuvit =pop shove-it; 360 flip =tre flip; Varial flip; Hardflip; Impossible; Manual; Nose manual; Grind
+  50-50; 5-0; Nosegrind; Crooked grind; Smith grind; Feeble grind; Boardslide; Lipslide; Tailslide; Noseslide; Bluntslide; Rock to fakie
+  Axle stall; Drop in; Kickturn; Fakie; Nollie; Switch; Pressure flip; Casper; Primo; Hippie jump; Caveman; Boneless; Fingerflip; Bigspin
+  Frontside 180; Backside 180; 540; 720; 900; McTwist; Indy; Melon; Method; Stalefish; Mute grab; Nose grab; Tail grab; Japan air; Rodeo
+  Cork 720; Double cork; Butter; Press; Nose press; Tail press; Backflip; Frontflip; Misty flip; Wildcat; Handplant; Invert; Rail slide; Box slide
+gymnastics
+  Cartwheel; Handstand; Backflip; Front flip; Back handspring; Front handspring; Round-off; Split; Bridge; Somersault; Aerial; Walkover; Tuck
+  Pike; Layout; Twist; Full twist; Double back; Triple double; Yurchenko; Amanar; Cheng; Tsukahara; Kip; Giant swing; Release move; Tkatchev
+  Jaeger; Pak salto; Shaposhnikova; Iron cross; Planche; Maltese; L-sit; V-sit; Flair; Scissors; Pommel horse; Rings; Vault; Parallel bars
+  High bar; Uneven bars; Balance beam; Floor exercise; Rhythmic gymnastics; Ribbon; Hoop; Clubs; Trampoline; Tumbling; Biles =the biles
+  Switch leap; Split leap; Turn; Full turn; Wolf turn; Dismount; Mount; Stick the landing; Salto; Arabian; Whip back; Punch front; Thomas flair
+programming
+  Python; JavaScript; Java; C; C++; C#; Ruby; PHP; Swift; Kotlin; Go; Rust; TypeScript; SQL; R; MATLAB; Perl; Scala; Haskell; Lua; Dart
+  Objective-C; Visual Basic; Fortran; COBOL; Pascal; BASIC; Assembly; Lisp; Scheme; Clojure; Erlang; Elixir; F#; OCaml; Julia; Groovy; Prolog
+  Smalltalk; Ada; Delphi; Zig; Nim; Crystal; Solidity; Bash =shell; PowerShell; HTML; CSS; Scratch; Logo; APL; Racket; Elm; PureScript; ReasonML
+  ABAP; Apex; VBA; Simula; ALGOL; Mojo; Carbon; V; Hack; ActionScript; CoffeeScript; Tcl; AWK; Sed; Forth; Q#; Verilog; VHDL
+keyboardkey
+  Enter =return; Space bar =space; Shift; Control =ctrl; Alt =option; Tab; Caps Lock; Backspace; Delete; Escape =esc; Command =cmd; Windows key
+  Function =fn; F1; F2; F3; F4; F5; F6; F7; F8; F9; F10; F11; F12; Home; End; Page Up; Page Down; Insert; Print Screen; Scroll Lock; Pause
+  Num Lock; Arrow keys =up arrow =down arrow =left arrow =right arrow; Menu key; Volume up; Volume down; Mute; Play; Brightness; Power
+  A; Z; Q; Number keys; Plus; Minus; Equals; Slash; Backslash; Comma; Period; Semicolon; Apostrophe; Bracket; Tilde; Grave; At sign; Hashtag
+punctuation
+  Period =full stop; Comma; Question mark; Exclamation point =exclamation mark; Colon; Semicolon; Apostrophe; Quotation marks =quotes; Hyphen; Dash
+  En dash; Em dash; Parentheses; Brackets =square brackets; Braces =curly braces; Angle brackets; Ellipsis; Slash; Backslash; Asterisk; Ampersand
+  At sign =@; Hashtag =pound sign =number sign; Percent sign; Dollar sign; Caret; Tilde; Underscore; Vertical bar =pipe; Bullet point; Section sign
+  Pilcrow =paragraph mark; Dagger; Double dagger; Degree sign; Copyright symbol; Trademark; Registered trademark; Plus sign; Minus sign; Equals sign
+  Interrobang; Inverted question mark; Inverted exclamation mark; Guillemets; Prime; Double prime; Backtick; Umlaut; Accent; Cedilla; Interpunct
+fontname
+  Arial Black; Times; Courier New; Lucida Console; Consolas; Monaco; Menlo; Inconsolata; Fira Code; Source Code Pro; Ubuntu; Noto Sans; Poppins
+  Raleway; Nunito; Playfair Display; Merriweather; Oswald; Bebas Neue; Lobster; Pacifico; Dancing Script; Great Vibes; Caveat; Josefin Sans
+  Work Sans; Inter; SF Pro =san francisco; Proxima Nova; Gotham; Brandon Grotesque; Akzidenz-Grotesk; Univers; DIN; Eurostile; Bank Gothic
+  Trajan; Cooper Black; Hobo; Chiller; Jokerman; Curlz; Algerian; Stencil; Old English; Blackletter; Fraktur; Edwardian Script; Zapfino
+  Lucida Handwriting; Bradley Hand; Chalkboard; Marker Felt; Sans serif =sans; Serif; Monospace; Cursive; Script; Gill Sans MT; Comic Neue; Wingdings
+wrist
+  Watch; Bracelet; Smartwatch =apple watch; Fitbit =fitness tracker; Hair tie; Rubber band; Wristband; Sweatband; Bangle; Cuff; Charm bracelet
+  Friendship bracelet; Rosary; Prayer beads; Mala beads; Hospital bracelet; Medical alert bracelet; Festival wristband; Concert wristband; Slap bracelet
+  Silly Bandz; Livestrong bracelet; Rubber bracelet; Tennis bracelet; Corsage; Wrist brace; Splint; Cast; Tattoo; Glove; Mitten; Wrist guard
+  Handcuffs; Tracker; Garmin; Whoop band; Pandora bracelet; Rolex; Casio; Timex; Stopwatch; Compass; Key coil; Lanyard; Scrunchie
+roommates
+  Dishes; Cleaning; Noise; Rent; Bills; Food =eating my food; Guests; Boyfriend =significant other; Bathroom; Temperature =thermostat; Chores
+  Trash; Mess; Laundry; Space; Privacy; Borrowing things; Pets; Smoking; Parties; Sleep schedule; Music; TV; Thermostat; Groceries; Utilities
+  Internet; Wi-Fi password; Parking; Fridge space; Shower time; Hot water; Toilet paper; Snoring; Alarm clock; Lights left on; Doors slamming
+  Not paying back money; Drinking; Overnight guests; Cooking smells; Hair in the drain; Dirty dishes in the sink; Shared shopping; Netflix account
+animalsound2
+  Raven; Crow; Magpie; Jay; Kea; Gibbon; Siamang; Lemur; Marmoset; Tapir; Fennec fox; Red fox; Arctic fox; Kangaroo; Wombat; Tasmanian devil
+  Bush baby; Hyrax; Giraffe; Rhino; Zebra; Okapi; Bison; Yak; Musk ox; Elk; Red deer; Rabbit; Hedgehog; Possum; Raccoon; Skunk; Otter; Beluga
+  Narwhal; Humpback whale; Bearded seal; Elephant seal; Puffin; Penguin; Gannet; Bittern; Potoo; Common loon; Screech owl; Barn owl; Tawny owl
+squeeze
+  Tomato; Grapes; Clay; Play-Doh; Slime; Sandbag; Shoulders; Pillow; Mustard bottle; Hand sanitizer; Bike horn; Lemon wedge; Citrus press
+survival
+  Water; Knife; Lighter; Matches; Fishing pole; Tent; Rope; Blanket; Axe; Flare gun; Radio; Satellite phone; Water filter; First aid kit; Tarp
+  Machete; Flashlight; Solar charger; Food; Canned food; Sunscreen; Hat; Sunglasses; Book; Bible; Volleyball =wilson; Boat; Raft; Hammock
+  Mosquito net; Cooking pot; Fishing net; Spear; Compass; Map; Mirror; Whistle; Duct tape; Paracord; Shovel; Seeds; Salt; Toothbrush; Soap
+  Toilet paper; Medicine; Antibiotics; Multitool; Swiss Army knife; Firestarter; Magnifying glass; Iodine tablets; Coconut opener; Guitar; Dog; Friend
+islandfood
+  Coconuts; Fish; Crabs; Shellfish; Seaweed; Bananas; Mangoes; Papaya; Breadfruit; Pineapple; Seagull eggs; Turtle eggs; Bird eggs; Clams
+  Oysters; Mussels; Lobster; Shrimp; Octopus; Sea urchin; Sea cucumber; Snails; Insects; Grubs; Lizards; Snakes; Rats; Wild pigs; Goats
+  Taro; Cassava; Yams; Sweet potato; Sugar cane; Palm hearts; Berries; Nuts; Roots; Rainwater; Fresh water spring; Shipwreck supplies; Sand
+  Shells; Palm trees; Driftwood; Caves; Rocks; Message in a bottle; Treasure; Footprints; Hut; Campfire; Hammock; Monkeys; Parrots; Sharks
+supermarket
+  Produce; Dairy; Bakery; Deli; Meat; Seafood; Frozen foods; Canned goods; Cereal; Snacks; Beverages =drinks; Bread; Pharmacy; Floral; Health and beauty
+  Baby; Pet food; Household goods; Cleaning supplies; Paper goods; International foods; Spices; Baking; Condiments; Pasta; Rice; Breakfast
+  Candy; Chips; Wine; Beer; Liquor; Organic; Natural foods; Gluten-free; Bulk foods; Prepared foods; Hot foods; Salad bar; Sushi; Cheese
+  Eggs; Milk; Ice cream; Checkout; Self-checkout; Customer service; Returns; Seasonal; Greeting cards; Magazines; Electronics; Clothing; Toys
+colorshade
+  Crimson; Scarlet; Maroon; Burgundy; Cherry; Ruby; Wine; Brick; Rust; Coral; Salmon; Rose; Hot pink; Magenta; Fuchsia; Blush; Baby pink; Pastel pink
+  Bubblegum; Cerise; Carmine; Vermilion; Cardinal; Fire engine red; Candy apple red; Blood red; Oxblood; Garnet; Raspberry; Strawberry; Watermelon
+  Flamingo; Peach; Dusty rose; Mauve; Millennial pink; Rose gold; Pink lemonade; Neon pink; Shocking pink; Persian pink; Tea rose; Cotton candy
+  Ballet slipper; Orchid; Cranberry; Claret; Merlot; Mahogany; Cinnabar; Tomato red; Chili red; Ferrari red; Barbie pink; Punch; Carnation
+greenshade
+  Lime; Olive; Forest green; Emerald; Mint; Sage; Kelly green; Jade; Teal; Seafoam; Hunter green; Army green; Neon green; Chartreuse; Pistachio
+  Moss; Fern; Pine; Shamrock; Avocado; Pea green; Apple green; Grass green; Sea green; Jungle green; Bottle green; British racing green; Celadon
+  Viridian; Malachite; Myrtle; Spring green; Lawn green; Mantis; Pear; Asparagus; Artichoke; Basil; Juniper; Eucalyptus; Matcha; Kale; Hooker's green
+  Pakistan green; Islamic green; Office green; Persian green; Paris green; Brunswick green; Castleton green; Dartmouth green; Celtic green; Irish green
+colorname
+  Tangerine; Raspberry; Watermelon; Cantaloupe; Lemon; Butterscotch; Toffee; Cinnamon; Nutmeg; Paprika; Saffron; Curry; Mustard; Wasabi
+  Avocado; Olive; Pistachio; Mint; Kiwi; Lime; Pea; Celery; Eggplant; Plum; Grape; Blueberry; Cherry; Strawberry; Tomato; Pumpkin; Carrot
+  Apricot; Peach; Mango; Papaya; Banana; Honeydew; Coconut; Vanilla; Cream; Butter; Caramel; Chocolate; Cocoa; Coffee; Espresso; Mocha
+  Latte; Chestnut; Hazelnut; Almond; Walnut; Pecan; Cranberry; Wine; Burgundy; Champagne; Salmon; Shrimp; Licorice; Bubblegum; Cotton candy
+spotsstripes
+  Hyena; Seal; Trout; Pufferfish; Moray eel; Whale shark; Leopard gecko; Poison dart frog; Fawn; Appaloosa; Holstein cow; Snow leopard; Jaguar
+  Numbat; Bongo; Lemur; Chipmunk; Mackerel; Angelfish; Lionfish; Coral snake; Garter snake; Bee; Wasp; Hornet; Caterpillar; Cheetah; Ocelot
+  Serval; Genet; Civet; Quoll; Spotted owl; Guinea fowl; Starling; Woodpecker; Ladybird; Giraffe; Okapi; Zebra; Tiger; Raccoon; Badger; Skunk
+fictionaldog
+  Snoopy; Scooby-Doo; Lassie; Clifford; Odie; Pluto; Goofy; Toto; Lady; Tramp; Bolt; Beethoven; Marley; Old Yeller; Rin Tin Tin; Hachiko
+  Brian Griffin; Santa's Little Helper; Blue =blue's clues; Bluey; Bingo; Chase; Marshall; Skye; Rubble; Rocky; Zuma; Everest; Gromit; Dug
+  Dogmeat; Ein; Spike; Slinky Dog; Pongo; Perdita; Lucky; Patch; Rolly; Nana; Max =the grinch's dog; Bullseye; Fang; Fluffy; Hound =the hound
+  Krypto; Ace the Bat-Hound; Lockjaw; Cosmo; Snowy =tintin's dog; Gnasher; Muttley; Droopy; Huckleberry Hound; Astro; Courage; Jake
+  Spot; Wishbone; Benji; Eddie; Comet; Shadow; Chance; Air Bud; Buddy; Hooch; Marmaduke; Cujo; Fido; Rover; K-9; Gidget
+fictionalcat
+  Garfield; Tom; Sylvester; Felix; Cheshire Cat; Puss in Boots; Hello Kitty; Salem; Crookshanks; Mrs. Norris; Figaro; Lucifer
+  Dinah; Marie; Toulouse; Berlioz; Duchess; Thomas O'Malley; Oliver; Si and Am; Rajah; Sergeant Tibbs; Simba; Nala; Mufasa; Scar; Pink Panther
+  Top Cat; Snagglepuss; Heathcliff; Scratchy; Snowball; Mr. Bigglesworth; Jonesy; Goose; Church; Azrael; Mittens; Stimpy; Cat in the Hat
+  Pete; Catbus; Jiji; Luna; Artemis; Meowth; Pusheen; Nyan Cat; Cat Noir; Blackie; Bagpuss; Postman Pat's cat =jess; Mog; Splat; Pete the Cat
+  Old Possum; Macavity; Mr. Mistoffelees; Grizabella; Rum Tum Tugger; Skimbleshanks; Bustopher Jones; Hobbes; Catwoman; Thundercats
+famoushorse
+  Secretariat; Seabiscuit; Black Beauty; Mister Ed; Trigger; Silver; Pegasus; Shadowfax; Binky; Spirit; Maximus; Bullseye; Black Stallion
+  Man o' War; War Admiral; American Pharoah; Justify; Seattle Slew; Affirmed; Citation; Red Rum; Phar Lap; Frankel; Winx; Zenyatta; Rachel Alexandra
+  Barbaro; Smarty Jones; California Chrome; Mine That Bird; Funny Cide; Arrogate; Cigar; Kelso; Native Dancer; Northern Dancer; Nijinsky; Sea the Stars
+  Bucephalus; Marengo; Copenhagen; Traveller; Comanche; Sergeant Reckless; Incitatus; Joey =war horse; Hidalgo; Flicka; Misty; Stormy; Artax
+  Epona; Sleipnir; Buttercup; Champion; Scout; Topper; Fury; Silver Blaze; Khartoum; Boxer; Clover; Philippe; Samson; Achaiah; Bojack

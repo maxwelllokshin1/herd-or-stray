@@ -7,16 +7,19 @@
 //   each round     the label slams in (the meadow flips to day or night),
 //                  everyone answers, the reveal groups the answers (tap a
 //                  sheep to like one), then the leaderboard
-//   the wolf       once or twice a game, between rounds: a few players get a
-//                  Stray question; a common answer and the wolf drags them off
+//   the wolf       between rounds (a 25% chance each time, and at least once a
+//                  game): a few players get a Stray question; a common answer
+//                  and the wolf drags them off
 //   the end        awards, then the standings from last place up to the
 //                  winner, one at a time; and play again with the same room
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { LabelBadge, Question } from '../daily/QuestionCard'
 import Sticker from '../daily/Sticker'
 import SkyView from './SkyView'
 import Puff from './Puff'
 import ScrollPicker from './ScrollPicker'
+import RuleSticker from './RuleSticker'
+import { adviceFor, verdictFor } from './verdict'
 import { SHEEP_COLORS } from './puffs'
 import { barnApi, cleanCode, rememberBarn, savedBarn } from './barnApi'
 import '../daily/DailyScreen.css'
@@ -24,6 +27,7 @@ import './Friends.css'
 
 const ROUND_CHOICES = [5, 8, 12]
 const TIME_CHOICES = [10, 15, 20, 30, 45, 60]
+const WOLF_CHOICES = [10, 8, 6, 4, 2] // % chance the wolf comes after a round (barn.js)
 const pct = (share) => (share == null ? '' : `${share < 0.01 ? '<1' : Math.round(share * 100)}%`)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
@@ -95,6 +99,46 @@ function useSecondsLeft(barn) {
 
 const nameOf = (barn, seat) => (seat === barn.you ? 'You' : (barn.players.find((p) => p.seat === seat)?.name ?? 'Someone'))
 const colorOf = (barn, seat) => barn.players.find((p) => p.seat === seat)?.color ?? 'white'
+// your sheep and a friend's, for the rule sticker
+const pairOf = (barn) => [colorOf(barn, barn.you), barn.players.find((p) => p.seat !== barn.you)?.color ?? 'cream']
+
+const RULES = {
+  herd: { title: 'Herd!', text: 'Match your friends.' },
+  stray: { title: 'Stray!', text: 'Say what nobody else will.' },
+}
+
+/** A "?" at the top of a round's card: tap (or hover) it for the round's rule. */
+function RuleTip({ barn, label }) {
+  const [open, setOpen] = useState(false)
+  const id = useId()
+  const box = useRef(null)
+  useEffect(() => {
+    if (!open) return
+    // a tap anywhere else closes it
+    const close = (e) => !box.current?.contains(e.target) && setOpen(false)
+    const t = setTimeout(() => window.addEventListener('pointerdown', close), 0)
+    return () => {
+      clearTimeout(t)
+      window.removeEventListener('pointerdown', close)
+    }
+  }, [open])
+  const rule = RULES[label]
+  if (!rule) return null
+  return (
+    <span ref={box} className={`rule-tip rule-tip--${label}`} onPointerEnter={(e) => e.pointerType === 'mouse' && setOpen(true)} onPointerLeave={(e) => e.pointerType === 'mouse' && setOpen(false)}>
+      <button type="button" className="rule-tip__button" aria-label="What do I do this round?" aria-expanded={open} aria-describedby={open ? id : undefined} onClick={(e) => setOpen((o) => (e.nativeEvent.pointerType === 'mouse' ? true : !o))}>
+        ?
+      </button>
+      {open && (
+        <span className="rule-tip__bubble" role="tooltip" id={id}>
+          <RuleSticker label={label} colors={pairOf(barn)} small />
+          <strong>{rule.title}</strong>
+          {rule.text}
+        </span>
+      )}
+    </span>
+  )
+}
 
 // ---- joining ----
 
@@ -211,9 +255,9 @@ function InviteButton({ code }) {
 
 // the game's settings in words
 const rulesText = (barn) => {
-  const { rounds, timeSeconds, packs } = barn.options
+  const { rounds, timeSeconds, packs, wolfChance = 10 } = barn.options
   const names = barn.packs?.filter((p) => packs.includes(p.id)).map((p) => p.name) ?? []
-  return `${rounds} rounds · ${timeSeconds}s each · ${packsText(names, barn.packs?.length)}`
+  return `${rounds} rounds · ${timeSeconds}s each · wolf ${wolfChance}% a round · ${packsText(names, barn.packs?.length)}`
 }
 const packsText = (names, all) =>
   !names.length ? 'No packs picked' : names.length === all ? 'All packs' : names.length > 2 ? `${names.length} packs` : names.join(' & ')
@@ -261,7 +305,7 @@ function Customize({ barn, act, onClose }) {
   const isHost = barn.you === barn.host
   const host = barn.players.find((p) => p.seat === barn.host)
   const taken = new Set(barn.players.filter((p) => p.seat !== barn.you).map((p) => p.color))
-  const { rounds, timeSeconds } = barn.options
+  const { rounds, timeSeconds, wolfChance = 10 } = barn.options
   useEffect(() => {
     const onKey = (e) => e.key === 'Escape' && onClose()
     window.addEventListener('keydown', onKey)
@@ -273,6 +317,15 @@ function Customize({ barn, act, onClose }) {
         <h2>Customize</h2>
         <fieldset className="choice">
           <legend>Your sheep</legend>
+          <div className="barn-preview" aria-live="polite">
+            <span className="barn-preview__pen">
+              <Puff key={me?.color} color={me?.color ?? 'white'} action="walking" />
+            </span>
+            <span className="barn-preview__name">
+              <small>You are</small>
+              <strong>{SHEEP_COLORS[me?.color]?.name ?? 'Snow'}</strong>
+            </span>
+          </div>
           <div className="barn-colors">
             {Object.entries(SHEEP_COLORS).map(([key, c]) => (
               <button
@@ -285,6 +338,7 @@ function Customize({ barn, act, onClose }) {
                 onClick={() => act(() => barnApi.color(barn.code, key))}
               >
                 <Puff color={key} />
+                <span className="barn-colors__name">{c.name}</span>
               </button>
             ))}
           </div>
@@ -300,7 +354,15 @@ function Customize({ barn, act, onClose }) {
                 format={(t) => `${t}s`}
                 onChange={(t) => act(() => barnApi.options(barn.code, { timeSeconds: t }))}
               />
+              <ScrollPicker
+                label="Wolf"
+                options={WOLF_CHOICES}
+                value={wolfChance}
+                format={(w) => `${w}%`}
+                onChange={(w) => act(() => barnApi.options(barn.code, { wolfChance: w }))}
+              />
             </div>
+            <p className="barn-pickers__note">Wolf: survival round chance per round.</p>
             <PacksDropdown barn={barn} act={act} />
           </>
         ) : (
@@ -378,7 +440,8 @@ function Slam({ barn }) {
         Round {number} of {of}
       </p>
       <p className={`barn-slam__label barn-slam__label--${label}`}>{label === 'herd' ? 'Herd!' : 'Stray!'}</p>
-      <p className="barn-slam__hint">{label === 'herd' ? 'Say what your friends will say' : 'Say what nobody else will'}</p>
+      <p className="barn-slam__hint">{RULES[label]?.text}</p>
+      <RuleSticker label={label} colors={pairOf(barn)} />
     </section>
   )
 }
@@ -401,13 +464,18 @@ function Answering({ barn }) {
         of={round.of}
         api={api}
         onLocked={() => setDone(true)}
+        meta={
+          <p className="daily-card__meta">
+            Round {round.number} of {round.of} <LabelBadge label={round.label} /> <RuleTip barn={barn} label={round.label} />
+          </p>
+        }
       />
     )
   }
   return (
     <section className="daily-card barn-wait">
       <p className="daily-card__meta">
-        Round {round.number} of {round.of} <LabelBadge label={round.label} />
+        Round {round.number} of {round.of} <LabelBadge label={round.label} /> <RuleTip barn={barn} label={round.label} />
       </p>
       <h2 className="daily-card__prompt">{round.prompt}</h2>
       {round.yours ? (
@@ -455,10 +523,32 @@ function Danger({ barn }) {
         ))}
       </ul>
       <p className="barn-danger__rule">
-        {sv.picked ? "You're in danger! " : `${nameList(barn, sv.seats)} ${sv.seats.length > 1 ? 'are' : 'is'} in danger. `}
-        Give a rare answer (a Stray score of {sv.surviveAt}+) or the wolf drags you off and takes {Math.round(sv.wolfTakes * 100)}% of your points.
+        {sv.picked ? 'You’re in danger! ' : `${nameList(barn, sv.seats)} ${sv.seats.length > 1 ? 'are' : 'is'} in danger. `}
+        Say something rare or lose {Math.round(sv.wolfTakes * 100)}%.
       </p>
     </section>
+  )
+}
+
+/** Sends what you type in the survival round, a few times a second at most, so the others see it live. */
+function useLiveTyping(code) {
+  const state = useRef({ sent: '', next: null, timer: null })
+  useEffect(() => () => clearTimeout(state.current.timer), [])
+  return useCallback(
+    (text) => {
+      const st = state.current
+      st.next = text
+      if (st.timer) return
+      const flush = () => {
+        st.timer = null
+        if (st.next == null || st.next === st.sent) return
+        st.sent = st.next
+        barnApi.typing(code, st.next).catch(() => {})
+        st.timer = setTimeout(flush, 300)
+      }
+      flush()
+    },
+    [code],
   )
 }
 
@@ -468,16 +558,18 @@ function Survive({ barn }) {
   const [done, setDone] = useState(false)
   const [api] = useState(() => ({ answer: (_position, text) => barnApi.answer(barn.code, text) }))
   const [remainingMs] = useState(() => Math.max(0, sv.remainingMs - (performance.now() - barn.receivedAt)))
+  const onText = useLiveTyping(barn.code)
   if (asking && !done) {
     return (
       <Question
         q={{ position: 'wolf', number: 1, label: 'stray', prompt: sv.prompt, remainingMs }}
         limitMs={sv.limitMs}
         api={api}
+        onText={onText}
         onLocked={() => setDone(true)}
         meta={
           <p className="daily-card__meta barn-danger__meta">
-            <Sticker name="wolf" /> Survival round: say something rare! <LabelBadge label="stray" />
+            <Sticker name="wolf" /> Say something rare! <LabelBadge label="stray" />
           </p>
         }
       />
@@ -492,15 +584,23 @@ function Survive({ barn }) {
       {sv.picked ? (
         <p className="barn-locked">{sv.yours ? <>Locked in: <strong>{sv.yours}</strong></> : "Time's up!"}</p>
       ) : (
-        <p className="barn-locked">You&apos;re safe this time. Watch!</p>
+        <p className="barn-locked">You&apos;re safe. Watch!</p>
       )}
-      <ul className="barn-inlist">
-        {sv.seats.map((s) => (
-          <li key={s} className={sv.answered.includes(s) ? 'is-in' : ''} title={nameOf(barn, s)}>
-            <Puff color={colorOf(barn, s)} />
-            <span>{sv.answered.includes(s) ? '✓' : '...'}</span>
-          </li>
-        ))}
+      {/* what each of them is typing, live */}
+      <ul className="barn-live">
+        {sv.seats.map((s) => {
+          const said = sv.said?.[s]
+          const draft = sv.drafts?.[s]
+          return (
+            <li key={s} className={said ? 'is-in' : ''}>
+              <Puff color={colorOf(barn, s)} />
+              <span className="barn-live__who">{nameOf(barn, s)}</span>
+              <span className={`barn-live__text${said ? '' : ' is-typing'}`}>
+                {said ? <>✓ {said}</> : draft || '...'}
+              </span>
+            </li>
+          )
+        })}
       </ul>
     </section>
   )
@@ -520,13 +620,12 @@ function Fate({ barn, act }) {
             <Puff color={colorOf(barn, r.seat)} />
             <span className="barn-fate__who">
               <strong>{nameOf(barn, r.seat)}</strong>
-              <small>{r.answer ? `${r.answer} · Stray score ${r.points}` : 'No answer'}</small>
+              <small>{r.answer ? `${r.answer} · ${r.points}` : 'No answer'}</small>
             </span>
             <span className="barn-fate__end">{r.safe ? 'Safe!' : `Taken! −${r.lost}`}</span>
           </li>
         ))}
       </ul>
-      <p className="barn-waiting">The wolf&apos;s sheep come back next round.</p>
       <NextBar barn={barn} act={act} label="Next round" />
     </section>
   )
@@ -549,25 +648,29 @@ function NextBar({ barn, act, label = 'Next' }) {
 function Reveal({ barn, act }) {
   const { round, result } = barn
   const mine = result.points[barn.you]
+  const myGroup = result.groups.find((g) => g.seats.includes(barn.you))
+  const myVerdict = verdictFor(round.label, myGroup)
   return (
     <section className="daily-card daily-card--compact daily-card--enter barn-reveal">
       <p className="daily-card__meta">
-        Round {round.number} of {round.of} <LabelBadge label={round.label} />
+        Round {round.number} of {round.of} <LabelBadge label={round.label} /> <RuleTip barn={barn} label={round.label} />
       </p>
       <h2 className="daily-card__prompt">{round.prompt}</h2>
-      <h3 className="barn-heading">Who said what</h3>
-      <p className="barn-vote-help">
-        Tap <Sticker name="sheep" /> on answers you like: it makes them more popular worldwide.
-      </p>
       <ol className="barn-groups">
         {result.groups.map((g) => {
           const r = result.reactions[g.key] ?? { sheep: 0, mine: [] }
           return (
-            <li key={g.key} className={g.wolf ? 'is-wolf' : ''}>
+            <li key={g.key} className={verdictFor(round.label, g).good ? (round.label === 'stray' ? 'is-wolf' : 'is-good') : 'is-bad'}>
               <div className="barn-group__head">
                 <strong>{g.name}</strong>
-                {g.wolf ? <span className="barn-tag barn-tag--wolf">lone wolf</span> : <span className="barn-tag">×{g.seats.length}</span>}
-                <span className="barn-group__world">{pct(g.share)} worldwide</span>
+                {/* a lone answer is only a lone wolf (a good thing) on a Stray round */}
+                {round.label === 'stray' && verdictFor('stray', g).good ? (
+                  <span className="barn-tag barn-tag--wolf">lone wolf</span>
+                ) : (
+                  <span className="barn-tag">×{g.seats.length}</span>
+                )}
+                <span className={`barn-tag ${verdictFor(round.label, g).good ? 'barn-tag--good' : 'barn-tag--bad'}`}>{verdictFor(round.label, g).good ? '✓' : '✗'}</span>
+                <span className="barn-group__world">{pct(g.share)}</span>
               </div>
               <div className="barn-group__who">
                 {g.seats.map((s) => (
@@ -595,12 +698,10 @@ function Reveal({ barn, act }) {
       {result.asleep.length > 0 && <p className="barn-asleep">
           <Sticker name="z" />
           Fell asleep: {result.asleep.map((s) => nameOf(barn, s)).join(', ')}</p>}
+      {myVerdict && <p className={`barn-verdict ${myVerdict.good ? 'is-good' : 'is-bad'}`}>{adviceFor(round.label, myVerdict)}</p>}
       {mine && (
         <p className="barn-mine">
-          You: <strong>+{mine.total}</strong>{' '}
-          <small>
-            ({mine.room} from friends + {mine.bonus} world bonus)
-          </small>
+          You: <strong>+{mine.total}</strong>
         </p>
       )}
       <NextBar barn={barn} act={act} label="Scores" />
@@ -691,6 +792,7 @@ function End({ barn, act, onLeave }) {
           {winner.seat === barn.you ? 'You win!' : `${winner.name} wins!`} <small>{winner.score} points</small>
         </p>
       )}
+      {barn.history?.length > 0 && <Answers barn={barn} />}
       <div className="final__buttons">
         {isHost ? (
           <button type="button" className="final__wide" onClick={() => act(() => barnApi.again(barn.code))}>
@@ -704,6 +806,33 @@ function End({ barn, act, onLeave }) {
         </button>
       </div>
     </section>
+  )
+}
+
+// what everyone said, round by round (folded away, to read at your own pace)
+function Answers({ barn }) {
+  return (
+    <details className="barn-answers">
+      <summary>Everyone&apos;s answers</summary>
+      <ol>
+        {barn.history.map((h, i) => (
+          <li key={i}>
+            <p className="barn-answers__prompt">
+              <LabelBadge label={h.label} /> {h.prompt}
+            </p>
+            <ul>
+              {barn.players.map((p) => (
+                <li key={p.seat} className={p.seat === barn.you ? 'is-you' : ''}>
+                  <Puff color={p.color} />
+                  <span className="barn-answers__who">{nameOf(barn, p.seat)}</span>
+                  <strong>{h.answers[p.seat] ?? <em>asleep</em>}</strong>
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ol>
+    </details>
   )
 }
 
@@ -801,7 +930,9 @@ export default function FriendsScreen({ mode, name, initialCode, onBack }) {
   else if (barn.phase === 'board') body = <Board key={`${barn.game}-${barn.round.number}`} barn={barn} act={act} />
   else body = <End barn={barn} act={act} onLeave={leave} />
 
-  const low = seated && ['reveal', 'board', 'end', 'danger', 'fate'].includes(barn.phase)
+  // (on a big screen these phases' cards sit low, leaving the meadow above for the sheep;
+  // on a phone every card stays up top: see .barn--low in Friends.css)
+  const low = seated && ['board', 'end', 'danger', 'fate'].includes(barn.phase)
   return (
     <>
       <SkyView barn={seated ? barn : { players: [], phase: 'lobby', you: null }} />

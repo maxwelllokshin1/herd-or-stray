@@ -1,0 +1,331 @@
+# Hand-researched answers: food and drink.
+frenchfood
+  Croissant; Baguette; Crepe; Quiche; Escargot =snails; Ratatouille; Coq au vin; Beef bourguignon =boeuf bourguignon; Creme brulee; Souffle; Macaron
+  French onion soup; Bouillabaisse; Cassoulet; Duck confit =confit de canard; Foie gras; Croque monsieur; Croque madame; Pain au chocolat; Eclair
+  Profiterole; Tarte Tatin; Madeleine; Brioche; Mille-feuille; Clafoutis; Crepes Suzette; Galette; Steak frites; Steak tartare; Frog legs
+  Nicoise salad =salade nicoise; Vichyssoise; Pot-au-feu; Blanquette de veau; Gratin dauphinois =potatoes au gratin; Tartiflette; Raclette
+  Fondue; Brie; Camembert; Roquefort; Comte; Bechamel; Hollandaise; Bearnaise; Beurre blanc; Dijon mustard; Pate; Terrine; Rillettes
+  Moules marinieres =mussels; Sole meuniere; Quenelles; Socca; Pissaladiere; Tapenade; Aioli; Soupe au pistou; Choucroute; Flammekueche =tarte flambee
+  Kouign-amann; Paris-Brest; Opera cake; Saint-Honore; Canele; Financier; Chouquette; Pain perdu =french toast; Mousse au chocolat; Ile flottante
+  Far breton; Calisson; Nougat; Bouchée a la reine; Hachis parmentier; Andouillette; Boudin; Saucisson; Jambon-beurre; Oeufs en cocotte
+greekfood
+  Gyro; Souvlaki; Hummus; Falafel; Tzatziki; Spanakopita; Moussaka; Baklava; Dolmades =dolma; Feta; Greek salad =horiatiki; Pita; Kebab
+  Shawarma; Tabbouleh; Baba ganoush; Kibbeh; Fattoush; Shakshuka; Labneh; Halloumi; Pastitsio; Kleftiko; Keftedes; Loukoumades; Galaktoboureko
+  Avgolemono; Taramasalata; Skordalia; Melitzanosalata; Saganaki; Tiropita; Bougatsa; Koulouri; Kourabiedes; Melomakarona; Fasolada; Gigantes
+  Stifado; Spanakorizo; Gemista; Briam; Horta; Fava; Loukaniko; Octopus =grilled octopus; Calamari; Kofta; Manakish; Za'atar; Musakhan
+  Mansaf; Maqluba; Kunafa =knafeh; Ma'amoul; Halva; Turkish delight; Lahmacun; Pide; Borek; Iskender; Doner kebab; Adana kebab; Mezze
+  Muhammara; Mujadara; Ful medames; Koshari; Shish taouk; Freekeh; Sabich; Jachnun; Malawach; Tahini; Sumac; Mutabbal; Kabsa; Mandi
+asianfood
+  Pad thai; Pho; Kimchi; Bibimbap; Bulgogi; Banh mi; Tom yum; Green curry; Red curry; Massaman curry; Pad see ew; Larb; Som tam =papaya salad
+  Spring rolls; Summer rolls; Korean barbecue; Japchae; Tteokbokki; Kimchi fried rice; Sundubu jjigae; Kimchi jjigae; Samgyeopsal; Galbi
+  Samgyetang; Naengmyeon; Bossam; Kimbap; Pajeon; Mandu; Hotteok; Bingsu; Korean fried chicken; Budae jjigae; Dakgalbi; Jjajangmyeon
+  Bun cha; Bun bo Hue; Com tam; Cao lau; Goi cuon; Cha gio; Banh xeo; Bun thit nuong; Ca kho to; Hu tieu; Banh cuon; Che; Pho ga; Mi quang
+  Khao soi; Khao man gai; Pad kra pao; Tom kha gai; Panang curry; Yellow curry; Mango sticky rice; Satay; Thai fried rice; Boat noodles; Moo ping
+  Pad prik king; Gaeng som; Laab moo; Kai jeow; Jok; Drunken noodles =pad kee mao; Sticky rice; Roti; Thai iced tea; Kao pad sapparot
+potatodish
+  French fries =fries; Mashed potatoes; Baked potato; Hash browns; Tater tots; Potato salad; Potato chips; Scalloped potatoes; Au gratin potatoes
+  Home fries; Roasted potatoes; Potato skins; Loaded baked potato; Twice-baked potatoes; Potato pancakes =latkes; Gnocchi; Shepherd's pie
+  Poutine; Curly fries; Waffle fries; Wedges =potato wedges; Smashed potatoes; Hasselback potatoes; Duchess potatoes; Potatoes Anna; Rosti
+  Pommes Anna; Patatas bravas; Tortilla espanola; Aloo gobi; Samosa; Aloo paratha; Colcannon; Boxty; Champ; Bubble and squeak; Rumbledethumps
+  Pierogi; Knish; Kugel; Gratin dauphinois; Tartiflette; Aligot; Lyonnaise potatoes; Potato soup; Vichyssoise; Potato bread; Funeral potatoes
+  Jacket potato; Chips; Crisps; Fondant potatoes; Pommes frites; Potato croquettes; Papas rellenas; Causa; Llapingachos; Kartoffelsalat
+  Hash brown casserole; O'Brien potatoes; Steak fries; Shoestring fries; Jojos; Salt potatoes; Chip butty; Baked potato bar; Aloo tikki
+ricedish
+  Fried rice; Sushi; Risotto; Paella; Jambalaya; Biryani; Rice pudding; Rice and beans; Burrito; Congee; Pilaf =pilau; Arroz con pollo; Gumbo
+  Onigiri; Bibimbap; Donburi; Katsudon; Oyakodon; Gyudon; Kimbap; Stuffed peppers; Dolmades; Spanish rice; Mexican rice; Dirty rice; Red beans and rice
+  Hoppin' John; Nasi goreng; Nasi lemak; Khao pad; Mango sticky rice; Rice krispie treats; Rice cakes; Mochi; Arancini; Rice balls; Jollof rice
+  Kedgeree; Kitchari; Pulao; Lemon rice; Curd rice; Pongal; Kheer; Idli; Dosa; Tahdig; Maqluba; Kabsa; Mandi; Plov; Arroz caldo; Champorado
+  Lugaw; Arroz negro; Arroz con leche; Horchata; Rice noodles; Pho; Spring rolls; Rice paper rolls; Chicken and rice; Hainanese chicken rice
+  Loco moco; Spam musubi; Rice casserole; Cabbage rolls; Sticky rice; Zongzi; Lo mai gai; Claypot rice; Omurice; Curry rice =japanese curry
+dessertworld
+  Tiramisu; Baklava; Churros; Creme brulee; Flan; Mochi; Gelato; Cannoli; Pavlova; Lamington; Black Forest cake; Apfelstrudel =apple strudel
+  Sachertorte; Panna cotta; Macarons; Gulab jamun; Jalebi; Kheer; Rasgulla; Barfi; Ras malai; Halwa; Kulfi; Tres leches cake; Alfajores
+  Brigadeiro; Dulce de leche; Arroz con leche; Sopapillas; Buñuelos; Pastel de nata; Bolo de rolo; Crema catalana; Turron; Polvorones
+  Loukoumades; Galaktoboureko; Kunafa; Basbousa; Umm Ali; Ma'amoul; Turkish delight; Halva; Dango; Dorayaki; Taiyaki; Melon pan; Bingsu
+  Hotteok; Mooncake; Egg tart; Tangyuan; Mango sticky rice; Halo-halo; Leche flan; Ube halaya; Bibingka; Cendol; Kuih; Pandan cake; Che
+  Sticky toffee pudding; Spotted dick; Trifle; Eton mess; Bread and butter pudding; Banoffee pie; Cranachan; Welsh cakes; Victoria sponge
+  Kanelbulle =cinnamon bun; Semla; Princess cake =prinsesstarta; Kladdkaka; Aebleskiver; Kransekake; Stroopwafel; Poffertjes; Speculaas
+  Pierniczki; Paczki; Kremówka; Dobos torte; Kurtoskalacs =chimney cake; Baumkuchen; Bienenstich; Linzer torte; Medovik; Syrniki; Pashka
+  Malva pudding; Koeksisters; Melktert; Pasteis de Belem; Beignets; Mille-feuille; Zuppa inglese; Sfogliatella; Panettone; Zabaglione; Affogato
+sauce
+  Ketchup; Mustard; Mayonnaise; Barbecue sauce; Hot sauce; Soy sauce; Ranch; Marinara; Alfredo; Pesto; Gravy; Salsa; Hollandaise; Bechamel
+  Teriyaki; Sriracha; Tabasco; Worcestershire; Tartar sauce; Cocktail sauce; Sweet and sour; Hoisin; Oyster sauce; Fish sauce; Buffalo sauce
+  Honey mustard; Thousand Island; Caesar dressing; Vinaigrette; Tzatziki; Tahini; Chimichurri; Mole; Enchilada sauce; Queso; Guacamole
+  Aioli; Bearnaise; Beurre blanc; Veloute; Espagnole; Demi-glace; Bolognese; Vodka sauce; Arrabbiata; Puttanesca; Carbonara; Romesco
+  Harissa; Gochujang; Ponzu; Tonkatsu sauce; Eel sauce =unagi sauce; Yum yum sauce; Peanut sauce; Satay sauce; Sambal; Chili crisp
+  Chutney; Raita; Tikka masala sauce; Curry sauce; Brown sauce =hp sauce; Mint sauce; Bread sauce; Cranberry sauce; Apple sauce =applesauce
+  Chocolate sauce; Caramel sauce; Butterscotch; Hot fudge; Custard; Creme anglaise; Raspberry coulis; Pepper sauce =peppercorn sauce; Mushroom sauce
+  Sauce vierge; Salsa verde; Pico de gallo; Mojo; Comeback sauce; Alabama white sauce; Mumbo sauce; Fry sauce; Remoulade; Ravigote; Gribiche
+citrus
+  Orange; Lemon; Lime; Grapefruit; Tangerine; Clementine; Mandarin; Kumquat; Pomelo; Blood orange; Navel orange; Valencia orange; Cara cara
+  Satsuma; Yuzu; Key lime; Meyer lemon; Kaffir lime =makrut lime; Finger lime; Citron; Bergamot; Buddha's hand; Ugli fruit; Tangelo; Minneola
+  Calamansi =calamondin; Sudachi; Kabosu; Dekopon =sumo citrus; Bitter orange =seville orange; Sweet lime; Limetta; Rangpur; Sweetie =oroblanco
+  Pink grapefruit; Ruby red grapefruit; Mandarinquat; Limequat; Citrange; Australian lime; Desert lime; Etrog; Jabara; Hyuganatsu; Iyokan
+  Ponkan; Shikuwasa; Chinotto; Variegated pink lemon =pink lemon; Ponderosa lemon; Eureka lemon; Lisbon lemon; Persian lime =tahiti lime
+  Mexican lime; Kinnow; Hassaku; Natsumikan; Amanatsu; Dancy tangerine; Honey tangerine; Ojai pixie =pixie tangerine; Temple orange
+applevariety
+  Granny Smith; Gala; Fuji; Honeycrisp; Red Delicious; Golden Delicious; Pink Lady =cripps pink; McIntosh; Braeburn; Jonagold; Jonathan
+  Cortland; Empire; Envy; Jazz; Ambrosia; Cosmic Crisp; SweeTango; Opal; Rome =rome beauty; Northern Spy; Winesap; Stayman; Baldwin
+  Macoun; Paula Red; Gravenstein; Mutsu =crispin; Arkansas Black; Pink Pearl; Lady apple; Snow apple; Cox's Orange Pippin; Bramley; Russet
+  Egremont Russet; Newtown Pippin; Spartan; Liberty; Enterprise; Zestar; Honeygold; Haralson; Wealthy; Pacific Rose; Kanzi; Kiku; Rubinette
+  Elstar; Boskoop; Topaz; Pinova; Ruby Frost; Snapdragon; Evercrisp; Autumn Glory; Lucy Glo; Redlove; SnowSweet; Sundowner; Cameo
+  Calville Blanc; Esopus Spitzenburg; Ashmead's Kernel; Roxbury Russet; Cripps Red; Royal Gala; Crabapple; Wild apple; Lodi; Yellow Transparent
+bean
+  Black bean; Kidney bean; Pinto bean; Navy bean; Lima bean =butter bean; Garbanzo bean =chickpea; Green bean =string bean; Soybean =edamame
+  Coffee bean; Cocoa bean =cacao; Jelly bean; Vanilla bean; Mung bean; Adzuki bean =red bean; Black-eyed pea; Cannellini; Great Northern bean
+  Fava bean =broad bean; Lentil; Split pea; Cranberry bean =borlotti; Pink bean; Red bean; Small red bean; Runner bean; Wax bean; Yellow bean
+  Flageolet; Lupini bean; Tepary bean; Anasazi bean; Appaloosa bean; Calypso bean; Christmas lima; Gigante bean; Moth bean; Urad dal =black gram
+  Pigeon pea; Rice bean; Winged bean; Hyacinth bean; Yardlong bean =long bean; Snap bean; French bean =haricot vert; Scarlet runner; Velvet bean
+  Baked beans; Refried beans; Magic beans; Mr. Bean; Castor bean; Tonka bean; Carob bean; Locust bean; Mesquite bean
+sausage
+  Hot dog =frankfurter; Bratwurst; Italian sausage; Chorizo; Kielbasa; Pepperoni; Salami; Bologna; Andouille; Boudin; Breakfast sausage
+  Bangers; Cumberland sausage; Lincolnshire sausage; Blood sausage =black pudding; White pudding; Haggis; Knackwurst; Weisswurst; Bockwurst
+  Wiener; Vienna sausage; Mortadella; Soppressata; Capicola =gabagool; Prosciutto; Pancetta; Guanciale; Speck; Jamon serrano; Jamon iberico
+  Bresaola; Coppa; Lardo; Nduja; Finocchiona; Cotechino; Lap cheong =chinese sausage; Longganisa; Merguez; Sujuk; Loukaniko; Linguica
+  Summer sausage; Landjaeger; Cervelat; Liverwurst =braunschweiger; Bierwurst; Thuringer; Currywurst; Boerewors; Droewors; Biltong
+  Beef jerky; Pastrami; Corned beef; Bacon; Ham; Country ham; Smithfield ham; Black Forest ham; Slim Jim; Andouille sausage; Saucisson
+  Toulouse sausage; Morcilla; Botifarra; Sai ua; Naem; Kishka; Kabanos; Chipolata; Snag; Polish sausage; Hot link; Red hot; Lebanon bologna
+steak
+  Ribeye; Sirloin; Filet mignon; T-bone; Porterhouse; New York strip =strip steak; Flank steak; Skirt steak; Brisket; Chuck; Prime rib; Tenderloin
+  Tri-tip; Hanger steak; Flat iron; Short ribs; Round =top round; Rump; Shank; Oxtail; Ground beef; Pork chop; Pork loin; Pork belly
+  Pork shoulder =pork butt; Spare ribs; Baby back ribs; Ham hock; Lamb chop; Rack of lamb; Leg of lamb; Lamb shank; Veal cutlet; Osso buco
+  Chicken breast; Chicken thigh; Drumstick; Chicken wing; Tomahawk; Denver steak; Picanha; Bavette; Cowboy steak; Wagyu; Kobe; London broil
+  Eye of round; Bottom round; Sirloin tip; Top sirloin; Coulotte; Petite tender; Chateaubriand; Cube steak; Minute steak; Delmonico; Spider steak
+  Oyster steak; Teres major; Chuck eye; Blade steak; Shoulder clod; Plate; Navel; Flap meat; Tongue; Cheek; Tripe; Liver; Sweetbreads; Marrow bones
+cereal
+  Cheerios; Frosted Flakes; Froot Loops; Lucky Charms; Cinnamon Toast Crunch; Rice Krispies; Corn Flakes; Cap'n Crunch; Cocoa Puffs; Raisin Bran
+  Honey Bunches of Oats; Special K; Apple Jacks; Trix; Fruity Pebbles; Cocoa Pebbles; Honey Nut Cheerios; Frosted Mini-Wheats; Life; Kix
+  Golden Grahams; Reese's Puffs; Count Chocula; Franken Berry; Boo Berry; Cocoa Krispies; Corn Pops; Honey Smacks; Crispix; Chex; Rice Chex
+  Wheaties; Grape-Nuts; Shredded Wheat; Fiber One; Kashi; Golden Crisp; Honeycomb; Cookie Crisp; Smorz; French Toast Crunch; Waffle Crisp
+  Oreo O's; Krave; Mini-Wheats; Cracklin' Oat Bran; Basic 4; Total; Product 19; Quaker Oatmeal Squares; Life Cinnamon; Weetabix; Shreddies
+  Coco Pops; Crunchy Nut; Alpen; Muesli; Granola; Oatmeal; Cream of Wheat; Malt-O-Meal; Puffins; Peanut Butter Crunch; Crunch Berries
+  Mr. T cereal; Booberry; Fruity Cheerios; Apple Cinnamon Cheerios; Multigrain Cheerios; Cinnamon Life; Cheerios Protein; Magic Spoon; Barbara's
+sodabrand
+  Coke; Pepsi Max; Diet Pepsi; Pepsi Zero; Sprite Zero; Fanta Orange; Fanta Grape; Mountain Dew Code Red; Baja Blast; Mug Root Beer; A&W
+  IBC Root Beer; Dad's Root Beer; Sioux City; Stewart's; Boylan; Jarritos; Topo Chico; Mexican Coke; Kola Champagne; Postobon; Inca Kola
+  Guarana Antarctica; Tropicana; Mirinda; Thums Up; Limca; Kinley; Sosyo; Ramune; Calpis =calpico; Lipton Brisk; Snapple; Arizona; Mello Yello
+  Sun Drop; Cheerwine; Ale-8-One; Blenheim Ginger Ale; Red Rock; Bundaberg; Kickapoo Joy Juice; Squirt; Fresca; Mountain Dew Voltage; Crystal Pepsi
+  Tango; Vimto; Lilt; Dandelion and Burdock; Barr; Irn Bru; Lucozade; Ribena; Fever-Tree; Q Mixers; Zevia; Bubly; Spindrift; LaCroix; Polar
+  Sparkling Ice; Hint; Celsius; Prime; Olipop; Poppi; Culture Pop; Health-Ade; Humm; Afri-Cola; Fritz-Kola; Club-Mate; Almdudler; Appletiser
+  Schwip Schwap; Mezzo Mix; Bionade; Spezi; Kofola; Cockta; Chinotto; San Pellegrino; Sanpellegrino Aranciata; Lemonsoda; Pommac; Julmust
+fastfoodmenu
+  Big Mac; Whopper; Quarter Pounder; Happy Meal; Chicken McNuggets =mcnuggets; McFlurry; Egg McMuffin; Filet-O-Fish; McChicken; McRib
+  Frosty; Baconator; Dave's Single; Crunchwrap Supreme; Chalupa; Doritos Locos Tacos; Mexican Pizza; Baja Blast; Nachos BellGrande; Gordita
+  Chick-fil-A sandwich; Waffle fries; Spicy deluxe; Popcorn chicken; Famous Bowl; Zinger; Original Recipe; Biscuits; Blizzard; Dilly Bar
+  Footlong; Italian BMT; Spicy Italian; Meatball marinara; Curly fries; Beef 'n Cheddar; Jamocha shake; Double-Double; Animal style fries
+  ShackBurger; Butter burger; Concrete mixer; Slider; Crave case; Jumbo Jack; Tiny tacos; Sourdough Jack; Whataburger; Honey butter chicken biscuit
+  Spicy chicken sandwich; Popeyes chicken sandwich; Cajun fries; Red beans and rice; Box combo; Texas toast; Orange chicken; Chow mein
+  Breadsticks; Stuffed crust; Pan pizza; Lava cake; Cheesy bread; Hot-N-Ready; Crazy Bread; Wings; Boneless wings; Mozzarella sticks
+  Big Breakfast; Hotcakes; Hash brown; Sausage McGriddle; Croissan'wich; Chicken fries; Onion rings; Tater tots; Corn dog; Cherry limeade
+  French fries; Apple pie; Shamrock Shake; Pumpkin spice latte; Frappuccino; Iced coffee; Munchkins; Timbits; Double Down; Big Bacon Classic
+mexicanfood
+  Tacos; Burrito; Enchiladas; Quesadilla; Nachos; Tamales; Guacamole; Salsa; Fajitas; Chimichanga; Tostada; Taquitos; Flautas; Chilaquiles
+  Huevos rancheros; Mole; Pozole; Menudo; Birria; Carnitas; Al pastor; Barbacoa; Carne asada; Cochinita pibil; Chiles rellenos; Chiles en nogada
+  Elote; Esquites; Sopes; Gorditas; Huaraches; Tlayudas; Tortas; Cemitas; Pambazo; Molletes; Empanadas; Tlacoyos; Chalupas; Panuchos; Salbutes
+  Ceviche; Aguachile; Coctel de camarones; Pescado a la talla; Tacos de pescado =fish tacos; Sopa de lima; Sopa de tortilla =tortilla soup
+  Caldo de res; Caldo de pollo; Frijoles charros; Refried beans; Mexican rice; Arroz rojo; Pico de gallo; Queso fundido; Queso; Churros
+  Flan; Tres leches; Arroz con leche; Conchas; Pan de muerto; Capirotada; Buñuelos; Paletas; Horchata; Agua de jamaica; Champurrado; Atole
+  Mexican hot chocolate; Margarita; Michelada; Tejuino; Tepache; Machaca; Discada; Gringas; Alambre; Campechana; Mixiote; Pipian; Zacahuil
+italianfood
+  Pizza; Spaghetti; Lasagna; Fettuccine Alfredo; Carbonara; Risotto; Ravioli; Gnocchi; Tiramisu; Cannoli; Bruschetta; Caprese salad; Minestrone
+  Chicken parmesan; Eggplant parmesan; Osso buco; Saltimbocca; Veal marsala; Chicken piccata; Arancini; Calzone; Stromboli; Focaccia; Polenta
+  Carpaccio; Vitello tonnato; Bolognese; Cacio e pepe; Amatriciana; Pesto pasta; Penne alla vodka; Spaghetti and meatballs; Linguine with clams
+  Tortellini; Cappelletti; Agnolotti; Orecchiette; Pappardelle; Ossobuco alla milanese; Panzanella; Ribollita; Pasta e fagioli; Cioppino
+  Gelato; Panna cotta; Zabaglione; Biscotti; Affogato; Panettone; Pandoro; Sfogliatella; Zeppole; Struffoli; Cassata; Semifreddo; Amaretti
+  Prosciutto e melone; Antipasto; Caponata; Supplì; Porchetta; Bistecca alla fiorentina; Cotoletta; Frittata; Piadina; Panino; Tramezzino
+  Tagliatelle al ragu; Pasta alla Norma; Pici; Trofie al pesto; Bucatini; Vongole; Puttanesca; Arrabbiata; Aglio e olio; Gricia; Baked ziti
+chinesefood
+  General Tso's chicken; Orange chicken; Sweet and sour pork =sweet and sour chicken; Kung pao chicken; Fried rice; Chow mein; Lo mein; Egg rolls
+  Spring rolls; Wonton soup; Hot and sour soup; Egg drop soup; Dumplings; Potstickers; Crab rangoon; Mongolian beef; Beef and broccoli
+  Sesame chicken; Lemon chicken; Cashew chicken; Moo goo gai pan; Moo shu pork; Egg foo young; Chop suey; Fortune cookies; Peking duck
+  Mapo tofu; Dan dan noodles; Twice-cooked pork; Char siu =bbq pork; Xiaolongbao =soup dumplings; Bao =steamed buns; Siu mai; Har gow; Dim sum
+  Scallion pancakes; Hot pot; Szechuan chicken; Honey walnut shrimp; Salt and pepper shrimp; Walnut shrimp; Orange beef; Pepper steak
+  Chow fun; Singapore noodles; Pan-fried noodles; Congee; Zongzi; Spare ribs; Boneless spare ribs; Pu pu platter; Shrimp toast; Fried wontons
+  Chicken with garlic sauce; Eggplant in garlic sauce; Ma po tofu; Buddha's delight; Yangzhou fried rice; Beef chow fun; Kung pao shrimp
+japanesefood
+  Sushi; Sashimi; Ramen; Tempura; Teriyaki; Udon; Soba; Miso soup; Edamame; Gyoza; Tonkatsu; Katsu curry; Japanese curry; Yakitori; Onigiri
+  Bento; Okonomiyaki; Takoyaki; Donburi; Katsudon; Oyakodon; Gyudon; Unagi; Nigiri; Maki; Temaki =hand roll; California roll; Mochi; Dango
+  Dorayaki; Taiyaki; Matcha; Wagashi; Sukiyaki; Shabu-shabu; Yakisoba; Yakiniku; Karaage; Chawanmushi; Natto; Tamagoyaki; Omurice; Hambagu
+  Korokke; Nikujaga; Oden; Tsukemono =pickles; Umeboshi; Wasabi; Pickled ginger =gari; Seaweed salad; Tofu; Agedashi tofu; Hiyayakko; Chirashi
+  Kaiseki; Tsukemen; Hiyashi chuka; Zaru soba; Tempura udon; Kitsune udon; Curry udon; Ochazuke; Furikake; Kakigori; Melon pan; Castella
+  Sake; Miso ramen; Tonkotsu ramen; Shoyu ramen; Gyukatsu; Menchi katsu; Kushikatsu; Monjayaki; Jingisukan; Champon; Sanuki udon; Inari
+indianfood
+  Butter chicken; Chicken tikka masala; Tandoori chicken; Biryani; Naan; Samosa; Dal; Palak paneer; Saag paneer; Chana masala; Aloo gobi
+  Korma; Vindaloo; Rogan josh; Tikka; Paneer tikka; Malai kofta; Dosa; Idli; Vada; Sambar; Uttapam; Pav bhaji; Vada pav; Chaat; Pani puri
+  Bhel puri; Dahi puri; Sev puri; Aloo tikki; Pakora; Bhaji =onion bhaji; Roti; Chapati; Paratha; Puri; Bhatura; Chole bhature; Rajma
+  Dal makhani; Kadai paneer; Matar paneer; Paneer butter masala; Baingan bharta; Bhindi masala; Aloo paratha; Keema; Nihari; Haleem; Kebab
+  Seekh kebab; Galouti kebab; Fish curry; Goan fish curry; Prawn curry; Chicken 65; Chettinad chicken; Hyderabadi biryani; Pulao; Khichdi
+  Raita; Chutney; Pickle =achar; Papadum; Lassi; Masala chai =chai; Gulab jamun; Jalebi; Rasgulla; Kheer; Kulfi; Barfi; Ladoo; Halwa; Rasmalai
+  Dhokla; Thepla; Pongal; Upma; Poha; Misal pav; Litti chokha; Thali; Momos; Thukpa; Appam; Puttu; Avial; Pesarattu; Kathi roll; Frankie
+seafood
+  Shrimp =prawns; Lobster; Crab; Crab legs; King crab; Snow crab; Dungeness crab; Blue crab; Soft-shell crab; Crawfish =crayfish; Oysters; Clams
+  Mussels; Scallops; Squid =calamari; Octopus; Cuttlefish; Sea urchin =uni; Sea cucumber; Abalone; Conch; Whelk; Periwinkles; Cockles; Geoduck
+  Razor clams; Langoustine; Scampi; Rock lobster; Spiny lobster; Slipper lobster; Mantis shrimp; Krill; Caviar; Roe; Fish eggs; Ikura; Tobiko
+  Seaweed; Nori; Kelp; Jellyfish; Frog legs; Snails =escargot; Turtle; Alligator; Eel; Barnacles =goose barnacles; Limpets; Sea snails
+  Shrimp cocktail; Lobster roll; Crab cakes; Clam chowder; Fried clams; Oyster Rockefeller; Shrimp scampi; Coconut shrimp; Popcorn shrimp
+  Crawfish boil; Low country boil; Cioppino; Paella; Bouillabaisse; Ceviche; Poke; Seafood boil; Fried calamari; Clams casino; Lobster bisque
+tea
+  Green tea; Black tea; White tea; Oolong; Earl Grey; English breakfast; Chai; Matcha; Chamomile; Peppermint; Herbal tea; Jasmine; Rooibos
+  Hibiscus; Lemon ginger; Ginger tea; Darjeeling; Assam; Ceylon; Lapsang souchong; Pu-erh; Sencha; Genmaicha; Hojicha; Gyokuro; Bancha
+  Irish breakfast; Lady Grey; Russian Caravan; Keemun; Yunnan; Dragon Well =longjing; Tieguanyin; Da Hong Pao; Silver Needle; White Peony
+  Yerba mate =mate; Lemon balm; Lemongrass; Lavender tea; Rose tea; Butterfly pea tea; Echinacea; Nettle tea; Dandelion tea; Turmeric tea
+  Cinnamon tea; Fennel tea; Licorice tea; Valerian tea; Sleepytime; Bubble tea =boba; Thai tea; Milk tea; Sweet tea; Iced tea; Arnold Palmer
+  Kombucha; Masala chai; Butter tea; Moroccan mint tea; Barley tea; Corn tea; Yuzu tea; Honeybush; Tulsi tea; Fruit tea; Berry tea; Apple tea
+coffeedrink
+  Latte; Cappuccino; Espresso; Americano; Mocha; Macchiato; Caramel macchiato; Flat white; Cortado; Frappuccino; Cold brew; Iced coffee
+  Drip coffee =black coffee; Decaf; Affogato; Ristretto; Lungo; Doppio; Red eye; Black eye; Breve; Cafe au lait; Cafe con leche; Cafe de olla
+  Cuban coffee =cafecito; Cortadito; Turkish coffee; Greek frappe; Vietnamese iced coffee; Dalgona coffee; Irish coffee; Nitro cold brew
+  Pumpkin spice latte; Vanilla latte; Chai latte =dirty chai; Matcha latte; Oat milk latte; Iced latte; White mocha; Peppermint mocha
+  Eggnog latte; Shaken espresso; Piccolo; Gibraltar; Lungo; Vienna coffee =einspanner; Melange; Galao; Bicerin; Espresso con panna; Romano
+  Pour-over; French press; Percolator coffee; Cowboy coffee; Kopi luwak; Kopi; Yuanyang; Egg coffee; Coffee milk; Frappe; Mazagran; Bulletproof coffee
+sandwich2
+  BLT; Club sandwich; Grilled cheese; Reuben; Philly cheesesteak; Peanut butter and jelly =pb&j; Ham and cheese; Turkey; Tuna melt; Patty melt
+  Cuban; Banh mi; Po' boy; Muffuletta; Monte Cristo; Croque monsieur; French dip; Sloppy Joe; Meatball sub; Italian sub; Hoagie; Hero; Grinder
+  Submarine =sub; Panini; Wrap; Gyro; Shawarma; Falafel; Torta; Cemita; Lobster roll; Crab cake sandwich; Fried fish sandwich; Fried chicken sandwich
+  Chicken salad sandwich; Egg salad sandwich; Tuna salad sandwich; Pulled pork sandwich; Brisket sandwich; Roast beef; Pastrami on rye; Corned beef
+  Cucumber sandwich; Tea sandwich; Open-faced sandwich; Smorrebrod; Chip butty; Bacon butty; Fluffernutter; Elvis sandwich; Hot Brown; Beef on weck
+  Italian beef; Chopped cheese; Bauru; Choripan; Chivito; Francesinha; Tramezzino; Katsu sando; Fruit sando; Vada pav; Doner kebab; Arepa
+  Pita pocket; Breakfast sandwich; Bacon egg and cheese; Fried bologna; Hot dog; Hamburger; Cheeseburger; Spiedie; Pimento cheese; Caprese sandwich
+soup
+  Chicken soup; Beef barley; Navy bean; Black bean; Pea soup; Cream of mushroom; Cream of tomato; Lobster bisque; Crab bisque; Seafood chowder
+  Manhattan clam chowder; New England clam chowder; Chicken and dumplings; Chicken and rice; Turkey soup; Potato leek; Cauliflower soup
+  Carrot ginger; Pumpkin soup; Sweet potato soup; Zucchini soup; Asparagus soup; Watercress soup; Cock-a-leekie; Scotch broth; Cullen skink
+  Harira; Ash reshteh; Tarator; Solyanka; Shchi; Okroshka; Ukha; Gulyas; Fasolada; Ribollita; Pasta e fagioli; Zuppa toscana; Stracciatella
+  Caldo verde; Sopa de ajo; Salmorejo; Fanesca; Sancocho; Ajiaco; Locro; Chupe; Caldo de res; Menudo; Pozole; Posole; Sopa de lima
+  Tortilla soup; Albondigas; Caldo de pollo; Pho ga; Bun bo hue; Laksa; Tom kha gai; Sinigang; Tinola; Bulalo; Kimchi jjigae; Doenjang jjigae
+  Samgyetang; Seolleongtang; Miyeok-guk; Tonjiru; Shio ramen; Wonton noodle soup; Bird's nest soup; Shark fin soup; Corn soup; Peanut soup
+pie2
+  Lemon; Banana cream; Pumpkin; Chess pie; Sugar cream pie =hoosier pie; Bean pie; Coconut custard; Chocolate chess; Derby pie; Mississippi mud
+  Blueberry; Huckleberry; Gooseberry; Mulberry; Elderberry; Boysenberry; Marionberry; Plum; Apricot; Mince pie; Pork pie; Steak and kidney pie
+  Chicken pot pie; Turkey pot pie; Beef pot pie; Fish pie; Cornish pasty; Tourtiere; Empanada; Quiche; Spanakopita; Pizza pie; Whoopie pie
+  Moon pie; Eskimo pie; Hand pie; Fried pie; Pop-Tart; Toaster pie; Galette; Crostata; Tarte Tatin; Banoffee pie; Key lime; Lemon chiffon
+  Strawberry; Strawberry rhubarb; Cherry; Peach; Pear; Cranberry apple; Apple crumb; Dutch apple; Sour cream raisin; Shoofly; Grasshopper
+  Pecan; Maple pie; Butterscotch pie; Coconut cream; Chocolate cream; Peanut butter pie; Oreo pie; Ice cream pie; Mud pie; Frito pie; Cottage pie
+cakeflavor
+  Chocolate; Vanilla; Red velvet; Carrot; Lemon; Strawberry; Funfetti =confetti; Cheesecake; Angel food; Pound cake; Coconut; German chocolate
+  Black Forest; Tiramisu; Tres leches; Ice cream cake; Marble; Coffee cake; Banana; Spice cake; Pineapple upside-down cake; Boston cream
+  Devil's food; Yellow cake; White cake; Butter cake; Sponge cake; Chiffon cake; Lava cake =molten chocolate cake; Bundt cake; Fruitcake
+  Hummingbird cake; Italian cream cake; Lemon drizzle; Victoria sponge; Battenberg; Opera cake; Sachertorte; Dobos torte; Swiss roll; Yule log
+  Smith Island cake; Doberge cake; Kentucky butter cake; Gooey butter cake; Mississippi mud cake; Texas sheet cake; Hot milk cake; Poke cake
+  Dump cake; Upside-down cake; Mocha; Coffee; Matcha; Ube; Pandan; Earl Grey; Salted caramel; Cookies and cream; Peanut butter; Pistachio
+  Almond; Orange; Raspberry; Blueberry; Pumpkin; Zucchini; Gingerbread; Rum cake; Baba au rhum; Cupcake; Birthday cake; Wedding cake; Mug cake
+condiment
+  Ketchup; Mustard; Mayonnaise; Relish; Hot sauce; Soy sauce; Barbecue sauce; Ranch; Salsa; Sriracha; Horseradish; Wasabi; Tartar sauce
+  Worcestershire; Steak sauce =a1; HP sauce; Honey; Maple syrup; Vinegar; Malt vinegar; Balsamic vinegar; Olive oil; Salt; Pepper; Chili flakes
+  Pickles; Sauerkraut; Kimchi; Chutney; Mango chutney; Pesto; Tahini; Hummus; Tzatziki; Aioli; Chimichurri; Harissa; Gochujang; Sambal; Chili oil
+  Hoisin; Oyster sauce; Fish sauce; Ponzu; Teriyaki; Sweet chili sauce; Duck sauce; Plum sauce; Sweet and sour; Cocktail sauce; Thousand Island
+  Honey mustard; Dijon; Yellow mustard; Spicy brown mustard; Whole grain mustard; Cranberry sauce; Mint jelly; Apple butter; Jam; Jelly
+  Nutella; Peanut butter; Marmite; Vegemite; Butter; Cream cheese; Sour cream; Guacamole; Pico de gallo; Queso; Cholula; Tabasco; Frank's RedHot
+  Valentina; Tapatio; Old Bay; Tajin; Everything bagel seasoning; Furikake; Fry sauce; Comeback sauce; Mumbo sauce; Piccalilli
+pizzastyle
+  New York style; Chicago deep dish =deep dish; Neapolitan; Detroit style; Sicilian; Margherita; Pepperoni; Cheese; Hawaiian; Meat lovers
+  Supreme; Veggie; BBQ chicken; Buffalo chicken; White pizza; Pesto pizza; Grandma pie; St. Louis style; New Haven style =apizza; California style
+  Thin crust; Stuffed crust; Pan pizza; Flatbread; French bread pizza; Bagel bites =pizza bagel; Calzone; Stromboli; Pizza roll; Tavern style
+  Quad Cities style; Ohio Valley style; Colorado style; Old Forge style; Trenton tomato pie; Tomato pie; Roman style =pizza al taglio; Pinsa
+  Pizza bianca; Pizza fritta; Montanara; Marinara; Quattro formaggi =four cheese; Quattro stagioni; Capricciosa; Diavola; Calabrese; Napoletana
+  Lahmacun; Pide; Okonomiyaki; Tarte flambee; Mexican pizza; Breakfast pizza; Dessert pizza; Cauliflower crust; Gluten-free; Frozen pizza
+  Personal pan; Brick oven; Wood-fired; Coal-fired; Grilled pizza; Skillet pizza; Pizza Margherita; Taco pizza; Philly cheesesteak pizza; Mac and cheese pizza
+dumpling
+  Pierogi; Ravioli; Gyoza; Potstickers; Wonton; Dim sum; Xiaolongbao =soup dumplings; Momo; Mandu; Empanada; Samosa; Tortellini; Kreplach
+  Pelmeni; Vareniki; Khinkali; Manti; Jiaozi; Har gow; Siu mai =shumai; Bao; Char siu bao; Har gau; Gnocchi; Matzo ball; Spaetzle; Knodel
+  Chicken and dumplings; Apple dumplings; Tamales; Pastel; Pasty; Calzone; Knish; Kubbeh; Kibbeh; Fufu; Banku; Kenkey; Dango; Mochi
+  Tangyuan; Zongzi; Modak; Kachori; Gujiya; Puff puff; Pupusa; Arancini; Dim sim; Bolinho; Coxinha; Salteña; Pastizzi; Bryndzové halušky =halusky
+  Kroppkakor; Klöße =kartoffelklosse; Maultaschen; Germknödel; Cepelinai; Pyzy; Kopytka; Halušky; Gulha; Bánh bột lọc; Bánh ít; Har cheong gai
+  Sui gow; Fun guo; Wu gok =taro dumplings; Jjinppang; Wang mandu; Kimchi mandu; Tteok-mandu-guk; Ham sui gok; Chuchvara; Ashak; Buuz; Khuushuur
+candy2
+  Skittles; Starburst; Sour Patch Kids; Gummy bears; Swedish Fish; Jolly Ranchers; Nerds; Twizzlers; Red Vines; Airheads; Laffy Taffy; Warheads
+  Lemonheads; Jawbreakers; Gobstoppers; Pop Rocks; Smarties; Sweet Tarts; Pez; Candy corn; Candy canes; Lollipops; Dum Dums; Tootsie Pops
+  Blow Pops; Ring Pop; Push Pop; Fun Dip; Pixy Stix; Dots; Mike and Ike; Hot Tamales; Jelly beans; Jelly Belly; Gumdrops; Gummy worms; Trolli
+  Haribo; Peach rings; Sour belts; Sour Punch Straws; Fruit by the Foot; Fruit Roll-Ups; Fruit snacks; Life Savers; Werther's Originals
+  Butterscotch; Peppermints; Altoids; Tic Tacs; Mentos; Licorice; Black licorice; Good & Plenty; Necco Wafers; Bit-O-Honey; Mary Janes; Bazooka
+  Bubble gum; Big League Chew; Hubba Bubba; Rock candy; Cotton candy; Taffy; Saltwater taffy; Caramels; Sugar Babies; Charleston Chew; Atomic Fireball
+  Red Hots; Boston Baked Beans; Now and Later; Bottle caps; Runts; Gushers; Hi-Chew; Chupa Chups; Ice Breakers; Marshmallows; Peeps; Circus peanuts
+  Turkish delight; Nougat; Marzipan; Halva; Brittle; Toffee; Divinity; Pralines; Candy buttons; Wax bottles; Candy necklace; Razzles
+icecreamtreat
+  Choco Taco; Drumstick; Klondike bar; Ice cream sandwich; Fudgsicle; Creamsicle; Popsicle; Bomb Pop; Push-up pop; Good Humor bar; Strawberry Shortcake bar
+  Toasted Almond bar; Chocolate eclair bar; SpongeBob pop; Spider-Man bar; Sonic pop; Screwball; Snow cone; Italian ice; Dippin' Dots; Magnum
+  Cornetto; Fruttare; Haagen-Dazs bar; Dove bar; Eskimo Pie; Fat Boy; Chipwich; Its-It; Nutty Buddy; Blue Bunny; Bomb pop jr; Firecracker pop
+  Rocket pop; Snickers ice cream bar; Twix bar; Oreo bar; Reese's bar; Heath bar; Butterfinger bar; Mochi ice cream; Ice cream cone; Soft serve
+  Sundae; Banana split; Milkshake; Root beer float; Blizzard; McFlurry; Frosty; Dilly Bar; Buster Bar; Frozen banana; Chocolate-dipped cone
+  Twister; Paddle Pop; Calippo; Solero; Feast; Zoom; Funny Feet; Mini Milk; Rocket lolly; 99 Flake; Viennetta; Cookie sandwich; Mister Softee
+breadworld
+  Burrito; Taco; Gyro; Shawarma; Doner kebab; Banh mi; Cuban sandwich; Torta; Arepa; Pupusa; Croque monsieur; Panini; Bao =gua bao; Falafel wrap
+  Pita; Wrap; Quesadilla; Chimichanga; Kathi roll; Frankie; Vada pav; Pav bhaji; Dabeli; Roti wrap; Crepe; Galette; Sabich; Lahmacun
+  Bocadillo; Montadito; Tramezzino; Piadina; Smorrebrod; Bauru; Choripan; Chivito; Francesinha; Bifana; Prego; Chip butty; Bacon butty
+  Katsu sando; Tamago sando; Egg sandwich; Fruit sando; Pan con tomate; Medianoche; Elena Ruz; Pambazo; Cemita; Pepito; Lomito; Sanguche
+  Kebab roll; Bunny chow; Gatsby; Rolex =ugandan rolex; Shawarma wrap; Durum; Kati roll; Jianbing; Roujiamo =chinese hamburger; Gua bao
+  Po' boy; Muffuletta; Reuben; Philly cheesesteak; Hot dog; Hamburger; Lobster roll; Sloppy Joe; Club sandwich; BLT; Pastrami on rye
+fruitexotic
+  Mamey sapote; Black sapote =chocolate pudding fruit; White sapote; Canistel =egg fruit; Pitanga =surinam cherry; Jabuticaba; Cupuacu; Camu camu
+  Bacuri; Graviola; Atemoya; Sugar apple =sweetsop; Custard apple; Ice cream bean; Monstera deliciosa; Snake fruit =salak; Langsat; Duku
+  Santol; Marang; Pulasan; Cempedak; Bilimbi; Carambola; Wax apple; Rose apple; Mangaba; Pequi; Baobab fruit; Marula; Kei apple; Horned melon =kiwano
+  Ackee; Noni; Breadnut; Mabolo; Lucuma; Pepino; Tamarillo; Naranjilla =lulo; Granadilla; Banana passionfruit; Maypop; Feijoa; Akebia; Yangmei
+  Kumquat; Calamansi; Yuzu; Sudachi; Bael; Wood apple; Jamun; Karonda; Phalsa; Chikoo =sapodilla; Ber =jujube; Amla; Kokum; Ice apple
+  Durian; Mangosteen; Rambutan; Longan; Lychee; Jackfruit; Dragon fruit; Passion fruit; Guava; Papaya; Star fruit; Persimmon; Pomegranate
+vegexotic
+  Bitter gourd; Snake gourd; Bottle gourd =lauki; Ridge gourd; Ash gourd =winter melon; Ivy gourd =tindora; Drumstick =moringa; Fiddlehead ferns
+  Samphire =sea beans; Sea kale; Purslane; Lamb's quarters; Amaranth greens; Malabar spinach; Water spinach =kangkong; Chrysanthemum greens
+  Garland chrysanthemum; Mizuna; Tatsoi; Komatsuna; Choy sum; Gai lan; Pea shoots; Banana blossom; Banana flower; Breadfruit; Plantain; Ensete
+  Yam bean; Oca; Ulluco; Mashua; Yacon; Skirret; Hamburg parsley; Crosnes; Cardoon; Celtuce; Kai-lan; Romanesco broccoli; Puntarelle
+  Agretti; Sea buckthorn; Salicornia; Okahijiki; Burdock root =gobo; Lotus root =renkon; Bamboo shoots; Water chestnut; Arrowhead; Konjac
+  Malanga; Eddoe; Dasheen; Callaloo; Chayote =choko; Jerusalem artichoke; Sunchoke; Nettles; Dandelion greens; Ramps; Garlic scapes; Kohlrabi
+restaurantchain
+  Applebee's; Chili's; Olive Garden; Red Lobster; Outback Steakhouse; TGI Fridays; Texas Roadhouse; Cheesecake Factory; Denny's; IHOP; Waffle House
+  Cracker Barrel; Buffalo Wild Wings; Red Robin; Ruby Tuesday; LongHorn Steakhouse; Bob Evans; Perkins; Golden Corral; Hooters; Twin Peaks
+  P.F. Chang's; Benihana; Maggiano's; Carrabba's; Bonefish Grill; Ruth's Chris; Morton's; Capital Grille; Fleming's; Smith & Wollensky; Del Frisco's
+  Joe's Crab Shack; Bubba Gump; Rainforest Cafe; Hard Rock Cafe; Planet Hollywood; Dave & Buster's; Chuck E. Cheese; Main Event; Yard House
+  BJ's; Old Spaghetti Factory; Romano's Macaroni Grill; Bahama Breeze; Seasons 52; Eddie V's; First Watch; Black Bear Diner; Huddle House
+  Village Inn; Marie Callender's; Shoney's; Friendly's; Big Boy; Steak 'n Shake; Sizzler; Ponderosa; Ryan's; Hometown Buffet; Souplantation
+  California Pizza Kitchen; Uno; Mellow Mushroom; Pizza Ranch; Round Table; Marco's; Zaxby's; Nando's; Wagamama; Pizza Express; Hooters
+chickendish
+  Fried chicken; Chicken parmesan; Chicken nuggets; Chicken wings; Buffalo wings; Chicken tenders; Chicken noodle soup; Chicken pot pie
+  Chicken Alfredo; Chicken fajitas; Chicken enchiladas; Chicken quesadilla; Chicken tacos; Chicken tikka masala; Butter chicken; Tandoori chicken
+  Chicken curry; General Tso's chicken; Orange chicken; Kung pao chicken; Sesame chicken; Teriyaki chicken; Chicken satay; Chicken katsu
+  Karaage; Yakitori; Oyakodon; Chicken adobo; Chicken tinola; Arroz con pollo; Pollo asado; Peri-peri chicken; Jerk chicken; Chicken cacciatore
+  Chicken marsala; Chicken piccata; Coq au vin; Chicken Kiev; Chicken cordon bleu; Roast chicken; Rotisserie chicken; Beer can chicken
+  Chicken and waffles; Chicken and dumplings; Chicken salad; Chicken Caesar salad; Chicken sandwich; Chicken wrap; Chicken shawarma
+  Chicken souvlaki; Chicken biryani; Chicken korma; Chicken vindaloo; Chicken 65; Chicken fried rice; Chicken lo mein; Chicken stir-fry
+  Chicken soup; Chicken stew; Chicken and rice; Chicken casserole; Chicken divan; Chicken a la king; Chicken tetrazzini
+  Chicken pad thai; Chicken parm sub; Chicken pesto pasta; Chicken gumbo; Chicken jambalaya; Chicken mole; Chicken tamales; Pozole verde
+vegetable
+  Green pepper; Red pepper; Jalapeno; Scallion =green onion; Chives; Bean sprouts; Snow peas; Sugar snap peas; Lima beans; Butternut squash
+  Acorn squash; Spaghetti squash; Yellow squash; Pattypan squash; Jicama; Kohlrabi; Celeriac; Daikon; Horseradish; Ginger; Watercress
+  Endive; Radicchio; Escarole; Romaine; Iceberg lettuce; Napa cabbage; Red cabbage; Savoy cabbage; Broccolini; Cauliflower rice; Mustard greens
+  Turnip greens; Beet greens; Dandelion greens; Bamboo shoots; Water chestnuts; Hearts of palm; Artichoke hearts; Tomatillo; Chayote; Cassava
+  Taro; Yam; Plantain; Lotus root; Burdock; Fiddleheads; Ramps; Purslane; Sorrel; Nopales; Bitter melon; Okra; Moringa
+kitchentool
+  Knife; Cutting board; Spatula; Whisk; Ladle; Tongs; Peeler; Grater; Can opener; Colander; Measuring cups; Measuring spoons; Mixing bowl
+  Rolling pin; Wooden spoon; Pot; Pan; Frying pan; Skillet; Saucepan; Dutch oven; Wok; Baking sheet; Cake pan; Muffin tin; Pie dish; Casserole dish
+  Thermometer; Timer; Scale; Blender; Food processor; Mixer; Toaster; Microwave; Oven mitts; Pot holder; Apron; Strainer; Sieve; Funnel
+  Garlic press; Zester; Microplane; Mandoline; Mortar and pestle; Pastry brush; Pastry cutter; Cookie cutter; Biscuit cutter; Piping bag
+  Rubber spatula; Slotted spoon; Skimmer; Spider; Potato masher; Ricer; Meat tenderizer; Mallet; Kitchen shears; Pizza cutter; Pizza stone
+  Salad spinner; Citrus juicer; Corkscrew; Bottle opener; Nutcracker; Ice cream scoop; Melon baller; Apple corer; Egg slicer; Egg separator
+  Baster; Splatter screen; Trivet; Cooling rack; Dough scraper; Bench scraper; Sifter; Rice cooker; Pressure cooker; Slow cooker; Air fryer
+pasta
+  Spaghetti; Penne; Macaroni; Fettuccine; Linguine; Rigatoni; Fusilli; Farfalle =bow tie; Rotini; Lasagna; Ravioli; Tortellini; Orzo; Ziti
+  Angel hair =capellini; Shells =conchiglie; Gnocchi; Pappardelle; Tagliatelle; Bucatini; Orecchiette; Cavatappi; Ditalini; Elbow macaroni
+  Manicotti; Cannelloni; Vermicelli; Campanelle; Radiatori; Gemelli; Cavatelli; Paccheri; Mafaldine; Pici; Trofie; Strozzapreti; Casarecce
+  Anelli; Stelline; Acini di pepe; Alphabet pasta; Fregola; Lumache; Conchiglioni; Mezze maniche; Garganelli; Spaghettini; Bigoli; Corzetti
+  Tortelloni; Agnolotti; Cappelletti; Mezzelune; Sacchetti; Fagottini; Caramelle; Culurgiones; Lasagnette; Reginette; Calamarata; Maltagliati
+  Egg noodles; Ramen; Udon; Soba; Rice noodles; Lo mein; Spaetzle; Pierogi; Couscous; Tarhana; Kluski; Ditali; Rotelle =wagon wheels; Creste di gallo
+cheese
+  Cheddar; Mozzarella; Parmesan =parmigiano reggiano; Swiss; American; Brie; Camembert; Gouda; Feta; Blue cheese; Gorgonzola; Roquefort
+  Stilton; Provolone; Ricotta; Cottage cheese; Cream cheese; Mascarpone; Monterey Jack; Pepper jack; Colby; Colby Jack; Muenster; Havarti
+  Gruyere; Emmental; Jarlsberg; Manchego; Halloumi; Paneer; Queso fresco; Cotija; Oaxaca; Asiago; Pecorino Romano; Fontina; Taleggio
+  Burrata; Bocconcini; Goat cheese =chevre; Boursin; Edam; Leerdammer; Raclette; Comte; Beaufort; Reblochon; Epoisses; Munster; Limburger
+  Wensleydale; Red Leicester; Double Gloucester; Cheshire; Caerphilly; Lancashire; Port Salut; Saint Agur; Cambozola; Dubliner; Kerrygold
+  Velveeta; String cheese; Cheez Whiz; Babybel; Laughing Cow; Brunost; Skyr; Labneh; Kashkaval; Sulguni; Quark; Tilsit; Grana Padano; Scamorza
+spice
+  Cinnamon; Nutmeg; Cumin; Paprika; Turmeric; Ginger; Black pepper; Cayenne; Chili powder; Cloves; Cardamom; Allspice; Coriander; Saffron
+  Star anise; Fennel seed; Mustard seed; Fenugreek; Caraway; Celery seed; Sumac; Za'atar; Garam masala; Curry powder; Five-spice; Ras el hanout
+  Berbere; Baharat; Old Bay; Cajun seasoning; Italian seasoning; Herbes de Provence; Pumpkin pie spice; Chinese five spice; Mace; Juniper
+  Sichuan peppercorn; Pink peppercorn; White pepper; Long pepper; Grains of paradise; Asafoetida =hing; Ajwain; Nigella =kalonji; Amchur
+  Annatto =achiote; Smoked paprika; Chipotle powder; Ancho chili; Aleppo pepper; Urfa biber; Gochugaru; Shichimi; Vanilla; Tonka bean; Mahlab
+  Garlic powder; Onion powder; Dill seed; Poppy seed; Sesame seed; Basil; Oregano; Thyme; Rosemary; Sage; Parsley; Bay leaf; Mint; Dill
+gem
+  Diamond; Ruby; Sapphire; Emerald; Amethyst; Topaz; Opal; Pearl; Garnet; Aquamarine; Turquoise; Jade; Onyx; Peridot; Citrine; Tanzanite
+  Tourmaline; Moonstone; Lapis lazuli; Alexandrite; Spinel; Zircon; Morganite; Agate; Jasper; Carnelian; Malachite; Obsidian; Amber; Coral
+  Tiger's eye; Rose quartz; Quartz; Smoky quartz; Labradorite; Sunstone; Bloodstone; Chrysoberyl; Kunzite; Iolite; Tsavorite; Paraiba tourmaline
+  Black opal; Fire opal; Star sapphire; Padparadscha; Rubellite; Heliodor; Goshenite; Benitoite; Taaffeite; Painite; Grandidierite; Musgravite
+  Red beryl; Jadeite; Nephrite; Chalcedony; Chrysoprase; Aventurine; Rhodochrosite; Rhodonite; Sodalite; Larimar; Charoite; Sugilite; Ammolite
+  Moissanite; Cubic zirconia; Hematite; Pyrite; Fluorite; Apatite; Kyanite; Andalusite; Sphene =titanite; Diopside; Demantoid garnet; Hessonite

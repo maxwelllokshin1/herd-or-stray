@@ -70,8 +70,14 @@ function shake(el) {
 }
 
 // `of`: how many questions in the round; `meta` replaces the line above the prompt
-export function Question({ q, limitMs, onLocked, api, of = 5, meta }) {
+export function Question({ q, limitMs, onLocked, api, of = 5, meta, onText }) {
   const [text, setText] = useState('')
+  // (friends mode's survival round shows what you type, live)
+  const onTextRef = useRef(onText)
+  onTextRef.current = onText
+  useEffect(() => {
+    onTextRef.current?.(text)
+  }, [text])
   const [message, setMessage] = useState('')
   const [tries, setTries] = useState(0) // bumps on every wrong guess so the message pops again
   // "Did you mean ...?": { name, from } where from is what the player had typed

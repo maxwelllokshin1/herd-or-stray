@@ -83,6 +83,7 @@ function setup({ prompts: extra = [], random } = {}) {
       return hit ? { status: 'match', answerId: hit[0], name: hit[1] } : { status: 'retry', reason: 'not_listed' }
     },
     worldCounts: async () => ({ 1: 100, 2: 50, 3: 2, 4: 80 }),
+    answerName: async (id) => Object.values(ANSWERS).find(([n]) => String(n) === String(id))?.[1] ?? null,
     tally: async (list) => void tallies.push(...list),
     random,
     blocked: ['bad'],
@@ -127,6 +128,8 @@ test('a barn: create, join, options, play two rounds, awards, play again', async
   assert.throws(() => barns.color({ code: v0.code, playerId: 'friend-002', color: vA.players[0].color }), /already has/)
   barns.color({ code: v0.code, playerId: 'friend-002', color: 'berry' })
   assert.throws(() => barns.options({ code: v0.code, playerId: host, rounds: 7 }), /5, 8 or 12/)
+  assert.throws(() => barns.options({ code: v0.code, playerId: host, wolfChance: 25 }), /wolf chances/)
+  assert.equal(barns.options({ code: v0.code, playerId: host, wolfChance: 4 }).options.wolfChance, 4)
   barns.options({ code: v0.code, playerId: host, rounds: 5, timeSeconds: 10, packs: ['food', 'everyday'] })
 
   let v = await barns.start({ code: v0.code, playerId: host })
@@ -151,6 +154,10 @@ test('a barn: create, join, options, play two rounds, awards, play again', async
   assert.deepEqual(v.result.groups.map((g) => [g.name, g.seats.length, g.wolf]), [['Butter', 2, false], ['Jam', 1, true]])
   const me = v.you
   assert.equal(v.result.points[me].total, 35 + 30) // 1 of the 2 others matched
+  // the world's answers ride on the main flock: its favourite and its most unique
+  assert.equal(v.result.world.top.name, 'Butter')
+  assert.equal(v.result.world.top.share, 100 / 232)
+  assert.equal(v.result.world.rarest.name, 'Kiwi')
 
   // likes: a sheep (there's no wolf vote)
   assert.throws(() => barns.react({ code: v0.code, playerId: host, key: '2', emoji: 'wolf' }), /sheep/)
@@ -183,6 +190,11 @@ test('a barn: create, join, options, play two rounds, awards, play again', async
   v = barns.wait({ code: v0.code, playerId: host }).now
   assert.equal(v.phase, 'end')
   assert.ok(v.awards.some((a) => a.id === 'twins'))
+  // what everyone said, round by round
+  assert.equal(v.history.length, 2)
+  assert.equal(v.history[0].prompt, 'Name something you put on toast.')
+  assert.equal(v.history[0].answers[me], 'Butter')
+  assert.equal(v.history[1].answers[me], 'Kiwi')
   assert.equal(v.players.find((p) => p.seat === me).score, 65 + 70 + 29)
 
   v = barns.again({ code: v0.code, playerId: host })
@@ -302,11 +314,18 @@ test('the wolf comes once a game: rare answers are safe, the rest lose 30% and c
   assert.equal(v.survival.prompt, 'Name a snack.')
   assert.equal(v.survival.picked, true)
   const before = Object.fromEntries(v.players.map((p) => [p.seat, p.score]))
+  // typing shows live to everyone; the safe ones can't type
+  barns.typing({ code: v0.code, playerId: rare, text: '  ki   w' })
+  barns.typing({ code: v0.code, playerId: safeOne, text: 'nope' })
+  v = barns.wait({ code: v0.code, playerId: safeOne }).now
+  assert.deepEqual(v.survival.drafts, { [seats[0]]: 'ki w' })
   await barns.answer({ code: v0.code, playerId: rare, text: 'kiwi' }) // 2 of 100: a Stray score of 98
   await barns.answer({ code: v0.code, playerId: common, text: 'butter' }) // the top answer: 1
   await run(TIMES.allIn + 250, ids)
   v = barns.wait({ code: v0.code, playerId: rare }).now
   assert.equal(v.phase, 'fate')
+  assert.deepEqual(v.survival.said, { [seats[0]]: 'Kiwi', [seats[1]]: 'Butter' })
+  assert.deepEqual(v.survival.drafts, {})
   const fate = Object.fromEntries(v.survival.result.map((r) => [r.seat, r]))
   assert.equal(fate[seats[0]].safe, true)
   assert.equal(fate[seats[0]].lost, 0)

@@ -1,0 +1,170 @@
+# What players typed that the bank didn't accept (production, up to 2026-12-21),
+# kept where it's a fair answer. The count is how many players tried it.
+# Wrong ones were left out on purpose: Romania (borders Germany), India (on the
+# equator), France (Portuguese-speaking), broccoli/carrot (rare vegetables).
+afterbirthday
+  Birthday suit:2
+afterfire
+  Firewater =fire water:3; Fire Stick =firestick:2
+afterhead
+  Headhunter =hunter:2; Head game =game:2
+aftersun
+  Suncoast =coast:2
+alarmsnooze
+  Sick =sickness =illness; Pet died =dog died =my dog died:2; Threw up =throw up =vomiting =puked:2
+alien
+  Ugly:2; Bug =insect =cockroach ~cocaroach:2; Crab:2; Lobster:2
+animalsound2
+  Bird =birds:2; Cockatoo ~cocatoo:2; Beaver ~bever:2
+astronautfamous
+  Neil Armstrong =neil
+ateendream
+  Drink alcohol =drink =drinking =turn 21:4; Drive =drive a car =get their license
+beatles
+  Glass Onion; Here, There and Everywhere =here there everywhere; Ob-La-Di, Ob-La-Da =ob la di =obladi oblada; Strawberry Fields Forever =strawberry fields =strawberry field; Sun King; Hey Jude ~hey judy
+beforefish
+  Angler =anglerfish:2; Red =redfish:2
+blackwhite
+  Toucan ~tocan:2
+booksseries
+  Dr. Seuss =dr seuss ~dr suess ~dr. suess:2
+breakfastworld
+  Eggs:2; Sausage:2; Ham:2; Frittata:2; Baked beans on toast =beans
+bug
+  Leaf bug =leaf insect =leafbug:2
+cantstand
+  Gas =fart =farts; Poop =dog poop =manure; Curry =indian food
+caribbeanisland
+  Bimini:2
+carride
+  I Spy =ispy; Yellow car =red car blue car
+cartrip
+  I'm hungry =food =im hungry
+catch
+  These hands =hands:2
+celebrity
+  Pitbull:2
+chipflavor
+  Sour cream and onion =sour cream
+circusact
+  Hoop diving =hoops =jump through hoops =jumping through hoops; Ring of fire =fire ring
+classroom
+  Paper clip
+cleaningsupply
+  Clorox wipes =clorox
+clear
+  Plastic:2; Gauze
+clothingbrand
+  Adidas ~addiadas ~addidas
+datenight
+  Hot dogs
+dessert
+  Arroz con leche:2
+doubleo
+  Booger:2; Scoot:2; Wool:2; Boo:2; Boogaloo:2
+dream
+  Clowns:2; Animals:2; Ducks
+endx
+  Equinox:2
+everything
+  Watch:2
+famousbeach
+  Waikiki =waikiki beach
+famousship
+  Santa Maria =maria
+farmanimal2
+  Horse:2
+firefightergear
+  Dalmatian =dog =fire dog
+fireplace
+  Animal Crossing; Pets =dog =puppy; S'mores =smores
+firstaid
+  Band-aids =bandaid =band aid =bandaids
+firstjob
+  Video games =games ~gmes; Alcohol =booze =drinks:2; Bike:2; Dinner out =dining out =restaurant; Snacks; Trip =trips =travel; Bills ~bils
+fontname
+  Arial =ariel; Sans serif =sans =sans-serif ~sans sarif:2
+fruit
+  Soursop =guanabana:2
+fruitexotic
+  Miracle fruit =miracle berry; Acerola =barbados cherry; Elderberry =american elderberry
+grown
+  Talk =chat =chatting; Do taxes =taxes
+harrypotter
+  Dumbledore ~dumble door ~dumbledor ~dumbeldore
+hat
+  Top hat =top
+hearthome
+  Pets =cat =dog; Bed:2; Kitchen:2; Mom =mother =parents:2; Table ~tavle
+hospitaltool
+  Breast pump
+job
+  Archaeologist =archeologist:2; Factory worker =factory; Ice cream scooper; Nail technician =nail tech; Neurosurgeon; Taxi driver =taximan =cabbie; Crypto trader =crypto ~crpyto
+jobanimal
+  Shepherd =sheep =sheepherder =shepherdess:2
+keyring
+  Plush keychain =plush =plushie:2
+liar
+  Money:2; Eating candy =candy =treats =eating snacks =snacks; Breaking something =breaking things; Hitting a sibling =hit =hitting; Cookie jar; Wetting the bed =peeing; Taking a shower =showering; Stealing; Food
+lineat
+  Disney World =disney =disneyland:2
+lostfound
+  Clothes:2
+marvel
+  Mantis ~matis:2; M'Baku =mbaku:2; Iron Man ~iornman
+mistake
+  Lock the door =lock door
+mothersday
+  Brunch ~bruch; Breakfast in bed =breakfast ~breakfest; Lunch:2
+nightmarejob
+  Hours =time
+ology
+  Topology; Scientology
+overstay
+  Dirty clothes =dirty underwear; Socks =sock:2; Water bottle ~waterbottlr:2; Video games =games
+pie2
+  Shepherd's pie ~shepards ~shepards pie ~shepherds
+plant
+  Carbon dioxide =co2; Oxygen
+pretend
+  Animal =lion =tiger
+rainy
+  Cry; Play video games =gaming =gamer; Stay inside =inside; Shower
+scapital
+  Saigon
+scarysound
+  Scream =yell =yelling; Door creaking =door opening =creaking door:2; Goat; Loud noise =bang:2; Screech:2; Thump =thud:2
+silentc
+  Cnidaria:3; Czech:2
+silver
+  Bell:2
+sing
+  Home:2
+sodabrand
+  Guarana Antarctica =guarana
+sportterm
+  Fore =four
+spotsstripes
+  Chameleon
+threeletter
+  Lag:2; Log:2; Ran:2; Tan:2; Tie:2; You:2; Ban:2; Bow:2; Bug:2
+toolboxother
+  Ruler:2
+ugly
+  Pig:2
+vacationspot
+  Mountains:2; Portugal:2
+vegetable
+  Zucchini ~zuchinni
+wakebaby
+  Crying; Alarm =alarm clock; Yelling =shouting; Noise =loud sounds =loud noise; Rattle
+weather
+  Snowstorm =snow storm ~snow strom:2; Snow =snowy
+whisperwhen
+  Bedtime:2; In church =church; In class =class; In a library =library; At night =midnight
+wishyouknew
+  Money management =banking
+worldleader
+  Barack Obama =obama:2; Joseph Stalin =stalin =stálin:2; Adolf Hitler =hitler:2
+zoo
+  Liger:2

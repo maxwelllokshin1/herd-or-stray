@@ -147,9 +147,17 @@ body.sky-high .pasture {
   flex-direction: column;
   align-items: center;
   transform: translate(-50%, -50%);
+  /* moves in steps, like pixel art (SkyView.jsx sets the length and the steps) */
   transition:
-    left 1.5s cubic-bezier(0.4, 0, 0.3, 1),
-    top 1.5s cubic-bezier(0.4, 0, 0.3, 1);
+    left 2.4s steps(48, end),
+    top 2.4s steps(48, end);
+}
+
+/* the stickers' layer: an invisible copy of each sheep that carries its
+   sticker (or the wolf), drawn above every sheep */
+.sky__ghost .puff,
+.sky__ghost .sky__name {
+  visibility: hidden;
 }
 
 .sky__sheep .puff {
@@ -211,11 +219,8 @@ body.sky-high .pasture {
   animation: puff-hop 0.5s steps(3) infinite alternate;
 }
 
-/* caught: the wolf runs in from the side, then drags the sheep off that way */
-.sky__sheep--taken {
-  transition-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6);
-}
-
+/* caught: the wolf runs in from the side, then drags the sheep off that way
+   (slowly, in steps: see DRAG_MS in SkyView.jsx) */
 .sky__sheep--taken .puff {
   transform: rotate(-12deg);
   animation: none;
@@ -224,7 +229,7 @@ body.sky-high .pasture {
 .sky__catcher {
   position: absolute;
   top: 0;
-  animation: catcher-in 1.3s steps(8) both;
+  animation: catcher-in 2s steps(40) both;
 }
 
 .sky__catcher .sticker {
@@ -320,6 +325,25 @@ body.sky-high .pasture {
   width: calc(var(--w, 18) * var(--puff-scale) * 1.25px);
 }
 
+/* the leader's crown: it flies down onto them, a step at a time */
+.sky__crown {
+  position: absolute;
+  top: -1.6em;
+  left: 50%;
+  translate: -50% 0;
+  animation: crown-in 1.4s steps(28, end) both;
+}
+
+.sky__crown .sticker {
+  position: static;
+}
+
+@keyframes crown-in {
+  0% { transform: translateY(-70vh) rotate(-20deg); }
+  80% { transform: translateY(4px) rotate(0); }
+  100% { transform: translateY(0); }
+}
+
 .sky__sheep--asleep {
   opacity: 0.7;
 }
@@ -354,6 +378,53 @@ body.sky-high .pasture {
   animation: mark-in 0.35s steps(3) both;
 }
 
+.sky__mark-name {
+  display: block;
+}
+
+.sky__mark-name small {
+  margin-left: 2px;
+  font-size: 0.7rem;
+  opacity: 0.75;
+}
+
+.sky__verdict {
+  display: block;
+  margin-top: 1px;
+  font-size: 0.68rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.sky__mark--good {
+  background: #e6f7e4;
+  box-shadow: 0 3px 0 #2f8a3a;
+}
+
+.sky__mark--good .sky__verdict {
+  color: #2f8a3a;
+}
+
+.sky__mark--bad {
+  background: #fde8e2;
+  border-color: #b0301a;
+  box-shadow: 0 3px 0 #b0301a;
+}
+
+.sky__mark--bad .sky__verdict {
+  color: #b0301a;
+}
+
+/* the world's flock: everyone else who played today. No names, a touch
+   smaller, and quick on their feet when they run to an answer */
+.sky__npc {
+  pointer-events: none;
+}
+
+.sky__sheep.sky__npc .puff.sprite {
+  width: calc(var(--w) * var(--sprite-scale) * 0.85px);
+}
+
 .sky__mark--wolf {
   background: #a05ac0;
   color: #fff;
@@ -384,6 +455,13 @@ body.sky-high .pasture {
   .sky__name {
     font-size: 0.6rem;
   }
+  .sky__mark {
+    padding: 1px 5px;
+    font-size: 0.8rem;
+  }
+  .sky__verdict {
+    font-size: 0.66rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -397,6 +475,7 @@ body.sky-high .pasture {
   .sky__catcher,
   .sky__sheep.is-pop,
   .sky__spotlight,
+  .sky__crown,
   .sky__mark {
     animation: none;
     transition: none;
@@ -429,7 +508,196 @@ body.sky-high .pasture {
   animation: puff-shiver 0.25s steps(2) infinite;
 }
 
-/* walking: the sheep slides at a steady pace, as in the main game */
-.sky__sheep--graze.is-walking {
-  transition-timing-function: linear;
+/* walking: the sheep ambles at a steady pace, a step at a time (the steps
+   are set in SkyView.jsx) */
+
+/* ---- the flocks (flocks.js) ---- */
+
+/* an answer rides along over its sheep (on the sheep's invisible copy) */
+.sky__ghost .sky__mark {
+  left: 50%;
+  /* lifted above any other answer it would sit on (unstack in SkyView.jsx) */
+  top: calc(-4px - var(--lift, 0px));
+  margin-left: var(--shift, 0px); /* (slid in from the screen's edge) */
+  z-index: 2;
+  transition: top 0.3s steps(4), margin-left 0.3s steps(4);
+  white-space: nowrap;
+}
+
+/* a player in danger, typing: their words show live, in a speech bubble */
+.sky__mark--typing {
+  background: #fff;
+  border-style: dashed;
+  animation: none;
+}
+
+.sky__caret {
+  display: inline-block;
+  width: 0.45em;
+  height: 0.9em;
+  margin-left: 2px;
+  vertical-align: -0.1em;
+  background: #2a1d3a;
+  animation: caret 0.9s steps(1) infinite;
+}
+
+@keyframes caret {
+  50% { opacity: 0; }
+}
+
+/* the world's best answer, riding on the main flock */
+.sky__best {
+  position: absolute;
+  margin: 0;
+  padding: 2px 8px 3px;
+  transform: translate(-50%, -100%);
+  border: 3px solid #2a1d3a;
+  background: #ffd84a;
+  color: #2a1d3a;
+  font-size: 0.85rem;
+  font-weight: bold;
+  line-height: 1.15;
+  text-align: center;
+  white-space: nowrap;
+  box-shadow: 0 3px 0 #2a1d3a;
+  transition: left 0.6s steps(6), top 0.6s steps(6);
+  animation: mark-in 0.35s steps(3) 0.9s both;
+  pointer-events: none;
+}
+
+.sky__best--stray {
+  background: #c9a2f0;
+}
+
+.sky__best small {
+  font-size: 0.7rem;
+  opacity: 0.75;
+}
+
+.sky__best-what {
+  display: block;
+  font-size: 0.62rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 640px) {
+  .sky__best {
+    font-size: 0.78rem;
+    padding: 1px 6px 2px;
+  }
+  .sky__best-what {
+    font-size: 0.56rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sky__best,
+  .sky__caret,
+  .sky__ghost .sky__mark {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* the wolf's about: every sheep shakes */
+.sky--wolf .sky__sheep .puff.sprite,
+.sky--wolf .sky__sheep .puff {
+  animation: puff-shiver 0.25s steps(2) infinite;
+}
+
+/* taken by the wolf (it carries the sheep off: see .sky__wolfrun-prey) */
+.sky__sheep.is-gone {
+  visibility: hidden;
+}
+
+/* eaten: gone in a gulp, a step at a time */
+.sky__npc.is-eaten .puff {
+  animation: sheep-eaten 0.36s steps(4) forwards;
+}
+
+@keyframes sheep-eaten {
+  to { transform: scale(0.1); opacity: 0; }
+}
+
+/* a pixel puff of smoke: a sheep popping back in (or gulped down) */
+.sky__poof {
+  position: absolute;
+  left: 50%;
+  top: 45%;
+  z-index: 2;
+  width: 6px;
+  height: 6px;
+  background: #fff;
+  pointer-events: none;
+  box-shadow:
+    -12px -6px 0 3px #fff,
+    12px -6px 0 3px #fff,
+    0 -12px 0 3px #fff,
+    -16px 6px 0 3px #f1ead6,
+    16px 6px 0 3px #f1ead6,
+    -6px 12px 0 3px #fff,
+    8px 12px 0 3px #f1ead6,
+    -22px -2px 0 1px #fff,
+    22px -2px 0 1px #fff,
+    0 -22px 0 1px #fff;
+  animation: poof 0.7s steps(7) both;
+}
+
+@keyframes poof {
+  0% { transform: translate(-50%, -50%) scale(0.3); opacity: 1; }
+  60% { opacity: 1; }
+  100% { transform: translate(-50%, -50%) scale(1.9); opacity: 0; }
+}
+
+/* the wolf on its run: in, eating its way along, then off with the player */
+.sky__wolfrun {
+  position: absolute;
+  z-index: 3;
+  display: block;
+  transform: translate(-50%, -60%);
+  transition-property: left, top;
+  pointer-events: none;
+}
+
+.sky__wolfrun-art {
+  position: relative;
+  display: block;
+  width: calc(var(--w) * var(--sprite-scale) * 1.2px);
+  aspect-ratio: var(--w) / var(--h);
+  image-rendering: pixelated;
+  filter: drop-shadow(3px 4px 0 rgba(0, 0, 0, 0.35));
+}
+
+/* a gulp: it bobs */
+.sky__wolfrun.is-eat .sky__wolfrun-art {
+  animation: wolf-gulp 0.26s steps(2) infinite;
+}
+
+@keyframes wolf-gulp {
+  50% { transform: translateY(-3px); }
+}
+
+/* the player it's dragging off, by the scruff, tilted */
+.sky__wolfrun-prey {
+  position: absolute;
+  bottom: -6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  rotate: -12deg;
+}
+
+.sky__wolfrun-prey .puff.sprite {
+  width: calc(var(--w) * var(--sprite-scale) * 1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sky__poof,
+  .sky__wolfrun,
+  .sky__wolfrun-art,
+  .sky--wolf .sky__sheep .puff {
+    animation: none;
+    transition: none;
+  }
 }

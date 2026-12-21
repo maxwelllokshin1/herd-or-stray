@@ -1,0 +1,272 @@
+# Hand-researched answers: geography, part B.
+pacific
+  Northern Mariana Islands; Pitcairn Islands; Wallis and Futuna; Tokelau; Easter Island; Galapagos Islands; Aleutian Islands; Hong Kong; Macau
+italycity
+  Rome; Venice; Florence; Milan; Naples; Turin; Pisa; Bologna; Genoa; Verona; Palermo; Siena; Bari; Catania; Messina; Trieste; Padua; Parma
+  Modena; Bergamo; Brescia; Perugia; Assisi; Lucca; San Gimignano; Cagliari; Sassari; Taranto; Reggio Calabria; Salerno; Amalfi; Positano
+  Sorrento; Capri; Pompeii; Matera; Lecce; Ravenna; Rimini; Ferrara; Mantua; Cremona; Como; Bellagio; Lake Garda; Trento; Bolzano; Aosta
+  Udine; Treviso; Vicenza; Ancona; Pescara; L'Aquila; Campobasso; Potenza; Catanzaro; Cosenza; Syracuse =siracusa; Agrigento; Taormina; Trapani
+  Cinque Terre; Portofino; Sanremo; La Spezia; Livorno; Arezzo; Cortona; Montepulciano; Orvieto; Spoleto; Urbino; Pesaro; Cortina d'Ampezzo
+chinacity
+  Beijing; Shanghai; Hong Kong; Guangzhou =canton; Shenzhen; Chengdu; Chongqing; Wuhan; Xi'an; Hangzhou; Nanjing; Tianjin; Suzhou; Harbin
+  Shenyang; Dalian; Qingdao; Xiamen; Kunming; Guilin; Lhasa; Urumqi; Macau; Changsha; Zhengzhou; Jinan; Hefei; Fuzhou; Nanning; Guiyang
+  Lanzhou; Xining; Yinchuan; Hohhot; Taiyuan; Shijiazhuang; Changchun; Ningbo; Wuxi; Dongguan; Foshan; Zhuhai; Sanya; Haikou; Lijiang; Dali
+  Pingyao; Datong; Luoyang; Kaifeng; Suzhou; Yangzhou; Shaoxing; Wenzhou; Zhangjiajie; Kashgar; Dunhuang; Chengde; Qufu; Leshan; Emeishan
+  Shantou; Huizhou; Zhongshan; Jiangmen; Nantong; Changzhou; Xuzhou; Tangshan; Baotou; Anshan; Jilin; Daqing; Qiqihar; Yantai; Weihai
+indiacity
+  Mumbai =bombay; Delhi =new delhi; Bangalore =bengaluru; Kolkata =calcutta; Chennai =madras; Hyderabad; Pune; Ahmedabad; Jaipur; Agra
+  Varanasi; Goa; Lucknow; Kanpur; Nagpur; Indore; Bhopal; Patna; Surat; Vadodara; Ludhiana; Amritsar; Chandigarh; Shimla; Manali; Rishikesh
+  Haridwar; Dehradun; Udaipur; Jodhpur; Jaisalmer; Pushkar; Ajmer; Kochi =cochin; Thiruvananthapuram =trivandrum; Mysore =mysuru; Mangalore
+  Coimbatore; Madurai; Pondicherry =puducherry; Visakhapatnam; Vijayawada; Bhubaneswar; Puri; Guwahati; Shillong; Darjeeling; Gangtok; Srinagar
+  Leh; Jammu; Ranchi; Raipur; Nashik; Aurangabad; Rajkot; Jabalpur; Gwalior; Allahabad =prayagraj; Meerut; Noida; Gurgaon =gurugram; Faridabad
+brazilcity
+  Rio de Janeiro =rio; Sao Paulo; Brasilia; Salvador; Fortaleza; Belo Horizonte; Manaus; Curitiba; Recife; Porto Alegre; Belem; Goiania
+  Guarulhos; Campinas; Sao Luis; Maceio; Natal; Teresina; Campo Grande; Joao Pessoa; Florianopolis; Cuiaba; Aracaju; Vitoria; Santos
+  Niteroi; Ribeirao Preto; Uberlandia; Sorocaba; Juiz de Fora; Londrina; Joinville; Blumenau; Foz do Iguacu; Paraty; Ouro Preto; Buzios
+  Petropolis; Olinda; Porto Seguro; Ilheus; Jericoacoara; Fernando de Noronha; Bonito; Gramado; Canela; Macapa; Boa Vista; Porto Velho
+  Rio Branco; Palmas; Santarem; Maringa; Caxias do Sul; Pelotas; Santa Maria; Campina Grande; Feira de Santana; Sao Jose dos Campos; Osasco
+russiacity
+  Moscow; St. Petersburg =saint petersburg =leningrad; Novosibirsk; Yekaterinburg; Kazan; Nizhny Novgorod; Chelyabinsk; Samara; Omsk; Rostov-on-Don
+  Ufa; Krasnoyarsk; Voronezh; Perm; Volgograd =stalingrad; Krasnodar; Saratov; Tyumen; Tolyatti; Izhevsk; Barnaul; Irkutsk; Khabarovsk; Vladivostok
+  Yaroslavl; Makhachkala; Tomsk; Orenburg; Kemerovo; Novokuznetsk; Ryazan; Astrakhan; Penza; Lipetsk; Tula; Kirov; Cheboksary; Kaliningrad
+  Bryansk; Kursk; Ivanovo; Magnitogorsk; Tver; Stavropol; Belgorod; Sochi; Murmansk; Arkhangelsk; Yakutsk; Norilsk; Magadan; Petropavlovsk-Kamchatsky
+  Vladimir; Suzdal; Sergiev Posad; Veliky Novgorod; Pskov; Smolensk; Kostroma; Grozny; Vorkuta; Surgut; Chita; Ulan-Ude; Yuzhno-Sakhalinsk
+greecesites
+  Athens; Thessaloniki; Santorini; Mykonos; Crete; Rhodes; Corfu; Zakynthos =zante; Kefalonia; Naxos; Paros; Ios; Milos; Hydra; Aegina; Spetses
+  Lesbos; Chios; Samos; Kos; Patmos; Karpathos; Symi; Ithaca; Lefkada; Skiathos; Skopelos; Alonissos; Skyros; Thassos; Lemnos; Andros; Tinos
+  Syros; Sifnos; Folegandros; Amorgos; Kythira; Poros; Delos; Heraklion; Chania; Rethymno; Patras; Larissa; Volos; Ioannina; Kavala; Nafplio
+  Sparta; Olympia; Delphi; Corinth; Mycenae; Epidaurus; Meteora; Kalamata; Mount Athos; Monemvasia; Piraeus; Marathon; Thebes; Argos; Knossos
+scandinaviacity
+  Stockholm; Oslo; Copenhagen; Gothenburg; Malmo; Bergen; Trondheim; Stavanger; Aarhus; Odense; Aalborg; Uppsala; Helsinki; Reykjavik; Tromso
+  Lund; Linkoping; Orebro; Vasteras; Norrkoping; Helsingborg; Jonkoping; Umea; Lulea; Kiruna; Gavle; Sundsvall; Visby; Kalmar; Karlstad
+  Drammen; Kristiansand; Fredrikstad; Alesund; Bodo; Lillehammer; Hammerfest; Narvik; Alta; Molde; Esbjerg; Randers; Kolding; Vejle; Roskilde
+  Helsingor =elsinore; Billund; Skagen; Tampere; Turku; Oulu; Espoo; Vantaa; Rovaniemi; Lahti; Jyvaskyla; Kuopio; Akureyri; Torshavn; Nuuk
+mountainrange
+  Rocky Mountains =rockies; Himalayas; Andes; Alps; Appalachian Mountains =appalachians; Sierra Nevada; Cascades; Ural Mountains; Pyrenees
+  Atlas Mountains; Carpathians; Caucasus; Karakoram; Hindu Kush; Pamir; Tian Shan; Altai; Zagros; Great Dividing Range; Southern Alps; Apennines
+  Dolomites; Scottish Highlands; Dinaric Alps; Balkan Mountains; Scandinavian Mountains; Brooks Range; Alaska Range; Coast Mountains; Sierra Madre
+  Ozarks; Smoky Mountains =great smoky mountains; Blue Ridge Mountains; Adirondacks; White Mountains; Green Mountains; Catskills; Black Hills
+  Wasatch; Tetons; Bighorn Mountains; San Juan Mountains; Brooks Range; Ruwenzori; Drakensberg; Ethiopian Highlands; Hijaz; Taurus Mountains
+  Kunlun; Qinling; Hengduan; Western Ghats; Eastern Ghats; Aravalli; Vindhya; Annamite Range; Japanese Alps; Transantarctic Mountains
+  Ellsworth Mountains; Mid-Atlantic Ridge; Olympic Mountains; Bitterroot Range; Wind River Range; Sangre de Cristo; Chugach; Mackenzie Mountains
+europeriver
+  Danube; Rhine; Thames; Seine; Volga; Loire; Rhone; Elbe; Oder; Vistula; Dnieper; Don; Po; Tiber; Arno; Ebro; Tagus =tejo; Douro; Guadalquivir
+  Garonne; Dordogne; Saone; Marne; Moselle; Main; Neckar; Weser; Ems; Spree; Havel; Inn; Drava; Sava; Tisza; Morava; Vltava =moldau; Neva
+  Daugava; Neman; Bug; Dniester; Prut; Ural; Kama; Pechora; Northern Dvina; Severn; Trent; Tyne; Mersey; Shannon; Liffey; Clyde; Tay; Spey
+  Meuse =maas; Scheldt; Adige; Piave; Ticino; Aare; Reuss; Glomma; Torne; Kemijoki; Maritsa; Struma; Vardar; Aliakmon; Guadiana; Mino; Jucar
+usriver
+  Mississippi; Missouri; Ohio; Colorado; Rio Grande; Columbia; Snake; Hudson; Potomac; Delaware; Susquehanna; Tennessee; Arkansas; Red River
+  Platte; Yellowstone; Sacramento; San Joaquin; Yukon; Mackenzie; St. Lawrence; Connecticut; Merrimack; Kennebec; Penobscot; James River
+  Savannah; Chattahoochee; Alabama; Tombigbee; Pearl; Sabine; Brazos; Trinity; Pecos; Canadian River; Cimarron; Kansas River; Wabash; Illinois
+  Wisconsin River; Minnesota River; Des Moines River; Cumberland; Kentucky River; Allegheny; Monongahela; Mohawk; Charles; Schuylkill; Shenandoah
+  Rappahannock; Roanoke; Pee Dee; Santee; St. Johns; Suwannee; Apalachicola; Gila; Green River; Willamette; Fraser; Niagara; Detroit River; Chicago River
+gulfstrait
+  Gulf of Mexico; Persian Gulf; Gulf of Aden; Gulf of Thailand; Gulf of California =sea of cortez; Gulf of Alaska; Gulf of Maine; Gulf of Guinea
+  Gulf of Oman; Gulf of Bothnia; Gulf of Finland; Gulf of Riga; Gulf of St. Lawrence; Gulf of Tonkin; Gulf of Carpentaria; Gulf of Aqaba; Gulf of Suez
+  Hudson Bay; Chesapeake Bay; San Francisco Bay; Bay of Bengal; Bay of Biscay; Bay of Fundy; Monterey Bay; Tampa Bay; Galveston Bay; Delaware Bay
+  Cape Cod Bay; Massachusetts Bay; Botany Bay; Halong Bay =ha long bay; Baffin Bay; Strait of Gibraltar; Bering Strait; Strait of Hormuz
+  Strait of Malacca; Bosphorus; Dardanelles; English Channel; Strait of Dover; Strait of Magellan; Drake Passage; Cook Strait; Bass Strait
+  Taiwan Strait; Korea Strait; Tsugaru Strait; Strait of Messina; Strait of Otranto; Bab-el-Mandeb; Palk Strait; Torres Strait; Davis Strait
+  Denmark Strait; Hudson Strait; Florida Straits; Mona Passage; Windward Passage; Strait of Juan de Fuca; Kerch Strait; Skagerrak; Kattegat; Oresund
+canal
+  Panama Canal; Suez Canal; Erie Canal; Grand Canal; Kiel Canal; Corinth Canal; Canal du Midi; Manchester Ship Canal; Rideau Canal; Welland Canal
+  St. Lawrence Seaway; Chesapeake and Delaware Canal; Cape Cod Canal; Illinois and Michigan Canal; Chicago Sanitary and Ship Canal; Houston Ship Channel
+  Intracoastal Waterway; Gota Canal; Caledonian Canal; Grand Union Canal; Leeds and Liverpool Canal; Regent's Canal; Pontcysyllte Aqueduct
+  Venice canals; Amsterdam canals =grachten; Canal Saint-Martin; Main-Danube Canal; Volga-Don Canal; White Sea Canal; Moscow Canal; Karakum Canal
+  Indira Gandhi Canal; Cross Florida Barge Canal; Dismal Swamp Canal; Augusta Canal; C&O Canal =chesapeake and ohio canal; Love Canal; Corinth
+  Hood Canal; Lachine Canal; Trent-Severn Waterway; Nicaragua Canal; Rhine-Main-Danube; Canal de Castilla; Brugge canals; Stockholm canals
+ancientcity
+  Rome; Athens; Sparta; Troy; Babylon; Carthage; Pompeii; Jerusalem; Alexandria; Thebes; Memphis; Ur; Uruk; Nineveh; Persepolis; Petra; Jericho
+  Constantinople =byzantium; Corinth; Delphi; Olympia; Knossos; Mycenae; Ephesus; Pergamon; Antioch; Damascus; Tyre; Sidon; Byblos; Palmyra
+  Teotihuacan; Tenochtitlan; Chichen Itza; Tikal; Palenque; Machu Picchu; Cusco; Chan Chan; Caral; Mohenjo-daro; Harappa; Pataliputra; Varanasi
+  Xi'an =chang'an; Luoyang; Anyang; Angkor; Bagan; Ayutthaya; Sukhothai; Nara; Kyoto; Gyeongju; Samarkand; Bukhara; Merv; Ctesiphon; Susa
+  Hattusa; Gordion; Sardis; Miletus; Halicarnassus; Syracuse; Herculaneum; Ostia; Leptis Magna; Timbuktu; Great Zimbabwe; Aksum; Meroe; Napata
+  Amarna; Giza; Luxor; Karnak; Abydos; Heliopolis; Akkad; Assur; Nimrud; Mari; Ebla; Ugarit; Catalhoyuk; Gobekli Tepe; Cahokia; Mesa Verde
+worldwonders
+  Great Pyramid of Giza =pyramids; Hanging Gardens of Babylon; Statue of Zeus at Olympia; Temple of Artemis; Mausoleum at Halicarnassus
+  Colossus of Rhodes; Lighthouse of Alexandria =pharos; Great Wall of China; Petra; Christ the Redeemer; Machu Picchu; Chichen Itza; Colosseum
+  Taj Mahal; Grand Canyon; Great Barrier Reef; Harbor of Rio de Janeiro; Mount Everest; Aurora borealis =northern lights; Paricutin; Victoria Falls
+  Amazon rainforest; Ha Long Bay; Iguazu Falls; Jeju Island; Komodo National Park; Puerto Princesa Underground River; Table Mountain
+  Stonehenge; Eiffel Tower; Statue of Liberty; Sydney Opera House; Angkor Wat; Hagia Sophia; Alhambra; Kremlin; Neuschwanstein; Acropolis
+tallbuilding
+  Burj Khalifa; Empire State Building; Eiffel Tower; One World Trade Center =freedom tower; Willis Tower =sears tower; CN Tower; Space Needle
+  Shanghai Tower; Petronas Towers; Taipei 101; Chrysler Building; Shard =the shard; Big Ben; Leaning Tower of Pisa; Tokyo Skytree; Tokyo Tower
+  Merdeka 118; Makkah Royal Clock Tower =abraj al bait; Ping An Finance Centre; Lotte World Tower; Goldin Finance 117; Guangzhou CTF Finance Centre
+  Tianjin CTF; Citic Tower =china zun; Taipei Tower; Shanghai World Financial Center; International Commerce Centre; Wuhan Greenland Center
+  Central Park Tower; 432 Park Avenue; Steinway Tower =111 west 57th; One Vanderbilt; Bank of America Tower; Trump Tower; John Hancock Center
+  Transamerica Pyramid; Salesforce Tower; Wilshire Grand; Comcast Tower; Marina 101; Princess Tower; Emirates Towers; Burj Al Arab; Kingdom Centre
+  Jeddah Tower; Lakhta Center; Federation Tower; Moscow City; Q1 Tower; Eureka Tower; Sky Tower; Canton Tower; Oriental Pearl Tower; Ostankino Tower
+  Berlin TV Tower =fernsehturm; Gherkin =30 st mary axe; Turning Torso; Torre Agbar; Messeturm; Commerzbank Tower; Washington Monument; Gateway Arch
+europeisland
+  Iceland; Ireland; Great Britain; Sicily; Sardinia; Corsica; Crete; Cyprus; Malta; Gozo; Mallorca =majorca; Menorca; Ibiza; Formentera; Tenerife
+  Gran Canaria; Lanzarote; Fuerteventura; La Palma; Madeira; Azores; Santorini; Mykonos; Rhodes; Corfu; Capri; Elba; Ischia; Isle of Man
+  Isle of Wight; Skye; Mull; Islay; Orkney; Shetland; Lewis; Anglesey; Jersey; Guernsey; Sark; Alderney; Gotland; Oland; Bornholm; Zealand
+  Funen; Lofoten; Svalbard; Faroe Islands; Saaremaa; Hiiumaa; Rugen; Sylt; Usedom; Heligoland; Texel; Hvar; Brac; Korcula; Krk; Mljet
+  Lampedusa; Pantelleria; Lipari; Stromboli; Murano; Burano; Lido; Mont-Saint-Michel; Belle-Ile; Ile de Re; Aran Islands; Achill
+caribbeanisland
+  Saint Martin =sint maarten; Saint Barthelemy; Saint Vincent; The Grenadines; Bequia; Mustique; Carriacou; Barbuda; Saba; Sint Eustatius
+  Vieques; Culebra; Isla de la Juventud; Cayo Coco; Grand Cayman; Cayman Brac; Little Cayman; Providenciales; Grand Turk; Eleuthera; Exuma
+  Andros; Abaco; New Providence; Grand Bahama; Harbour Island; Cat Island; Long Island =long island bahamas; Inagua; Tortola; Virgin Gorda
+  Jost Van Dyke; Anegada; Water Island; Roatan; Utila; Isla Mujeres; Holbox; Ambergris Caye; Caye Caulker; San Andres; Margarita Island; Los Roques
+  Marie-Galante; Les Saintes; Basse-Terre; Grande-Terre; Navassa; Isla Saona; Tortuga; Gonave; Little Tobago; Bonaire; Klein Curacao; Mayreau
+asiaisland
+  Japan; Honshu; Hokkaido; Kyushu; Shikoku; Okinawa; Taiwan; Hainan; Hong Kong Island; Lantau; Jeju; Sri Lanka; Maldives; Andaman Islands
+  Nicobar Islands; Lakshadweep; Borneo; Sumatra; Java; Bali; Lombok; Sulawesi; Komodo; Flores; Timor; New Guinea; Luzon; Mindanao; Cebu
+  Palawan; Boracay; Bohol; Siargao; Phuket; Koh Samui; Koh Phangan; Koh Tao; Koh Phi Phi; Langkawi; Penang; Tioman; Singapore; Sentosa
+  Phu Quoc; Con Dao; Sakhalin; Kuril Islands; Hawaii; Fiji; Tahiti; Bora Bora; Guam; Saipan; Palau; Samoa; Tonga; New Caledonia; Vanuatu
+  Solomon Islands; Easter Island; Galapagos; New Zealand; Tasmania; Cook Islands; Marquesas; Moorea; Pohnpei; Yap; Chuuk; Kosrae; Kiribati
+usisland
+  Hawaii =big island; Maui; Oahu; Kauai; Molokai; Lanai; Long Island; Manhattan; Staten Island; Ellis Island; Liberty Island; Roosevelt Island
+  Governors Island; Rikers Island; Coney Island; Fire Island; Shelter Island; Block Island; Nantucket; Martha's Vineyard; Mount Desert Island
+  Kodiak Island; Aleutian Islands; Alcatraz; Catalina Island; Channel Islands; San Juan Islands; Orcas Island; Whidbey Island; Bainbridge Island
+  Key West; Florida Keys; Key Largo; Marco Island; Sanibel Island; Amelia Island; Hilton Head; Outer Banks; Assateague Island; Chincoteague
+  Tybee Island; Jekyll Island; St. Simons Island; Cumberland Island; Padre Island; Galveston Island; Mackinac Island; Isle Royale; Apostle Islands
+  Kelleys Island; Put-in-Bay; Thousand Islands; Puerto Rico; Guam; St. Thomas; St. John; St. Croix; American Samoa; Saipan; Plum Island; Angel Island
+islandgroup
+  Hawaii =hawaiian islands; Galapagos; Bahamas; Philippines; Indonesia; Japan; Maldives; Seychelles; Canary Islands; Balearic Islands; Azores
+  Madeira; Cape Verde; Faroe Islands; Shetland; Orkney; Hebrides; Channel Islands; Scilly Isles; Aran Islands; Cyclades; Dodecanese; Ionian Islands
+  Aeolian Islands; Lofoten; Svalbard; Aland Islands; Florida Keys; Thousand Islands; San Juan Islands; Aleutian Islands; Channel Islands =california
+  Outer Banks; Virgin Islands; British Virgin Islands; Cayman Islands; Turks and Caicos; Lesser Antilles; Greater Antilles; Leeward Islands
+  Windward Islands; ABC Islands; Grenadines; Falkland Islands; South Georgia; Tierra del Fuego; Chiloe; Marquesas; Society Islands; Tuamotu
+  Cook Islands; Solomon Islands; Marshall Islands; Mariana Islands; Caroline Islands; Gilbert Islands; Fiji; Tonga; Samoa; Vanuatu; New Caledonia
+  Andaman Islands; Nicobar Islands; Lakshadweep; Spratly Islands; Paracel Islands; Ryukyu Islands; Kuril Islands; Zanzibar; Comoros; Mascarene Islands
+citynickname
+  The Big Apple =new york; The Windy City =chicago; Sin City =las vegas; City of Angels =los angeles; The Big Easy =new orleans; City of Light =paris
+  Motor City =detroit; Music City =nashville; Emerald City =seattle; Mile High City =denver; City of Brotherly Love =philadelphia; Beantown =boston
+  The Eternal City =rome; Big Smoke =london; The Golden City =jaipur; Pink City; Blue City =jodhpur; City of Joy =kolkata; Maximum City =mumbai
+  City of Canals =venice; Venice of the North =amsterdam; Garden City; Steel City =pittsburgh; Twin Cities =minneapolis; Magic City =miami
+  Space City =houston; Bayou City; The Queen City =cincinnati; Charm City =baltimore; The Gateway City =st. louis; Rose City =portland
+  Crescent City; Steel Town; Lone Star City; Big D =dallas; Cowtown =fort worth; Alamo City =san antonio; River City; Hotlanta =atlanta
+  The Lion City =singapore; Pearl of the Orient =hong kong; City of a Thousand Minarets =cairo; The White City =tel aviv; Paris of the East =shanghai
+  Athens of the North =edinburgh; Auld Reekie; City of Dreaming Spires =oxford; The Big Pineapple =brisbane; Harbour City =sydney; Windy Wellington
+africasights
+  Pyramids of Giza; Sphinx; Nile; Sahara; Kilimanjaro; Victoria Falls; Table Mountain; Serengeti; Masai Mara; Ngorongoro Crater; Okavango Delta
+  Kruger National Park; Robben Island; Cape of Good Hope; Zanzibar; Madagascar; Baobab trees =avenue of the baobabs; Timbuktu; Great Mosque of Djenne
+  Lalibela churches; Great Zimbabwe; Valley of the Kings; Luxor; Karnak; Abu Simbel; Suez Canal; Marrakech; Fez medina; Chefchaouen; Atlas Mountains
+  Carthage; Sossusvlei; Namib Desert; Skeleton Coast; Fish River Canyon; Lake Victoria; Lake Malawi; Rwenzori; Mount Kenya; Gorilla trekking
+  Danakil Depression; Simien Mountains; Blyde River Canyon; Garden Route; Drakensberg; Lake Retba =pink lake; Goree Island; Cape Coast Castle
+  Sahara camels; Pyramids of Meroe; Leptis Magna; Ait Benhaddou; Jemaa el-Fnaa; Hassan II Mosque; Cairo; Cape Town; Nairobi; Lagos; Safari
+rivercity
+  London; Paris; New York; Cairo; Budapest; Vienna; Prague; Rome; Florence; New Orleans
+  St. Louis; Memphis; Minneapolis; Pittsburgh; Cincinnati; Louisville; Nashville; Washington, D.C.; Philadelphia
+  Portland; Sacramento; Austin; San Antonio; Chicago; Montreal; Quebec City
+  Cologne; Dusseldorf; Basel; Strasbourg; Frankfurt; Dresden; Hamburg; Berlin; Warsaw; Krakow; Belgrade
+  Bratislava; Kyiv; Moscow; St. Petersburg; Seville; Lisbon; Porto; Bordeaux; Lyon
+  Shanghai; Wuhan; Chongqing; Bangkok; Phnom Penh; Varanasi; Baghdad; Khartoum
+  Manaus; Buenos Aires; Brisbane; Perth; Melbourne; Seoul; Tokyo; Bristol; Glasgow
+southamericasights
+  Machu Picchu; Amazon rainforest =amazon; Iguazu Falls; Angel Falls; Galapagos Islands; Christ the Redeemer; Sugarloaf Mountain; Copacabana
+  Ipanema; Andes; Lake Titicaca; Atacama Desert; Patagonia; Torres del Paine; Perito Moreno Glacier; Easter Island; Salar de Uyuni =salt flats
+  Nazca Lines; Cusco; Sacred Valley; Rainbow Mountain; Colca Canyon; Cartagena; Medellin; Bogota; Tayrona; Lost City =ciudad perdida; Cocora Valley
+  Pantanal; Lencois Maranhenses; Fernando de Noronha; Ushuaia; Tierra del Fuego; Cape Horn; Aconcagua; Mendoza vineyards; Buenos Aires; Tango
+  Valparaiso; Quito; Cotopaxi; Banos; Otavalo market; Caracas; Los Roques; Kaieteur Falls; Mount Roraima; Rio Carnival; Llamas; Alpacas
+  Sloths; Toucans; Anacondas; Piranhas; Jaguars; Capybaras; Condors; Penguins =magellanic penguins; Gauchos; Coffee plantations; Inca Trail
+musiccity
+  Nashville; New Orleans; Memphis; Detroit; Liverpool; Vienna; Austin; Seattle; Los Angeles; New York; Chicago; Atlanta; Salzburg; London
+  Kingston; Havana; Rio de Janeiro; Buenos Aires; Seville; Paris; Berlin; Manchester; Bristol; Dublin; Glasgow; Leipzig; Bayreuth; Milan
+  Naples; Prague; Budapest; Lisbon; Salvador; Recife; Bogota; Medellin; San Juan; Lagos; Johannesburg; Dakar; Bamako; Kinshasa
+  Seoul; Tokyo; Mumbai; Branson; Muscle Shoals; Clarksdale; Bakersfield; Minneapolis; Motown; Woodstock; Las Vegas
+  Montreux; Ibiza; Coachella; Glastonbury; Cleveland; Philadelphia; Kansas City; St. Louis; Macon; Athens
+cityfood
+  Philadelphia; Chicago; New York; New Orleans; Buffalo; Boston
+  Memphis; Kansas City; Nashville; Baltimore; San Francisco; Maine; Cincinnati
+  Detroit; Louisville; Hershey; Naples; Bologna; Parma; Paris; Brussels
+  Hamburg; Frankfurt; Vienna; Dijon; Champagne; Bordeaux; Cheddar; Bakewell
+  Melton Mowbray; Cornwall; Edinburgh; Peking; Hong Kong; Osaka; Tokyo
+  Kobe; Hyderabad; Mumbai; Bangkok; Hanoi; Singapore; Penang
+  Lima; Buenos Aires; Oaxaca; Mexico City; Puebla; Santa Fe; Tucson; Austin
+  Montreal=poutine; Quebec; Seville; Valencia; Lisbon; Istanbul; Marrakech
+citysky
+  New York; Chicago; Hong Kong; Dubai; Shanghai; Singapore; Tokyo; Seattle; Toronto; Sydney; Paris; London; San Francisco; Los Angeles; Houston
+  Dallas; Atlanta; Miami; Boston; Philadelphia; Pittsburgh; Denver; Minneapolis; Las Vegas; Kuala Lumpur; Bangkok; Seoul; Taipei; Shenzhen
+  Guangzhou; Doha; Abu Dhabi; Riyadh; Mumbai; Melbourne; Brisbane; Auckland; Vancouver; Calgary; Montreal; Frankfurt; La Defense; Moscow
+  Panama City; Sao Paulo; Rio de Janeiro; Mexico City; Buenos Aires; Santiago; Johannesburg; Nairobi; Jakarta; Manila; Ho Chi Minh City; Tel Aviv
+  Istanbul; Warsaw; Rotterdam; Benidorm; Gold Coast; Jersey City; Charlotte; Nashville; Austin; Detroit; Cleveland; Baltimore; Indianapolis
+usmountain
+  Denali =mount mckinley; Mount Rainier; Mount Whitney; Pikes Peak; Mount St. Helens; Mount Hood; Mount Shasta; Mount Washington; Mount Mitchell
+  Mount Elbert; Longs Peak; Grand Teton; Mount Logan; Mount Saint Elias; Mount Foraker; Mount Hubbard; Mount Bona; Mount Blackburn; Mount Sanford
+  Mount Baker; Mount Adams; Glacier Peak; Mount Jefferson; Three Sisters; Mount Lassen =lassen peak; Mount Tamalpais; Half Dome; El Capitan
+  Mount Olympus =washington; Mount Marcy; Mount Katahdin; Clingmans Dome; Mount Rogers; Spruce Knob; Stone Mountain; Mount Mansfield
+  Mount Greylock; Black Elk Peak =harney peak; Kings Peak; Wheeler Peak; Boundary Peak; Humphreys Peak; Mount Charleston; Mount Borah =borah peak
+  Gannett Peak; Granite Peak; Mount Evans =mount blue sky; Maroon Bells; Mount Sneffels; Mauna Kea; Mauna Loa; Haleakala; Pico de Orizaba
+  Popocatepetl; Iztaccihuatl; Mount Robson; Mount Assiniboine; Mount Columbia; Mount Waddington; Mount Rushmore; Camelback Mountain; Mount Diablo
+asiawater
+  Pacific Ocean; Indian Ocean; Arctic Ocean; South China Sea; East China Sea; Yellow Sea; Sea of Japan =east sea; Philippine Sea; Bay of Bengal
+  Arabian Sea; Persian Gulf; Red Sea; Mediterranean Sea; Black Sea; Caspian Sea; Aral Sea; Dead Sea; Sea of Galilee; Lake Baikal; Gulf of Thailand
+  Gulf of Tonkin; Java Sea; Celebes Sea; Sulu Sea; Banda Sea; Andaman Sea; Laccadive Sea; Timor Sea; Arafura Sea; Sea of Okhotsk; Bering Sea
+  Gulf of Oman; Gulf of Aden; Strait of Malacca; Strait of Hormuz; Taiwan Strait; Bosphorus; Yangtze; Mekong; Ganges; Indus; Brahmaputra; Tigris
+  Euphrates; Yellow River; Amur; Ob; Lena; Yenisei; Irrawaddy; Salween; Lake Balkhash; Issyk-Kul; Tonle Sap; Lake Toba; Dal Lake; Lake Van
+mapthing
+  Compass rose; Legend =key; Scale; Title; North arrow; Grid; Latitude; Longitude; Equator; Prime Meridian; Countries; Cities; Capitals; Borders
+  Roads; Highways; Rivers; Lakes; Oceans; Mountains; Forests; Deserts; Islands; Continents; States; Provinces; Counties; Contour lines; Elevation
+  Symbols; Labels; Coordinates; Index; Inset map; Time zones; Tropic of Cancer; Tropic of Capricorn; Arctic Circle; Antarctic Circle; Hemispheres
+  Railroads; Airports; Parks; Landmarks; Points of interest; You are here; Streets; Trails; Campgrounds; Bridges; Tunnels; Dams; Ferries
+  Population; Climate zones; Topography; Relief shading; Political boundaries; Date line =international date line; X marks the spot; Treasure
+geographyword
+  Latitude; Longitude; Equator; Hemisphere; Continent; Ocean; Peninsula; Isthmus; Archipelago; Delta; Plateau; Canyon; Valley; Glacier
+  Tundra; Savanna; Desert; Rainforest; Climate; Weather; Erosion; Tectonic plates; Volcano; Earthquake; Population; Capital; Border; Map
+  Globe; Atlas; Compass; Topography; Elevation; Altitude; Meridian; Tropics; Monsoon; Estuary; Fjord; Bay; Gulf; Strait; Cape; Isthmus; Lagoon
+  Atoll; Reef; Mesa; Butte; Oasis; Dune; Steppe; Prairie; Tributary; Watershed; Basin; Floodplain; Aquifer; Biome; Ecosystem; Urbanization
+  Migration; Demographics; Region; Territory; Province; Landlocked; Coastline; Hinterland; Sea level; Continental drift; Pangaea; Ring of Fire
+californiacity
+  Los Angeles; San Francisco; San Diego; San Jose; Sacramento; Fresno; Oakland; Long Beach; Bakersfield; Anaheim; Santa Ana; Riverside
+  Stockton; Irvine; Chula Vista; Fremont; San Bernardino; Modesto; Fontana; Oxnard; Moreno Valley; Huntington Beach; Glendale; Santa Clarita
+  Pasadena; Burbank; Santa Monica; Malibu; Beverly Hills; Hollywood; Palm Springs; Santa Barbara; Santa Cruz; Monterey; Carmel; Napa; Sonoma
+  Berkeley; Palo Alto; Mountain View; Cupertino; Sunnyvale; Santa Clara; Redwood City; San Mateo; Daly City; Sausalito; Half Moon Bay; Eureka
+  Redding; Chico; Davis; Lake Tahoe =south lake tahoe; Yosemite; Big Bear; San Luis Obispo; Pismo Beach; Ventura; Thousand Oaks; Newport Beach
+  Laguna Beach; Costa Mesa; Torrance; Inglewood; Compton; Carlsbad; Oceanside; Escondido; La Jolla; Temecula; Palm Desert; Barstow; Needles
+texascity
+  Houston; Dallas; San Antonio; Austin; Fort Worth; El Paso; Arlington; Corpus Christi; Plano; Lubbock; Laredo; Irving; Garland; Frisco; McKinney
+  Amarillo; Grand Prairie; Brownsville; Killeen; Pasadena =pasadena texas; Mesquite; McAllen; Waco; Denton; Midland; Odessa; Abilene; Beaumont
+  Round Rock; Tyler; College Station; Galveston; South Padre Island; San Marcos; New Braunfels; Fredericksburg; Marfa; Wichita Falls; Sugar Land
+  Miami; Orlando; Tampa; Jacksonville; Tallahassee; St. Petersburg; Fort Lauderdale; West Palm Beach; Palm Beach; Key West; Naples; Sarasota
+  Fort Myers; Gainesville; Pensacola; Daytona Beach; Clearwater; Boca Raton; Hialeah; Hollywood =hollywood florida; Cape Coral; Port St. Lucie
+  Kissimmee; Ocala; Lakeland; Panama City; Destin; St. Augustine; Melbourne =melbourne florida; Cocoa Beach; Miami Beach; Coral Gables; Key Largo
+worship
+  Notre-Dame; St. Peter's Basilica; Sistine Chapel; Westminster Abbey; St. Paul's Cathedral; Sagrada Familia; Hagia Sophia; Blue Mosque
+  Kaaba =masjid al-haram; Al-Masjid an-Nabawi; Dome of the Rock; Al-Aqsa Mosque; Western Wall =wailing wall; Church of the Holy Sepulchre
+  Golden Temple; Lotus Temple; Akshardham; Meenakshi Temple; Angkor Wat; Borobudur; Shwedagon Pagoda; Temple of the Emerald Buddha; Wat Arun
+  Wat Pho; Todai-ji; Kinkaku-ji =golden pavilion; Senso-ji; Fushimi Inari; Meiji Shrine; Temple of Heaven; Potala Palace; Jokhang; Shaolin Temple
+  Sheikh Zayed Grand Mosque; Hassan II Mosque; Great Mosque of Djenne; Mezquita =cordoba mosque; Cologne Cathedral; Milan Cathedral =duomo
+  Florence Cathedral; Chartres Cathedral; Canterbury Cathedral; St. Basil's Cathedral; Cathedral of Christ the Saviour; Sacre-Coeur; St. Mark's Basilica
+  St. Patrick's Cathedral; Washington National Cathedral; Grace Cathedral; Crystal Cathedral; Mormon Temple =salt lake temple; Lakewood Church
+  Abbey of Mont-Saint-Michel; Las Lajas Sanctuary; Basilica of Guadalupe; Hallgrimskirkja; Temple Mount; Bahai Gardens; Prambanan; Kashi Vishwanath
+museumfamous
+  Louvre; British Museum; Metropolitan Museum of Art =the met; Smithsonian; Museum of Modern Art =moma; Guggenheim; Uffizi; Prado; Rijksmuseum
+  Van Gogh Museum; Vatican Museums; Hermitage; Musee d'Orsay; Tate Modern; National Gallery; Natural History Museum; Victoria and Albert Museum
+  Getty Center; Art Institute of Chicago; Field Museum; Museum of Science and Industry; National Air and Space Museum; American Museum of Natural History
+  Holocaust Museum; Anne Frank House; Pergamon Museum; Egyptian Museum; Grand Egyptian Museum; Acropolis Museum; National Palace Museum
+  Tokyo National Museum; Louvre Abu Dhabi; Centre Pompidou; Orangerie; Rodin Museum; Picasso Museum; Dali Museum; Frida Kahlo Museum
+  Museo Nacional de Antropologia; Museum of Ice Cream; Madame Tussauds; Rock and Roll Hall of Fame; Baseball Hall of Fame; Country Music Hall of Fame
+  Exploratorium; Franklin Institute; Computer History Museum; Spy Museum; 9/11 Memorial and Museum; National WWII Museum; Mob Museum; Field
+themepark
+  Disneyland; Walt Disney World =disney world; Magic Kingdom; Epcot; Hollywood Studios; Animal Kingdom; Universal Studios; Islands of Adventure
+  Epic Universe; Six Flags; Six Flags Magic Mountain; Six Flags Great Adventure; Cedar Point; Kings Island; Kings Dominion; Knott's Berry Farm
+  Busch Gardens; SeaWorld; Legoland; Dollywood; Hersheypark; Silver Dollar City; Carowinds; Holiday World; Kennywood; Canada's Wonderland
+  Disneyland Paris; Tokyo Disneyland; DisneySea; Hong Kong Disneyland; Shanghai Disneyland; Universal Studios Japan; Europa-Park; Efteling
+  Tivoli Gardens; Alton Towers; Thorpe Park; Blackpool Pleasure Beach; PortAventura; Gardaland; Phantasialand; Liseberg; Ferrari World
+  Warner Bros. World; Lotte World; Everland; Ocean Park; Dreamworld; Movie World; Wet 'n' Wild; Schlitterbahn; Coney Island; Santa Cruz Beach Boardwalk
+  Kings Island; Valleyfair; Worlds of Fun; Elitch Gardens; Lagoon; Adventureland; Six Flags Over Texas; Six Flags Over Georgia; Great Wolf Lodge
+stadium
+  Yankee Stadium; Fenway Park; Wrigley Field; Dodger Stadium; Madison Square Garden; Lambeau Field; Rose Bowl; Wembley; Old Trafford; Camp Nou
+  Santiago Bernabeu; Maracana; Azteca =estadio azteca; San Siro; Allianz Arena; Signal Iduna Park =westfalenstadion; Anfield; Emirates Stadium
+  Stamford Bridge; Tottenham Hotspur Stadium; Etihad Stadium; Celtic Park; Croke Park; Twickenham; Murrayfield; Principality Stadium; Stade de France
+  Parc des Princes; Melbourne Cricket Ground =mcg; Sydney Cricket Ground; Lord's; Eden Gardens; Wankhede; Narendra Modi Stadium; Bird's Nest
+  Tokyo Dome; Rogers Centre; SoFi Stadium; AT&T Stadium =jerry world; Mercedes-Benz Stadium; Superdome =caesars superdome; Arrowhead Stadium
+  Soldier Field; Lincoln Financial Field; MetLife Stadium; Gillette Stadium; Levi's Stadium; Allegiant Stadium; Hard Rock Stadium; Lumen Field
+  Michigan Stadium =the big house; Ohio Stadium =the horseshoe; Neyland Stadium; Beaver Stadium; Kyle Field; Tiger Stadium; Bryant-Denny Stadium
+  Staples Center =crypto.com arena; United Center; TD Garden; Boston Garden; Oracle Arena; Chase Center; Barclays Center; Crypto.com Arena; Forum
+festival
+  Coachella; Glastonbury; Burning Man; Lollapalooza; Bonnaroo; Woodstock; Tomorrowland; Ultra; Electric Daisy Carnival =edc; South by Southwest =sxsw
+  Rio Carnival =carnival; Mardi Gras; Oktoberfest; Holi; Diwali; Songkran; La Tomatina; Running of the Bulls =san fermin; Day of the Dead
+  Cannes Film Festival; Sundance; Venice Film Festival; Toronto Film Festival; Edinburgh Fringe; Notting Hill Carnival; Montreux Jazz Festival
+  New Orleans Jazz Fest; Newport Folk Festival; Austin City Limits; Governors Ball; Rolling Loud; Wireless; Reading and Leeds; Primavera Sound
+  Roskilde; Sziget; Fuji Rock; Lantern Festival; Mid-Autumn Festival; Chinese New Year; Harbin Ice Festival; Sapporo Snow Festival; Cherry Blossom Festival
+  Albuquerque Balloon Fiesta; Kentucky Derby Festival; Calgary Stampede; Winter Carnival =quebec winter carnival; Up Helly Aa; Bastille Day
+  Inti Raymi; Fiesta de San Fermin; Las Fallas; Feria de Abril; Carnevale di Venezia; Palio di Siena; Gion Matsuri; Hogmanay; Burning of the Clocks
+  Kumbh Mela; Pushkar Camel Fair; Hanami; Obon; Dragon Boat Festival; Loy Krathong; Yi Peng; Vivid Sydney; Te Matatini; Comic-Con; State fair
+landform
+  Mountain; Hill; Valley; Canyon; Plateau; Plain; Desert; Island; Peninsula; Volcano; Glacier; Cliff; Cave; Mesa; Butte; Delta; Beach; Dune
+  Isthmus; Archipelago; Fjord; Bay; Cape; Gulf; Lagoon; Atoll; Reef; Ridge; Gorge; Ravine; Basin; Tundra; Marsh; Swamp; Oasis; Moraine; Esker
+  Drumlin; Cirque; Arete; Horn; Hoodoo; Arch; Sinkhole; Karst; Escarpment; Badlands; Canyon; Alluvial fan; Floodplain; Meander; Oxbow lake
+  Spit; Tombolo; Sea stack; Headland; Cove; Inlet; Estuary; Strait; Caldera; Crater; Geyser; Hot spring; Mound; Knoll; Bluff; Steppe; Prairie

@@ -1,0 +1,391 @@
+# Everyday questions, batch I.
+mouthnotperson
+  Rivers; River mouth; Caves; Cave mouth; Jars; Bottles; Volcanoes; Tunnels; Puppets; Sock puppet; Fish; Bags; Canyon; Harbors; Bay; Dolls
+  Gloves; Mailbox; Letterbox; Pac-Man; Trash can; Garbage disposal; Vase; Pitcher; Jug; Cup; Mug; Bowl; Funnel; Pipe
+  Gorge; Valley; Estuary; Delta; Inlet; Mine shaft; Well; Chimney; Furnace; Oven; Kiln; Cannon; Gun barrel; Bag of chips; Sack; Purse; Backpack
+  Animals; Dog; Cat; Frog; Shark; Whale; Alligator; Hippo; Snake; Venus flytrap; Pitcher plant; Jack-o'-lantern; Pumpkin; Snowman; Mask
+  Statue; Gargoyle; Fountain; Lion fountain; Teddy bear; Mr. Potato Head; Muppet; Kermit; Robot; Emoji; Smiley face; Hungry Hungry Hippos; Mouth of hell
+tonguenotanimal
+  Shoes; Bells; Boots; Flames; Fire; Wagons; Buckles; Sneakers; Belts; Zippers; Books; Envelopes; Clarinet reed; Reed; Language; Mother tongue
+  Tongue and groove; Floorboards; Tongue of land; Peninsula; Spit of land; Glacier tongue; Trailer tongue; Hitch; Cart; Plow; Sledge; Sled
+  Saxophone; Oboe; Harmonica; Jaw harp; Mouth harp; Electric socket; Plug; Tongue depressor; Ox tongue; Beef tongue; Tongue sandwich
+  Gremlin; Kiss mark logo; Rolling Stones logo; Gene Simmons; Emoji; Cartoon; Statue; Gargoyle; Mask; Snake toy; Party blower; Toy frog; Cash register drawer
+  Lightning; Lava; Waves; Flag; Banner; Fork; Pin; Dragon; Doll; Puppet; Ice cream cone; Tie; Necktie; Sock puppet; Leather; Jacket zipper
+necknotperson
+  Bottles; Wine bottle; Beer bottle; Guitars; Giraffes; Shirts; T-shirt; Vases; Violins; Swans; Turtlenecks; Lamps; Basses; Banjos; Ukuleles
+  Cello; Viola; Mandolin; Sitar; Lute; Harp; Flask; Jug; Jar; Decanter; Carafe; Flamingo; Geese; Goose; Ostrich; Emu; Heron; Crane; Llama
+  Alpaca; Camel; Horse; Brachiosaurus; Long-necked dinosaur; Plesiosaur; Loch Ness Monster; Snake; Turtle; Tortoise; Gerenuk; Sweater
+  V-neck; Crew neck; Scoop neck; Collar; Dress; Hoodie; Bottleneck; Traffic; Neck of land; Isthmus; Neck of the woods; Mountain pass
+  Stretch of water; Strait; Bolt; Screw; Pipe fitting; Hourglass; Funnel; Chess piece; Bishop; Pawn; Mannequin; Doll; Statue; Vase lamp; Gourd
+spineno
+  Books; Hardcover; Paperback; Cacti; Cactus spine; Hedgehogs; Porcupines; Mountain ridges; Mountain range; Spine of a mountain; Notebooks
+  Binders; Pinecones; Sea urchins; Echidna; Lionfish; Pufferfish; Stingray; Thistle; Rose; Thorns; Blackberry bush; Agave; Aloe; Yucca
+  Pineapple; Durian; Chestnut husk; Horse chestnut; Sweetgum ball; Leaf; Leaf vein; Feather; Fish; Fishbone; Skeleton; Model skeleton
+  Bike chain; Ship keel; Keel; Building core; Network backbone; Internet backbone; Railroad; Highway; Magazine; Comic book; Album; DVD case
+  Record sleeve; Box set; Courage; Backbone; Brave person; Spinal tap; Spine-chiller; Horror story; Stegosaurus; Dinosaur; Brush
+nosenotface
+  Airplanes; Plane; Jet; Rocket ship; Missile; Cars; Car hood; Boats; Ships; Dogs; Elephants; Clowns; Pigs; Wine; Bouquet; Snowmen; Pinocchio
+  Moles; Star-nosed mole; Mice; Rats; Horses; Cats; Rabbits; Bunny; Bears; Anteaters; Aardvarks; Tapirs; Proboscis monkey; Sharks; Dolphins
+  Swordfish; Sawfish; Rhino; Elephant seal; Pig snout; Bulldog; Pug; Mr. Potato Head; Teddy bear; Doll; Statue; Sphinx; Rudolph; Reindeer
+  Skateboard; Surfboard; Snowboard; Ski; Bullet; Torpedo; Submarine; Train; Bullet train; Shoe toe; Golf club; Hammer; Pliers; Needle-nose pliers
+  Nose cone; Nose gear; Nose dive; Pen tip; Crayon; Space shuttle; Drone; Racing car; Formula 1; Goggles; Glasses bridge; Plane's nose; Nosy neighbor
+armsnotperson
+  Chairs; Armchair; Couches; Sofa; Octopus; Starfish; Robots; Robot arm; Cranes; Record players; Tone arm; Galaxies; Spiral galaxy; Milky Way
+  Jackets; Coat; Shirt; Sweater; Squids; Lamps; Desk lamp; Recliner; Rocking chair; Throne; Wheelchair; Bench; Swing arm; Turntable
+  Windmill; Wind turbine; Fan; Ceiling fan; Clock hands; Scissors lift; Excavator; Backhoe; Digger; Forklift; Claw machine; Tree; Branches
+  Coat rack; Hat stand; Cactus; Saguaro; Lever; Crowbar; Railroad crossing gate; Toll gate; Seesaw; Scale; Balance; River arm; Sea arm
+  Military; Army; Firearms; Weapons; Armory; Coat of arms; Arms dealer; Arm of the law; Company branch; Business arm; Doll; Teddy bear; Mannequin; Statue
+sweetnotdessert
+  Sweet corn; Carrot; Sweet potatoes; Yams; Green peas; Snap peas; Sugar snap peas; Snow peas; Red bell pepper; Bell peppers; Beet; Sugar beet
+  Butternut squash; Acorn squash; Spaghetti squash; Delicata squash; Kabocha; Pumpkins; Onions; Vidalia onion; Sweet onion; Red onion
+  Caramelized onions; Cherry tomatoes; Tomatoes; Parsnips; Jicama; Fennel; Cabbage; Red cabbage; Napa cabbage; Brussels sprouts roasted
+  Broccoli; Cauliflower; Zucchini; Leeks; Shallots; Garlic roasted; Celeriac; Rutabaga; Turnips; Kohlrabi; Corn on the cob; Baby carrots
+  Edamame; Lima beans; Green beans; Bok choy; Lettuce; Butter lettuce; Spinach; Asparagus; Eggplant; Okra; Plantain; Taro; Purple yam; Ube; Cassava
+sleepnot
+  Feet; Leg; Arms; Hands; Fingers; Volcanoes; Dormant volcano; Computers; Laptop; Sleep mode; Phone; Screen; Monitor; Television; Bears
+  Hibernating bear; Baby; Town; Small town; City that never sleeps; Seed; Seeds; Bulb; Flower bulb; Tree in winter; Plants; Garden; Dog
+  Cat; Giants; Sleeping giant; Dragon; Sleeping dragon; Sleeping Beauty; Snow White; Rip Van Winkle; Sleeper cell; Spy; Sleeper agent
+  Account; Dormant account; Bank account; Virus; Infection; Talent; Market; Economy; Industry; Lake; Pond; Nature; Earth; Countryside
+  Winter; Night; Neighborhood; Street; House; Car; Engine; Factory; Office; Building; Ghost town; Hamster; Bat; Frog; Turtle; Snake; Fire; Embers
+runsnotlegs
+  Rivers; Streams; Creek; Running water; Runny nose; Cars; Engine; Motor; Faucets; Tap; Clocks; Time; Computers; Programs; Software; Apps
+  Businesses; Companies; Refrigerators; Fridge; Trains; Buses; Subways; Paint; Makeup; Mascara; Stockings; Pantyhose; Tights; Ink
+  Mascara running; Colors in the wash; Dye; Machines; Washing machine; Dishwasher; Air conditioner; Fans; Generator; Elections; Candidates
+  Campaign; Race; Movie; Movie playing; TV show; Ad; Commercial; Newspaper story; Printing press; Fence; Road; Highway; Railroad
+  Path; Trail; Ski run; Batting run; Home run; Bank run; Rumor; Gossip; Blood; Sweat; Tears; Wax; Candle wax; Cheese; Eggs; Yolk; Butter; Ice cream
+wavenotwater
+  Flags; Hands; Hello; Goodbye; Hair; Wavy hair; Grass; Trees; Branches; Leaves; Queen; Royals; Fans; Wheat; Crowds; Stadium wave; Banners
+  Scarves; Ribbons; Cat's tail; Dog's tail; Tail; Inflatable tube man; Wacky waving inflatable arm man; Pom-poms; Cheerleaders; Parade floats
+  Parade marchers; Miss America; Beauty queens; Politicians; Celebrities; President; Pope; Santa Claus; Mascots; Kids; Babies; Strangers
+  Neighbors; Drivers; Truck drivers; Boaters; Sea of hands; Concert crowd; Lighters; Flowers; Corn; Curtains; Sheets on a clothesline
+  Laundry; Sound waves; Radio waves; Microwaves; Light waves; Heat wave; Crime wave; Brain waves; Shockwave; Feminism wave; Wands; Magic wands; Handkerchief
+scarymovie
+  Halloween (1978); Michael Myers; The Exorcist; It (2017); Pennywise; Scream (1996); Friday the 13th; Jason; A Nightmare on Elm Street
+  Freddy Krueger; The Shining; Saw; Psycho; Paranormal Activity; The Conjuring; Annabelle; The Nun; Insidious; Sinister; The Ring; The Grudge
+  Poltergeist; The Texas Chainsaw Massacre; Leatherface; Hereditary; Midsommar; Get Out; Us; Nope; It Follows; The Babadook; The Witch
+  A Quiet Place; Bird Box; The Blair Witch Project; Rosemary's Baby; The Omen; Carrie; Pet Sematary; Misery; Children of the Corn; Cujo
+  Jaws; Alien; The Thing; The Fly; An American Werewolf in London; Night of the Living Dead; Dawn of the Dead; 28 Days Later; World War Z
+  Zombieland; Train to Busan; Child's Play; Chucky; M3GAN; Five Nights at Freddy's; Smile; Barbarian; Talk to Me; Terrifier; Final Destination
+  Candyman; Hellraiser; The Hills Have Eyes; The Strangers; The Purge; Silence of the Lambs; Se7en; Coraline; Nosferatu; Dracula; Frankenstein; The Mummy
+bestmovie
+  Titanic; Star Wars; The Lion King; Frozen; Home Alone; Harry Potter; Jurassic Park; Wizard of Oz; Toy Story; Shrek; Finding Nemo; The Avengers
+  Avengers: Endgame; Spider-Man; Iron Man; The Dark Knight; Batman; Superman; E.T.; Back to the Future; Jaws; Indiana Jones; Raiders of the Lost Ark
+  Forrest Gump; The Godfather; Pulp Fiction; The Matrix; Grease; Dirty Dancing; Pretty Woman; Ghostbusters; Top Gun; Rocky; Rambo; Terminator
+  Ferris Bueller's Day Off; The Breakfast Club; Mean Girls; Clueless; The Sound of Music; Mary Poppins; Snow White; Cinderella; Beauty and the Beast
+  Aladdin; The Little Mermaid; Moana; Encanto; Coco; Up; Monsters, Inc.; Cars; The Incredibles; Minions; Despicable Me; Barbie; Oppenheimer
+  Avatar; Lord of the Rings; The Hobbit; Pirates of the Caribbean; Mrs. Doubtfire; Elf; A Christmas Story; Gone with the Wind; Casablanca; Rudolph; The Grinch
+bestsong
+  Happy Birthday to You; Twinkle Twinkle Little Star; Star-Spangled Banner; National anthem; Jingle Bells; Bohemian Rhapsody; Sweet Caroline
+  Don't Stop Believin'; Living on a Prayer; I Will Always Love You; My Heart Will Go On; Let It Go; Old MacDonald; Row Row Row Your Boat
+  Mary Had a Little Lamb; The ABC Song; ABCs; Itsy Bitsy Spider; Wheels on the Bus; Baby Shark; Take Me Out to the Ball Game; YMCA
+  Macarena; Cha Cha Slide; Cupid Shuffle; The Hokey Pokey; Hey Jude; Let It Be; Yesterday; Imagine; We Will Rock You; We Are the Champions
+  Africa; Piano Man; American Pie; Hotel California; Sweet Home Alabama; Friends in Low Places; Wonderwall; Mr. Brightside; Baby One More Time
+  Wannabe; I Want It That Way; Billie Jean; Thriller; Smells Like Teen Spirit; Hallelujah; Amazing Grace; Silent Night; Rudolph the Red-Nosed Reindeer
+  Auld Lang Syne; God Bless America; America the Beautiful; Take Me Home Country Roads; Shake It Off; Rolling in the Deep; Uptown Funk; Despacito; Gangnam Style; Never Gonna Give You Up
+partygame
+  Spin the Bottle; Truth or Dare; Musical Chairs; Pin the Tail on the Donkey; Card games; Pictionary; Charades; Twister; Never Have I Ever
+  Two Truths and a Lie; Would You Rather; Most Likely To; Kings Cup; Beer pong; Flip cup; Quarters; Cornhole; Giant Jenga; Jenga; Uno
+  Cards Against Humanity; Apples to Apples; Heads Up; Taboo; Codenames; Mafia; Werewolf; Murder mystery; Sardines; Hide and seek; Telephone
+  Simon Says; Freeze dance; Limbo; Hot potato; Duck duck goose; Red light green light; Pinata; Bobbing for apples; Scavenger hunt; Treasure hunt
+  Musical statues; Pass the parcel; Egg and spoon race; Sack race; Three-legged race; Tug of war; Water balloon fight; Karaoke; Just Dance
+  Mario Kart; Beer die; Rage cage; Ring of fire; Fishbowl; Celebrity; Wink murder; Seven minutes in heaven; Post office; Kiss chase; Poker; Bingo
+carride
+  I spy; I Spy with My Little Eye; License plate game; Twenty questions; Punch buggy; Slug bug; Would you rather; Car bingo; Alphabet game
+  Sing-along; Name that tune; Counting cows; Count cars; Cows on my side; Truck honk; Quiet game; Who can be quiet longest; Rock paper scissors
+  Tic-tac-toe; Hangman; Mad Libs; Trivia; Road trip trivia; Twenty-one questions; Categories; Geography; Story chain; Fortunately unfortunately
+  Padiddle; Ghost; Word association; Name game; Celebrity game; Guess the song; Guess who; Car karaoke; Scavenger hunt; Spot the state
+  Yellow car; Red car; Rhyme game; Animal game; I'm going on a picnic; Never have I ever; Two truths and a lie; Hot seat; Riddles; Knock-knock jokes
+hawaii
+  Hula dancing; Lei; Flower leis; Surf; Surfers; Big waves; Pipeline; Beach; Waikiki; Pineapple; Dole plantation; Volcano; Kilauea; Mauna Loa
+  Mauna Kea; Lava; Luaus; Roast pig; Kalua pig; Poi; Poke; Spam musubi; Shave ice; Loco moco; Plate lunch; Macadamia nuts; Kona coffee
+  Mahalo; Ohana; Aloha shirt; Hawaiian shirt; Ukuleles; Grass skirts; Coconut bra; Palm tree; Pearl Harbor; USS Arizona; Honolulu; Maui
+  Oahu; Kauai; Big Island; Lanai; Molokai; Diamond Head; North Shore; Na Pali Coast; Road to Hana; Sea turtles; Honu; Humpback whales; Dolphins
+  Snorkeling; Scuba diving; Rainbows; Waterfalls; Tropical flowers; Hibiscus; Plumeria; Tiki torches; Mai tai; Lilo & Stitch; Moana; Elvis; Obama
+italything
+  Pizza Margherita; Pastas; Spaghetti bolognese; Lasagna; Risotto; Ravioli; Rome; Venice; Gondolas; Canals; Florence; Milan; Naples; Tuscany
+  Amalfi Coast; Sicily; Sardinia; Lake Como; Leaning Tower; Pisa; Colosseum; Roman Empire; Julius Caesar; Gladiators; Vatican; Pope
+  Sistine Chapel; Michelangelo; Leonardo da Vinci; Raphael; Botticelli; David statue; Renaissance; Wine; Chianti; Prosecco; Espresso
+  Cappuccino; Gelato; Tiramisu; Cannoli; Olive oil; Parmesan; Mozzarella; Prosciutto; Salami; Pesto; Mafia; The Godfather; Opera; Pavarotti
+  Ferrari; Lamborghini; Fiat; Vespa; Gucci; Prada; Fashion; Milan Fashion Week; Soccer; Serie A; Mario; Luigi; Mamma mia; Hand gestures; Boot shape
+francething
+  Eiffel Tower; Paris; Wine; Champagne; Bordeaux; Burgundy; Croissants; Baguettes; Cheese; Brie; Camembert; Berets; Striped shirts; Fashion
+  Chanel; Louis Vuitton; Dior; Louvre; Mona Lisa; Notre-Dame; Arc de Triomphe; Versailles; Napoleon; Marie Antoinette; French Revolution
+  Bastille Day; Romance; Love; City of Love; Kissing; French kiss; Accents; Bonjour; Oui; Escargot; Frog legs; Crepes; Macarons; Creme brulee
+  Quiche; French onion soup; French fries; Pastries; Patisserie; Cafes; Sidewalk cafes; Perfume; Riviera; Cannes; Nice; Provence; Lavender fields
+  Mont Saint-Michel; Tour de France; Mimes; Painters; Monet; Impressionism; Rodin; Moulin Rouge; Can-can; Edith Piaf; Mustache; Snails; Rats in Ratatouille
+japanthing
+  Sushi; Sashimi; Ramen; Tempura; Wasabi; Sake; Matcha; Tokyo; Kyoto; Osaka; Mount Fuji; Cherry blossoms; Sakura; Samurai; Ninja; Kimono
+  Geisha; Anime; Manga; Pokemon; Nintendo; Mario; Sony; Toyota; Honda; Bullet train; Shinkansen; Godzilla; Karate; Judo; Sumo; Sumo wrestlers
+  Origami; Bonsai; Zen gardens; Temples; Shrines; Torii gate; Pagodas; Emperor; Rising sun; Flag with red circle; Hello Kitty; Sanrio; Studio Ghibli
+  Karaoke; Vending machines; Robots; Technology; Video games; Harajuku; Shibuya; Neon lights; Capsule hotels; Hot springs; Onsen; Chopsticks
+  Bowing; Politeness; Tea ceremony; Koi fish; Katana; Earthquakes; Tsunami; Hiroshima; Cat cafes; Kawaii; Bento box; Wagyu; Kobe beef; Mochi
+mexicothing
+  Tacos; Burritos; Enchiladas; Tamales; Quesadillas; Guacamole; Salsa; Chips; Nachos; Mole; Pozole; Churros; Tres leches; Sombrero; Tequila
+  Mezcal; Margaritas; Corona; Mariachi; Mariachi band; Pinatas; Cinco de Mayo; Day of the Dead; Dia de los Muertos; Sugar skulls; Cancun
+  Cabo; Tulum; Puerto Vallarta; Acapulco; Mexico City; Beaches; Spring break; Aztecs; Mayans; Pyramids; Chichen Itza; Teotihuacan; Frida Kahlo
+  Diego Rivera; Lucha libre; Luchadores; Wrestling masks; Soccer; Futbol; Spanish; Hola; Ponchos; Serapes; Cactus; Desert; Chili peppers
+  Jalapenos; Avocados; Corn; Tortillas; Hot sauce; Telenovelas; Fiesta; Siesta; Bullfighting; Rodeo; Charros; Cartels; Border; Coco; Remember Me song
+egypt
+  Pyramids of Giza; Great Pyramid; Pharaoh; King Tut; Tutankhamun; Mummy; Mummification; The Sphinx; Nile River; Sahara; Desert sand; Camel
+  Cleopatra; Hieroglyphs; Papyrus; Cairo; Alexandria; Tombs; Valley of the Kings; Sarcophagus; Ramses; Nefertiti; Gods; Ra; Anubis; Osiris
+  Isis; Horus; Eye of Horus; Ankh; Scarab beetle; Cats; Bastet; Obelisks; Temples; Luxor; Karnak; Abu Simbel; Suez Canal; Red Sea; Sinai
+  Moses; Exodus; Plagues; Pyramid builders; Slaves; Curses; Mummy's curse; Lotus; Falafel; Ful; Koshari; Belly dancing; Hookah; Bazaars
+  Pita bread; Hot weather; Heat; Sun; Palm trees; Felucca boats; Rosetta Stone; Indiana Jones; Archaeologists; Tomb raiders; Treasure; Gold mask
+australiathing
+  Kangaroo; Koala; Opera House; Sydney Harbour Bridge; Sydney; Melbourne; The Outback; Crocodile; Saltwater crocodile; Great Barrier Reef
+  Boomerang; Didgeridoo; Aboriginal art; Uluru; Ayers Rock; Kookaburra; Emu; Wombat; Platypus; Tasmanian devil; Dingo; Wallaby; Quokka
+  Echidna; Spiders; Snakes; Deadly animals; Sharks; Great white shark; Surfing; Beaches; Bondi Beach; Shrimp on the barbie; Barbecue
+  Vegemite; Tim Tams; Meat pies; Lamingtons; Pavlova; Fairy bread; Accent; G'day mate; Mate; Crocodile Dundee; Steve Irwin; Hugh Jackman
+  Chris Hemsworth; Nicole Kidman; Margot Robbie; Kylie Minogue; AC/DC; Rugby; Cricket; Aussie rules football; Thongs; Flip-flops; Down Under
+  Upside down; Hot weather; Christmas in summer; Desert; Bushfires; Penal colony; Prisoners; Queen on money; Akubra hat; Ugg boots; Beer; Fosters
+chinathing
+  Great Wall of China; Giant pandas; Rice; Chopsticks; Dragons; Chinese dragon; Beijing; Shanghai; Hong Kong; Dumplings; Dim sum; Fried rice
+  Noodles; Peking duck; Chow mein; Kung pao chicken; Fortune cookies; Kung fu; Martial arts; Bruce Lee; Jackie Chan; Tea; Green tea; Lanterns
+  Paper lanterns; Silk; Fireworks; Gunpowder; Chinese New Year; Lunar New Year; Red envelopes; Zodiac; Year of the Dragon; Lion dance
+  Dragon dance; Terracotta Army; Forbidden City; Tiananmen Square; Mao Zedong; Communism; Emperor; Dynasty; Ming vase; Porcelain; Calligraphy
+  Mandarin; Characters; Confucius; Buddha; Temples; Pagodas; Yin and yang; Feng shui; Acupuncture; Bamboo; Yangtze River; Mount Everest
+  Population; Crowds; Factories; Made in China; Manufacturing; Bicycles; Ping pong; Mulan; Kung Fu Panda; Tai chi; Pandas eating bamboo; Abacus
+newyork
+  Statue of Liberty; Times Square; Yellow taxis; Cabs; Empire State Building; Broadway; Central Park; New York pizza; Bagels; Hot dogs
+  Subway; Skyscrapers; Skyline; Brooklyn Bridge; Brooklyn; Manhattan; Queens; Bronx; Staten Island; Wall Street; Stock exchange; One World Trade Center
+  9/11; Twin Towers; Rockefeller Center; Christmas tree; Ice skating; Macy's; Thanksgiving parade; New Year's ball drop; Madison Square Garden
+  Yankees; Mets; Knicks; Rangers; Giants; Jets; Fifth Avenue; Shopping; Tiffany's; Museums; The Met; MoMA; Guggenheim; Chrysler Building
+  Flatiron Building; Grand Central; Penn Station; Harlem; Chinatown; Little Italy; SoHo; Greenwich Village; Coney Island; Fashion; Traffic
+  Crowds; Pigeons; Rats; Sirens; Honking; Bodegas; Delis; Cheesecake; Pretzels; Big Apple; City that never sleeps; Friends; Seinfeld; Sex and the City; Spider-Man
+paris
+  Eiffel Tower; Louvre Museum; Arc de Triomphe; Notre-Dame Cathedral; Mona Lisa; Seine River; Sidewalk cafes; Champs-Elysees; Croissants
+  Street artists; Painters; Montmartre; Sacre-Coeur; Moulin Rouge; Musee d'Orsay; Pompidou Center; Glass pyramid; Versailles; Latin Quarter
+  Luxembourg Gardens; Tuileries; Bridges; Pont Neuf; Love lock bridge; Love locks; Boat tours; Bateaux Mouches; Metro; Baguettes; Bakeries
+  Patisseries; Macarons; Ladurée; Crepes; Wine; Cheese shops; Fashion; Designer stores; Chanel; Galeries Lafayette; Lovers; Couples kissing
+  Tourists; Pickpockets; Scooters; Bicycles; Fancy dogs; Mimes; Accordion players; Berets; Catacombs; Skulls; Pere Lachaise; Opera Garnier; Disneyland Paris
+vegas
+  Casino; Slots; Slot machine; Bright lights; Neon signs; Elvis impersonators; Elvis; Shows; Magic shows; Cirque du Soleil; Hotels; Resorts
+  Chapels; Wedding chapel; Drive-thru wedding; Gamblers; Gambling; Blackjack; Poker; Roulette; Craps; Showgirls; Buffets; Bellagio fountains
+  Fountains; The Strip; Fremont Street; Caesars Palace; Venetian; Gondolas; Eiffel Tower replica; Paris Las Vegas; New York New York; Luxor
+  Pyramid; Sphinx; MGM Grand; Stratosphere; Sphere; High Roller; Mirage volcano; Pools; Pool parties; Nightclubs; Bachelor parties; Bachelorette parties
+  Drinks; Yard-long drinks; Comedy shows; Concerts; Residencies; Celine Dion; Penn and Teller; Boxing; Raiders; Golden Knights; Desert heat
+  Hangover; The Hangover; Ocean's Eleven; Mob museum; Hoover Dam; Grand Canyon tours; Red Rock Canyon; Tourists; Pawn shops; Tattoo parlors; Money
+arctic
+  Polar bear; Snow and ice; Sea ice; Ice floes; Glaciers; Aurora borealis; Northern lights; Seal; Walrus; Iceberg; Whale; Beluga whales; Narwhals
+  Bowhead whale; Orca; Igloo; Inuit; Arctic fox; Arctic hare; Arctic wolf; Caribou; Reindeer; Musk ox; Lemmings; Snowy owl; Puffins; Gulls
+  Terns; Arctic char; Midnight sun; 24-hour daylight; Darkness; Polar night; Tundra; Permafrost; Ice breaker ship; Cruise ship; Kayaks
+  Sled dogs; Dog sleds; Huskies; Snowmobiles; Researchers; Scientists; North Pole; Santa's workshop; Santa; Svalbard; Greenland; Alaska
+  Iceland; Canada; Russia; Fishermen; Fishing boats; Oil rigs; Parkas; Mittens; Fur hats; Frostbite; Blizzards; Fog; Mountains; Fjords
+desertthing
+  Sand dunes; Cacti; Saguaro; Camel; Rattlesnakes; Snakes; Hot sun; Heat waves; Lizards; Gila monster; Scorpions; Tumbleweeds; Oasis
+  Mirage; Rocks; Mesas; Buttes; Canyons; Vultures; Buzzards; Coyotes; Roadrunners; Jackrabbits; Kangaroo rats; Fennec fox; Meerkats; Spiders
+  Tarantulas; Bones; Skulls; Cow skull; Dry riverbed; Cracked earth; Dust; Sandstorms; Dust devils; Joshua trees; Yucca; Agave; Sagebrush
+  Palm trees; Date palms; Nomads; Bedouins; Tents; Caravans; Pyramids; Ruins; Ghost towns; Abandoned cars; Highways; Gas station; Motel
+  Cowboys; Horses; Wild horses; Burros; Sunsets; Stars; Milky Way; Cold nights; Heat; Lost travelers; Water bottles; Sunburn; Sahara; Death Valley; Las Vegas
+jungle
+  Monkey; Apes; Chimpanzees; Orangutans; Gorillas; Tall trees; Rainforest trees; Canopy; Vines; Lianas; Snakes; Anacondas; Boa constrictors
+  Pythons; Tigers; Jaguars; Leopards; Panthers; Parrots; Macaws; Toucans; Birds of paradise; Hummingbirds; Frogs; Poison dart frogs
+  Tree frogs; Bugs; Insects; Mosquitoes; Ants; Leafcutter ants; Spiders; Tarantulas; Butterflies; Beetles; Waterfall; Gorilla; River
+  Amazon River; Rivers; Mud; Swamp; Crocodiles; Alligators; Caimans; Piranhas; Exotic flowers; Orchids; Ferns; Moss; Mushrooms; Bananas
+  Mangoes; Coconuts; Sloths; Elephants; Tapirs; Capybaras; Lemurs; Chameleons; Lizards; Explorers; Tarzan; Mowgli; Baloo; Ruins; Temples; Humidity; Rain
+underwater
+  Fishes; Reef fish; Tropical fish; Clownfish; Angelfish; Parrotfish; Tang; Coral reef; Coral; Shark; Reef shark; Whale shark; Nurse shark
+  Hammerhead; Sea turtles; Turtles; Jellyfish; Dolphins; Octopuses; Squid; Starfish; Sea star; Seaweed; Kelp; Kelp forest; Shipwrecks
+  Eels; Moray eel; Stingrays; Manta rays; Seahorses; Sea urchins; Sea cucumbers; Sea anemones; Crabs; Lobsters; Shrimp; Barracuda; Grouper
+  Lionfish; Pufferfish; Triggerfish; Butterflyfish; Schools of fish; Sardines; Seals; Sea lions; Whales; Humpback whale; Manatee; Sand; Rocks
+  Caves; Bubbles; Divers; Other divers; Dive buddy; Scuba gear; Oxygen tanks; Fins; Mask; Treasure; Anchors; Plastic; Trash; Sunken ship; Bioluminescence
+mountaintop
+  Snowcaps; Snow; Ice; Glacier; View; Breathtaking view; Clouds; Sea of clouds; Fog; Rocks; Boulders; Flag; Summit marker; Trees; Pine trees
+  Mountain goats; Bighorn sheep; Eagles; Hawks; Climbers; Hikers; Mountaineers; Sherpas; Sky; Sunrise; Sunset; Stars; Cabin; Hut; Ski lift
+  Gondola; Chair lift; Skiers; Snowboarders; Ski lodge; Restaurant; Observatory; Telescope; Radio tower; Antenna; Cell tower; Weather station
+  Cross; Prayer flags; Temple; Monastery; Monk; Cairns; Trail; Valleys below; Lakes; Rivers; Other mountains; Mountain range; Wind; Cold
+  Thin air; Altitude sickness; Oxygen masks; Tents; Base camp; Selfies; Camera; Paragliders; Hang gliders; Snow leopard; Yeti; Moon
+farmersmarket
+  Fresh vegetables; Fresh fruit; Local honey; Bouquets; Fresh flowers; Farm eggs; Fresh bread; Sourdough; Jams; Jellies; Preserves; Local cheese
+  Heirloom tomatoes; Sweet corn; Strawberries; Blueberries; Peaches; Apples; Pears; Plums; Cherries; Watermelon; Cantaloupe; Lettuce; Kale
+  Spinach; Carrots; Potatoes; Onions; Garlic; Peppers; Squash; Zucchini; Pumpkins; Cucumbers; Beans; Herbs; Basil; Mushrooms; Microgreens
+  Sprouts; Maple syrup; Apple cider; Kombucha; Coffee; Lemonade; Kettle corn; Baked goods; Pies; Cookies; Muffins; Donuts; Pastries
+  Tamales; Empanadas; Pupusas; Crepes; Meat; Grass-fed beef; Sausage; Chicken; Fish; Salsa; Hot sauce; Pickles; Soap; Candles; Crafts; Plants; Seedlings
+dollarstore
+  Candy bars; Party supplies; Party decorations; Cleaning products; Cards; Greeting cards; Snack food; Chips; Toys; Party balloons; Gift bags
+  Gift wrap; Tissue paper; Bows; Ribbon; Paper plates; Plastic cups; Napkins; Plastic forks; Tupperware; Storage bins; Baskets; Picture frames
+  Candles; Batteries; Phone chargers; Cables; Earbuds; Reading glasses; Sunglasses; Makeup; Nail polish; Hair ties; Brushes; Toothbrush
+  Toothpaste; Shampoo; Soap; Lotion; Deodorant; Razors; Band-aids; Medicine; Vitamins; Pregnancy tests; Sponges; Dish soap; Trash bags
+  Paper towels; Toilet paper; Kitchen gadgets; Utensils; Mugs; Glasses; Notebooks; Pens; Markers; Crayons; Glue; Craft supplies; Seasonal decor
+  Halloween decorations; Christmas decorations; Easter baskets; Valentine's candy; Pet toys; Dog treats; Garden supplies; Seeds; Pool toys; Sidewalk chalk; Bubbles
+pharmacy
+  Meds; Prescription; Pain relievers; Bandages; Vitamin; Supplements; Toothbrush; Floss; Mouthwash; Shampoo and conditioner; Body wash; Soap
+  Lotion; Makeup; Nail polish; Candy; Chocolate; Cough drops; Cough syrup; Cold medicine; Flu medicine; Allergy medicine; Sunscreen; Aloe
+  Deodorant; Razors; Shaving cream; Tampons; Pads; Condoms; Pregnancy test; Birth control; Plan B; Diapers; Baby formula; Baby wipes
+  Thermometer; Heating pad; Ice pack; Ear plugs; Eye drops; Reading glasses; Contact solution; Hair dye; Hair spray; Snacks; Soda; Water
+  Greeting cards; Gift cards; Magazines; Batteries; Phone charger; Photo prints; Flu shot; Vaccines; Covid test; Blood pressure check
+  Antacids; Tums; Laxatives; Hemorrhoid cream; Antibiotic ointment; Hydrogen peroxide; Rubbing alcohol; Cotton balls; Q-tips; Toilet paper; Milk
+hardware
+  Hand tools; Power tools; Drill; Saw; Screwdriver; Wrench; Pliers; Hammers; Nail; Screw; Nuts and bolts; Washers; Anchors; Hooks
+  Paint brushes; Rollers; Paint cans; Primer; Stain; Varnish; Sandpaper; Caulk; Spackle; Drywall; Lumber; Plywood; Two-by-fours; Pipes
+  PVC pipe; Fittings; Plumbing supplies; Faucets; Toilets; Toilet parts; Flapper; Plunger; Light bulb; Light fixtures; Light switches
+  Outlets; Wire; Extension cords; Batteries; Flashlights; Duct tape; Electrical tape; Super glue; Wood glue; Rope; Chain; Locks; Padlocks
+  Key copies; Keys made; Door knobs; Hinges; Ladders; Buckets; Gloves; Safety glasses; Tape measure; Level; Toolbox; Shop vac; Grill
+  Charcoal; Propane; Fertilizer; Mulch; Soil; Seeds; Plants; Garden hose; Shovels; Rakes; Lawn mower; Weed killer; Ice melt; Salt; Air filters; Popcorn
+gasstation
+  Gasoline; Diesel; Fuel; Snack; Soda; Energy drinks; Red Bull; Monster; Bottled water; Candy bar; Coffee; Lottery ticket; Scratch-off tickets
+  Potato chips; Bag of ice; Hot dog; Roller grill; Taquitos; Gum; Mints; Beef jerky; Sunflower seeds; Nuts; Donuts; Pastries; Honey bun
+  Breakfast sandwich; Pizza; Burrito; Fountain drink; Slushie; Slurpee; ICEE; Big Gulp; Beer; Wine; Cigarettes; Cigars; Vapes; Lighters
+  Chewing tobacco; Motor oil; Windshield fluid; Antifreeze; Air for tires; Car wash; Maps; Phone charger; Sunglasses; Hats; Souvenirs
+  Ice cream; Popsicles; Milk; Bread; Eggs; Toilet paper; Aspirin; Condoms; Snacks for the road; Fried chicken; Buc-ee's brisket; Kolaches; Pickles
+airportbuy
+  Food; Coffee drinks; Starbucks; Water bottle; Bottled water; Snacks; Chips; Candy; Gum; Mints; Magazines; Newspaper; Books; Paperbacks
+  Souvenirs; T-shirts; Keychains; Magnets; Neck pillows; Travel pillow; Headphones; Earbuds; Phone charger; Chargers; Adapter; Batteries
+  Sandwich; Salad; Pizza; Burger; Fast food; Sushi; Beer; Wine; Cocktails; Drinks at the bar; Duty-free; Perfume; Cologne; Liquor; Cigarettes
+  Chocolate; Toblerone; Makeup; Sunglasses; Jewelry; Watches; Luggage; Toiletries; Toothpaste; Hand sanitizer; Masks; Medicine; Tylenol
+  Gifts; Toys; Stuffed animals; Flowers; Wifi; Lounge pass; Seat upgrade; Massage; Spa; Shoe shine; Cinnabon; Auntie Anne's pretzels; Pretzel
+museum
+  Painting; Art; Artwork; Sculptures; Statues; Dinosaur skeletons; Dinosaurs; T-Rex skeleton; Bones; Mummies; Sarcophagus; Artifacts
+  Fossils; Exhibits; Displays; Glass cases; Tour guides; Docents; Gift shop; Armor; Suits of armor; Swords; Weapons; Pottery; Vases
+  Jewelry; Gems; Hope Diamond; Crystals; Minerals; Meteorites; Moon rocks; Space shuttle; Airplanes; Rockets; Cars; Trains; Ships
+  Historical documents; Declaration of Independence; Maps; Photographs; Old photos; Costumes; Clothing; Tapestries; Coins; Stamps
+  Stuffed animals; Taxidermy; Animal dioramas; Whale skeleton; Blue whale model; Planetarium; Interactive exhibits; Kids; School groups
+  Security guards; Velvet ropes; Do not touch signs; Benches; Audio guides; Maps; Tickets; Cafe; Mona Lisa; Van Gogh; Picasso; Statues of Greek gods
+church
+  Pew; Crosses; Crucifix; Bibles; Altars; Priests; Pastor; Minister; Preacher; Stained glass windows; Candle; Votive candles; Choirs; Pipe organ
+  Organ; Hymnals; Hymn books; Statue; Statues of saints; Collection plate; Offering; Pulpit; Lectern; Podium; Steeple; Bell; Bell tower
+  Holy water; Baptismal font; Communion; Wine; Bread; Wafers; Chalice; Confessional; Kneelers; Rosary; Prayer books; Flowers; Paintings
+  Icons; Jesus; Mary; Angels; Saints; Congregation; Worshippers; Families; Weddings; Funerals; Baptisms; Ushers; Deacons; Nuns; Monks
+  Robes; Vestments; Incense; Microphone; Projector screen; Band; Drums; Guitar; Bulletin; Sunday school; Nursery; Coffee hour; Donuts; Parking lot
+castlething
+  Kings; Queens; Princes; Princesses; Thrones; Knight; Knights in armor; Moats; Tower; Turrets; Drawbridges; Dungeons; Suits of armor
+  Crowns; Dragons; Sword; Banners; Flags; Coats of arms; Shields; Lances; Catapults; Cannons; Battlements; Walls; Gates; Portcullis
+  Courtyard; Great hall; Banquet hall; Feast; Long tables; Chandeliers; Candles; Torches; Tapestries; Fireplaces; Spiral staircases
+  Secret passages; Hidden doors; Ghosts; Jester; Court jester; Servants; Maids; Cooks; Guards; Archers; Arrow slits; Horses; Stables
+  Wizard; Magician; Royal court; Chapel; Library; Bedchambers; Four-poster beds; Chests; Treasure; Gold; Jewels; Portraits; Tourists; Gift shop; Gardens
+spaceship
+  Astronaut; Captain; Crew; Pilot; Control panel; Buttons; Switches; Levers; Screens; Monitors; Window; Porthole; Alien; Spacesuits
+  Helmets; Computer; AI; Robots; Droids; Stars; Planets; Earth view; Seats; Cockpit; Bunks; Sleeping pods; Cryosleep; Food pouches
+  Space food; Water; Oxygen tanks; Air locks; Airlock; Hatch; Docking port; Engines; Thrusters; Fuel; Solar panels; Antenna; Radio; Laser guns
+  Lasers; Blasters; Shields; Warp drive; Hyperdrive; Teleporter; Escape pod; Lab; Experiments; Plants; Greenhouse; Treadmill; Exercise bike
+  Toilet; Space toilet; Floating objects; Zero gravity; Velcro; Straps; Tools; Wires; Map; Star charts; Navigation; Captain's chair; Bridge; Red alert lights
+classtrip
+  Zoo trip; Museums; Art museum; Science museum; History museum; Natural history museum; Children's museum; Aquariums; Farm trip; Pumpkin patch
+  Apple orchard; Science centers; Planetariums; Observatory; Fire station; Police station; Parks; National park; State park; Nature center
+  Theater; Play; Ballet; Symphony; Concert; Factory tour; Chocolate factory; Cereal factory; Libraries; Bakery; Post office; Bank; City hall
+  State capitol; Capitol building; Washington DC; White House; Smithsonian; Historic sites; Battlefield; Gettysburg; Colonial Williamsburg
+  Monuments; Memorials; Cemetery; Courthouse; Newspaper office; TV station; Radio station; Hospital; Dentist; Grocery store; Restaurant
+  Pizza place; Bowling alley; Skating rink; Amusement park; Six Flags; Water park; Camp; Outdoor education camp; Beach; Lake; River; Caves; Botanical garden; College campus
+datespot
+  Restaurants; Fancy restaurant; Dinner; Movie theater; Movies; Parks; Beaches; Coffee shops; Cafe; Bars; Wine bar; Brewery; Mini-golf; Bowling
+  Museums; Art gallery; Concerts; Zoos; Ice skating rink; Roller skating; Arcade; Amusement park; Carnival; Fair; Aquarium; Botanical garden
+  Hiking trail; Picnic; Lake; Boat ride; Rooftop bar; Comedy club; Theater; Show; Karaoke; Dance club; Escape room; Cooking class; Wine tasting
+  Pottery class; Paint and sip; Farmers market; Food trucks; Ice cream shop; Dessert place; Bakery; Bookstore; Library; Drive-in movie
+  Stargazing; Lookout point; Scenic overlook; Go-karts; Trampoline park; Axe throwing; Topgolf; Batting cages; Sporting event; Ball game; Mall; Home
+kidsparty
+  Their house; Backyard; Parks; Playground; Bowling alley; Trampoline park; Sky Zone; Chuck E. Cheese; Pizza restaurant; Skating rink
+  Roller rink; Ice rink; Swimming pool; Pool; McDonald's PlayPlace; Build-A-Bear; Bounce house; Inflatable park; Indoor playground; Gymnastics gym
+  Arcade; Laser tag; Dave & Buster's; Movie theater; Zoo; Aquarium; Farm; Petting zoo; Museum; Children's museum; Science center; Beach
+  Lake; Mini golf; Go-karts; Escape room; Climbing gym; Rock climbing; Ninja gym; Dance studio; Art studio; Pottery studio; Cooking class
+  Bakery; Tea party; Spa; Nail salon; Sleepover; Hotel; Disney World; Theme park; Water park; Community center; Church hall; School; Classroom; Grandma's house
+wherekeys
+  Under the mat; Doormat; Under a rock; Fake rock; Flower pot; Planter; Mailbox; Door frame; Above the doorframe; Neighbor; Neighbor's house
+  Garden gnome; Under a gnome; Lockbox; Key safe; Combination lock box; Under the porch; Porch light; Light fixture; Bird house; Bird feeder
+  Grill; Garage; Shed; Behind a shutter; Gutter; Downspout; Hose reel; Woodpile; Trash can; Recycling bin; Bush; Shrub; Tree; Tree hollow
+  Fence post; Patio furniture; Under a chair; Statue; Wreath; Window sill; Doghouse; Car; Magnetic key box; Wheel well; Bumper; Friend
+  Family member; Grandma; Parents; Wallet; Purse; Desk at work; Office; Shoe; Pocket; Freezer; Fake sprinkler head; Sprinkler; Hollow rock
+hideout
+  Closets; Under beds; Behind the sofa; Behind the couch cushions; Behind doors; Bathtub; Shower curtain; Trees; Under tables; Behind curtains
+  Curtains; Laundry basket; Hamper; Cabinet; Cupboard; Under the sink; Pantry; Wardrobe; Dresser; Toy box; Toy chest; Box; Cardboard box
+  Garage; Shed; Basement; Attic; Crawl space; Under the stairs; Behind the stairs; Car; Trunk; Bushes; Hedge; Treehouse; Playhouse; Fort
+  Under blankets; Under covers; Pile of stuffed animals; Pile of laundry; Behind a chair; Under a desk; Behind the TV; Dog house; Barn
+  Woodpile; Corn field; Up a tree; Slide; Tunnel; Behind a car; Suitcase; Bean bag; Pillow pile; Plain sight
+vacationspot
+  The beach; Beaches; Florida; Miami; Panama City Beach; Daytona Beach; Fort Lauderdale; Key West; Clearwater; South Padre Island; Gulf Shores
+  Myrtle Beach; Outer Banks; Cancun; Cabo; Puerto Vallarta; Mexico; Bahamas; Jamaica; Punta Cana; Puerto Rico; Caribbean; Cruise ship
+  Cruises; Home; Visit family; Las Vegas; Vegas; Disney World; Disneyland; Orlando; Universal Studios; Camping; Skiing; Ski resort; Colorado
+  Aspen; Utah; Mountains; Lake; Lake Havasu; New York City; Washington DC; Chicago; Nashville; New Orleans; Austin; San Diego; Los Angeles
+  Hawaii; Europe; Paris; London; Spain; Barcelona; Italy; Greece; Ireland; Iceland; Costa Rica; Japan; Road trip; Grandma's house; Volunteer trip
+sweatyplace
+  Deserts; Sahara; Sauna; Steam room; Equator; The sun; Kitchens; Florida; Arizona; Phoenix; Africa; Ovens; Death Valley; Jungles; Rainforest
+  Volcanoes; Mexico; Texas; Houston; Las Vegas; Dubai; Middle East; Saudi Arabia; Qatar; India; Thailand; Bangkok; Singapore; Brazil
+  Caribbean; Hawaii; Australia; Outback; Tropics; Hell; Underworld; Mercury; Venus; Core of the earth; Lava; Fire; Furnace; Boiler room
+  Foundry; Steel mill; Bakery; Pizza oven; Laundromat; Greenhouse; Hot tub; Car in summer; Attic; Gym; Locker room; Hot yoga studio
+  Bikram studio; Tanning bed; Sun deck; Beach; Sidewalk; Stadium in summer; Subway platform; Mail truck; Kiln; Forge; Blacksmith shop; Engine room; Summer camp
+coldplace
+  Antarctica; South Pole; North Pole; Arctic; Alaska; Freezer; Siberia; Canada; Iceland; Greenland; Russia; Mountains; Refrigerator; Fridge
+  Mount Everest; Himalayas; Alps; Norway; Finland; Sweden; Lapland; Mongolia; Minnesota; North Dakota; Michigan; Chicago; Yukon; Nunavut
+  Svalbard; Yakutsk; Oymyakon; Fairbanks; Anchorage; Glacier; Ice cave; Igloo; Ice hotel; Ice rink; Hockey arena; Walk-in freezer
+  Meat locker; Cooler; Ice box; Ice chest; Outer space; Space; Pluto; Neptune; Uranus; Moon; Mars; Bottom of the ocean; Deep sea; Lake in winter
+  Ski slopes; Ski resort; Tundra; Office; Office AC; Movie theater; Grocery store; Frozen aisle; Hospital; Operating room; Morgue; Basement; Cave
+quietplace
+  Libraries; Churches; Hospitals; Movie theaters; Classrooms; Funerals; Museums; During a test; Exam room; Courtroom; Courthouse; Nurseries
+  Spas; Temple; Synagogue; Mosque; Chapel; Monastery; Meditation room; Yoga class; Study hall; Reading room; Doctor's office; Waiting room
+  Hospital room; ICU; Nursing home; Cemetery; Graveyard; Memorial; Golf course; Tennis match; Concert hall; Opera; Theater; Play; Recital
+  Ballet; Wedding ceremony; Baby's room; Bedroom at night; Nap time; Office; Meeting; Board room; Recording studio; Radio station; Train quiet car
+  Airplane at night; Hotel hallway; Hunting blind; Bird watching; Fishing; Stakeout; Hide and seek; Surprise party; Planetarium; Lecture; Interview
+dirtyplace
+  Bathrooms; Public restroom; Kitchen sink; Teenager's room; Kids' room; Dorm room; Garages; Subway station; Gas station restroom; Porta potty
+  Cars; Back seat; Dumps; Landfill; Junkyard; Basements; Locker rooms; Gym; Barn; Pig pen; Pigsty; Chicken coop; Stable; Zoo; Kennel
+  Sewer; Alley; Dumpster; Trash can; Garbage truck; Bus station; Train station; Airport bathroom; Restaurant kitchen; Fast food restaurant
+  Bars; Nightclub floor; Frat house; Movie theater floor; Stadium; Concert venue; Festival; Construction site; Mechanic shop; Coal mine
+  Factory; Daycare; Playground; Sandbox; Beach after a holiday; Streets; City streets; New York City; Under the couch; Under the bed; Keyboard; Phone screen
+celebrity
+  Beyonce; Madonna; Cher; Adele; Rihanna; Prince; Elvis; Oprah; Shakira; Pitbull; Drake; Pele; Sting; Bono; Usher; Seal; Lizzo; Zendaya
+  Eminem; Moby; Enya; Sade; Bjork; Brandy; Monica; Aaliyah; Ciara; Ashanti; Kesha; Halsey; Lorde; Sia; Pink; Akon; Nelly; Ludacris; Liberace
+  Twiggy; Iman; Fabio; Banksy; Houdini; Michelangelo; Raphael; Donatello; Rembrandt; Plato; Socrates; Aristotle; Homer; Napoleon
+  Cleopatra; Moses; Jesus; Buddha; Ronaldinho; Neymar; Kaka; Ronaldo; Mr. T; Slash; Flea; Dido; Jewel; Selena; Tiffany
+  Rihanna; Ne-Yo; Coolio; Shaggy; Sisqo; Nas; Common; Future; Tyga; Doja Cat; Lil Nas X; SZA; Bad Bunny; Maluma; Anitta; Rosalia; Kanye =ye
+  Snooki; Twiggy; Zola; Mr. Beast; Ninja; Pokimane; Charo; Fergie; Morrissey; Lulu; Yanni; Avicii; Tiesto; Marshmello; Skrillex
+presidentface
+  Money; Dollar bills; One-dollar bill; Five-dollar bill; Twenty-dollar bill; Hundred dollar bill; Coins; Penny; Nickel; Dime; Quarter
+  Half dollar; Dollar coin; Mount Rushmore; Stamps; Postage stamps; Posters; Campaign posters; T-shirts; Campaign buttons; Pins; Yard signs
+  Bumper stickers; Statues; Busts; Lincoln Memorial; Monuments; Books; Biographies; History books; Textbooks; Magazines; Time magazine
+  Newspapers; Portraits; Paintings; White House; Museum; Mugs; Hats; Masks; Halloween masks; Bobbleheads; Action figures; Dolls; Trading cards
+  Playing cards; Coffee mugs; Cookies; Cakes; Murals; Billboards; TV; News; Memes; Flags; Banners; Commemorative plates; Coins collection; Mint
+ateendream
+  Driving; Get a license; Driver's license; Get a car; Move out; Leave home; Graduate; Graduation; Vote; Dating; Go on dates; Drink; Turn 21
+  Turn 18; Turn 16; Go to college; College; Get a job; Make money; Stay out late; No curfew; Be an adult; Be independent; Freedom; Travel
+  Go on spring break; Prom; Homecoming; Get a tattoo; Get piercings; Dye hair; Buy their own stuff; Get an apartment; Own place; Live alone
+  Get married; Have kids; Party; Go to parties; Go to clubs; Go to concerts; Rated R movies; Buy lottery tickets; Gamble; Smoke; Vape
+  Get a phone; Social media; Have a boyfriend; Have a girlfriend; First kiss; Fall in love; Sleep in; Summer break; Be famous; Become an influencer
+oldcar
+  Tow truck; Call AAA; Roadside assistance; Call for help; Call friends; Call family; Call dad; Call mom; Call a mechanic; Pop the hood
+  Look under the hood; Turn on hazard lights; Hazards; Put out flares; Put out a triangle; Pull over; Push the car; Walk to a gas station
+  Walk; Hitchhike; Cry; Kick the tires; Curse; Yell; Panic; Pray; Jump start; Jumper cables; Change the tire; Put on the spare; Fix it
+  Wait; Sit and wait; Get out of the car; Flag someone down; Call 911; Call police; Call Uber; Call a cab; Google it; Look up YouTube videos
+  Check the oil; Add water; Add coolant; Let it cool down; Try to restart; Bang on it; Leave it; Abandon it; Sell it; Buy a new car; Junk it; Call insurance
+firstaid
+  Bandaids; Bandages; Adhesive bandages; Gauze pads; Medical tape; Antiseptic wipes; Alcohol pads; Scissors; Tweezer; Gloves; Latex gloves
+  Ibuprofen; Aspirin; Tylenol; Antibiotic ointment; Neosporin; Cotton balls; Cotton swabs; Elastic bandage; Ace bandage; Instant cold pack
+  Ice pack; Thermometer; Hydrocortisone; Burn cream; Burn gel; Calamine lotion; Antihistamine; Benadryl; Eye wash; Saline; Butterfly bandages
+  Steri-strips; Splint; Sling; Triangular bandage; Safety pins; CPR mask; Face shield; Emergency blanket; Whistle; Flashlight; Hand sanitizer
+  Instructions; First aid manual; Moleskin; Blister pads; Sting relief; Snake bite kit; Tourniquet; EpiPen; Hydrogen peroxide; Iodine; Pill organizer
+broken
+  Glasses; Wine glass; Dish; Plates; Cell phone; Phone screen; Mirrors; Windows; Vases; Bones; Arm; Leg; Wrist; Lamps; Remote control
+  Television; TV; Toys; Promises; Fingernail; Nails; Mugs; Coffee mug; Bowl; Cup; Picture frame; Glasses frames; Sunglasses; Watch
+  Laptop; Computer; Tablet; Keyboard; Headphones; Charger; Chair; Bed; Table; Door handle; Toilet seat; Car mirror; Headlight; Taillight
+  Eggs; Cookie; Crayon; Pencil; Pencil tip; Shoelace; Zipper; Necklace; Bracelet; Earring; Ornament; Christmas ornaments; Figurine; Hearts
+  Records; Rules; Silence; Tooth; Teeth; Heirloom; Grandma's china; Light bulb; Jar; Bottle; Ceramic; Pottery; Snow globe; Guitar string; Hearts
+tobring
+  Diaper; Diaper cake; Gifts; Present; Onesies; Baby outfits; Baby clothing; Cards; Blankets; Swaddles; Strollers; Car seat; Toy; Stuffed animal
+  Teddy bear; Baby bottles; Wipes; Diaper cream; Food; Dish; Snacks; Dessert; Cupcakes; Board books; Children's books; Pacifiers; Bibs
+  Burp cloths; Baby lotion; Baby shampoo; Baby bath; Baby monitor; Bouncer; Baby carrier; Diaper bag; High chair; Crib sheets; Mobile
+  Rattle; Teether; Socks; Booties; Hats; Mittens; Gift card; Money; Cash; Savings bond; Flowers; Balloons; Wrapping paper; Gift bag
+  Baby book; Picture frame; Keepsake; Handmade quilt; Knitted blanket; Advice; Games; Prizes; Mom's gift; Spa voucher; Meal train; Wine for mom; Smile
+firstdayschool
+  Back pack; Book bag; Pencil; Pencil case; Lunchbox; Lunch; Lunch money; Notebooks; Spiral notebook; Composition book; Water bottles; Folders
+  Binders; Glue sticks; Crayons; Markers; Colored pencils; Scissors; Ruler; Eraser; Sharpener; Highlighters; Pens; Calculator; Planner
+  Tissues; Hand sanitizer; Paper towels; Wipes; Supply list; School supplies; Laptop; Chromebook; Tablet; Headphones; Phone; Snack
+  Nervousness; Butterflies; Excitement; Smile; New clothes; New outfit; New shoes; Sneakers; Jacket; Name tag; ID; Bus pass; Locker combo
+  Forms; Permission slips; Paperwork; Teacher gift; Apple for the teacher; Teddy bear; Comfort item; Note from mom; Lunch note; Good attitude
+winterstorm
+  Stay indoors; Stay in; Shovel; Shoveling; Snow blowing; Hot chocolate; Hot cocoa; Coffee; Tea; Soup; Make soup; Chili; Cook comfort food
+  Bake; Bake cookies; Movies; Watch movies; Netflix; TV; Fire; Fireplace; Build a fire; Sleep; Nap; Sleep in; Read a book; Board games
+  Puzzles; Card games; Play in the snow; Build a snowman; Snowball fight; Snow angels; Sledding; Snow fort; Cuddle; Snuggle under blankets
+  Bundle up; Wear layers; Check the weather; Watch the news; Charge phones; Flashlights; Candles; Stock up; Buy bread and milk; Grocery run
+  Work from home; Remote school; Snow day; Skip school; Play video games; Clean house; Do laundry; Knit; Craft; Drink wine; Call family
+  Check on neighbors; Salt the driveway; Scrape the car; Warm up the car; Stay off the roads; Lose power; Run the generator; Keep faucets dripping
+thanksgivingside
+  Dressing; Mashed potatoes and gravy; Turkey gravy; Sweet potato casserole; Candied yams; Yams; Green bean casserole; Green beans
+  Cranberries; Cranberry relish; Cranberry jelly; Rolls; Dinner rolls; Biscuits; Cornbread; Corn; Creamed corn; Corn pudding; Corn casserole
+  Mac and cheese; Macaroni and cheese; Collard greens; Brussels sprouts; Roasted vegetables; Carrots; Glazed carrots; Squash; Butternut squash
+  Peas; Salad; Waldorf salad; Jello salad; Ambrosia; Deviled eggs; Ham; Spiral ham; Roast beef; Prime rib; Lasagna; Pasta; Rice
+  Wild rice; Dirty rice; Oyster stuffing; Sausage stuffing; Pumpkin pie; Pecan pie; Apple pie; Sweet potato pie; Cheesecake; Cobbler
+  Pie; Whipped cream; Relish tray; Olives; Pickles; Cheese platter; Soup; Pumpkin soup; Cider; Wine; Tamales; Pierogi; Kugel; Rice and beans
+restroom
+  Toilets; Sinks; Hand soap; Soap dispenser; Paper towel dispenser; Hand dryers; Air dryer; Toilet paper rolls; Mirrors; Trash cans; Stall
+  Stall doors; Urinals; Toilet seat covers; Seat covers; Changing table; Baby changing station; Tampon machine; Sanitary napkin disposal
+  Feminine hygiene bin; Air freshener; Graffiti; Writing on the walls; Wet floor; Puddles; Paper on the floor; Smell; Bad smell; Lock
+  Broken lock; Hooks; Coat hook; Purse hook; Hand sanitizer; Automatic faucet; Automatic flush; Motion sensor; Lights; Fan; Vent; Signs
+  Wash hands sign; Employees must wash hands; Out of order sign; Cleaning schedule; Janitor; Mop bucket; Line; People; Gap in the stall door; Cell phone; Cockroach

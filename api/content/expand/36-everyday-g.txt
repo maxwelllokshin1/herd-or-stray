@@ -1,0 +1,464 @@
+# Everyday questions, batch G.
+cuteanimal
+  Puppies; Kittens; Pandas; Rabbits; Bunnies; Koalas; Penguins; Hamsters; Otters; Sea otter; Red pandas; Seal pup; Sloths; Foxes; Fennec fox
+  Hedgehogs; Lambs; Baby goats; Goats; Ducklings; Chicks; Piglets; Calves; Fawn; Deer; Baby elephant; Elephants; Giraffes; Quokka; Axolotl
+  Chinchilla; Guinea pigs; Ferret; Squirrel; Chipmunk; Raccoon; Kangaroo; Joey; Wallaby; Sugar glider; Pygmy marmoset; Tarsier; Slow loris
+  Lemur; Capybara; Alpaca; Llama; Pony; Foal; Mini horse; Corgi; Golden retriever; Pomeranian; Pug; Dachshund; Husky puppy; Shiba Inu
+  Ragdoll cat; Munchkin cat; Bear cub; Polar bear cub; Lion cub; Tiger cub; Owl; Baby owl; Parrot; Budgie; Hummingbird; Puffin; Dolphin
+  Beluga whale; Manatee; Harbor seal; Panda cub; Snow leopard; Arctic fox; Wombat; Pika; Dormouse; Mouse; Gerbil; Hippo baby; Moo Deng; Clownfish
+slowanimal
+  Turtles; Tortoise; Giant tortoise; Galapagos tortoise; Box turtle; Sloths; Three-toed sloth; Snails; Garden snail; Slugs; Koalas; Sea star
+  Manatees; Dugong; Caterpillars; Inchworm; Earthworm; Worms; Seahorses; Sea horse; Elephants; Hippos; Jellyfish; Sea anemone; Coral; Sponge
+  Sea cucumber; Sea urchin; Clam; Oyster; Mussel; Barnacle; Slow loris; Loris; Gila monster; Chameleon; Salamander; Newt; Axolotl; Banana slug
+  Porcupine; Armadillo; Opossum; Hedgehog; Skunk; Beaver; Panda; Cow; Pig; Sheep; Walrus; Seal on land; Penguin on land; Dwarf seahorse
+  Greenland shark; Sunfish; Ocean sunfish; Mola mola; Puffer fish; Flounder; Moth; Tardigrade; Water bear; Aphid; Tick; Mole
+nightanimal
+  Owls; Barn owl; Bats; Fruit bat; Raccoons; Cats; Opossum; Possums; Mice; Rats; Foxes; Wolves; Hedgehogs; Skunks; Fireflies; Lightning bugs
+  Moths; Coyotes; Badgers; Honey badger; Aardvark; Armadillo; Kiwi bird; Kinkajou; Bush baby; Galago; Slow loris; Aye-aye; Tarsier; Lemur
+  Sugar glider; Flying squirrel; Hamster; Gerbil; Chinchilla; Leopard; Lion; Tiger; Jaguar; Hyena; Bobcat; Lynx; Ocelot; Serval; Bears
+  Deer; Moose; Beaver; Porcupine; Frogs; Toads; Crickets; Cicadas; Cockroaches; Mosquitoes; Scorpions; Spiders; Tarantulas; Geckos; Snakes
+  Nightjar; Whip-poor-will; Nighthawk; Night heron; Kakapo; Tasmanian devil; Wombat; Quoll; Bandicoot; Wolf spider; Firefly squid; Vampire bat
+loudanimal
+  Lions; Elephants; Dogs; Roosters; Howler monkeys; Parrots; Donkeys; Whales; Blue whale; Sperm whale; Humpback whale; Wolves; Cows; Peacocks
+  Frogs; Bullfrog; Coqui frog; Hyenas; Geese; Seagulls; Crows; Ravens; Ducks; Turkeys; Chickens; Pigs; Goats; Sheep; Horses; Mules; Sea lions
+  Seals; Elephant seals; Walrus; Gibbons; Chimpanzees; Gorillas; Baboons; Tigers; Jaguars; Leopards; Bears; Coyotes; Foxes; Bobcats; Cats
+  Cicadas; Crickets; Bees; Mosquitoes; Pistol shrimp; Snapping shrimp; Kakapo; Bellbird; Kookaburra; Cockatoo; Macaw; Loon; Owls; Elk
+  Moose; Deer; Hippos; Rhinos; Buffalo; Bison; Kangaroo; Tasmanian devil; Koala; Bird of paradise; Lyrebird; Hornbill; Screamer; Guinea fowl
+sleepanimal
+  Sloths; Cats; Koalas; Bears; Grizzly bear; Black bear; Dogs; Bats; Brown bat; Lions; Opossums; Armadillos; Pandas; Hamsters; Pythons
+  Snakes; Snails; Owls; Tigers; Leopards; Jaguars; House cat; Kittens; Puppies; Lemurs; Dormice; Dormouse; Hedgehogs; Squirrels; Ground squirrel
+  Marmots; Groundhogs; Woodchucks; Chipmunks; Prairie dogs; Bumblebees; Ladybugs; Frogs; Turtles; Tortoise; Lizards; Alligators; Crocodiles
+  Gorillas; Orangutans; Owl monkey; Night monkey; Tree shrew; Platypus; Echidna; Hippos; Sea otters; Seals; Ferrets; Rabbits; Guinea pigs
+  Chinchillas; Pigs; Babies; Teenagers; Grandpa; Bears hibernating; Hibernating animals; Wombats; Capybaras; Walrus; Sea lions; Bulldogs
+wise
+  Owls; Elephants; Turtles; Tortoises; Dolphins; Foxes; Ravens; Crows; Monkeys; Snakes; Serpent; Dragons; Wolves; Eagles; Salmon; Bears; Cats
+  Old owl; Wise old owl; Great horned owl; Snowy owl; Hawk; Falcon; Buffalo; Bison; Coyote; Spider; Anansi; Rabbit; Hare; Tiger; Lion
+  Mufasa; Rafiki; Baboon; Chimpanzee; Orangutan; Gorilla; Ape; Octopus; Whale; Blue whale; Orca; Elk; Deer; Stag; White stag; Horse
+  Unicorn; Phoenix; Griffin; Sphinx; Ibis; Goat; Ram; Ox; Oxen; Cow; Sacred cow; Badger; Beaver; Crab; Frog; Toad; Grasshopper; Ant; Bee
+  Parrot; Kea; Magpie; Peacock; Heron; Crane; Stork; Pelican; Penguin; Koi; Carp; Dog; Grandfather Turtle; Master Oogway; Kaa; Bagheera
+trick
+  Sit down; Sit pretty; Rollover; Shake hands; Paw; Give paw; Stay put; Wait; Fetch the ball; Bring it; Catch; Play dead; Bang; Lay down
+  Down; Speak; Bark; Quiet; Beg; Come here; Recall; Spin around; Twirl; High-five; Jump; Jump through a hoop; Heel; Walk on a leash; Leave it
+  Drop it; Take it; Give; Kiss; Hug; Wave; Bow; Crawl; Back up; Go to bed; Go to your crate; Touch; Target; Find it; Hide and seek; Search
+  Sniff out treats; Open the door; Close the door; Turn off the lights; Ring a bell; Potty bell; Fetch the newspaper; Get the remote; Get a beer
+  Balance a treat; Catch a frisbee; Frisbee; Agility; Weave poles; Ladder climbing; Skateboard; Surf; Dance; Sing; Howl; Sneeze; Shame
+  Cover your eyes; Peekaboo; Weave through legs; Figure eight; Clean up toys; Put toys away; Say your prayers; Limp; Sit up; Stand up; Walk backward
+cartrip
+  Are we there yet; How much longer; How long until we get there; When are we going to get there; Where are we; What state are we in
+  I have to pee; I need to go potty; Can we stop at a bathroom; I have to poop; I'm hungry; I'm starving; Can we get McDonald's; Can we eat
+  Can we stop; Can we stop for food; Can I have a snack; Can I have candy; I'm thirsty; Can I have a drink; I'm bored; There's nothing to do
+  Can I have the iPad; Can I watch a movie; Can I play on your phone; Can I have your phone; Can I pick the music; Can we listen to my song
+  Turn it up; Turn it down; Is it charged; Where's the charger; He's touching me; She's looking at me; Make him stop; It's my turn; Not fair
+  I feel sick; I'm going to throw up; Carsick; I'm cold; I'm hot; Can you open the window; Can I sit in front; Why; What's that; Look a cow
+  Can we play a game; I spy; What's the license plate; Can we go swimming; Is there a pool; Will there be wifi; Where are we sleeping; I'm tired
+newbaby
+  Sleeping; Time; Personal time; Me time; Cash; Savings; Mind; Social life; Friends; Freedom; Spontaneity; Independence; Privacy; Romance
+  Sex life; Intimacy; Date nights; Energy; Weight; Baby weight; Their figure; Their body; Hair loss; Postpartum hair loss; Memory; Brain cells
+  Mom brain; Focus; Concentration; Hobbies; Gym time; Fitness; Shape; Clean house; Tidiness; Order; Quiet; Peace and quiet; Silence; Phone
+  Keys; Wallet; Pacifiers; Socks; Baby socks; Shoes; Self-care; Showers; Hot meals; Warm coffee; Coffee; Patience; Cool; Temper; Confidence
+  Identity; Sense of self; Career time; Job; Sanity; Their minds; Vacations; Travel; Sleeping in; Weekends; Naps; Nights out; Their figure; Their youth
+putice
+  Sprained ankle; Ankle; Sprained wrist; Bruises; Swelling; Swollen ankle; Knee; Swollen knee; Bump; Head bump; Forehead; Headache; Burns
+  Burned finger; Back; Lower back; Black eye; Eye; Bee sting; Mosquito bite; Bug bites; Sore muscles; Shoulder; Neck; Elbow; Hip; Shin
+  Shin splints; Fat lip; Busted lip; Nose; Broken nose; Bloody nose; Toothache; Jaw; Face; Puffy eyes; Pimple; Sunburn; Rash; Hives
+  Tattoo; Piercing; Injection site; Teething gums; Fever; Forehead with fever; Drinks; Soda; Beer; Cooler; Fish; Seafood; Shrimp cocktail
+  Oysters; Raw bar; Salad bar; Punch bowl; Champagne; Wine; Water glass; Iced tea; Iced coffee; Lemonade; Cocktail; Glass; Smoothie; Snow cone; Hockey rink
+playgroundget
+  Scraped knees; Skinned knees; Scrapes; Bruises; Splinters; Cuts; Sand; Sand in shoes; Sand in hair; Broken arm; Broken bones; Sprain
+  Friend; New friends; Playmates; Dirt; Mud; Dirty clothes; Grass stains; Bumps; Bump on the head; Concussion; Sunburn; Tan; Rope burn
+  Blisters; Germs; Cold; Lice; Head lice; Bug bites; Bee sting; Exercise; Fresh air; Energy; Tired; Sleepy; Fun; Exhaustion; Thirst; Hunger
+  Static shock; Chipped tooth; Lost tooth; Bloody nose; Black eye; Ripped pants; Holes in clothes; Lost shoes; Lost jacket; Lost hat; Wedgie
+  Bullied; Teased; Crush; First kiss; Cooties; Swing burn; Slide burn; Hot slide burn; Dizziness; Motion sickness; Wood chips; Mulch; Gum on shoe
+sizzle
+  Sizzling bacon; Bacon strips; Steaks; Sizzling fajitas; Chicken fajitas; Sausages; Bratwurst; Fried eggs; Onion; Peppers; Hamburgers
+  Burger patties; Shrimp; Prawns; Chicken breast; Chicken thighs; Butter in a pan; Pancake batter; Stir-fry; Garlic; Hot dogs; Pork chops
+  Lamb chops; Ribs; Kebabs; Skewers; Sizzling platter; Teppanyaki; Hibachi; Korean BBQ; Bulgogi; Galbi; Pork belly; Carnitas; Chorizo
+  Ham; Spam; Salmon; Fish fillet; Scallops; Tofu; Potatoes; Hash browns; Home fries; French fries in oil; Fried chicken; Tempura; Egg rolls
+  Samosas; Donuts frying; Funnel cake; Churros; Tortilla; Quesadilla; Grilled cheese; Mushrooms; Zucchini; Asparagus; Corn; Water on a hot pan; Oil
+coldfood
+  Ice cream; Gelato; Frozen yogurt; Sorbet; Sherbet; Salads; Caesar salad; Cobb salad; Chef salad; Greek salad; Coleslaw; Sushi rolls
+  Sashimi; Poke; Ceviche; Gazpacho; Vichyssoise; Cold soup; Cold noodles; Soba; Naengmyeon; Cold sesame noodles; Sandwiches; Subs; Wraps
+  Deli meats; Cold cuts; Charcuterie; Cheese plate; Popsicles; Yogurt parfait; Overnight oats; Fruit salad; Watermelon; Berries; Grapes
+  Pasta salads; Macaroni salad; Potato salads; Egg salad; Tuna salad; Chicken salad; Deviled eggs; Shrimp cocktail; Oysters; Lobster roll
+  Crab salad; Smoked salmon; Cheesecake; Key lime pie; Ice box pie; Pudding; Jell-O; Mousse; Panna cotta; Tiramisu; Trifle; Cold pizza
+  Leftover pizza; Cereal; Smoothies; Milkshakes; Iced coffee; Iced tea; Lemonade; Pickles; Hummus; Dips; Salsa; Guacamole; Caprese; Spring rolls
+handfood
+  Pizza slice; Hamburger; Cheeseburger; Sandwiches; Chicken wing; Buffalo wings; Fries; Chips; Tortilla chips; Nachos; Taco; Tacos; Hot dogs
+  Corn dog; Ribs; Fried chicken; Chicken tenders; Chicken nuggets; Drumsticks; Turkey leg; Corn on the cob; Burritos; Wraps; Quesadilla
+  Egg rolls; Spring rolls; Dumplings; Samosas; Empanadas; Pupusas; Arepas; Gyros; Pita; Falafel; Kebab; Shawarma; Injera; Naan; Roti
+  Bread; Bagel; Croissant; Muffin; Donut; Cookies; Brownie; Cupcake; Ice cream cone; Popsicle; Fruit; Apple; Banana; Orange; Grapes
+  Strawberries; Watermelon slice; Crab legs; Lobster; Crawfish; Shrimp; Oysters; Mussels; Sushi; Hand rolls; Artichoke; Popcorn; Pretzels
+  Crackers; Cheese; Celery; Carrots; Veggie sticks; Lettuce wraps; Pigs in a blanket; Sliders; Finger sandwiches; Canapes; Tamales; Biscuits
+chopsticks
+  Rice; White rice; Sushi rolls; Nigiri; Sashimi; Noodles; Ramen; Udon; Soba; Lo mein; Chow mein; Pad thai; Pho; Rice noodles; Glass noodles
+  Dumplings; Gyoza; Potstickers; Xiaolongbao; Soup dumplings; Bao; Dim sum; Shumai; Har gow; Stir fry; Fried rice; Tempura; Teriyaki
+  Edamame; Tofu; Mapo tofu; Kung pao chicken; General Tso's chicken; Orange chicken; Sweet and sour pork; Beef and broccoli; Peking duck
+  Char siu; Bok choy; Vegetables; Kimchi; Bibimbap; Bulgogi; Japchae; Tteokbokki; Korean barbecue; Banchan; Hot pot; Shabu-shabu; Sukiyaki
+  Yakitori; Takoyaki; Okonomiyaki; Donburi; Katsu; Tonkatsu; Gyudon; Onigiri; Natto; Miso; Seaweed salad; Spring rolls; Pickles; Egg; Cheetos
+breakfastside
+  Bacon strips; Turkey bacon; Toast; Sourdough toast; Rye toast; Wheat toast; English muffin; Bagel; Croissant; Biscuit; Biscuits and gravy
+  Hash brown; Home fries; Breakfast potatoes; Tater tots; Sausage links; Sausage patty; Chorizo; Ham steak; Canadian bacon; Corned beef hash
+  Steak; Pork chop; Fried chicken; Pancakes; Waffles; French toast; Coffee; Tea; Orange juice; Apple juice; Milk; Grits; Cheese grits
+  Oatmeal; Fruit cup; Fresh fruit; Berries; Banana; Tomato; Grilled tomato; Mushrooms; Beans; Baked beans; Black beans; Refried beans
+  Rice; Fried rice; Tortillas; Salsa; Hot sauce; Ketchup; Cheese; Avocado; Guacamole; Spinach; Salad; Smoked salmon; Lox; Spam; Kimchi; Pico de gallo
+sprinkles
+  Table salt; Sea salt; Black pepper; Red pepper flakes; Chili flakes; Paprika; Garlic powder; Onion powder; Oregano; Basil; Dill; Thyme
+  Parmesan; Shredded cheese; Cheddar; Feta; Brown sugar; Cinnamon sugar; Nutmeg; Cocoa powder; Coconut flakes; Nuts; Crushed nuts; Chocolate chips
+  Rainbow sprinkles; Jimmies; Nonpareils; Sanding sugar; Edible glitter; Confetti; Glitter; Fairy dust; Pixie dust; Flour; Cornmeal; Breadcrumbs
+  Sesame seeds; Poppy seeds; Chia seeds; Sunflower seeds; Bird seed; Grass seed; Seeds; Fertilizer; Fish food; Water; Holy water; Baby powder
+  Talc; Foot powder; Baking soda; Carpet powder; Rock salt; Sand; Ashes; Rose petals; Flower petals; Ranch seasoning; Taco seasoning; Old Bay
+whip
+  Whipped cream; Heavy cream; Egg whites; Butter; Mashed potatoes; Potatoes; Horse; Horses; Frosting; Icing; Cake batter; Batter; Meringue
+  Pudding; Cream cheese; Hair; Hair whip; Whipped coffee; Dalgona coffee; Mousse; Chocolate mousse; Buttercream; Sweet potatoes; Yogurt
+  Sour cream; Mayonnaise; Aioli; Hollandaise; Custard; Cool Whip; Topping; Milk foam; Cappuccino foam; Aquafaba; Ricotta; Feta; Marshmallow fluff
+  Sabayon; Zabaglione; Pavlova; Souffle; Sponge cake; Pancake batter; Waffle batter; Cream; Mascarpone; Tiramisu; Team into shape; Car; Nae nae
+dip
+  Salsa verde; Pico de gallo; Mango salsa; Guac; Queso blanco; Cheese dip; Nacho cheese; Onion dip; Ranch dip; Ranch dressing; Blue cheese
+  Hummus; Black bean dip; Refried bean dip; Seven layer dip; Spinach artichoke dip; Artichoke dip; Sour cream and onion; Buffalo dip
+  Tzatziki; Baba ganoush; Muhammara; Labneh; Whipped feta; Crab dip; Clam dip; Shrimp dip; Pimento cheese; Beer cheese; Cream cheese dip
+  Taco dip; Chili con queso; Velveeta dip; Ro-Tel dip; Chili; Mayo; Ketchup; Mustard; Honey mustard; BBQ sauce; Hot sauce; Sriracha mayo
+  Aioli; Pesto; Tahini; Peanut sauce; Sweet chili sauce; Soy sauce; Chocolate; Nutella; Peanut butter; Yogurt; Greek yogurt; Fruit dip; Milkshake; Frosty
+dessertafter
+  New York cheesecake; Chocolate lava cake; Molten chocolate cake; Brownie; Hot fudge sundae; Sundae; Banana split; Gelato; Sorbet; Tiramisu
+  Creme brulee; Apple pie a la mode; Pecan pie; Pumpkin pie; Key lime pie; Lemon meringue pie; Chocolate mousse; Panna cotta; Flan; Churros
+  Tres leches cake; Carrot cake; Red velvet cake; Coconut cake; Strawberry shortcake; Bread pudding; Rice pudding; Cobbler; Peach cobbler
+  Apple crisp; Fruit tart; Profiteroles; Eclairs; Cannoli; Baklava; Mochi; Mochi ice cream; Fried ice cream; Sopapillas; Beignets; Donuts
+  Cookie skillet; Pazookie; Cookies; Fondue; Chocolate fondue; Affogato; Souffle; Chocolate souffle; Baked Alaska; Bananas Foster; Cherries jubilee
+  Sticky toffee pudding; Trifle; Pavlova; Eton mess; Gulab jamun; Kulfi; Halo-halo; Bingsu; Shaved ice; Milkshake; Coffee and dessert; Cake pop
+fruitbasket
+  Pomegranates; Coconuts; Mangoes; Pineapples; Grapefruits; Oranges; Kiwis; Watermelons; Cherries; Lychees; Durians; Jackfruits; Persimmons
+  Passion fruit; Dragon fruit; Prickly pear; Cactus pear; Mangosteen; Rambutan; Longan; Star fruit; Custard apple; Soursop; Cherimoya; Tamarind
+  Breadfruit; Ackee; Plantain; Avocado; Olives; Kumquats; Lemons; Limes; Pomelo; Peaches; Plums; Apricots; Nectarines; Grapes with seeds
+  Seeded watermelon; Cantaloupe; Honeydew; Papaya; Guava; Figs; Dates; Quince; Medlar; Loquat; Feijoa; Salak; Snake fruit; Horned melon
+  Kiwano; Buddha's hand; Ugli fruit; Blood orange; Sugar cane; Tangerines; Clementines; Bananas; Apples; Pears; Berries; Strawberries; Raspberries
+smellfood
+  Garlic bread; Onions frying; Raw onion; Fish sauce; Salmon; Tuna fish; Sardines; Anchovies; Shrimp; Shellfish; Blue cheese; Limburger
+  Stinky cheese; Brie; Camembert; Gorgonzola; Durian fruit; Jackfruit; Broccoli; Brussels sprouts; Cabbage; Cauliflower; Asparagus pee
+  Boiled eggs; Egg salad; Deviled eggs; Curry; Indian food; Kimchi; Sauerkraut; Natto; Stinky tofu; Surstromming; Fermented fish; Fish fry
+  Coffee; Popcorn; Burnt popcorn; Microwave popcorn; Bacon; Barbecue; Smoked meat; Brisket; Pizza; Pepperoni; Cumin; Fenugreek; Cilantro
+  Fennel; Licorice; Mint; Vinegar; Pickles; Balsamic; Apple cider vinegar; Mushrooms; Truffles; Truffle oil; Liver; Chitlins; Tripe; Menudo
+  Hot dogs; Chili; Beans; Lentils; Ramen; Instant noodles; Cinnamon rolls; Fresh bread; Cookies; Hot sauce; Wasabi; Horseradish; Ginger; Peanut butter
+messyfood
+  Spaghetti and meatballs; Pasta with sauce; Barbecue ribs; Baby back ribs; Hard tacos; Chicken wings; Hot wings; Sloppy joes; Hamburgers
+  Juicy burger; Ice cream cone; Melting ice cream; Watermelon; Pizza; Crab legs; Lobster; Crawfish boil; Corn on the cob; Burritos
+  Soup; French onion soup; Nachos; Chili dogs; Hot dogs; Meatball sub; Philly cheesesteak; Italian beef; French dip; Gyro; Shawarma
+  Kebab; Fajitas; Enchiladas; Birria; Quesabirria; Pulled pork sandwich; Fried chicken; Mango; Peach; Pomegranate; Cotton candy; Popsicles
+  Powdered donuts; Jelly donut; Cream puff; Eclair; Cupcake; Cake; Funnel cake; S'mores; Caramel apple; Candy apple; Chocolate fondue
+  Fondue; Ramen; Pho; Noodles; Soup dumplings; Lasagna; Mac and cheese; Gravy fries; Poutine; Chili cheese fries; Banana split; Milkshake; Sticky buns
+orderlast
+  Hamburger; Cheeseburger; Big Mac; Whopper; Quarter Pounder; Double cheeseburger; Bacon cheeseburger; French fries; Large fries; Tater tots
+  Onion rings; Chicken nuggets; McNuggets; Chicken tenders; Chicken strips; Spicy chicken sandwich; Chicken wrap; Fish sandwich; Filet-O-Fish
+  Hot dog; Tacos; Burrito; Chalupa; Crunchwrap; Quesadilla; Nachos; Baja Blast; Soda; Coke; Sprite; Sweet tea; Lemonade; Shake; Frosty
+  McFlurry; Blizzard; Ice cream cone; Sundae; Apple pie; Cookies; Kids' meal; Happy Meal; Combo meal; Value meal; Number one; Breakfast burrito
+  Egg McMuffin; Hash browns; Biscuit; Pancakes; Iced coffee; Latte; Frappuccino; Starbucks; Dunkin' Donuts; Donuts; Bagel; Hot chocolate
+  Salad; Baked potato; Chili; Sub; Pizza; Wings; Pretzel; Slushie; Water; Extra ketchup; Extra sauce; Napkins; Straws; Dog treat; Pup cup
+kitchenmess
+  Burnt toast; Microwave popcorn; Rice at the bottom; Crispy bacon; Cookie bottoms; Scrambled eggs; Fried eggs; Frozen pizza; Grilled cheese sandwich
+  Pancake; French toast; Garlic; Onions; Steak; Chicken; Burgers; Hot dogs; Sausage; Fish; Salmon; Potatoes; Fries; Hash browns; Vegetables
+  Nuts; Pine nuts; Toasted coconut; Sugar; Caramel; Butter; Milk; Hot chocolate; Gravy; Sauce; Tomato sauce; Cheese sauce; Pasta; Noodles
+  Ramen; Mac and cheese; Bread; Garlic bread; Rolls; Biscuits; Cake; Brownies; Muffins; Pie crust; Marshmallows; S'mores; Tortillas
+  Pot; Pan; Oven mitt; Dish towel; Paper towel; Their hand; Fingers; Tongue; Mouth; Arm; Wrist; Eyebrows; Hair; Countertop; House; Kitchen
+knockon
+  Front door; Doors; Wooden table; Wood; Knock on wood; Windows; Car window; Glass; Forehead; Head; Skull; Someone's head; Tables; Walls
+  Desks; Melon; Watermelon; Cantaloupe; Coconut; Coconuts; Knock-knock jokes; Ceiling; Floor; Boxes; Cabinets; Bathroom door; Stall door
+  Bedroom door; Office door; Hotel room door; Neighbor's door; Car hood; Trunk; Tires; Pipes; Drywall; Stud; Bar counter; Microphone
+  Mic; Glass of wine; Wine glass; Fish tank; Aquarium glass; Drum; Drums; Tree; Tree trunk; Tree bark; Bowl; Pot; Pan; Helmet; Chest; Heaven's door
+  Opportunity; Fruit at the store; Pumpkin; Squash; Watermelon at the store; Egg; Shell; Ice; Frozen lake; Boot; Shoe; Coffin; Gates
+lineat
+  Department of Motor Vehicles; Airport security; TSA; Customs; Immigration; Passport control; Baggage check; Check-in counter; Ticket counter
+  Theme park; Six Flags; Universal Studios; Roller coasters; Rides; Supermarket; Costco; Walmart; Target; Black Friday; Apple Store
+  New iPhone launch; Sneaker release; Concert tickets; Concerts; Stadium; Sports game; Bathroom; Women's bathroom; Ladies' room; Porta potties
+  Bank; Post office; Pharmacy; CVS; Doctor's office; Emergency room; Hospital; Clinic; Vaccination site; Voting; Polling place; Election day
+  Restaurants; Brunch spots; Popular restaurants; Food trucks; Chipotle; Chick-fil-A; In-N-Out; Starbucks; Drive-thru; Bakery; Dominique Ansel
+  Clubs; Nightclubs; Bars; Movie theaters; Premieres; Comic-Con; Museums; Louvre; Vatican; Eiffel Tower; Statue of Liberty; Empire State Building
+  Ski lift; Gas station; Car wash; Food bank; Soup kitchen; Unemployment office; Social security office; Courthouse; Jury duty; Passport office; Santa's lap
+slowmo
+  Wait; Waiting in line; Lines; Traffic jams; Rush hour; Downloading; Software updates; Computer updates; Loading; Buffering; Slow internet
+  School day; Last day of school; Summer break; Doctor's waiting room; Dentist; DMV; Christmas morning; Countdown to Christmas; Birthday
+  Vacation countdown; Friday; Weekends; Workdays; Mondays; Meetings; Taxes; Paperwork; Turkey roasting; Slow cooker; Bread rising; Baking
+  Watching paint dry; Water boiling; Pot of water; Building a house; Renovations; Construction; Road work; Healing; Recovery; Getting better
+  Broken bone; Pregnancy; Nine months; Labor; Growing up; Retirement; College; Graduation; Medical school; Getting a degree; Paying off loans
+  Mortgage; Saving money; Losing weight; Getting in shape; Learning a language; Packages; Shipping; Mail; Test results; Text reply; Response from a crush
+  Getting ready; Wife getting ready; Teenagers; Kids putting on shoes; Microwave minutes; Elevator; Red lights; Train; Flight; Layover; Snail; Sloth
+sweat
+  Exercising; Working out; Gym; Hot weather; Heat wave; Summer heat; Humidity; Steam room; Sauna; Sweat lodge; Jogging; Running a marathon
+  Sports; Playing basketball; Playing football; Soccer; Tennis; Hiking; Biking; Yoga; Hot yoga; Pilates; Zumba; Boxing; Lifting weights
+  Chili peppers; Hot sauce; Jalapenos; Habanero; Hot wings; Curry; Nervousness; Anxiety; Being nervous; Fear; Panic; Scary movies; Stress
+  Pressure; Deadlines; Job interviews; First dates; Tests; Exams; Presentations; Speeches; Getting caught; Lying; Police; Courtroom
+  Hot tub; Jacuzzi; Hot shower; Hot bath; Fever; Flu; Sickness; Night sweats; Menopause; Hot flashes; Pregnancy; Heavy blankets; Wool sweater
+  Too many clothes; Winter coat; Jacket indoors; Coffee; Hot drinks; Alcohol; Hangover; Dancing; Sex; Moving furniture; Yard work; Mowing the lawn; Shoveling snow
+tickle
+  Foot; Soles of feet; Bottom of feet; Armpit; Underarms; Belly; Tummy; Belly button; Neck; Back of the neck; Side; Ribcage; Rib cage; Knee
+  Back of the knee; Toe; Between toes; Ear; Inside the ear; Earlobes; Lower back; Spine; Chin; Under the chin; Palm; Hand; Thigh; Inner thigh
+  Elbow; Inner elbow; Hips; Waist; Love handles; Collarbone; Shoulder; Face; Cheek; Nose; Lips; Upper lip; Scalp; Head; Arms; Wrist
+  Ankles; Heels; Butt; Chest; Collar; Throat; Leg; Calves; Shin; Forearm; Fingers; Between fingers; Eyebrows; Back of the arm; Everywhere
+sunburn
+  Noses; Shoulder; Face and nose; Upper back; Back of the neck; Arm; Forearms; Leg; Shins; Calves; Thighs; Back of legs; Back of knees; Ear
+  Ear tips; Top of ears; Foreheads; Hairline; Part in hair; Scalp; Bald head; Top of head; Top of feet; Feet; Toes; Chest; Cleavage; Lip
+  Lips; Cheek; Cheekbones; Eyelids; Under eyes; Chin; Hands; Back of hands; Knuckles; Fingers; Knees; Stomach; Belly; Belly button; Lower back
+  Butt; Bum; Sides; Collarbone; Decollete; Armpits; Elbows; Wrists; Ankles; Strap lines; Tan lines; Bikini line; Glasses line; Watch line
+itch
+  Mosquito bite; Bug bites; Bed bugs; Flea bites; Chigger bites; Spider bite; Ant bites; Poison oak; Poison sumac; Stinging nettle; Wool sweater
+  Scratchy wool; Itchy sweaters; Rashes; Hives; Eczema; Psoriasis; Allergic reaction; Allergens; Pollen; Hay fever; Sunburns; Peeling skin
+  Healing wound; Scab; Healing cuts; Stitches; Cast; Tattoo healing; Dry skin; Winter skin; Lice; Head lice; Fleas; Scabies; Ringworm
+  Athlete's foot; Jock itch; Yeast infection; Chicken pox; Shingles; Measles; Hay bales; Straw; Clothing tags; Tags; Lace; Polyester; Dust
+  Dust mites; Pet hair; Cats; Dogs; Feathers; Fiberglass; Insulation; Sand; Grass; Hair clippings; New clothes; Laundry detergent; Soap
+  Shampoo; Lotion; Perfume; Sweat; Heat; Shaving; Razor burn; Ingrown hair; Beard growth; Stubble; Bandage; Band-aid; Mascara; Eyes; Nose; Anxiety
+shakeup
+  Hand; Shake hands; Salt shaker; Pepper shaker; Snowglobe; Ketchup bottle; Bottle of ketchup; Dice; Water bottle; Soda can; Spray paint can
+  Whipped cream can; Hair spray; Paint can; Maracas; Tambourine; Rattle; Baby rattle; Rug; Carpet; Blanket; Sheets; Pillow; Towel; Head
+  Martini shaker; Cocktail shaker; Cocktail; Milkshake; Protein shake; Salad dressing; Vinaigrette; Orange juice; Medicine bottle; Pill bottle
+  Magic 8 ball; Polaroid picture; Etch A Sketch; Piggy bank; Present; Christmas present; Tree; Apple tree; Branches; Booty; Butt; Hips; Body
+  Legs; Arms; Fists; Pom-poms; Dog shaking off water; Wet dog; Shake it off; Earthquake; Shake and bake; Shake weight; Leg; Sand out of shoes
+beep
+  Microwaves; Alarm clocks; Car horns; Smoke detectors; Fire alarm; Truck backing up; Garbage truck; Forklift; Cell phone; Pager; Beeper
+  Kitchen timer; Watches; Smartwatch; Fitbit; Cash registers; Scanner; Barcode scanner; Self-checkout; Ovens; Heart monitor; EKG; Hospital monitor
+  Dishwashers; Washing machine; Dryer; Coffee maker; Rice cooker; Instant Pot; Air fryer; Thermometer; Thermostat; Car alarm; Car seatbelt
+  Key fob; Car lock; Parking sensor; Backup camera; Metal detector; Airport security; Credit card machine; ATM; Card reader; Keypad
+  Security system; Alarm system; Door chime; Walkie-talkie; Radio; Morse code; Road Runner; R2-D2; Robots; Video games; Censor; Bleep
+  Answering machine; Fax machine; Printer; Computer; Low battery; Battery; Calculator; Toys; Tamagotchi; Game show buzzer; Gas pump; Elevator
+forgetbirthday
+  Key; Car keys; Someone's name; People's names; Birthday; Password; Cell phone; Purse; Doctor's appointment; Meetings; School work; Anniversary
+  Reading glasses; Sunglasses; Lunch box; Parking spot; Umbrella; Coat; Jacket; Pin number; PIN; Phone numbers; Addresses; Directions; Dates
+  Grocery list; Groceries; Milk; Bills; Paying bills; Taxes; Medications; Pills; Vitamins; Charger; Laptop; Water bottle; Gym bag; Kids
+  Kid at school; Pickup time; Dentist appointment; Haircut; Plans; Promises; Lines; Lyrics; Jokes; Punchline; What they were saying
+  Why they walked into a room; Where they put things; Stove; Iron; Lights; Locking the door; Garage door; Trash day; Recycling; Mail
+  Thank-you notes; Calling back; Texting back; Feeding the pet; Watering plants; Mother's Day; Valentine's Day; Homework due date; Their own age
+interviewprep
+  Practice answers; Mock interview; Rehearse; Research; Look up the company; Look up the interviewer; LinkedIn; Read the job description
+  Get dressed up; Suit up; Pick an outfit; Iron clothes; Shine shoes; Take a shower; Shave; Get a haircut; Do hair; Do makeup; Brush teeth
+  Floss; Mouthwash; Mints; Gum; Deodorant; Cologne; Perfume; Pray; Meditate; Deep breaths; Breathing exercises; Pep talk; Power pose
+  Eat breakfast; Eat a light meal; Drink coffee; Drink water; Get sleep; Get good sleep; Print resumes; Update resume; Bring references
+  Prepare questions; Plan the route; Directions; Leave early; Arrive early; Check the address; Test video; Zoom test; Check camera
+  Clean background; Charge laptop; Nervous; Worry; Sweat; Pace; Use the bathroom; Call a friend; Call mom; Listen to music; Look in the mirror; Smile
+worstchore
+  Cleaning the toilet; Scrubbing toilets; Cleaning the shower; Scrubbing the tub; Washing dishes; Doing dishes; Doing laundry; Folding clothes
+  Putting away laundry; Vacuum; Mop; Sweeping; Dust; Taking out trash; Garbage; Recycling; Ironing clothes; Oven cleaning; Fridge cleaning
+  Cleaning out the fridge; Window washing; Cleaning windows; Cleaning gutters; Raking leaves; Mowing; Weeding; Shoveling snow; Snow
+  Scooping poop; Litter box; Dog poop; Changing sheets; Making the bed; Cleaning the garage; Cleaning the basement; Organizing closets
+  Dusting blinds; Baseboards; Ceiling fans; Grout; Scrubbing grout; Cleaning the stove; Grease; Unclogging drains; Hair in the drain
+  Plunging the toilet; Cleaning the microwave; Cleaning the car; Grocery shopping; Cooking; Meal planning; Packing lunches; Feeding pets
+  Cleaning the fish tank; Cleaning the cage; Matching socks; Sorting laundry; Emptying dishwasher; Loading dishwasher; Wiping counters; Decluttering
+favchore
+  Clean room; Bedroom; Make bed; Wash dishes; Dry dishes; Load the dishwasher; Unload the dishwasher; Trash; Take out garbage; Recycling
+  Feed the cat; Feed pets; Feed the fish; Set the table; Clear the table; Fold laundry; Put away laundry; Put clothes away; Vacuuming; Dog walking
+  Dusting; Sweeping; Mopping; Pick up toys; Put toys away; Clean the bathroom; Wipe the sink; Clean the toilet; Water plants; Water the garden
+  Weed the garden; Rake leaves; Mow the lawn; Shovel snow; Wash the car; Get the mail; Bring in groceries; Put groceries away; Help cook
+  Make lunch; Pack lunch; Babysit siblings; Watch siblings; Clean the litter box; Scoop poop; Pick up dog poop; Collect eggs; Feed chickens
+  Milk the cows; Farm chores; Clean windows; Wipe counters; Match socks; Organize shoes; Change sheets; Tidy up; Make their own breakfast; Homework
+sewingkit
+  Needles; Threads; Spool of thread; Button; Small scissors; Snips; Straight pins; Pins and needles; Thimbles; Measuring tape; Tailor's tape
+  Safety pin; Pincushion; Tomato pincushion; Seam rippers; Fabric scraps; Patches; Iron-on patches; Tailor's chalk; Fabric marker; Needle threader
+  Bobbin; Bobbins; Elastic; Velcro; Snaps; Hooks and eyes; Zippers; Ribbon; Lace; Embroidery floss; Yarn; Darning needle; Embroidery hoop
+  Pattern; Sewing pattern; Tracing wheel; Rotary cutter; Pinking shears; Fabric glue; Beeswax; Magnet; Hem tape; Bias tape; Trim; Sequins
+  Beads; Hot glue; Tweezers; Ruler; Seam gauge; Thread cutter; Small box; Tin; Cookie tin; Grandma's cookie tin; Instructions; Hotel sewing kit
+beforesleep
+  Cell phone; Alarm clock; Alarms; Locks; Door locks; Front door; Back door; Lights off; Stove; Oven; Kids sleeping; Kids in bed; Windows
+  Emails; Under the bed; Closet; Monsters; Weather tomorrow; Forecast; Pets; Dog; Cat; Social media; Instagram; TikTok; Texts; Messages
+  Calendar; Schedule; To-do list; Bank account; Thermostat; Heat; AC; Garage door; Car locked; Car; Security system; Alarm system; Cameras
+  Baby monitor; Baby; Charger; Phone charging; Water glass; Medications; Pills; Skin care; Teeth; Brushed teeth; Mirror; Faucet; Iron
+  Curling iron; Candles; Fireplace; Coffee maker; Tomorrow's outfit; Backpack; Homework; Lunch; Bedtime; Clock; News; Sports scores; Spouse
+pregame
+  Stretching; Warm-up; Warmups; Eat pasta; Carb loading; Pre-game meal; Pregame meal; Prayer; Music; Headphones; Pump-up music; Nap; Rest
+  Practice shots; Shootaround; Batting practice; Drink Gatorade; Hydrate; Pep talks; Team huddle; Tape ankles; Get taped; Ice bath; Massage
+  Meditation; Visualization; Focus; Game plan; Watch film; Study plays; Review plays; Superstitions; Rituals; Lucky socks; Lucky charm; Same meal
+  Don't shave; Shave head; Get a haircut; Paint face; Eye black; Get dressed; Put on uniform; Lace up shoes; Check equipment; Sharpen skates
+  Tape stick; Chalk hands; Dance; Sing; Chant; Team chant; Handshakes; Fist bumps; Yell; Get hyped; Talk trash; Interviews; Sign autographs
+  Call family; Text family; Read the Bible; Go to chapel; Sleep; Get in the zone; Coffee; Energy drink; Throw up; Use the bathroom; Sit quietly
+concert
+  Sing along; Singing; Dancing; Screaming; Cheering; Record videos; Film; Take photos; Selfies; Drink beer; Drinking; Get drunk; Get high
+  Clap; Clapping; Wave arms; Raise hands; Put hands up; Buy merchandise; Buy T-shirts; Buy posters; Mosh pit; Crowd surf; Stage dive; Jump around
+  Headbang; Lighters up; Phone flashlights; Light sticks; Glow sticks; Cry; Faint; Push to the front; Stand; Sit; Lose voice; Lose friends
+  Meet the band; Get autographs; Catch a guitar pick; Catch a drumstick; Catch a setlist; Throw things on stage; Hold signs; Sing happy birthday
+  Encore; Chant encore; Wait in line; Tailgate; Eat; Snacks; Overpriced food; Bathroom lines; Wear earplugs; Hearing loss; Ringing ears; Wear band shirts
+bdaycake
+  Happy birthday + name; Their name; The person's name; Age number; Candles number; Number; Happy 30th; Happy 40th; Happy 50th; Happy 60th
+  Sweet 16; Happy 16th; Happy 18th; 21; Over the hill; Happy 1st Birthday; One; Big 3-0; Big 4-0; Dirty thirty; Fabulous at 40; Fifty and fabulous
+  Forty and fabulous; Old fart; Old man; Birthday girl; Birthday boy; Princess; Queen; King; Love you; I love you; We love you; Love; Hearts
+  Congrats; Congratulations; Happy retirement; Happy anniversary; Happy graduation; Welcome; Get well soon; Thank you; It's a girl; It's a boy
+  Best mom ever; World's best dad; Best friend; BFF; Cheers; Let's party; Party; Celebrate; Hooray; Yay; Happy day; Make a wish; XOXO
+  Hugs and kisses; Happy birthday to you; Happy birthday mom; Happy birthday dad; Happy birthday grandma; Happy birthday grandpa; Smiley face; Stars; Balloons; Unicorn
+knowfirst
+  Smiles; Eye color; Eyes; Hair color; Hairstyle; Hair; Outfit; Clothes; Teeth; Teeth straightness; Height; Tall; Short; Weight; Body type
+  Voice; Accent; Shoes; Face; Facial expression; Skin; Complexion; Tattoos; Piercings; Makeup; Nails; Hands; Smell; Perfume; Cologne; Posture
+  How they walk; Walk; Body language; Attitude; Confidence; Energy; Vibe; Personality; Manners; Politeness; Handshake; Eye contact; Laugh
+  Sense of humor; Kindness; Glasses; Jewelry; Watch; Wedding ring; Ring finger; Freckles; Dimples; Lips; Nose; Ears; Beard; Mustache; Butt
+  Legs; Muscles; Arms; Chest; Style; Hygiene; Breath; Bags; Phone; Car; How they treat waiters; Intelligence; Way they talk; What they say
+sleepwear
+  Pillows; Body pillows; Blankets; Comforter; Teddy bears; Stuffed animals; Stuffed animal; Plushie; Doll; Cell phone; Partner; Husband; Wife
+  Boyfriend; Girlfriend; Dogs; Cats; Kids; Baby; Fans; Electric fan; Box fan; Night-light; Light on; TV on; Radio; Music; White noise machine
+  Sound machine; Rain sounds; Podcasts; Socks; Pajamas; Nothing; Naked; Earplugs; Eye mask; Sleep masks; Mouth guard; Night guard; Retainer
+  CPAP machine; Glass of water; Water bottle; Book; Kindle; Glasses; Hair bonnet; Silk pillowcase; Satin scarf; Lavender; Essential oils
+  Humidifier; Heating pad; Electric blanket; Weighted blanket; Hot water bottle; Baby monitor; Bat; Window open; Door open; Door closed; Fears
+hatewait
+  Dinner; Food order; Takeout; Delivery; Pizza delivery; Doctor's office; Doctors; Dentist; Bus; Subway; Train; Uber; Ride; Taxi; Traffic lights
+  Red lights; Traffic; Amazon package; Packages; Mail; Paycheck; Tax refund; Lab results; Test results; Exam results; Grades; College acceptance
+  Job offer; Callback; Phone call; Text message; Reply; Email; Elevator; Flights; Delayed flights; Luggage; Baggage claim; Boarding; Security
+  Downloads; Loading screen; Updates; Buffering; Webpage; Coffee; Water to boil; Microwave; Toast; Oven; Oven to preheat; Bread to rise
+  Checkout line; Grocery line; Bathroom; Restroom; Doctor results; Baby; Pregnancy; Christmas; Birthday; Vacation; Weekend; Summer; Friday
+  Movie to start; TV show season; New episode; Sequel; Game release; Concert; Tickets; Spouse to get ready; Friends; Late people; Repairman; Cable guy; Hold music
+lotto
+  Rabbit foot; Crossing fingers; Cross your fingers; Four leaf clover; Clover; Horseshoe; Knock on wood; Lucky charms; Lucky coin; Lucky penny
+  Pick up a penny; Wish on a shooting star; Wishing on a star; Throw coins in a fountain; Wishing well; Make a wish; Birthday candles; Wishbone
+  Pull the wishbone; Lucky number; Lucky numbers; Number 7; Birthdays as numbers; Lottery ticket; Scratch-off; Buy a lottery ticket; Gamble
+  Casino; Blow on dice; Lucky socks; Lucky shirt; Lucky underwear; Lucky hat; Pray; Prayer; Rosary; Saint; Candles; Sage; Crystals
+  Feng shui; Maneki-neko; Lucky cat; Buddha belly; Rub Buddha's belly; Evil eye; Hamsa; Fortune cookie; Horoscope; Tarot reading; Psychic
+  Dream catcher; Ladybug; Eat grapes; Wear red; Red underwear; Jade; Bamboo; Money tree; Acorn; Elephant statue; Touch something; Salt over shoulder; Talisman
+superstition
+  Black cats; Black cat crossing your path; Walk under a ladder; Broken mirror; Seven years bad luck; Friday the 13th; 13; Number 13
+  Unlucky 13; Knocking on wood; Spill salt; Throw salt over shoulder; Umbrella indoors; Four-leaf clover; Horseshoe; Rabbit's foot
+  Step on a crack; Don't step on cracks; Break your mother's back; Lucky penny; Find a penny; Wishbone; Bless you; Sneezing; Itchy palm
+  Itchy nose; Ears burning; Ringing ears; Shooting star; Wish on a star; Birthday candles; Beginner's luck; Bad things come in threes
+  Rain on wedding day; Bride and groom seeing each other; Something borrowed; Something blue; Bridal bouquet; Ravens; Owls; Crows; Magpies
+  Saluting magpies; Evil eye; Hats on beds; Shoes on the table; Rocking an empty chair; Whistling indoors; Macbeth in a theater; Break a leg
+  Ghosts; Opening a new door; Sleeping with feet to the door; Pointing at graves; Holding breath past a cemetery; Jinx; Pennies; Dropping a fork
+whereparty
+  Casseroles; Green bean casserole; Tater tot casserole; Tuna casserole; Salads; Green salad; Fruit salad; Jello salad; Desserts; Pie
+  Cake; Cookies; Cupcakes; Brownies; Lemon bars; Chips and salsa; Dips; Seven layer dip; Spinach dip; Pasta salad; Macaroni salad; Deviled eggs
+  Mac n cheese; Potato salad; Coleslaw; Baked beans; Chili; Meatballs; Swedish meatballs; Lil smokies; Pigs in a blanket; Fried chicken
+  Chicken wings; Pulled pork; Sliders; Lasagna; Baked ziti; Enchiladas; Tacos; Tamales; Egg rolls; Fried rice; Lo mein; Curry; Rice
+  Bread; Rolls; Cornbread; Biscuits; Veggie tray; Cheese tray; Fruit tray; Crackers; Cheese ball; Sushi; Drinks; Soda; Lemonade; Iced tea; Paper plates
+summercamp
+  Swimming; Canoeing; Kayaking; Paddle boating; Sailing; Fishing; Campfires; Hiking; Nature walks; Arts and crafts; Lanyards; Friendship bracelets
+  Tie-dye; Archery; Riflery; Horseback riding; Rock climbing; Ropes course; Zip lining; Make new friends; Campfire songs; Sing-alongs; Skits
+  Talent show; S'mores; Roasting marshmallows; Ghost stories; Sleep in a cabin; Sleep in a tent; Bunk beds; Play capture the flag; Color war
+  Kickball; Soccer; Basketball; Tetherball; Gaga ball; Volleyball; Dodgeball; Swim tests; Write letters home; Get care packages; Mail call
+  Pranks; Pillow fights; Raids; Dances; Socials; Crushes; First kiss; Counselors; Flag raising; Mess hall; Eat camp food; Bug juice; Get homesick
+  Cry; Get bug bites; Get sunburned; Poison ivy; Stargazing; Night hikes; Overnight trip; Camp out; Cookouts; Theater; Music; Learn new skills; Win awards
+shoplift
+  Cars; Phones; Bikes; Bicycles; Wallets; Purses; Handbags; Packages; Porch packages; Amazon packages; Identities; Credit cards; Cash
+  Jewelry; Watches; Laptops; Tablets; iPads; Pens; Catalytic converters; Tires; Rims; Car parts; Car radios; Gas; Lunches; Office lunch
+  Food; Groceries; Baby formula; Razors; Razor blades; Makeup; Perfume; Clothes; Shoes; Sneakers; Electronics; Headphones; AirPods; Batteries
+  Alcohol; Cigarettes; Candy; Gum; Medicine; Art; Paintings; Mona Lisa; Diamonds; Gold; Wi-Fi; Passwords; Data; Hearts; Kisses; Ideas; Jokes
+  Spotlight; Thunder; Bases; Signs; Street signs; Yard signs; Garden gnomes; Plants; Flowers; Lawn mowers; Tools; Mail; Newspapers; Dogs; Boyfriend
+shower
+  Singing; Sing loudly; Wash hair; Shampoo; Condition hair; Conditioner; Thinking; Think deep thoughts; Shower thoughts; Shave legs; Shaving
+  Crying; Cry; Wash body; Scrub; Use a loofah; Body wash; Soap up; Brush teeth; Plan the day; Relax; Exfoliate; Face wash; Wash face
+  Listen to music; Podcasts; Talk to themselves; Practice speeches; Argue in their head; Rehearse arguments; Pee; Dance; Daydream; Meditate
+  Fall asleep; Lean on the wall; Stand under the hot water; Waste water; Take forever; Steam up the mirror; Write on the glass; Hair mask
+  Face mask; Clean the shower; Shave face; Trim; Brush hair; Detangle; Make decisions; Come up with ideas; Sing in falsetto; Shower beer; Read shampoo bottle
+cartroubles
+  Flat tires; Blown tire; Battery dead; Dead car battery; Engine problems; Engine failure; Overheat; Overheated engine; Brake failure; Bad brakes
+  Squeaky brakes; Ran out of gas; Empty tank; Check engine; Warning lights; Bad alternator; Starter; Bad starter; Transmission problems
+  Transmission failure; Oil leak; Low oil; Coolant leak; Radiator; Broken radiator; Water pump; Timing belt; Serpentine belt; Spark plugs
+  Fuel pump; Clogged fuel filter; Exhaust; Muffler; Catalytic converter; Broken headlight; Taillight; Wipers; Broken windshield; Cracked windshield
+  Rust; Dents; Scratches; Keys locked inside; Lost keys; Key fob dead; AC broken; Heater broken; Power windows; Stuck window; Door won't open
+  Won't start; Stalling; Shaking; Pulling to one side; Alignment; Suspension; Shocks; Steering; Power steering; Fender bender; Accident; Car towed; Flood
+phonebreak
+  Dropped it; Dropping it; Dropped on concrete; Dropped in water; Water damage; Toilet; Dropped in the toilet; Pool; Dropped in the pool
+  Ocean; Lake; Bathtub; Sink; Rain; Sat on it; Sitting on it; Back pocket; Cracked screen; Shattered screen; Threw it; Threw it in anger
+  Ran over it; Car ran over it; Stepped on it; Kids; Toddler; Baby threw it; Dog chewed it; Cat knocked it off; Overcharging; Battery swelling
+  Overheating; Hot car; Left in the sun; Freezing cold; Snow; Dropped from height; Off a roller coaster; Off a balcony; Out of a car window
+  Bike ride; While running; Gym; Weights; Washing machine; Laundry; Spilled drink; Coffee spill; Soda spill; Drunk; Party; Concert; Mosh pit; Bad update; Virus; Jailbreak
+rewards
+  Cash; Allowance; Dollars; Ice cream; Dessert; Candy bar; Treats; Toys; New toy; Lego; Doll; Praise; Hugs; High fives; Video game; Game time
+  Screen time; Extra screen time; TV time; Pizza; Pizza party; Favorite dinner; Restaurant dinner; Stickers; Gold stars; Certificate
+  Honor roll bumper sticker; Later bedtime; Stay up late; New phone; Tablet; Trip; Vacation; Disney; Theme park; Day out; Movie; Gift card
+  Shopping trip; New clothes; Shoes; Sneakers; Car; Driving privileges; Sleepover; Party; Bragging rights; Pride; Krispy Kreme donut; Free food
+  Pet; Puppy; Kitten; Concert tickets; Sports tickets; Skip chores; Day off chores; Privileges; Fewer chores; Scholarship; College money; Nothing
+reasons
+  Fight; Hitting; Punching; Kicking; Biting; Pushing; Back talk; Disrespect; Disrespecting a teacher; Cheat; Copying homework; Plagiarism
+  Bully; Teasing; Name-calling; Cursing; Bad language; Skipping school; Cutting class; Truancy; Tardiness; Being late; Throwing food
+  Food fight; Not listening; Disruptive behavior; Talking in class; Class clown; Pranks; Prank; Vandalism; Graffiti; Writing on desks; Stealing
+  Theft; Lying; Forging a signature; Phone in class; Texting; Dress code violation; Wearing a hat; Gum; Running in the halls; Vaping
+  Smoking; Drugs; Alcohol; Weapon; Knife; Threats; Pulling the fire alarm; Leaving class; Sneaking out; Detention; Missing homework; Fighting at recess
+nervousspeech
+  Sweating; Shaking; Shaky voice; Trembling hands; Reading from notes; Note cards; Looking at notes; Eye contact; Looking at the back wall
+  Joke; Opening joke; Stuttering; Um; Uh; Saying um; Pausing; Long pauses; Hand gestures; Gesturing; Pacing; Walking around; Sipping water
+  Clearing throat; Coughing; Talking fast; Rushing; Mumbling; Losing their place; Forgetting lines; Blanking; Blushing; Turning red
+  Fidgeting; Playing with pen; Clicking pen; Touching hair; Tugging clothes; Gripping the podium; Swaying; Rocking; Smiling; Nervous laughter
+  Imagining the audience in underwear; Deep breath; Breathing; Practicing; Rehearsing; Using slides; PowerPoint; Microphone; Thanking people; Bowing
+mostpopularpet
+  Goldfish; Betta fish; Fish tank; Cats; Kitten; Hamsters; Gerbils; Mice; Rats; Turtles; Tortoise; Hermit crabs; Guinea pigs; Rabbits
+  Bunny; Snakes; Corn snake; Ball python; Lizards; Leopard gecko; Bearded dragon; Birds; Parakeet; Budgie; Canary; Finch; Cockatiel; Dogs
+  Small dog; Lazy dog; Ant farm; Sea monkeys; Pet rock; Rocks; Snails; Chickens; Ferret; Chinchilla; Hedgehog; Tarantula; Stick insect
+  Frogs; Axolotl; Newt; Crayfish; Shrimp; Plant; Cactus; Chia Pet; Tamagotchi; Virtual pet; Stuffed animal; Robot dog; Worms; Ladybugs
+bigpet
+  Snakes; Boa; Python; Tarantulas; Pigs; Pot-bellied pig; Mini pig; Lizards; Iguana; Monitor lizard; Ferrets; Hedgehogs; Monkeys; Capuchin
+  Chickens; Goats; Pygmy goat; Scorpions; Tigers; Lion; Cheetah; Axolotls; Sugar gliders; Alligators; Crocodile; Caiman; Skunk; Raccoon
+  Fox; Fennec fox; Wolf; Wolfdog; Kangaroo; Wallaby; Capybara; Llama; Alpaca; Horse; Mini horse; Donkey; Cow; Sheep; Duck; Turkey; Peacock
+  Owl; Hawk; Parrot; Macaw; Toucan; Bat; Rat; Opossum; Sloth; Kinkajou; Coatimundi; Serval; Caracal; Bobcat; Lynx; Bear; Chimpanzee; Squirrel
+  Prairie dog; Degu; Chinchilla; Tortoise; Frog; Poison dart frog; Hermit crab; Octopus; Jellyfish; Shark; Stingray; Piranha; Eel; Snail; Cockroach; Bees
+uniformjob
+  Nurses; Cop; Police; Security guard; Night guard; Doctors; ER doctor; Resident; Firefighters; Paramedic; EMT; Bartenders; Bouncer; Waitress
+  Truck drivers; Trucker; Bakers; Janitors; Custodian; DJs; Pilots; Flight attendants; Taxi drivers; Uber drivers; Night shift factory worker
+  Warehouse worker; Stocker; Night stocker; Gas station attendant; Convenience store clerk; Hotel clerk; Night auditor; Front desk; Call center
+  911 dispatcher; Dispatcher; Air traffic controller; Radio host; Late-night TV host; Comedian; Musician; Performer; Exotic dancer; Casino dealer
+  Croupier; Astronomer; Newspaper delivery; Garbage collector; Street sweeper; Snowplow driver; Road crew; Railroad worker; Train conductor
+  Sailor; Soldier; Prison guard; Correctional officer; Caregiver; Nursing home aide; Hospital staff; Pharmacist; Lab tech; Vampire; Night watchman
+jobhands
+  Carpenters; Mechanics; Plumbers; Electricians; Chefs; Cooks; Surgeons; Dentists; Artists; Painters; Sculptors; Construction workers
+  Hairdressers; Barbers; Stylists; Farmers; Massage therapists; Physical therapists; Chiropractors; Nail technicians; Manicurists; Tattoo artists
+  Potters; Glassblowers; Blacksmiths; Welders; Bricklayers; Masons; Stonemasons; Roofers; Landscapers; Gardeners; Seamstresses; Tailors
+  Jewelers; Watchmakers; Woodworkers; Furniture makers; Upholsterers; Bakers; Butchers; Pastry chefs; Sushi chefs; Bartenders; Baristas
+  Musicians; Pianists; Guitarists; Drummers; Magicians; Puppeteers; Typists; Sign language interpreters; Nurses; Veterinarians; Midwives
+  Assembly line workers; Factory workers; Machinists; Locksmiths; Cobblers; Shoemakers; Saddle makers; Bookbinders; Florists; Fishermen; Miners; Loggers
+jobtravel
+  Pilots; Flight attendants; Truckers; Salesmen; Traveling salesman; Sales rep; Travel agents; Journalists; Foreign correspondents; Photographers
+  Consultants; Musicians; Touring musicians; Band members; Roadies; Athletes; Professional athletes; Coaches; Scouts; Travel bloggers
+  Travel writers; Influencers; YouTubers; Diplomats; Ambassadors; Politicians; Military; Soldiers; Sailors; Navy; Cruise ship workers
+  Tour guides; Tour managers; Flight crews; Train conductors; Bus drivers; Ship captains; Merchant marines; Oil rig workers; Engineers
+  Field engineers; Geologists; Archaeologists; Anthropologists; Marine biologists; Researchers; Scientists; Doctors Without Borders; Nurses
+  Travel nurses; Missionaries; Aid workers; Interpreters; Translators; Auditors; Executives; CEOs; Event planners; Wedding photographers
+  Actors; Stunt doubles; Film crews; Comedians; Circus performers; Rodeo riders; Lobbyists; Long-haul truckers; Flight instructors; Spies
+joboutside
+  Farmers; Ranchers; Cowboys; Construction workers; Landscapers; Gardeners; Lawn care workers; Lifeguards; Mail carriers; Mailman; Park rangers
+  Forest rangers; Game wardens; Police officers; Traffic cops; Crossing guards; Roofers; Firefighters; Tour guides; Hiking guides; Fishing guides
+  Hunting guides; Ski instructors; Ski patrol; Surf instructors; Golf course workers; Groundskeepers; Caddies; Coaches; Gym teachers; Referees
+  Umpires; Professional athletes; Golfers; Fishermen; Loggers; Lumberjacks; Arborists; Tree trimmers; Miners; Oil rig workers; Linemen
+  Utility workers; Road workers; Pavers; Surveyors; Archaeologists; Geologists; Biologists; Wildlife biologists; Zookeepers; Garbage collectors
+  Street sweepers; Window washers; Pool cleaners; Painters; Delivery drivers; Parking attendants; Valets; Street vendors; Farmers market sellers; Shepherds
+jobdanger
+  Firefighters; Smokejumpers; Wildland firefighters; Police officers; Cops; Soldiers; Military; Miners; Coal miners; Loggers; Lumberjacks
+  Stuntmen; Stunt performers; Fishermen; Commercial fishermen; Crab fishermen; Pilots; Bush pilots; Test pilots; Construction workers
+  Ironworkers; Steel workers; Electricians; Linemen; Power line workers; Window washers; Roofers; Bomb squad; Bomb disposal; Astronauts
+  Deep sea divers; Underwater welders; Oil rig workers; Truck drivers; Ice road truckers; Taxi drivers; Bodyguards; Security guards
+  Prison guards; Correctional officers; Bounty hunters; Bull riders; Rodeo clowns; Race car drivers; Jockeys; Boxers; MMA fighters
+  Football players; Mountaineers; Sherpas; Lion tamers; Animal trainers; Snake milkers; Zookeepers; Storm chasers; Volcanologists
+  War correspondents; Journalists; Paramedics; ER nurses; Farmers; Tree trimmers; Skyscraper builders; Demolition workers; Spies; Secret agents
+jobstress
+  Doctors; Surgeons; ER doctors; Nurses; ER nurses; Teachers; Principals; Police officers; Air traffic controllers; Firefighters; Lawyers
+  Attorneys; Judges; CEOs; Executives; Managers; Pilots; Paramedics; EMTs; Soldiers; Chefs; Line cooks; Stockbrokers; Traders; Bankers
+  Investment bankers; Accountants during tax season; Social workers; Child protective services; Psychiatrists; Therapists; Counselors
+  911 dispatchers; Air marshals; Secret Service; President; Politicians; Journalists; Reporters; Editors; Event planners; Wedding planners
+  Customer service; Call center; Retail; Servers; Waiters; Bartenders; Teachers' aides; Daycare workers; Nannies; Moms; Stay-at-home parents
+  Pharmacists; Dentists; Veterinarians; Real estate agents; Salespeople; Car salesmen; Coaches; Athletes; Actors; Musicians; Startup founders
+jobpaid
+  Doctors; Physicians; Lawyers; Attorneys; CEOs; Executives; Surgeons; Neurosurgeons; Heart surgeons; Engineers; Software engineers; Pilots
+  Airline pilots; Athletes; NBA players; NFL players; Soccer players; Dentists; Orthodontists; Actors; Movie stars; Bankers; Investment bankers
+  Hedge fund managers; Venture capitalists; Private equity; Stockbrokers; Traders; Financial advisors; Wealth managers; Pharmacists; Anesthesiologists
+  Psychiatrists; Dermatologists; Radiologists; Cardiologists; Orthopedic surgeons; Plastic surgeons; Data scientists; AI researchers; Programmers
+  Tech executives; Product managers; Consultants; Management consultants; Architects; Petroleum engineers; Oil rig workers; Air traffic controllers
+  Judges; Politicians; Lobbyists; Real estate developers; Real estate agents; Entrepreneurs; Business owners; Singers; Rappers; Pop stars; Influencers
+  YouTubers; Models; Supermodels; Talk show hosts; News anchors; Sports agents; Agents; Movie producers; Directors; Authors; Celebrity chefs; Actuaries
+jobkids
+  Teachers; Preschool teacher; Kindergarten teacher; Elementary teacher; Babysitters; Nanny; Au pair; Pediatricians; Pediatric nurse; Daycare
+  Coaches; Youth coach; Camp counselors; Principals; Librarians; School librarian; Tutors; Social workers; School counselors; Guidance counselor
+  Child psychologist; Speech therapist; Occupational therapist; Special education teacher; Teacher's aide; Paraprofessional; Lunch lady
+  Cafeteria worker; School nurse; Bus driver; School bus driver; Crossing guard; Recess monitor; Youth pastor; Sunday school teacher
+  Scout leader; Children's book author; Illustrator; Kids' TV host; Children's entertainer; Clown; Magician; Party entertainer; Face painter
+  Toy designer; Toy store employee; Swim instructor; Dance teacher; Gymnastics coach; Karate instructor; Music teacher; Art teacher
+  Piano teacher; Pediatric dentist; Child life specialist; NICU nurse; Midwife; Foster parent; Mall Santa; Santa Claus; Chuck E. Cheese employee
+jobcar
+  Truckers; Semi driver; Long-haul trucker; Cab driver; Taxi drivers; Bus drivers; School bus driver; Delivery drivers; UPS driver; FedEx driver
+  Amazon driver; DoorDash driver; Uber drivers; Lyft driver; Rideshare driver; Mailman; Mail carriers; Police officers; Highway patrol
+  State trooper; Ambulance drivers; Paramedics; Chauffeurs; Limo driver; Race car drivers; NASCAR driver; Stunt drivers; Driving instructors
+  Tow truck driver; Garbage truck driver; Ice cream truck driver; Food truck owner; Pizza delivery guy; Courier; Bike messenger; Salespeople
+  Traveling salesman; Real estate agents; Home health aides; Plumbers; Electricians; Repairmen; Cable installers; Pest control; Valets
+  Parking enforcement; Meter maid; Car transporters; Test drivers; Snowplow drivers; Street sweeper drivers; Forklift operators; Train engineers
+jobanimal
+  Veterinarian; Veterinarians; Vet techs; Zookeepers; Zoo keeper; Farmers; Ranchers; Cowboys; Dog groomers; Pet groomers; Dog walkers
+  Animal trainers; Dog trainers; Horse trainers; Pet sitters; Marine biologists; Shepherds; Animal control officers; Dog catchers; Ranch hands
+  Wildlife biologists; Wildlife photographers; Park rangers; Game wardens; Conservationists; Zoologists; Entomologists; Ornithologists
+  Herpetologists; Primatologists; Ichthyologists; Beekeepers; Apiarists; Fishermen; Fishing guides; Hunting guides; Animal shelter workers
+  Kennel workers; Pet store workers; Breeders; Dog breeders; Jockeys; Horse riders; Equestrians; Farriers; Blacksmiths; Stable hands
+  Rodeo riders; Bull riders; Circus performers; Lion tamers; Animal actors; Aquarium workers; Dolphin trainers; Pet photographers; Taxidermists
+  Butchers; Slaughterhouse workers; Exterminators; Pest control; Animal nutritionists; Pet food testers; Wildlife rehabilitators; Falconers; Mushers
+jobfun
+  Video game designer; Game tester; Actors; Movie star; Ice cream taste tester; Food critic; Professional athletes; Sports announcer; Travel bloggers
+  Travel writer; Chefs; Musicians; Rock star; Pop star; DJ; Zookeepers; Toy testers; Toy designer; Photographers; Wildlife photographer
+  Theme park designer; Imagineer; Disney cast member; Character performer; Mascot; Cartoonist; Animator; Comic book artist; Comedian
+  Late-night host; Talk show host; Radio DJ; YouTuber; Streamer; Influencer; Pro gamer; Esports player; Astronaut; Pilot; Stunt double
+  Movie director; Film critic; Fashion designer; Model; Interior designer; Florist; Baker; Cake decorator; Chocolatier; Candy maker; Brewer
+  Winemaker; Sommelier; Bartender; Scuba instructor; Surf instructor; Ski instructor; Tour guide; Park ranger; Marine biologist; Dolphin trainer
+  Puppy trainer; Dog walker; Pet sitter; Archaeologist; Paleontologist; Treasure hunter; Storm chaser; Mattress tester; Netflix tagger; Santa Claus

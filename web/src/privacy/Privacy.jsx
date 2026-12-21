@@ -3,12 +3,13 @@
 //
 // Keep this in step with what the game really does. What's stored is in
 // api/src/schema.sql; only feedback is sent anywhere (to GitHub, by
-// api/src/feedback/feedback.js); deleting is api/src/daily/privacy.js.
+// api/src/feedback/feedback.js); deleting is api/src/daily/privacy.js. Friends
+// mode's rooms are api/src/friends/ (barn.js, routes.js).
 import { useEffect, useRef } from 'react'
 import DeleteData from './DeleteData'
 import './Privacy.css'
 
-const UPDATED = 'December 17, 2026'
+const UPDATED = 'December 21, 2026'
 
 export function PrivacyLink({ onOpen }) {
   return (
@@ -48,11 +49,25 @@ export default function PrivacyNotice({ onClose, onFeedback }) {
             your player ID, for the daily and Unlimited alike.
           </li>
           <li>
+            <strong>Friends mode (playing with friends in a room):</strong> the room's code, the nickname and sheep colour
+            you pick, your answers, likes and score in that room, and whether you were caught by the wolf. This is kept
+            only while the room is open, so a game survives the server restarting. The room and everything in it are
+            deleted when its players leave, or once nobody has used it for 3 hours. Your answers in a room are also checked like the
+            daily's: a guess that doesn't count is kept so we can improve the answer lists, but without your player ID or
+            name.
+          </li>
+          <li>
+            <strong>A note of which answers and likes you've already added</strong> to the worldwide counts in Friends
+            mode (the question and your player ID, not what you said), so one player can't add the same answer over and
+            over by replaying a question.
+          </li>
+          <li>
             <strong>Feedback you send</strong> through the in-game form: the kind (idea, bug, question or other) and
             your message, saved with your player ID so you can delete it and so one player can't flood the form.
           </li>
           <li>
-            <strong>Settings</strong> such as sound and timer length, kept only on your device.
+            <strong>Settings</strong> such as sound and timer length, your best daily scores, and the code of the
+            Friends room you're in (so a refresh puts you back), kept only on your device.
           </li>
         </ul>
         <p>
@@ -63,9 +78,9 @@ export default function PrivacyNotice({ onClose, onFeedback }) {
         <ul>
           <li>To run the game: score your answers, keep your place, and stop a daily from being played twice.</li>
           <li>
-            To improve the answers. Every answer you give, daily or unlimited, adds to the count of how many people gave
-            that answer, and future scores are based on those counts. Daily answers are added once the day ends;
-            unlimited answers are added straight away.
+            To improve the answers. Every answer you give, in the daily, Unlimited or Friends mode, adds to the count of
+            how many people gave that answer, and future scores are based on those counts. So does liking an answer in
+            Friends mode. Daily answers are added once the day ends; the others are added straight away.
           </li>
           <li>To read your feedback and fix bugs or add ideas, and to filter out spam sent through the form.</li>
           <li>
@@ -83,6 +98,10 @@ export default function PrivacyNotice({ onClose, onFeedback }) {
         </p>
         <ul>
           <li>
+            <strong>The other players in your Friends room,</strong> who see your nickname, sheep colour, answers, likes
+            and score while you play together. In a survival round they also see what you type as you type it. Players in other rooms never see them.
+          </li>
+          <li>
             <strong>The services that host the game,</strong> which carry its traffic and store its database for us.
           </li>
           <li>
@@ -95,15 +114,17 @@ export default function PrivacyNotice({ onClose, onFeedback }) {
 
         <h3>How long we keep it</h3>
         <p>
-          We keep your plays until you delete them. We keep feedback until we've dealt with it, and spam for up to 90
-          days so we can check the filter. Your settings stay on your device until you clear your browser data.
+          We keep your plays until you delete them. A Friends room is deleted when its players leave, or after 3 hours
+          if nobody uses it. We keep feedback until we've dealt with it, and spam for up to 90 days so we can check
+          the filter. Your settings stay on your device until you clear your browser data.
         </p>
 
         <h3>Your choices</h3>
         <p>
           You can delete everything saved under your player ID at any time, with the button below or in Settings: your
-          plays, name, answers, wrong guesses, unlimited games and feedback, and this device's saved name, settings and
-          ID. Answers already added to an answer's count stay only as part of that number, with nothing tying them to
+          plays, name, answers, wrong guesses, unlimited games, Friends mode notes and feedback, and this device's saved
+          name, settings, scores, room code and ID. A Friends room keeps its own copy of your nickname and answers (so
+          everyone can still see the results, even if you leave mid-game) until the room is deleted. Answers already added to an answer's count stay only as part of that number, with nothing tying them to
           you. Feedback already sent to GitHub has no name or ID on it, so tell us in a message if you'd like one removed.
         </p>
 

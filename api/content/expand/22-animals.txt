@@ -1,0 +1,224 @@
+# Hand-researched answers: animals.
+shark
+  Great white =great white shark; Hammerhead; Tiger shark; Bull shark; Whale shark; Mako =shortfin mako; Longfin mako; Basking shark; Nurse shark
+  Blacktip reef shark; Whitetip reef shark; Oceanic whitetip; Lemon shark; Blue shark; Thresher shark; Goblin shark; Megamouth shark; Greenland shark
+  Frilled shark; Cookiecutter shark; Wobbegong; Angel shark; Leopard shark; Zebra shark; Bamboo shark; Epaulette shark; Horn shark; Port Jackson shark
+  Sand tiger shark =ragged-tooth shark; Silky shark; Dusky shark; Sandbar shark; Spinner shark; Blacktip shark; Galapagos shark; Caribbean reef shark
+  Grey reef shark; Bonnethead; Great hammerhead; Scalloped hammerhead; Smooth hammerhead; Winghead shark; Sixgill shark =bluntnose sixgill
+  Sevengill shark; Spiny dogfish =dogfish; Catshark; Swell shark; Lantern shark; Pygmy shark; Salmon shark; Porbeagle; Sleeper shark; Saw shark
+  Bramble shark; Gulper shark; Tawny nurse shark; Carpet shark; Crocodile shark; Pocket shark; Speartooth shark; River shark; Ganges shark
+  Megalodon; Helicoprion; Sawfish; Shark ray; Bala shark; Red-tail shark; Iridescent shark; Brownbanded bamboo shark; Velvet belly lanternshark
+whale
+  Blue whale; Humpback; Orca =killer whale; Sperm whale; Beluga; Narwhal; Gray whale; Fin whale; Minke whale; Bowhead; Right whale; Sei whale
+  Bryde's whale; Omura's whale; Pilot whale; False killer whale; Pygmy killer whale; Melon-headed whale; Pygmy sperm whale; Dwarf sperm whale
+  Cuvier's beaked whale; Blainville's beaked whale; Baird's beaked whale; Northern bottlenose whale; Sowerby's beaked whale; Bottlenose dolphin
+  Common dolphin; Spinner dolphin; Spotted dolphin; Striped dolphin; Risso's dolphin; Dusky dolphin; Hector's dolphin; Maui dolphin; Irrawaddy dolphin
+  Amazon river dolphin =pink river dolphin =boto; Ganges river dolphin; Indus river dolphin; Baiji =yangtze river dolphin; La Plata dolphin; Tucuxi
+  Commerson's dolphin; Pacific white-sided dolphin; Atlantic white-sided dolphin; White-beaked dolphin; Rough-toothed dolphin; Fraser's dolphin
+  Clymene dolphin; Hourglass dolphin; Peale's dolphin; Heaviside's dolphin; Chilean dolphin; Humpback dolphin; Snubfin dolphin; Northern right whale dolphin
+  Southern right whale dolphin; Harbor porpoise; Vaquita; Dall's porpoise; Finless porpoise; Burmeister's porpoise; Spectacled porpoise; Pantropical spotted dolphin
+birdprey
+  Eagle; Bald eagle; Golden eagle; Harpy eagle; Philippine eagle; Steller's sea eagle; White-tailed eagle; Martial eagle; Crowned eagle; Hawk
+  Red-tailed hawk; Cooper's hawk; Sharp-shinned hawk; Harris's hawk; Goshawk; Sparrowhawk; Falcon; Peregrine falcon; Gyrfalcon; Kestrel
+  Merlin; Hobby; Saker falcon; Lanner falcon; Prairie falcon; Osprey; Kite; Red kite; Black kite; Swallow-tailed kite; Buzzard; Rough-legged buzzard
+  Harrier; Northern harrier; Marsh harrier; Vulture; Turkey vulture; Black vulture; Bearded vulture =lammergeier; Griffon vulture; Egyptian vulture
+  Andean condor; California condor; Condor; Secretary bird; Caracara; Crested caracara; Owl; Great horned owl; Barn owl; Snowy owl; Eagle owl
+  Barred owl; Spotted owl; Screech owl; Burrowing owl; Great grey owl; Long-eared owl; Short-eared owl; Tawny owl; Elf owl; Pygmy owl; Fish owl
+  Snake eagle; Bateleur; Fish eagle =african fish eagle; Serpent eagle; Hawk-eagle; Booted eagle; Tawny eagle; Wedge-tailed eagle; Shrike =butcher bird
+insectfly
+  Butterfly; Moth; Bee; Honeybee; Bumblebee; Wasp; Hornet; Yellow jacket; Fly; Housefly; Fruit fly; Horsefly; Mosquito; Gnat; Dragonfly; Damselfly
+  Ladybug; Firefly; Beetle; June bug; Cockroach; Termite =flying termite; Flying ant; Grasshopper; Locust; Cricket; Katydid; Cicada; Mayfly; Lacewing
+  Praying mantis; Stink bug; Aphid =winged aphid; Whitefly; Leafhopper; Planthopper; Sawfly; Crane fly; Hoverfly; Bluebottle; Blowfly; Botfly
+  Tsetse fly; Sandfly; Midge; No-see-um; Black fly; Deer fly; Caddisfly; Stonefly; Dobsonfly; Antlion; Scorpionfly; Thrips; Earwig; Weevil
+  Monarch butterfly; Swallowtail; Painted lady; Luna moth; Atlas moth; Hawk moth; Hummingbird moth; Sphinx moth; Silk moth
+  Mud dauber; Paper wasp; Cicada killer; Tarantula hawk; Velvet ant; Carpenter bee; Mason bee; Sweat bee; Leafcutter bee; Stag beetle; Dung beetle
+  Scarab beetle; Japanese beetle; Hercules beetle; Click beetle; Longhorn beetle; Tiger beetle; Water boatman; Backswimmer; Assassin bug; Cochineal
+rodent
+  Mouse; Rat; Squirrel; Hamster; Gerbil; Guinea pig; Chinchilla; Beaver; Porcupine; Chipmunk; Groundhog =woodchuck; Prairie dog; Capybara; Vole
+  Lemming; Mole rat =naked mole rat; Gopher; Muskrat; Marmot; Dormouse; Jerboa; Agouti; Paca; Degu; Nutria =coypu; Kangaroo rat; Pocket mouse
+  Flying squirrel; Red squirrel; Grey squirrel; Fox squirrel; Ground squirrel; Chickaree; Deer mouse; Field mouse; Harvest mouse; House mouse
+  Wood mouse; Brown rat; Black rat; Pack rat =woodrat; Cotton rat; Bandicoot rat; Gambian pouched rat; Cane rat; Spiny mouse; Grasshopper mouse
+  Mara =patagonian mara; Viscacha; Tuco-tuco; Hutia; Springhare; Gundi; Mountain beaver; Hamster =dwarf hamster; Syrian hamster; Roborovski hamster
+  Jird; Sand rat; Fat-tailed gerbil; Blind mole rat; Bamboo rat; Zokor; Cavy; Rock cavy; Acouchi; Pacarana; Dassie rat; Jumping mouse
+  Birch mouse; Kangaroo mouse; Cloud rat; Giant pouched rat; Muskrat; Water vole; Bank vole; Meadow vole; Hamster rat; Crested porcupine
+nocturnal
+  Owl; Bat; Raccoon; Opossum =possum; Hedgehog; Skunk; Fox; Wolf; Coyote; Moth; Firefly; Cricket; Cockroach; Mouse; Rat; Hamster; Kiwi
+  Aardvark; Armadillo; Badger; Kinkajou; Sugar glider; Bush baby =galago; Slow loris; Tarsier; Aye-aye; Lemur =mouse lemur; Night monkey =owl monkey
+  Leopard; Lion; Tiger; Jaguar; Ocelot; Bobcat; Lynx; Cat; Hyena; Jackal; Fennec fox; Porcupine; Pangolin; Honey badger; Civet; Genet; Binturong
+  Tasmanian devil; Wombat; Bilby; Bandicoot; Quoll; Koala; Possum =brushtail possum; Platypus; Echidna; Frog; Toad; Gecko; Scorpion; Tarantula
+  Spider; Snake =many snakes; Python; Crocodile; Alligator; Eel; Catfish; Octopus; Shark; Firefly squid; Lanternfish; Nightjar; Whip-poor-will
+  Nighthawk; Kakapo; Night heron; Potoo; Frogmouth; Oilbird; Fruit bat; Vampire bat; Flying fox; Glow worm; Slug; Snail; Earthworm; Cat =house cat
+hibernate
+  Bear; Black bear; Grizzly bear; Brown bear; Polar bear =pregnant polar bears; Bat; Groundhog =woodchuck; Hedgehog; Chipmunk; Ground squirrel
+  Dormouse; Marmot; Prairie dog; Skunk; Raccoon =torpor; Badger; Snake; Garter snake; Rattlesnake; Turtle; Box turtle; Painted turtle; Tortoise
+  Frog; Wood frog; Toad; Salamander; Newt; Lizard; Bee =bumblebee queen; Ladybug; Mosquito; Butterfly =mourning cloak; Snail; Bumblebee
+  Poorwill =common poorwill; Hummingbird =torpor; Lemur =fat-tailed dwarf lemur; Echidna; Hamster; Jumping mouse; Birch mouse; Fat dormouse
+  Little brown bat; Big brown bat; Horseshoe bat; Pygmy possum; Woolly bear caterpillar; Arctic ground squirrel; Alpine marmot; Yellow-bellied marmot
+  Earthworm; Crocodile =brumation; Alligator; Fish =carp; Goldfish; Crayfish; Ant; Wasp queen; Hornet queen; Tick
+australiaanimal
+  Kangaroo; Koala; Wombat; Platypus; Emu; Dingo; Tasmanian devil; Kookaburra; Wallaby; Echidna; Quokka; Cassowary; Saltwater crocodile =saltie
+  Funnel-web spider; Redback spider; Box jellyfish; Irukandji jellyfish; Blue-ringed octopus; Great white shark; Taipan; Inland taipan; Eastern brown snake
+  Tiger snake; Death adder; Frilled lizard =frill-necked lizard; Thorny devil; Bearded dragon; Goanna; Perentie; Blue-tongued skink; Shingleback
+  Sugar glider; Possum; Ringtail possum; Brushtail possum; Bilby; Bandicoot; Numbat; Quoll; Thylacine =tasmanian tiger; Tree kangaroo; Pademelon
+  Quokka; Wallaroo; Bettong; Potoroo; Cockatoo; Sulphur-crested cockatoo; Galah; Rosella; Budgerigar =budgie; Lorikeet; Rainbow lorikeet; Black swan
+  Lyrebird; Bowerbird; Magpie =australian magpie; Ibis =bin chicken; Brolga; Jabiru; Fairy penguin =little penguin; Dugong; Lungfish; Barramundi
+  Cane toad; Corroboree frog; Huntsman spider; Golden orb weaver; Hercules moth; Ulysses butterfly; Camel =feral camel; Rabbit; Fruit bat =flying fox
+arcticanimal
+  Polar bear; Penguin; Emperor penguin; Seal; Walrus; Arctic fox; Snowy owl; Arctic hare; Caribou =reindeer; Musk ox; Narwhal; Beluga; Orca
+  Bowhead whale; Harp seal; Ringed seal; Bearded seal; Leopard seal; Weddell seal; Elephant seal; Crabeater seal; Ross seal; Arctic wolf; Lemming
+  Ermine =stoat; Wolverine; Arctic tern; Puffin; Ptarmigan; Snow goose; Snow bunting; Albatross; Petrel; Skua; Gyrfalcon; Ivory gull; Eider duck
+  Arctic char; Arctic cod; Krill; Greenland shark; Antarctic toothfish; Icefish; Sea spider; Adelie penguin; King penguin; Chinstrap penguin
+  Gentoo penguin; Macaroni penguin; Rockhopper penguin; Antarctic fur seal; Sea lion; Blue whale; Humpback whale; Minke whale; Snow petrel
+  Arctic ground squirrel; Collared lemming; Dall sheep; Moose; Mountain goat; Snowshoe hare; Lynx; Grizzly bear; Raven; Siberian husky; Sled dog
+desertanimal
+  Camel; Scorpion; Rattlesnake; Coyote; Roadrunner; Lizard; Gila monster; Fennec fox; Meerkat; Jackrabbit; Kangaroo rat; Tortoise =desert tortoise
+  Vulture; Tarantula; Armadillo; Bighorn sheep; Javelina =peccary; Bobcat; Mountain lion; Kit fox; Horned lizard =horny toad; Chuckwalla; Iguana
+  Thorny devil; Sidewinder; Death adder; Sand cat; Dromedary; Bactrian camel; Addax; Oryx; Gazelle; Dorcas gazelle; Jerboa; Gerbil; Sand viper
+  Dung beetle; Darkling beetle; Ant; Harvester ant; Fire ant; Cactus wren; Gila woodpecker; Burrowing owl; Elf owl; Hawk; Golden eagle; Ostrich
+  Spadefoot toad; Desert bighorn; Pronghorn; Coati; Ringtail; Badger; Skunk; Dingo; Emu; Kangaroo; Red kangaroo; Bilby; Mulgara; Thorny lizard
+  Sand grouse; Sandgrouse; Caracal; Striped hyena; Hyena; Jackal; Desert hedgehog; Spiny mouse; Saharan silver ant; Locust; Centipede; Camel spider
+rainforestanimal
+  Jaguar; Toucan; Sloth; Monkey; Gorilla; Chimpanzee; Orangutan; Parrot; Macaw; Poison dart frog; Tree frog =red-eyed tree frog; Anaconda; Boa
+  Python; Leopard; Tiger =sumatran tiger; Okapi; Tapir; Capybara; Anteater; Armadillo; Ocelot; Margay; Clouded leopard; Bonobo; Gibbon; Howler monkey
+  Spider monkey; Capuchin; Tamarin; Marmoset; Squirrel monkey; Mandrill; Lemur; Aye-aye; Tarsier; Slow loris; Kinkajou; Coati; Agouti; Paca
+  Harpy eagle; Hornbill; Bird of paradise; Quetzal; Hummingbird; Cassowary; Hoatzin; Iguana; Chameleon; Gecko; Basilisk lizard; Caiman; Piranha
+  Electric eel; Arapaima; Pink river dolphin; Manatee; Leafcutter ant; Bullet ant; Army ant; Morpho butterfly; Goliath beetle; Tarantula =goliath birdeater
+  Glass frog; Okapi; Forest elephant; Pygmy hippo; Bongo; Sun bear; Binturong; Pangolin; Flying fox; Vampire bat; Proboscis monkey; Gaur; Asian elephant
+spots
+  Leopard; Cheetah; Jaguar; Giraffe; Dalmatian; Ladybug; Hyena =spotted hyena; Ocelot; Serval; Snow leopard; Clouded leopard; Margay; Fawn =deer
+  Axis deer =chital; Sika deer; Appaloosa; Pinto horse; Holstein cow; Pig =spotted pig; Leopard gecko; Fire salamander; Spotted salamander; Poison dart frog
+  Whale shark; Leopard shark; Spotted eagle ray; Pufferfish; Boxfish; Trout =brook trout; Cod; Moray eel =spotted moray; Dolphin =spotted dolphin
+  Seal =harbor seal; Leopard seal; Owl =spotted owl; Guinea fowl; Starling; Thrush; Woodpecker; Quoll; Genet; Civet; Spotted skunk; African wild dog
+  Fallow deer; Cow; Dairy cow; Calf; Leopard cat; Bengal cat; Ocicat; Egyptian Mau; Savannah cat; Pinto; Paint horse; Strawberry poison frog
+  Ladybird; Tiger moth; Cheetah cub; Sheep =jacob sheep; Rabbit =dutch rabbit; English spotter; Leopard frog; Gecko
+longneck
+  Giraffe; Swan; Ostrich; Flamingo; Llama; Alpaca; Camel; Heron; Crane; Stork; Egret; Goose; Emu; Gerenuk; Brachiosaurus; Diplodocus
+  Apatosaurus =brontosaurus; Sauropod; Plesiosaur; Long-necked turtle =snake-necked turtle; Giraffe weevil; Vulture; Cormorant; Anhinga =snakebird
+  Darter; Ibis; Spoonbill; Pelican; Rhea; Cassowary; Horse; Vicuna; Guanaco; Dromedary; Bactrian camel; Grebe; Loon; Bittern; Sandhill crane
+  Whooping crane; Great blue heron; Black-necked stilt; Black swan; Mute swan; Trumpeter swan; Canada goose; Swan goose; Turkey vulture; Rhea bird
+  Mamenchisaurus; Argentinosaurus; Elasmosaurus; Tanystropheus; Sauroposeidon; Dreadnoughtus; Titanosaur; Giraffatitan; Barosaurus; Supersaurus
+  Gazelle =dama gazelle; Llama =guanaco; Snakebird; Swan neck; Peacock; Pheasant; Tortoise =galapagos tortoise
+changecolor
+  Chameleon; Octopus; Squid; Cuttlefish; Arctic fox; Snowshoe hare; Ermine =stoat; Anole =green anole; Golden tortoise beetle; Seahorse; Flounder
+  Peacock flounder; Mimic octopus; Crab spider; Pacific tree frog; Gray tree frog; Hogfish; Mahi-mahi =dolphinfish; Ptarmigan; Arctic hare
+  Weasel =least weasel; Collared lemming; Caribou =winter coat; Flamingo =diet; Cuttlefish =common cuttlefish; Panther chameleon; Veiled chameleon
+  Bearded dragon; Fence lizard; Spiny lizard; Squid =reef squid; Cephalopod; Seahorse =lined seahorse; Pygmy seahorse; Sole; Halibut; Plaice
+  Turbot; Grouper; Wrasse; Parrotfish; Goatfish; Octopus =common octopus; Blue-ringed octopus; Day octopus; Pumpkin toadlet; Glass frog
+  Tortoise beetle; Hercules beetle; Stick insect; Crab =fiddler crab; Shrimp =cleaner shrimp; Golden poison frog; Bullfrog; Siberian hamster
+  Mountain hare; Ptarmigan =willow ptarmigan; Man =blushing
+farmanimal2
+  Beef cattle =cattle; Hog; Pork; Broiler chicken =broilers; Layer hen; Veal calf =veal; Mutton; Kid goat; Guinea fowl; Pigeon =squab; Frog
+  Snail =escargot; Crawfish =crayfish; Prawn; Lobster; Crab; Clam; Scallop; Abalone; Sea cucumber; Carp; Barramundi; Cod; Halibut; Eel
+  Sturgeon; Water buffalo; Camel; Reindeer; Elk; Moose; Kangaroo; Alligator; Crocodile; Rattlesnake; Turtle =softshell turtle; Guinea pig =cuy
+  Capybara; Rabbit; Hare; Venison =deer; Wild boar; Musk ox; Bee =honey; Silkworm; Mealworm; Grasshopper; Cricket; Snail farm; Pheasant; Partridge
+  Grouse; Dove; Duckling; Muscovy duck; Pekin duck; Geese =foie gras; Emu; Rhea; Llama; Alpaca; Horse; Donkey; Mule; Dog =some countries; Cuy
+herdanimal
+  Cow =cattle; Sheep; Goat; Horse; Zebra; Elephant; Buffalo; Bison; Wildebeest; Gnu; Antelope; Gazelle; Impala; Deer; Elk; Caribou =reindeer
+  Moose; Musk ox; Yak; Camel; Llama; Alpaca; Giraffe; Hippo =pod; Water buffalo; Springbok; Kudu; Eland; Oryx; Topi; Hartebeest; Waterbuck
+  Pronghorn; Bighorn sheep; Mountain goat; Ibex; Chamois; Wild horse =mustang; Przewalski's horse; Donkey; Onager; Kiang; Saiga; Guanaco; Vicuna
+  Capybara; Peccary =javelina; Wild boar; Pig; Ostrich; Emu; Kangaroo =mob; Dinosaur =hadrosaur; Triceratops; Mammoth; Mastodon; Dairy cow
+  Steer; Longhorn; Highland cattle; Brahman; Holstein; Angus; Merino; Mouflon; Barbary sheep; Gaur; Banteng; Cape buffalo; Thomson's gazelle; Sable
+animalgroup
+  A murder of crows =murder; A pride of lions =pride; A parliament of owls =parliament; A school of fish =school; A pod of dolphins =pod; A gaggle of geese =gaggle
+  A flock of sheep =flock; A pack of wolves =pack; A swarm of bees =swarm; A herd of cattle =herd; A colony of ants =colony; A tower of giraffes =tower
+  A crash of rhinos =crash; A bloat of hippos =bloat; A dazzle of zebras =dazzle; A business of ferrets =business; A troop of monkeys =troop
+  A band of gorillas =band; A shrewdness of apes =shrewdness; A cackle of hyenas =cackle; An ambush of tigers =ambush =streak; A leap of leopards =leap
+  A coalition of cheetahs =coalition; A sleuth of bears =sleuth =sloth of bears; A prickle of porcupines =prickle; A conspiracy of lemurs =conspiracy
+  A mischief of mice =mischief; A rhumba of rattlesnakes =rhumba; A knot of toads =knot; An army of frogs =army; A congregation of alligators =congregation
+  A float of crocodiles =float; A bale of turtles =bale; A smack of jellyfish =smack; A fever of stingrays =fever; A shiver of sharks =shiver
+  A raft of otters =raft; A romp of otters =romp; A charm of finches =charm; An exaltation of larks =exaltation; A murmuration of starlings =murmuration
+  A kaleidoscope of butterflies =kaleidoscope; A flamboyance of flamingos =flamboyance; A pandemonium of parrots =pandemonium; An unkindness of ravens =unkindness
+  A wake of vultures =wake =committee; A convocation of eagles =convocation; A cast of falcons =cast; A muster of peacocks =muster =ostentation
+  A paddling of ducks =paddling; A raft of ducks; A bevy of swans =bevy; A siege of herons =siege; A gulp of cormorants =gulp; A party of jays =party
+  A clowder of cats =clowder; A kindle of kittens =kindle; A litter of puppies =litter; A drift of pigs =drift =sounder; A trip of goats =trip
+  A fluffle of rabbits =fluffle; A colony of bats =cauldron of bats; A gang of elk =gang; An obstinacy of buffalo =obstinacy; A caravan of camels =caravan
+  A tiding of magpies =tiding; A descent of woodpeckers =descent; A scurry of squirrels =scurry; A labor of moles =labor; A grumble of pugs =grumble
+animalsound
+  Moo; Woof =bark; Meow; Oink; Baa; Neigh; Quack; Cluck; Cock-a-doodle-doo =crow; Roar; Hiss; Howl; Chirp; Tweet; Hoot; Buzz; Ribbit =croak
+  Gobble; Bray =hee-haw; Squeak; Growl; Purr; Bleat; Honk; Trumpet; Grunt; Squeal; Whinny; Snort; Bellow; Low; Coo; Caw; Screech; Whistle
+  Chatter; Yelp; Yip; Whimper; Whine; Bay; Snarl; Chuff; Cackle =hyena laugh; Laugh; Click =dolphin click; Song =whale song; Bugle =elk bugle
+  Rattle; Drum =drumming; Peep; Warble; Trill; Cheep; Gaggle; Gabble; Twitter; Squawk; Shriek; Scream; Yowl; Caterwaul; Mew; Chirr; Stridulate
+  Bark =seal bark; Grumble; Rumble; Sing; Hum; Zzz; Chuckle =chuckling; Clack; Chitter; Coo-coo =cuckoo; Kookaburra laugh; Boom =bittern boom
+seabird
+  Seagull =gull; Pelican; Puffin; Albatross; Penguin; Cormorant; Heron; Egret; Crane; Stork; Flamingo; Duck; Swan; Goose; Loon; Kingfisher
+  Tern; Arctic tern; Sandpiper; Plover; Sanderling; Oystercatcher; Avocet; Godwit; Curlew; Ibis; Spoonbill; Booby =blue-footed booby; Gannet
+  Frigatebird; Petrel; Storm petrel; Shearwater; Fulmar; Auk; Guillemot; Murre; Razorbill; Skua; Jaeger; Kittiwake; Osprey; Bald eagle; Sea eagle
+  Grebe; Coot; Moorhen; Gallinule; Rail; Bittern; Anhinga; Darter; Dipper; Merganser; Eider; Scoter; Mallard; Wood duck; Teal; Canvasback
+  Snipe; Dunlin; Turnstone; Knot; Whimbrel; Willet; Stilt; Killdeer; Tropicbird; Skimmer; Noddy; Murrelet; Auklet; Prion; Shag; Limpkin
+colorfulbird
+  Peacock; Parrot; Macaw; Toucan; Flamingo; Cardinal; Blue jay; Hummingbird; Kingfisher; Bird of paradise; Quetzal; Rainbow lorikeet; Cockatoo
+  Lovebird; Budgie =parakeet; Goldfinch; Oriole; Tanager; Scarlet tanager; Painted bunting; Indigo bunting; Bluebird; Robin; Bee-eater; Roller
+  Lilac-breasted roller; Mandarin duck; Wood duck; Golden pheasant; Lady Amherst's pheasant; Pheasant; Puffin; Hoopoe; Sunbird; Turaco; Trogon
+  Motmot; Jacamar; Barbet; Gouldian finch; Rosella; Eclectus parrot; Conure; Sun conure; Lory; Blue-footed booby; Cock-of-the-rock
+  Resplendent quetzal; Green honeycreeper; Red-legged honeycreeper; Paradise tanager; Superb starling; Purple gallinule; Roseate spoonbill
+  Scarlet ibis; Victoria crowned pigeon; Nicobar pigeon; Wilson's bird-of-paradise; Golden-headed manakin; Yellow warbler; Western tanager; Bee hummingbird
+catbreed
+  Siamese; Persian; Maine Coon; Ragdoll; Bengal; Sphynx; British Shorthair; Scottish Fold; Abyssinian; Russian Blue; Birman; Burmese; Norwegian Forest Cat
+  American Shorthair; Exotic Shorthair; Devon Rex; Cornish Rex; Selkirk Rex; LaPerm; Siberian; Himalayan; Turkish Angora; Turkish Van; Manx
+  Savannah; Oriental Shorthair; Balinese; Tonkinese; Ocicat; Egyptian Mau; Chartreux; Korat; Singapura; Somali; Havana Brown; Bombay; Snowshoe
+  Ragamuffin; Munchkin; American Curl; Japanese Bobtail; Pixie-bob; Toyger; Chausie; Nebelung; Peterbald; Donskoy; Lykoi; Burmilla; Cymric
+  Colorpoint Shorthair; Javanese; Kurilian Bobtail; American Bobtail; Highlander; Minuet; Khao Manee; Sokoke; Serengeti; Tabby; Calico; Tuxedo
+  Domestic shorthair; Domestic longhair; Tortoiseshell; Orange tabby; Bambino; Aegean; Arabian Mau; Ukrainian Levkoy; Thai; Sphinx
+fish
+  Salmon; Tuna; Cod; Tilapia; Catfish; Trout; Halibut; Mahi-mahi; Swordfish; Bass =sea bass; Snapper =red snapper; Grouper; Haddock; Pollock
+  Flounder; Sole; Mackerel; Sardines; Anchovies; Herring; Carp; Perch; Walleye; Pike; Whitefish; Orange roughy; Monkfish; Skate; Eel; Sturgeon
+  Barramundi; Branzino; Arctic char; Rainbow trout; Steelhead; Yellowtail =hamachi; Albacore; Ahi =yellowfin; Bluefin tuna; Bonito; Kingfish
+  Wahoo; Cobia; Tilefish; Hake; Plaice; Turbot; Dover sole; John Dory; Bream; Sea bream; Milkfish; Pomfret; Butterfish; Escolar; Smelt
+  Shad; Bluegill; Crappie; Sunfish; Sheepshead; Redfish =red drum; Croaker; Whiting; Lingcod; Rockfish; Opah; Pompano; Hilsa; Rohu; Barracuda
+  Kipper; Lox; Gefilte fish; Unagi; Saba; Sanma; Ayu; Tilefish; Black cod =sablefish; Chilean sea bass =patagonian toothfish; Pangasius =swai
+snake
+  Python; Cobra; King cobra; Rattlesnake; Anaconda; Boa constrictor; Black mamba; Green mamba; Viper; Garter snake; Corn snake; Copperhead
+  Cottonmouth =water moccasin; Coral snake; King snake; Milk snake; Rat snake; Ball python; Reticulated python; Burmese python; Green tree python
+  Sidewinder; Taipan; Inland taipan; Eastern brown snake; Tiger snake; Death adder; Adder; Puff adder; Gaboon viper; Bushmaster; Fer-de-lance
+  Krait; Sea snake; Boomslang; Twig snake; Vine snake; Hognose snake; Racer; Whip snake; Gopher snake; Bull snake; Indigo snake; Ribbon snake
+  Water snake; Rough green snake; Ringneck snake; Kingsnake; Sand boa; Rubber boa; Rosy boa; Emerald tree boa; Rainbow boa; Blind snake
+  Thread snake; Wolf snake; Cat snake; Flying snake =paradise tree snake; Horned viper; Saw-scaled viper; Russell's viper; Pit viper
+  Mojave rattlesnake; Diamondback =eastern diamondback; Timber rattlesnake; Massasauga; Mussurana; Titanoboa; Nagini; Kaa
+monkey
+  Chimpanzee; Gorilla; Orangutan; Bonobo; Gibbon; Siamang; Baboon; Mandrill; Drill; Macaque; Rhesus macaque; Japanese macaque =snow monkey
+  Capuchin; Spider monkey; Howler monkey; Squirrel monkey; Marmoset; Tamarin; Golden lion tamarin; Emperor tamarin; Cotton-top tamarin
+  Proboscis monkey; Colobus; Langur; Gray langur; Snub-nosed monkey; Golden snub-nosed monkey; Vervet monkey; Green monkey; Mona monkey
+  Patas monkey; Gelada; Uakari; Saki; Titi monkey; Night monkey =owl monkey; Woolly monkey; Muriqui; Barbary macaque; Crested macaque
+  Pig-tailed macaque; Talapoin; De Brazza's monkey; Mangabey; Guenon; Hamadryas baboon; Olive baboon; Chacma baboon; Silverback
+  Lemur; Ring-tailed lemur; Tarsier; Bush baby; Loris; Aye-aye; Curious George; King Kong; Rafiki; Donkey Kong; Abu; Caesar; Bubbles
+bigcat
+  Lion; Tiger; Leopard; Jaguar; Cheetah; Snow leopard; Cougar =puma =mountain lion; Lynx; Bobcat; Ocelot; Serval; Caracal; Clouded leopard
+  Sunda clouded leopard; Margay; Oncilla; Jaguarundi; Kodkod; Geoffroy's cat; Pampas cat; Andean mountain cat; Fishing cat; Flat-headed cat
+  Rusty-spotted cat; Leopard cat; Pallas's cat =manul; Sand cat; Black-footed cat; Wildcat; European wildcat; African wildcat; Jungle cat
+  Marbled cat; Bay cat; Asian golden cat; African golden cat; Canada lynx; Eurasian lynx; Iberian lynx; Black panther =panther; White tiger
+  Bengal tiger; Siberian tiger =amur tiger; Sumatran tiger; Malayan tiger; Indochinese tiger; South China tiger; Asiatic lion; Barbary lion
+  Amur leopard; Persian leopard; Liger; Tigon; Saber-toothed cat =sabertooth; Cave lion; American lion; King cheetah; Florida panther
+babyanimal
+  Puppy; Kitten; Calf; Foal; Lamb; Kid; Piglet; Chick; Duckling; Gosling; Cub; Joey; Fawn; Bunny =kit; Tadpole; Caterpillar; Larva; Owlet
+  Eaglet; Cygnet; Pup =seal pup; Hatchling; Fledgling; Nestling; Poult; Squab; Leveret; Kitten =baby rabbit; Pinkie; Elver; Fry; Fingerling
+  Smolt; Spat; Spiderling; Nymph; Maggot; Grub; Polliwog; Froglet; Eyas; Squeaker; Keet; Cria; Colt; Filly; Yearling; Heifer; Shoat; Gilt; Farrow
+  Whelp; Infant =baby gorilla; Baby; Calf =baby whale; Hoglet; Puggle; Kittling; Neonate; Chick =baby penguin; Hatchling =baby turtle; Snakelet
+  Cubs =baby bear; Pup =baby wolf; Kit =baby fox; Kid =baby goat; Cria =baby llama; Joey =baby koala; Calf =baby giraffe; Calf =baby elephant
+nut
+  Peanut; Almond; Cashew; Walnut; Pecan; Pistachio; Hazelnut =filbert; Macadamia; Brazil nut; Pine nut; Chestnut; Coconut; Acorn; Hickory nut
+  Black walnut; Butternut; Beechnut; Kola nut; Betel nut; Candlenut; Kukui nut; Tiger nut; Pili nut; Baru nut; Marcona almond; Sacha inchi
+  Water chestnut; Horse chestnut =conker; Ginkgo nut; Monkey puzzle nut; Bunya nut; Mongongo nut; Shea nut; Palm nut; Areca nut
+  Sunflower seed; Pumpkin seed =pepitas; Soy nut; Corn nut; Chufa; Breadnut; Jack nut; Peanut =goober; Pignoli; Cobnut; Yellowhorn nut
+  Mixed nuts; Trail mix; Praline; Hickory; Beech nut; Brazil; Macadamia nut; Hazel; Wingnut =wing nut; Doughnut =donut
+berry
+  Strawberry; Blueberry; Raspberry; Blackberry; Cranberry; Gooseberry; Elderberry; Boysenberry; Loganberry; Mulberry; Huckleberry; Lingonberry
+  Cloudberry; Salmonberry; Thimbleberry; Dewberry; Bilberry; Currant =black currant; Red currant; White currant; Goji berry =wolfberry; Acai
+  Maqui berry; Aronia =chokeberry; Chokecherry; Serviceberry =juneberry =saskatoon; Barberry; Bearberry; Crowberry; Sea buckthorn; Snowberry
+  Wineberry; Marionberry; Tayberry; Olallieberry; Youngberry; Jostaberry; Haskap =honeyberry; Juniper berry; Holly berry; Rowan berry
+  Hawthorn berry; Sloe; Schisandra; Golden berry =cape gooseberry; Physalis; Miracle berry; Acerola; Camu camu; Bayberry; Wax myrtle
+  Grape; Tomato; Kiwi =kiwiberry; Mistletoe berry; Pokeberry; Nightshade berry; Baneberry; Partridgeberry; Wild strawberry; Fraises des bois
+bread
+  White bread; Wheat bread =whole wheat; Sourdough; Rye; Pumpernickel; Baguette; Ciabatta; Focaccia; Brioche; Challah; Croissant; Bagel
+  Pita; Naan; Tortilla; Flatbread; English muffin; Biscuit; Cornbread; Banana bread; Zucchini bread; Soda bread; Multigrain; Seven-grain
+  Potato bread; Hawaiian roll =sweet bread; Dinner roll; Kaiser roll; Hoagie roll; Hot dog bun; Hamburger bun; Pretzel bread; Garlic bread
+  Texas toast; Monkey bread; Cinnamon raisin; Raisin bread; Fruit bread; Panettone; Stollen; Babka; Pandoro; Lavash; Matzo; Injera; Chapati
+  Roti; Paratha; Bhatura; Arepa; Pupusa; Bao =steamed bun; Mantou; Melonpan; Shokupan =milk bread; Pan de sal; Bolillo; Concha; Lefse
+  Bannock; Damper; Fry bread; Pan de muerto; Kulich; Simit; Khachapuri; Grissini =breadsticks; Crostini; Sandwich bread; Pullman loaf
+  Spelt bread; Ezekiel bread; Gluten-free bread; Irish brown bread; Barmbrack; Hot cross bun; Crumpet; Pikelet; Scone; Popover; Yorkshire pudding
+candybar
+  Snickers; Kit Kat; Twix; Milky Way; 3 Musketeers; Hershey's =hershey bar; Reese's =reese's cups; Butterfinger; Baby Ruth; Almond Joy; Mounds
+  Payday; Crunch =nestle crunch; 100 Grand; Mr. Goodbar; Heath; Skor; Whatchamacallit; Zero; Take 5; Oh Henry!; Charleston Chew; Clark Bar
+  Mars; Bounty; Galaxy; Dairy Milk =cadbury; Crunchie; Flake; Wispa; Twirl; Double Decker; Boost; Picnic; Lion bar; Toblerone; Aero
+  Caramello; Coffee Crisp; Mr. Big; Wunderbar; Oh Henry; Big Turk; Cherry Ripe; Violet Crumble; Caramac; Yorkie; Topic; Starbar; Kinder Bueno
+  Ritter Sport; Lindt; Milka; Hershey's Cookies 'n' Creme; Krackel; Symphony; Special Dark; PB Max; Marathon; Sky Bar; Idaho Spud; Abba-Zaba
+  Big Hunk; Rocky Road; U-No; Cup-O-Gold; Goo Goo Cluster; Snickers Almond; Dove; Ghirardelli; Hershey's Air Delight
