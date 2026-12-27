@@ -13,8 +13,8 @@
 }
 
 .rank__name .pixel-icon {
-  width: 24px;
-  height: 24px;
+  width: 32px; /* the logo's own size, so its pixels stay square */
+  height: 32px;
 }
 
 .rank__bar {

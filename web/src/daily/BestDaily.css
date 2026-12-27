@@ -12,18 +12,43 @@
   text-align: center;
 }
 
+/* (laid out like the day's job above it) */
 .best-daily__best {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 4px;
+  gap: 8px;
+  width: 100%;
+  box-sizing: border-box;
   margin: 0;
-  font-size: 0.8rem;
+  padding: 6px 8px;
+  border: 3px solid #2a1d3a;
+  background: #fffbea;
+  text-align: left;
 }
 
 .best-daily__best .sticker {
-  width: 1.6em;
-  height: 1.6em;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  margin: 0 -4px; /* lines up with the shamrock, which is 24px */
+  top: -4px; /* the crown is drawn low in its picture */
+}
+
+.best-daily__best.is-empty .sticker {
+  filter: grayscale(1);
+  opacity: 0.55;
+}
+
+.best-daily__best strong {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: normal;
+}
+
+.best-daily__best small {
+  font-family: var(--font-text);
+  font-size: 0.7rem;
+  line-height: 1.25;
 }
 
 .best-daily__buttons {

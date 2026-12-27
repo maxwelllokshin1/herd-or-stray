@@ -9,6 +9,8 @@ import { bestDaily } from './best'
 import Sticker from './Sticker'
 import './BestDaily.css'
 
+const dateOf = (day) => new Date(`${day}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
+
 /** `farm`: myFarm(). `onVisit`: put the panels away and look round the meadow. */
 export default function BestDaily({ farm, onVisit }) {
   const [best] = useState(bestDaily)
@@ -20,11 +22,13 @@ export default function BestDaily({ farm, onVisit }) {
       <aside className="best-daily" aria-label="Your farm">
         <RankBar rank={farm.rank} />
         <JobLine job={farm.job} />
-        {best && (
-          <p className="best-daily__best">
-            <Sticker name="crown" /> Best daily {best.total}/{best.max}
-          </p>
-        )}
+        <p className={`best-daily__best${best ? '' : ' is-empty'}`}>
+          <Sticker name="crown" />
+          <span>
+            <strong>Best daily</strong>
+            <small>{best ? `${best.total}/${best.max} on ${dateOf(best.day)}` : "None yet. Play today's!"}</small>
+          </span>
+        </p>
         <div className="best-daily__buttons">
           <button type="button" onClick={() => setOpen(true)}>
             <Puff color={mine.at(-1)?.color ?? 'white'} action={mine.length ? 'walking' : 'idle'} className={mine.length ? '' : 'is-hidden'} />

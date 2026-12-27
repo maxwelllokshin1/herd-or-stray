@@ -3,5 +3,6 @@
   height: 1.2em;
   flex: none;
   vertical-align: -0.2em;
+  image-rendering: pixelated;
   user-select: none;
 }

@@ -74,19 +74,28 @@ function read(key) {
   }
 }
 
+// The saved counts. Dailies from before there were any counts still give their
+// points (once: `early`), so an old best daily is part of your rank too.
+function savedStats(tonight) {
+  const s = read(STATS)
+  if (s.early) return s
+  const earlier = Object.entries(dailyScores()).filter(([day]) => `daily:${day}` !== tonight)
+  return { ...s, early: true, points: Math.max(s.points ?? 0, earlier.reduce((sum, [, d]) => sum + (d.total ?? 0), 0)) }
+}
+
 // the counts everything goes by: the saved ones, and what the daily scores say
 function statsNow(tonight) {
   const scores = dailyScores()
   if (tonight) scores[tonight.day] = tonight
   const days = Object.keys(scores)
-  const saved = read(STATS)
+  const saved = savedStats()
   const themes = new Set(days.filter((d) => scores[d].total / (scores[d].max ?? 500) >= THEME_SCORE / 720).map(weekdayOf))
   return { ...saved, dailies: days.length, run: Math.max(streakOf(days, gameToday()).best, saved.run ?? 0), weekdays: new Set(days.map(weekdayOf)).size, themes }
 }
 
 // a finished night, added to the counts (once: `seen` remembers the last ones)
 function addNight(night, info) {
-  const s = read(STATS)
+  const s = savedStats(night)
   const seen = Array.isArray(s.seen) ? s.seen : []
   if (seen.includes(night)) return
   const before = rankOf(rankPoints(s)).level
@@ -122,7 +131,7 @@ const rankPoints = (s) => (s.points ?? 0) + JOB_WORTH * (s.shamrocks ?? 0) + PAR
  * streak (see streakOf), today: today's daily score or null, dailies }.
  */
 export function myFarm() {
-  const s = read(STATS)
+  const s = savedStats()
   const scores = dailyScores()
   const today = gameToday()
   const { text, need } = jobOn(today)

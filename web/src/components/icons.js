@@ -1,3 +1,5 @@
+import logoUrl from '../assets/sprites/logo.png'
+
 // Little pixel icons, drawn right here on a 12 x 12 grid (one letter = one
 // pixel, see INK), in the game's own colours. Use <PixelIcon name="harp" />,
 // or iconUrl(name) for a CSS background.
@@ -124,19 +126,6 @@ kiiiiwwiiiik
 ...kwwwwk...
 ....krrk....
 .....kk.....`,
-  wool: `
-............
-...kkkkk....
-..kwwwwwkk..
-.kwwewwwwwk.
-kwwwwwwewwwk
-kwewwwwwwwwk
-kwwwwewwwwek
-kwwwwwwwwwek
-.kewwewwwek.
-..keeeeeek..
-...kkkkkk...
-............`,
 }
 
 const cells = (name) =>
@@ -149,6 +138,7 @@ const cells = (name) =>
 const svgs = new Map()
 /** The icon as a picture address, for <img> and CSS. */
 export function iconUrl(name) {
+  if (name === 'wool') return logoUrl // the game's own ball of wool
   if (!svgs.has(name)) {
     const rects = cells(name).map((c) => `<rect x="${c.x}" y="${c.y}" width="1.02" height="1.02" fill="${c.fill}"/>`).join('')
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" width="48" height="48" shape-rendering="crispEdges">${rects}</svg>`
