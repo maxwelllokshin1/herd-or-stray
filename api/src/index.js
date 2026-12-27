@@ -13,6 +13,7 @@ import { announceBankLoaded, bankSize } from './ops/updates.js'
 import { barnRoutes, barns, startBarns } from './friends/routes.js'
 import { statsRoutes } from './ops/dashboard.js'
 import { ogRoute } from './ops/og.js'
+import { weatherRoute } from './weather/weather.js'
 
 // a crash nobody caught: tell Discord, then exit so Docker starts a fresh API.
 // (A crash right after starting is a crash loop: the server watchdog reports
@@ -70,6 +71,7 @@ app.use('/api/unlimited', unlimitedRoutes)
 app.use('/api/player', playerRoutes)
 app.use('/api/feedback', feedbackRoutes)
 app.use('/api/barn', barnRoutes)
+app.get('/api/weather', weatherRoute) // Ireland's, for the scenery
 app.get('/api/og/:file', ogRoute) // the link preview picture: today's question
 app.use('/api/stats', limits.stats, statsRoutes(() => barns?.live() ?? { rooms: 0, players: [] }))
 app.use('/api', notFound)

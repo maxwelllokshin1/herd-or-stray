@@ -35,6 +35,7 @@ import { pool, withTx } from '../db.js'
 import { recordError } from '../ops/errors.js'
 import { DAILY_TZ } from './clock.js'
 import { readBlocked } from './content.js'
+import { rulesFor } from './kinds.js'
 import { distance, makeMatcher, normalize, singular, slack } from './text.js'
 import { announceLearned } from '../ops/updates.js'
 
@@ -178,7 +179,7 @@ export async function learnAnswers({ dryRun = false } = {}) {
     for (const [promptId, tries] of byPrompt) {
       const spellings = await c.query('SELECT spelling, answer_id AS "answerId", kind FROM answer_spellings WHERE prompt_id = $1', [promptId])
       const broad = await c.query('SELECT term FROM broad_terms WHERE prompt_id = $1', [promptId])
-      const match = makeMatcher(spellings.rows, broad.rows.map((r) => r.term))
+      const match = makeMatcher(spellings.rows, broad.rows.map((r) => r.term), rulesFor(promptId))
       const unknown = []
       for (const t of tries) {
         const m = match(t.raw)

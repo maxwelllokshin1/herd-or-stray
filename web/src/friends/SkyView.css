@@ -23,6 +23,11 @@ body.at-party .pasture {
   image-rendering: pixelated;
 }
 
+/* the rain and the snow: over the sheep, under the names */
+.sky__fall {
+  z-index: 9999;
+}
+
 /* your own meadow art (assets/friends) */
 .sky__art {
   background-repeat: repeat;

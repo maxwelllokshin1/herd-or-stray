@@ -4,6 +4,10 @@ import { loadBirdFrames } from './bird'
 import { createDailyHerd } from './dailyHerd'
 import { createEndlessWalk } from './endlessWalk'
 import { biomeAt, recolored } from './biomes'
+import { climateNow, grassShade, landKey, outside, seasonal, watchClimate } from './climate'
+import { drawFarPlant, drawPennant, drawPlant } from './plants'
+import { cloudFor, createWeatherArt } from './weatherArt'
+import { isStill } from '../daily/moves'
 import { createFarm, petLift, residents } from './farm'
 import { watchFarm } from './farmStore'
 import * as sfx from '../audio/sfx'
@@ -15,7 +19,7 @@ import { loadWolfArt } from './wolf'
 import { makeSprites } from './sprites'
 import { dogArt } from './dogStore'
 import { createRoadside } from './roadside'
-import { flowerFrame, halved, loadScenery } from './scenery'
+import { flowerFrame, halved, loadScenery, peakOf } from './scenery'
 import { buildWorld } from './world'
 import './Pasture.css'
 
@@ -72,6 +76,8 @@ export default function Pasture() {
     let mine = { sheep: [], level: 1, visiting: false } // your farm (farmStore)
     let scale = 2
     let fenceX = 0
+    let weather = null // the rain, the snow, the grey sky (weatherArt.js)
+    let painted = landKey() // the season (and snow) the land's painted in
     let road = null // the wall, the lane and the lantern poles (roadside.js)
     let walked = 0 // where the camera was, and how long since it moved: is your dog walking?
     let rested = 99
@@ -139,6 +145,7 @@ export default function Pasture() {
 
       fenceX = Math.round(W * 0.62)
       road = createRoadside(world, fenceX, sprites.fence.width)
+      weather = createWeatherArt({ W, H, horizon: Math.round(H * 0.62), ground: groundY, dir: -1, calm: isStill() })
 
       fillMeadow()
       farm.layout(world)
@@ -146,12 +153,12 @@ export default function Pasture() {
       // your flowers (assets/scenery/flowers) take the place of the gorse and heather
       const flowers = scenery.flowers.length ? scenery.flowers : null
       plants = []
-      for (let i = 0; i < W / (flowers ? 28 : 40); i++) {
-        const kind = flowers ? 'flower' : rand() < 0.55 ? 'gorse' : 'heather'
+      for (let i = 0; i < W / (flowers ? 28 : 26); i++) {
+        const kind = flowers ? 'flower' : 'plant'
         plants.push({
           kind,
           x: Math.round(rand() * W),
-          y: Math.round(groundY + 3 + rand() * (H - groundY - 4)),
+          y: Math.round(groundY + (flowers ? 3 : 11) + rand() * (H - groundY - (flowers ? 4 : 12))),
           variant: Math.floor(rand() * (flowers ? flowers.length : 3)),
           phase: Math.floor(rand() * 4000),
         })
@@ -161,7 +168,7 @@ export default function Pasture() {
       hillBushes = Array.from({ length: Math.ceil(W / (flowers ? 70 : 45)) }, () => ({
         x: rand() * W,
         depth: rand(),
-        kind: flowers ? 'flower' : rand() < 0.6 ? 'smallGorse' : 'heather',
+        kind: flowers ? 'flower' : 'plant',
         variant: Math.floor(rand() * (flowers ? flowers.length : 3)),
         phase: Math.floor(rand() * (flowers ? 4000 : 40)),
       }))
@@ -224,7 +231,8 @@ export default function Pasture() {
       }
 
       if (!clouds.length) {
-        clouds = Array.from({ length: Math.max(3, Math.ceil(W / 60)) }, (_, i) => ({
+        clouds = Array.from({ length: 2 * Math.max(3, Math.ceil(W / 60)) }, (_, i) => ({
+          dull: i % 2 === 1, // (only out on a dull day)
           sprite: sprites.clouds[i % sprites.clouds.length],
           x: rand() * (W + 60) - 30,
           ty: between(0.03, 0.3),
@@ -311,6 +319,13 @@ export default function Pasture() {
       game = next
       syncDaily()
       applyLight()
+    })
+
+    const unwatchClimate = watchClimate(() => {
+      if (landKey() === painted) return
+      painted = landKey()
+      looks = new Map()
+      road?.repaint()
     })
 
     const unwatchFarm = watchFarm((next) => {
@@ -489,8 +504,9 @@ export default function Pasture() {
       // a new landscape fades in over about 4 seconds
       if (fade < 1) fade = Math.min(1, fade + 1 / 240)
 
+      const blow = 0.6 + climateNow().wind * 2.5
       for (const c of clouds) {
-        c.x -= c.speed
+        c.x -= c.speed * blow
         if (c.x < -c.sprite[0].width) {
           c.x = world.W + between(5, 40)
           c.ty = between(0.03, 0.3)
@@ -527,10 +543,9 @@ export default function Pasture() {
 
     // a layer's picture in a landscape's colours
     const lookOf = (key, i) => {
-      if (!i) return world[key].canvas
       if (!looks.has(i)) looks.set(i, {})
       const set = looks.get(i)
-      set[key] ??= recolored(world[key].canvas, biomeAt(i))
+      set[key] ??= recolored(world[key].canvas, seasonal(biomeAt(i)))
       return set[key]
     }
     // a whole layer, slid along and repeated across the screen, in the
@@ -678,7 +693,11 @@ export default function Pasture() {
         const x = mod(c.x - off(layer) + c.img.width, c.span) - c.img.width
         if (x > world.W) continue
         const y = surfaceY(layer, x + c.img.width / 2) + 2 + c.depth * world.H
-        ctx.drawImage(c.img, Math.round(x), Math.round(y - c.img.height))
+        ctx.drawImage(outside(c.img), Math.round(x), Math.round(y - c.img.height))
+        if (key === 'midHills') {
+          const tip = peakOf(c.img)
+          drawPennant(ctx, Math.round(x) + tip.x, Math.round(y - c.img.height) + tip.y, time, -1)
+        }
       }
     }
 
@@ -691,7 +710,9 @@ export default function Pasture() {
       if (sky < 6) drawSun(W, H)
       if (night > 0) drawNight(W, H)
 
-      for (const c of clouds) drawToned(c.sprite, Math.round(c.x), Math.round(c.ty * H))
+      weather.drawSky(ctx, time, sky)
+      const dull = climateNow().gloom > 0.35
+      for (const c of clouds) if (dull || !c.dull) drawToned(cloudFor(c.sprite), Math.round(c.x), Math.round(c.ty * H))
       if (birdArt) {
         for (const b of birds) {
           const fly = birdArt[b.dir].fly
@@ -702,6 +723,7 @@ export default function Pasture() {
       drawShaded('farMountains')
       for (const m of wisps) drawToned(m.sprite, Math.round(m.x), m.y)
       drawShaded('nearMountains')
+      weather.drawFog(ctx, time, H * 0.4, H * 0.3, sky, 0.75)
 
       const far = world.farHills
       drawLayer('farHills')
@@ -714,37 +736,38 @@ export default function Pasture() {
 
       const mid = world.midHills
       drawLayer('midHills')
-      for (const b of hillBushes) {
-        const img =
-          b.kind === 'flower'
-            ? flowerFrame(scenery.flowers[b.variant], ((time + b.phase) * 1000) / 60, true)
-            : sprites[b.kind][b.variant][Math.floor((time + b.phase) / 40) % 2]
+      for (const [i, b] of hillBushes.entries()) {
         const bx = wrapX(b.x, mid)
-        ctx.drawImage(img, Math.round(bx), Math.round(surfaceY(mid, bx) + 3 + b.depth * H * 0.07 - img.height))
+        const foot = surfaceY(mid, bx) + 3 + b.depth * H * 0.07
+        if (b.kind !== 'flower') {
+          drawFarPlant(ctx, i, bx, foot)
+          continue
+        }
+        const img = flowerFrame(scenery.flowers[b.variant], ((time + b.phase) * 1000) / 60, true)
+        ctx.drawImage(img, Math.round(bx), Math.round(foot - img.height))
       }
       drawLine()
       drawHerd('midHills')
       drawCastles('midHills') // in front of the hill's sheep: they walk behind it
+      weather.drawFog(ctx, time, H * 0.66, H * 0.2, sky, 0.4)
 
       drawLayer('meadow')
       const slid = off(world.meadow)
       const look = { from: biomeFrom, to: biome, fade }
-      const lit = Math.max(0, Math.min(1, sky - 4.4)) // the lanterns, from sunset on
+      const lit = Math.max(climateNow().dark, Math.min(1, sky - 4.4)) // the lanterns, from sunset on (and in a storm)
       road.drawLane(ctx, slid, look)
       if (lit > 0.3 || !lampsOut) lamps.clearRect(0, 0, W, H)
       lampsOut = lit <= 0.3
-      if (!lampsOut) road.drawLamps(lamps, slid, lit)
+      if (!lampsOut) road.drawLamps(lamps, slid, lit, time)
 
       // meadow: plants, the fence and the sheep, back to front
       const items = [
-        ...plants.map((p) => ({ y: p.y, draw: () => {
-          const img =
-            p.kind === 'flower'
-              ? flowerFrame(scenery.flowers[p.variant], ((time + p.phase) * 1000) / 60)
-              : sprites[p.kind][p.variant % sprites[p.kind].length][Math.floor((time + p.phase) / 36) % 2]
+        ...plants.map((p, i) => ({ y: p.y, draw: () => {
+          if (p.kind !== 'flower') return drawPlant(ctx, i, wrapX(p.x, world.meadow), p.y, time, -1)
+          const img = flowerFrame(scenery.flowers[p.variant], ((time + p.phase) * 1000) / 60)
           ctx.drawImage(img, Math.round(wrapX(p.x, world.meadow)), p.y - img.height)
         } })),
-        { y: groundY, draw: () => ctx.drawImage(sprites.fence, Math.round(road.at(fenceX, slid)), groundY - sprites.fence.height + 1) },
+        { y: groundY, draw: () => ctx.drawImage(outside(sprites.fence), Math.round(road.at(fenceX, slid)), groundY - sprites.fence.height + 1) },
         ...road.items({ slid, time, lit, look, cottages: !!daily }).map((item) => ({ y: item.y, draw: () => item.draw(ctx) })),
       ]
       if (daily) {
@@ -758,7 +781,7 @@ export default function Pasture() {
           const x = Math.round(W * (W < 200 ? 0.02 : 0.1))
           const foot = Math.round(groundY + (H - groundY) * 0.62)
           items.push({ y: 0, draw: () => {
-            ctx.fillStyle = '#3f8a2a'
+            ctx.fillStyle = grassShade('#3f8a2a')
             ctx.fillRect(x + 4, foot, pic.width - 8, 1)
           } })
           items.push({ y: foot, draw: () => ctx.drawImage(pic, x, foot + 1 - pic.height) })
@@ -771,7 +794,7 @@ export default function Pasture() {
             y: 0, // shadows lie under everyone
             draw: () => {
               const shadow = Math.max(6, 18 - Math.round(s.y / 3))
-              ctx.fillStyle = '#3f8a2a'
+              ctx.fillStyle = grassShade('#3f8a2a')
               ctx.fillRect(x + 16 - Math.floor(shadow / 2), s.line, shadow, 1)
             },
           })
@@ -791,6 +814,8 @@ export default function Pasture() {
         for (const s of meadowSheep) farm.drawHeart(ctx, s, s.x + 16, s.line - FEET)
         farm.drawHeart(ctx, farm.dog, farm.dog.x + 17, farm.dog.line - 25)
       }
+      weather.drawShade(ctx, sky)
+      weather.drawFall(ctx, time)
 
       return true
     }
@@ -801,6 +826,7 @@ export default function Pasture() {
       cancelled = true
       unwatch()
       unwatchFarm()
+      unwatchClimate()
       window.removeEventListener('pointerdown', onTap)
       clearTimeout(nameTimer)
       stop()

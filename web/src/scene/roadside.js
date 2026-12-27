@@ -4,9 +4,11 @@
 // and bunting. All of it slides by with the meadow on Unlimited's walk, and
 // the lanterns and windows light up when it gets dark.
 import { recolored, biomeAt } from './biomes'
+import { climateNow, outside, seasonal } from './climate'
 import { bunting, straightWall, trodden } from './foldArt'
 import { homeArt, smoke } from './homeArt'
-import { canvas, draw, loopNoise, outlined, seeded } from './pixels'
+import { drawFlag, drawTree } from './plants'
+import { canvas, draw, hash, loopNoise, outlined, seeded } from './pixels'
 
 const POLE = 34 // how tall a lantern pole is
 
@@ -29,8 +31,11 @@ export function drawPole(g, x, foot, tall = POLE) {
   g.fillStyle = '#a87b4c'
   g.fillRect(x, foot - tall, 2, tall - 1)
 }
+/** How far a lantern at `x` has swung on its hook. */
+export const swingAt = (x, time) => Math.round(Math.sin(time / 19 + x) * climateNow().wind * 1.9)
 /** ...and its lantern. `lit`: 0 to 1, how dark it is. */
-export function drawLantern(g, x, foot, lit, tall = POLE) {
+export function drawLantern(g, x, foot, lit, tall = POLE, swing = 0) {
+  x += swing
   if (lit > 0.3)
     for (const [r, alpha] of [[15, 0.1], [10, 0.14]]) {
       g.globalAlpha = alpha * lit
@@ -90,9 +95,16 @@ export function createRoadside({ W, H, groundY }, fenceX, fenceW) {
     const at = [0, 14, -14, 28, -28, 42].map((d) => Math.round(x + d)).find((k) => clear(k) && !poles.some((p) => Math.abs(p - k) < 40))
     if (at != null) poles.push(at)
   }
-  const looks = new Map([[0, { wall, lane }]])
+  // trees behind the wall, and the flag by the gate
+  const trees = []
+  for (let x = 40; x < span - 30; x += 95) {
+    const at = x + Math.round(hash(x, 1, 58) * 40)
+    if (clear(at) && !poles.some((p) => Math.abs(p - at) < 20)) trees.push(at)
+  }
+  const flag = fenceX - 9
+  const looks = new Map()
   const lookOf = (i) => {
-    if (!looks.has(i)) looks.set(i, { wall: recolored(wall, biomeAt(i)), lane: recolored(lane, biomeAt(i)) })
+    if (!looks.has(i)) looks.set(i, { wall: outside(recolored(wall, seasonal(biomeAt(i)))), lane: recolored(lane, seasonal(biomeAt(i))) })
     return looks.get(i)
   }
   // a picture as wide as the strip, wherever it's slid to; and fading between landscapes
@@ -109,21 +121,32 @@ export function createRoadside({ W, H, groundY }, fenceX, fenceW) {
   const where = (x, slid, room) => mod(x - slid + room, span) - room
 
   return {
+    /** The season or the weather has changed the land's colours. */
+    repaint: () => looks.clear(),
     /** Where something in the strip (at `x`) is on the screen. */
     at: (x, slid) => where(x, slid, 60),
     /** The lane, straight onto the meadow. `slid`: how far the meadow has gone by. */
     drawLane: (g, slid, look) => strip(g, 'lane', groundY, slid, look),
     /** The lanterns' light, for a canvas over the night's shade (which would dull it). */
-    drawLamps(g, slid, lit) {
+    drawLamps(g, slid, lit, time) {
       for (const x of poles) {
         const at = Math.round(where(x, slid, 160))
-        if (at > -20 && at < W + 20) drawLantern(g, at, groundY + 1, lit)
+        if (at > -20 && at < W + 20) drawLantern(g, at, groundY + 1, lit, POLE, swingAt(x, time))
       }
     },
     /** What stands up: [{ y, draw(ctx) }]. `cottages`: is there one to pass (the title has its own). */
     items({ slid, time, lit, look, cottages }) {
       const foot = groundY + 1
       const out = [
+        {
+          y: groundY - 2,
+          draw: (g) => {
+            for (const [i, x] of trees.entries()) {
+              const at = Math.round(where(x, slid, 40))
+              if (at < W + 40) drawTree(g, i, at, groundY - 5, time, -1)
+            }
+          },
+        },
         {
           y: groundY - 1,
           draw: (g) => {
@@ -132,14 +155,16 @@ export function createRoadside({ W, H, groundY }, fenceX, fenceW) {
               const next = i + 1 < poles.length ? poles[i + 1] : poles[0] + span
               const at = Math.round(where(x, slid, 160))
               if (at > W + 6) continue
-              if (i % 3 !== 2 && next - x < 170) bunting(g, at + 1, foot - POLE, at + next - x, foot - POLE, 8, time)
+              if (i % 3 !== 2 && next - x < 170) bunting(g, at + 1, foot - POLE, at + next - x, foot - POLE, 8, time, -1)
             }
             for (const x of poles) {
               const at = Math.round(where(x, slid, 160))
               if (at < -20 || at > W + 20) continue
               drawPole(g, at, foot)
-              drawLantern(g, at, foot, 0)
+              drawLantern(g, at, foot, 0, POLE, swingAt(x, time))
             }
+            const at = Math.round(where(flag, slid, 40))
+            if (at < W + 40) drawFlag(g, at, foot, time, -1)
           },
         },
       ]
@@ -150,8 +175,8 @@ export function createRoadside({ W, H, groundY }, fenceX, fenceW) {
           out.push({
             y,
             draw: (g) => {
-              smoke(g, x + home.smoke.x, y - day.height, time)
-              g.drawImage(day, x, y - day.height)
+              smoke(g, x + home.smoke.x, y - day.height, time, -1)
+              g.drawImage(outside(day), x, y - day.height)
               if (lit <= 0.3) return
               g.globalAlpha = lit
               g.drawImage(litWindows(), x, y - day.height)

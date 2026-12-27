@@ -131,6 +131,23 @@ export function flowerFrame(flower, ms, small = false) {
   return (small ? flower.small : flower.frames)[i]
 }
 
+const peaks = new WeakMap()
+/** The highest point of a picture: { x, y }. */
+export function peakOf(img) {
+  if (!peaks.has(img)) {
+    const { width: w, height: h } = img
+    const a = img.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, w, h).data
+    let i = 3
+    while (i < a.length && a[i] < 200) i += 4
+    const y = Math.floor(i / 4 / w)
+    const from = (i >> 2) % w
+    let to = from
+    while (to + 1 < w && a[(y * w + to + 1) * 4 + 3] >= 200) to++
+    peaks.set(img, { x: (from + to) >> 1, y })
+  }
+  return peaks.get(img)
+}
+
 let cached = null
 
 /**

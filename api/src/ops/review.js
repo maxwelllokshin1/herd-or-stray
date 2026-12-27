@@ -16,6 +16,7 @@
 import { pool, withTx } from '../db.js'
 import { readRetired } from '../daily/content.js'
 import { clusterGuesses, displayName, readLearnBlocked, rude } from '../daily/learn.js'
+import { rulesFor } from '../daily/kinds.js'
 import { SUGGEST_VIA, makeMatcher, normalize, singular } from '../daily/text.js'
 
 export const REVIEW = {
@@ -46,7 +47,7 @@ const WAITING = `
 async function matcherFor(db, promptId) {
   const spellings = await db.query('SELECT spelling, answer_id AS "answerId", kind FROM answer_spellings WHERE prompt_id = $1', [promptId])
   const broad = await db.query('SELECT term FROM broad_terms WHERE prompt_id = $1', [promptId])
-  return makeMatcher(spellings.rows, broad.rows.map((r) => r.term))
+  return makeMatcher(spellings.rows, broad.rows.map((r) => r.term), rulesFor(promptId))
 }
 
 /**

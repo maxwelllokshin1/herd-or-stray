@@ -3,8 +3,8 @@
 Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 
 - Questions: 1177
-- Answers before: 94015; after: 99296 (+5281)
-- Smallest question: 8 answers; median 72; largest 618
+- Answers before: 99296; after: 100135 (+839)
+- Smallest question: 8 answers; median 72; largest 626
 - Questions under 50 answers: 44
 
 ## Under 50 answers
@@ -379,6 +379,17 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `flower`: "Moss rose" / "Rose"
 - `flower`: "Desert rose" / "Rose"
 - `flower`: "Black rose" / "Rose"
+- `flower`: "Evening primrose" / "Primrose"
+- `flower`: "Globe thistle" / "Thistle"
+- `flower`: "Grape hyacinth" / "Hyacinth"
+- `flower`: "King protea" / "Protea"
+- `flower`: "Mexican sunflower" / "Sunflower"
+- `flower`: "Michaelmas daisy" / "Daisy"
+- `flower`: "Red clover" / "Clover"
+- `flower`: "Spider lily" / "Lily"
+- `flower`: "Virginia bluebell" / "Bluebell"
+- `flower`: "Wood anemone" / "Anemone"
+- `flower`: "Zephyr lily" / "Lily"
 - `job`: "Truck driver" / "Driver"
 - `job`: "Bus driver" / "Driver"
 - `job`: "Taxi driver" / "Driver"
@@ -499,6 +510,10 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `job`: "Elevator mechanic" / "Mechanic"
 - `job`: "Life coach" / "Coach"
 - `job`: "Fortune cookie writer" / "Writer"
+- `job`: "Assistant manager" / "Manager"
+- `job`: "Shift manager" / "Manager"
+- `job`: "Regional manager" / "Manager"
+- `job`: "District manager" / "Manager"
 - `vegetable`: "Sweet potato" / "Potato"
 - `vegetable`: "Butternut squash" / "Squash"
 - `vegetable`: "Snow peas" / "Peas"
@@ -650,6 +665,7 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `tree`: "Dawn redwood" / "Redwood"
 - `tree`: "Honey locust" / "Locust"
 - `tree`: "Black locust" / "Locust"
+- `tree`: "Box elder" / "Elder"
 - `tree`: "Silver maple" / "Maple"
 - `tree`: "Sugar maple" / "Maple"
 - `tree`: "Red maple" / "Maple"
@@ -691,6 +707,25 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `tree`: "Sago palm" / "Palm"
 - `tree`: "Whomping Willow" / "Willow"
 - `tree`: "Whispering pine" / "Pine"
+- `tree`: "Silver birch" / "Birch"
+- `tree`: "White birch" / "Birch"
+- `tree`: "Copper beech" / "Beech"
+- `tree`: "Field maple" / "Maple"
+- `tree`: "Norway maple" / "Maple"
+- `tree`: "Bigleaf maple" / "Maple"
+- `tree`: "Black willow" / "Willow"
+- `tree`: "Lombardy poplar" / "Poplar"
+- `tree`: "Sitka spruce" / "Spruce"
+- `tree`: "Jack pine" / "Pine"
+- `tree`: "Red pine" / "Pine"
+- `tree`: "Pitch pine" / "Pine"
+- `tree`: "Royal palm" / "Palm"
+- `tree`: "Queen palm" / "Palm"
+- `tree`: "Oil palm" / "Palm"
+- `tree`: "Wax palm" / "Palm"
+- `tree`: "Traveler's palm" / "Palm"
+- `tree`: "Persian ironwood" / "Ironwood"
+- `tree`: "Witch hazel" / "Hazel"
 - `water`: "Pacific Ocean" / "Ocean"
 - `water`: "Atlantic Ocean" / "Ocean"
 - `water`: "Indian Ocean" / "Ocean"
@@ -1401,9 +1436,12 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `houseplant`: "Maidenhair fern" / "Fern"
 - `houseplant`: "Staghorn fern" / "Fern"
 - `houseplant`: "Bird's nest fern" / "Fern"
+- `houseplant`: "Baby rubber plant" / "Rubber plant"
+- `houseplant`: "Watermelon peperomia" / "Peperomia"
 - `deciduous`: "Horse chestnut" / "Chestnut"
 - `deciduous`: "Honey locust" / "Locust"
 - `deciduous`: "Black locust" / "Locust"
+- `deciduous`: "Box elder" / "Elder"
 - `deciduous`: "Silver maple" / "Maple"
 - `deciduous`: "Sugar maple" / "Maple"
 - `deciduous`: "Red maple" / "Maple"
@@ -1412,6 +1450,17 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `deciduous`: "Paper birch" / "Birch"
 - `deciduous`: "River birch" / "Birch"
 - `deciduous`: "Quaking aspen" / "Aspen"
+- `deciduous`: "Silver birch" / "Birch"
+- `deciduous`: "White birch" / "Birch"
+- `deciduous`: "Copper beech" / "Beech"
+- `deciduous`: "Norway maple" / "Maple"
+- `deciduous`: "Black cherry" / "Cherry"
+- `deciduous`: "Black walnut" / "Walnut"
+- `deciduous`: "American chestnut" / "Chestnut"
+- `deciduous`: "Lombardy poplar" / "Poplar"
+- `deciduous`: "Witch hazel" / "Hazel"
+- `deciduous`: "Black willow" / "Willow"
+- `deciduous`: "Shagbark hickory" / "Hickory"
 - `evergreen`: "Blue spruce" / "Spruce"
 - `evergreen`: "Bristlecone pine" / "Pine"
 - `evergreen`: "Norway spruce" / "Spruce"
@@ -1427,7 +1476,7 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `evergreen`: "Pinyon pine" / "Pine"
 - `evergreen`: "Sugar pine" / "Pine"
 - `evergreen`: "Stone pine" / "Pine"
-- `evergreen`: "Western red cedar" / "Cedar"
+- `evergreen`: "Western red cedar" / "Red cedar"
 - `evergreen`: "Deodar cedar" / "Cedar"
 - `evergreen`: "Atlas cedar" / "Cedar"
 - `evergreen`: "Incense cedar" / "Cedar"
@@ -1438,6 +1487,18 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `evergreen`: "Monterey cypress" / "Cypress"
 - `evergreen`: "Mountain laurel" / "Laurel"
 - `evergreen`: "Wollemi pine" / "Pine"
+- `evergreen`: "Sitka spruce" / "Spruce"
+- `evergreen`: "White spruce" / "Spruce"
+- `evergreen`: "Black spruce" / "Spruce"
+- `evergreen`: "Jack pine" / "Pine"
+- `evergreen`: "Red pine" / "Pine"
+- `evergreen`: "Pitch pine" / "Pine"
+- `evergreen`: "Austrian pine" / "Pine"
+- `evergreen`: "Aleppo pine" / "Pine"
+- `evergreen`: "Red cedar" / "Cedar"
+- `evergreen`: "Port Orford cedar" / "Cedar"
+- `evergreen`: "Coconut palm" / "Palm"
+- `evergreen`: "Date palm" / "Palm"
 - `herbs`: "Thai basil" / "Basil"
 - `herbs`: "Garlic chives" / "Chives"
 - `herbs`: "Vietnamese mint" / "Mint"
@@ -1654,6 +1715,14 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `dogjob`: "Truffle hunting dog" / "Hunting dog"
 - `dogjob`: "Autism service dog" / "Service dog"
 - `dogjob`: "PTSD service dog" / "Service dog"
+- `dogjob`: "School therapy dog" / "Therapy dog"
+- `jobtitle`: "Software engineer" / "Engineer"
+- `jobtitle`: "Civil engineer" / "Engineer"
+- `jobtitle`: "Mechanical engineer" / "Engineer"
+- `jobtitle`: "Electrical engineer" / "Engineer"
+- `jobtitle`: "Chemical engineer" / "Engineer"
+- `jobtitle`: "Aerospace engineer" / "Engineer"
+- `jobtitle`: "Sound engineer" / "Engineer"
 - `jobtitle`: "Project manager" / "Manager"
 - `jobtitle`: "Product manager" / "Manager"
 - `jobtitle`: "Office manager" / "Manager"
@@ -1666,10 +1735,18 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `jobtitle`: "HR manager" / "Manager"
 - `jobtitle`: "Restaurant manager" / "Manager"
 - `jobtitle`: "Stage manager" / "Manager"
-- `jobtitle`: "Social media manager" / "Manager"
+- `jobtitle`: "Social media manager" / "Media manager"
 - `jobtitle`: "Hotel manager" / "Manager"
 - `jobtitle`: "Property manager" / "Manager"
 - `jobtitle`: "Bank manager" / "Manager"
+- `jobtitle`: "Biomedical engineer" / "Engineer"
+- `jobtitle`: "Network engineer" / "Engineer"
+- `jobtitle`: "Data engineer" / "Engineer"
+- `jobtitle`: "Nuclear engineer" / "Engineer"
+- `jobtitle`: "Structural engineer" / "Engineer"
+- `jobtitle`: "Environmental engineer" / "Engineer"
+- `jobtitle`: "Industrial engineer" / "Engineer"
+- `jobtitle`: "Petroleum engineer" / "Engineer"
 - `jobtitle`: "Team manager" / "Manager"
 - `jobtitle`: "Talent manager" / "Manager"
 - `jobtitle`: "Brand manager" / "Manager"
@@ -1677,6 +1754,11 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `jobtitle`: "Facilities manager" / "Manager"
 - `jobtitle`: "Branch manager" / "Manager"
 - `jobtitle`: "Case manager" / "Manager"
+- `jobtitle`: "DevOps engineer" / "Engineer"
+- `jobtitle`: "Recording engineer" / "Engineer"
+- `jobtitle`: "Train engineer" / "Engineer"
+- `jobtitle`: "Flight engineer" / "Engineer"
+- `jobtitle`: "Sales engineer" / "Engineer"
 - `jobtitle`: "Finance manager" / "Manager"
 - `jobtitle`: "IT manager" / "Manager"
 - `jobtitle`: "Program manager" / "Manager"
@@ -1688,6 +1770,474 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `jobtitle`: "Content manager" / "Manager"
 - `jobtitle`: "Engineering manager" / "Manager"
 - `jobtitle`: "Construction manager" / "Manager"
+- `jobtitle`: "Quality engineer" / "Engineer"
+- `jobtitle`: "Robotics engineer" / "Engineer"
+- `jobtitle`: "Machine learning engineer" / "Engineer"
+- `jobtitle`: "Security engineer" / "Engineer"
+- `jobtitle`: "Field engineer" / "Engineer"
+- `jobtitle`: "Geotechnical engineer" / "Engineer"
+- `jobtitle`: "Mining engineer" / "Engineer"
+- `jobtitle`: "Assistant manager" / "Manager"
+- `jobtitle`: "Assistant store manager" / "Store manager"
+- `jobtitle`: "Shift manager" / "Manager"
+- `jobtitle`: "Night manager" / "Manager"
+- `jobtitle`: "Regional manager" / "Manager"
+- `jobtitle`: "District manager" / "Manager"
+- `jobtitle`: "Area manager" / "Manager"
+- `jobtitle`: "Department manager" / "Manager"
+- `jobtitle`: "Floor manager" / "Manager"
+- `jobtitle`: "Front desk manager" / "Manager"
+- `jobtitle`: "Front office manager" / "Office manager"
+- `jobtitle`: "Kitchen manager" / "Manager"
+- `jobtitle`: "Bar manager" / "Manager"
+- `jobtitle`: "Food service manager" / "Service manager"
+- `jobtitle`: "Catering manager" / "Manager"
+- `jobtitle`: "Banquet manager" / "Manager"
+- `jobtitle`: "Cafe manager" / "Manager"
+- `jobtitle`: "Coffee shop manager" / "Manager"
+- `jobtitle`: "Grocery store manager" / "Store manager"
+- `jobtitle`: "Supermarket manager" / "Manager"
+- `jobtitle`: "Retail manager" / "Manager"
+- `jobtitle`: "Pharmacy manager" / "Manager"
+- `jobtitle`: "Gym manager" / "Manager"
+- `jobtitle`: "Pool manager" / "Manager"
+- `jobtitle`: "Spa manager" / "Manager"
+- `jobtitle`: "Salon manager" / "Manager"
+- `jobtitle`: "Theater manager" / "Manager"
+- `jobtitle`: "Movie theater manager" / "Theater manager"
+- `jobtitle`: "Casino manager" / "Manager"
+- `jobtitle`: "Club manager" / "Manager"
+- `jobtitle`: "Nightclub manager" / "Manager"
+- `jobtitle`: "Venue manager" / "Manager"
+- `jobtitle`: "Fleet manager" / "Manager"
+- `jobtitle`: "Logistics manager" / "Manager"
+- `jobtitle`: "Supply chain manager" / "Manager"
+- `jobtitle`: "Inventory manager" / "Manager"
+- `jobtitle`: "Purchasing manager" / "Manager"
+- `jobtitle`: "Procurement manager" / "Manager"
+- `jobtitle`: "Production manager" / "Manager"
+- `jobtitle`: "Factory manager" / "Manager"
+- `jobtitle`: "Manufacturing manager" / "Manager"
+- `jobtitle`: "Quality manager" / "Manager"
+- `jobtitle`: "Safety manager" / "Manager"
+- `jobtitle`: "Risk manager" / "Manager"
+- `jobtitle`: "Compliance manager" / "Manager"
+- `jobtitle`: "Contract manager" / "Manager"
+- `jobtitle`: "Portfolio manager" / "Manager"
+- `jobtitle`: "Investment manager" / "Manager"
+- `jobtitle`: "Fund manager" / "Manager"
+- `jobtitle`: "Hedge fund manager" / "Fund manager"
+- `jobtitle`: "Wealth manager" / "Manager"
+- `jobtitle`: "Asset manager" / "Manager"
+- `jobtitle`: "Money manager" / "Manager"
+- `jobtitle`: "Credit manager" / "Manager"
+- `jobtitle`: "Loan manager" / "Manager"
+- `jobtitle`: "Payroll manager" / "Manager"
+- `jobtitle`: "Accounting manager" / "Manager"
+- `jobtitle`: "Tax manager" / "Manager"
+- `jobtitle`: "Billing manager" / "Manager"
+- `jobtitle`: "Insurance manager" / "Manager"
+- `jobtitle`: "Claims manager" / "Manager"
+- `jobtitle`: "Customer service manager" / "Service manager"
+- `jobtitle`: "Customer success manager" / "Manager"
+- `jobtitle`: "Call center manager" / "Manager"
+- `jobtitle`: "Support manager" / "Manager"
+- `jobtitle`: "Service manager" / "Manager"
+- `jobtitle`: "Client manager" / "Manager"
+- `jobtitle`: "Key account manager" / "Account manager"
+- `jobtitle`: "Business development manager" / "Manager"
+- `jobtitle`: "Partnership manager" / "Manager"
+- `jobtitle`: "Advertising manager" / "Manager"
+- `jobtitle`: "Campaign manager" / "Manager"
+- `jobtitle`: "Digital marketing manager" / "Marketing manager"
+- `jobtitle`: "SEO manager" / "Manager"
+- `jobtitle`: "Email marketing manager" / "Marketing manager"
+- `jobtitle`: "PR manager" / "Manager"
+- `jobtitle`: "Communications manager" / "Manager"
+- `jobtitle`: "Media manager" / "Manager"
+- `jobtitle`: "Social manager" / "Manager"
+- `jobtitle`: "Web manager" / "Manager"
+- `jobtitle`: "Website manager" / "Manager"
+- `jobtitle`: "Design manager" / "Manager"
+- `jobtitle`: "Creative manager" / "Manager"
+- `jobtitle`: "Studio manager" / "Manager"
+- `jobtitle`: "Art manager" / "Manager"
+- `jobtitle`: "Gallery manager" / "Manager"
+- `jobtitle`: "Museum manager" / "Manager"
+- `jobtitle`: "Library manager" / "Manager"
+- `jobtitle`: "Museum shop manager" / "Manager"
+- `jobtitle`: "Location manager" / "Manager"
+- `jobtitle`: "Artist manager" / "Manager"
+- `jobtitle`: "Music manager" / "Manager"
+- `jobtitle`: "Football manager" / "Manager"
+- `jobtitle`: "Soccer manager" / "Manager"
+- `jobtitle`: "Baseball manager" / "Manager"
+- `jobtitle`: "Basketball manager" / "Manager"
+- `jobtitle`: "Hockey manager" / "Manager"
+- `jobtitle`: "Equipment manager" / "Manager"
+- `jobtitle`: "Kit manager" / "Manager"
+- `jobtitle`: "Fight manager" / "Manager"
+- `jobtitle`: "Camp manager" / "Manager"
+- `jobtitle`: "School manager" / "Manager"
+- `jobtitle`: "Nurse manager" / "Manager"
+- `jobtitle`: "Clinic manager" / "Manager"
+- `jobtitle`: "Hospital manager" / "Manager"
+- `jobtitle`: "Medical office manager" / "Office manager"
+- `jobtitle`: "Health information manager" / "Manager"
+- `jobtitle`: "Nursing home manager" / "Manager"
+- `jobtitle`: "Care home manager" / "Manager"
+- `jobtitle`: "Lab manager" / "Manager"
+- `jobtitle`: "Laboratory manager" / "Manager"
+- `jobtitle`: "Research manager" / "Manager"
+- `jobtitle`: "Data manager" / "Manager"
+- `jobtitle`: "Database manager" / "Manager"
+- `jobtitle`: "Network manager" / "Manager"
+- `jobtitle`: "Systems manager" / "Manager"
+- `jobtitle`: "Technical manager" / "Manager"
+- `jobtitle`: "Release manager" / "Manager"
+- `jobtitle`: "Delivery manager" / "Manager"
+- `jobtitle`: "Change manager" / "Manager"
+- `jobtitle`: "Incident manager" / "Manager"
+- `jobtitle`: "Security manager" / "Manager"
+- `jobtitle`: "Building manager" / "Manager"
+- `jobtitle`: "Apartment manager" / "Manager"
+- `jobtitle`: "Housing manager" / "Manager"
+- `jobtitle`: "Estate manager" / "Manager"
+- `jobtitle`: "Real estate manager" / "Estate manager"
+- `jobtitle`: "Leasing manager" / "Manager"
+- `jobtitle`: "Land manager" / "Manager"
+- `jobtitle`: "Farm manager" / "Manager"
+- `jobtitle`: "Ranch manager" / "Manager"
+- `jobtitle`: "Stable manager" / "Manager"
+- `jobtitle`: "Kennel manager" / "Manager"
+- `jobtitle`: "Zoo manager" / "Manager"
+- `jobtitle`: "Park manager" / "Manager"
+- `jobtitle`: "Wildlife manager" / "Manager"
+- `jobtitle`: "Golf course manager" / "Manager"
+- `jobtitle`: "Greenhouse manager" / "Manager"
+- `jobtitle`: "Garden center manager" / "Manager"
+- `jobtitle`: "Landscape manager" / "Manager"
+- `jobtitle`: "Environmental manager" / "Manager"
+- `jobtitle`: "Energy manager" / "Manager"
+- `jobtitle`: "Waste manager" / "Manager"
+- `jobtitle`: "Site manager" / "Manager"
+- `jobtitle`: "Maintenance manager" / "Manager"
+- `jobtitle`: "Parts manager" / "Manager"
+- `jobtitle`: "Auto manager" / "Manager"
+- `jobtitle`: "Car dealership manager" / "Manager"
+- `jobtitle`: "Garage manager" / "Manager"
+- `jobtitle`: "Parking manager" / "Manager"
+- `jobtitle`: "Airport manager" / "Manager"
+- `jobtitle`: "Airline manager" / "Manager"
+- `jobtitle`: "Station manager" / "Manager"
+- `jobtitle`: "Train station manager" / "Station manager"
+- `jobtitle`: "Traffic manager" / "Manager"
+- `jobtitle`: "Transport manager" / "Manager"
+- `jobtitle`: "Transportation manager" / "Manager"
+- `jobtitle`: "Shipping manager" / "Manager"
+- `jobtitle`: "Mail room manager" / "Manager"
+- `jobtitle`: "Emergency manager" / "Manager"
+- `jobtitle`: "Crisis manager" / "Manager"
+- `jobtitle`: "City manager" / "Manager"
+- `jobtitle`: "Town manager" / "Manager"
+- `jobtitle`: "Volunteer manager" / "Manager"
+- `jobtitle`: "Training manager" / "Manager"
+- `jobtitle`: "Talent acquisition manager" / "Manager"
+- `jobtitle`: "Recruiting manager" / "Manager"
+- `jobtitle`: "Hiring manager" / "Manager"
+- `jobtitle`: "Benefits manager" / "Manager"
+- `jobtitle`: "People manager" / "Manager"
+- `jobtitle`: "Personnel manager" / "Manager"
+- `jobtitle`: "Staffing manager" / "Manager"
+- `jobtitle`: "Workforce manager" / "Manager"
+- `jobtitle`: "Labor relations manager" / "Manager"
+- `jobtitle`: "Diversity manager" / "Manager"
+- `jobtitle`: "Travel manager" / "Manager"
+- `jobtitle`: "Tourism manager" / "Manager"
+- `jobtitle`: "Resort manager" / "Manager"
+- `jobtitle`: "Motel manager" / "Manager"
+- `jobtitle`: "Hostel manager" / "Manager"
+- `jobtitle`: "Cruise manager" / "Manager"
+- `jobtitle`: "Housekeeping manager" / "Manager"
+- `jobtitle`: "Laundry manager" / "Manager"
+- `jobtitle`: "Wedding manager" / "Manager"
+- `jobtitle`: "Party manager" / "Manager"
+- `jobtitle`: "Merchandise manager" / "Manager"
+- `jobtitle`: "Merchandising manager" / "Manager"
+- `jobtitle`: "Category manager" / "Manager"
+- `jobtitle`: "Pricing manager" / "Manager"
+- `jobtitle`: "Fashion manager" / "Manager"
+- `jobtitle`: "Boutique manager" / "Manager"
+- `jobtitle`: "Bakery manager" / "Manager"
+- `jobtitle`: "Deli manager" / "Manager"
+- `jobtitle`: "Meat department manager" / "Department manager"
+- `jobtitle`: "Produce manager" / "Manager"
+- `jobtitle`: "Dairy manager" / "Manager"
+- `jobtitle`: "Pizza place manager" / "Manager"
+- `jobtitle`: "Fast food manager" / "Manager"
+- `jobtitle`: "McDonald's manager" / "Manager"
+- `jobtitle`: "Starbucks manager" / "Manager"
+- `jobtitle`: "Walmart manager" / "Manager"
+- `jobtitle`: "Target manager" / "Manager"
+- `jobtitle`: "Costco manager" / "Manager"
+- `jobtitle`: "CVS manager" / "Manager"
+- `jobtitle`: "Walgreens manager" / "Manager"
+- `jobtitle`: "Toy store manager" / "Store manager"
+- `jobtitle`: "Pet store manager" / "Store manager"
+- `jobtitle`: "Shoe store manager" / "Store manager"
+- `jobtitle`: "Clothing store manager" / "Store manager"
+- `jobtitle`: "Bookstore manager" / "Manager"
+- `jobtitle`: "Hardware store manager" / "Store manager"
+- `jobtitle`: "Liquor store manager" / "Store manager"
+- `jobtitle`: "Convenience store manager" / "Store manager"
+- `jobtitle`: "Gas station manager" / "Station manager"
+- `jobtitle`: "Thrift store manager" / "Store manager"
+- `jobtitle`: "Mall manager" / "Manager"
+- `jobtitle`: "Self storage manager" / "Manager"
+- `jobtitle`: "Funeral home manager" / "Manager"
+- `jobtitle`: "Church manager" / "Manager"
+- `jobtitle`: "Nonprofit manager" / "Manager"
+- `jobtitle`: "Grant manager" / "Manager"
+- `jobtitle`: "Fundraising manager" / "Manager"
+- `jobtitle`: "Knowledge manager" / "Manager"
+- `jobtitle`: "Records manager" / "Manager"
+- `jobtitle`: "Document manager" / "Manager"
+- `jobtitle`: "Innovation manager" / "Manager"
+- `jobtitle`: "Strategy manager" / "Manager"
+- `jobtitle`: "Growth manager" / "Manager"
+- `jobtitle`: "Revenue manager" / "Manager"
+- `jobtitle`: "Territory manager" / "Manager"
+- `jobtitle`: "Export manager" / "Manager"
+- `jobtitle`: "Import manager" / "Manager"
+- `jobtitle`: "Deputy manager" / "Manager"
+- `jobtitle`: "Senior manager" / "Manager"
+- `jobtitle`: "Junior manager" / "Manager"
+- `jobtitle`: "Middle manager" / "Manager"
+- `jobtitle`: "Line manager" / "Manager"
+- `jobtitle`: "Task manager" / "Manager"
+- `jobtitle`: "Time manager" / "Manager"
+- `jobtitle`: "Anger manager" / "Manager"
+- `jobtitle`: "Pain manager" / "Manager"
+- `jobtitle`: "Household manager" / "Manager"
+- `jobtitle`: "House manager" / "Manager"
+- `jobtitle`: "Game manager" / "Manager"
+- `jobtitle`: "Esports manager" / "Manager"
+- `jobtitle`: "Stock manager" / "Manager"
+- `jobtitle`: "Stockroom manager" / "Manager"
+- `jobtitle`: "Receiving manager" / "Manager"
+- `jobtitle`: "Dock manager" / "Manager"
+- `jobtitle`: "Yard manager" / "Manager"
+- `jobtitle`: "Route manager" / "Manager"
+- `jobtitle`: "Vendor manager" / "Manager"
+- `jobtitle`: "Relationship manager" / "Manager"
+- `jobtitle`: "Private equity manager" / "Manager"
+- `jobtitle`: "Computer engineer" / "Engineer"
+- `jobtitle`: "Hardware engineer" / "Engineer"
+- `jobtitle`: "Firmware engineer" / "Engineer"
+- `jobtitle`: "Embedded engineer" / "Engineer"
+- `jobtitle`: "Electronics engineer" / "Engineer"
+- `jobtitle`: "Systems engineer" / "Engineer"
+- `jobtitle`: "Cloud engineer" / "Engineer"
+- `jobtitle`: "Platform engineer" / "Engineer"
+- `jobtitle`: "Infrastructure engineer" / "Engineer"
+- `jobtitle`: "Site reliability engineer" / "Reliability engineer"
+- `jobtitle`: "Database engineer" / "Engineer"
+- `jobtitle`: "Web engineer" / "Engineer"
+- `jobtitle`: "Front-end engineer" / "Engineer"
+- `jobtitle`: "Back-end engineer" / "Engineer"
+- `jobtitle`: "Full stack engineer" / "Engineer"
+- `jobtitle`: "App engineer" / "Engineer"
+- `jobtitle`: "Mobile engineer" / "Engineer"
+- `jobtitle`: "IOS engineer" / "Engineer"
+- `jobtitle`: "Android engineer" / "Engineer"
+- `jobtitle`: "Game engineer" / "Engineer"
+- `jobtitle`: "Graphics engineer" / "Engineer"
+- `jobtitle`: "AI engineer" / "Engineer"
+- `jobtitle`: "Prompt engineer" / "Engineer"
+- `jobtitle`: "Broadcast engineer" / "Engineer"
+- `jobtitle`: "Video engineer" / "Engineer"
+- `jobtitle`: "Lighting engineer" / "Engineer"
+- `jobtitle`: "Acoustical engineer" / "Engineer"
+- `jobtitle`: "Studio engineer" / "Engineer"
+- `jobtitle`: "Mix engineer" / "Engineer"
+- `jobtitle`: "Mastering engineer" / "Engineer"
+- `jobtitle`: "Support engineer" / "Engineer"
+- `jobtitle`: "Solutions engineer" / "Engineer"
+- `jobtitle`: "Customer engineer" / "Engineer"
+- `jobtitle`: "Test engineer" / "Engineer"
+- `jobtitle`: "QA engineer" / "Engineer"
+- `jobtitle`: "Design engineer" / "Engineer"
+- `jobtitle`: "Product engineer" / "Engineer"
+- `jobtitle`: "Process engineer" / "Engineer"
+- `jobtitle`: "Production engineer" / "Engineer"
+- `jobtitle`: "Manufacturing engineer" / "Engineer"
+- `jobtitle`: "Packaging engineer" / "Engineer"
+- `jobtitle`: "Plastics engineer" / "Engineer"
+- `jobtitle`: "Materials engineer" / "Engineer"
+- `jobtitle`: "Metallurgical engineer" / "Engineer"
+- `jobtitle`: "Ceramic engineer" / "Engineer"
+- `jobtitle`: "Textile engineer" / "Engineer"
+- `jobtitle`: "Paper engineer" / "Engineer"
+- `jobtitle`: "Food engineer" / "Engineer"
+- `jobtitle`: "Agricultural engineer" / "Engineer"
+- `jobtitle`: "Forest engineer" / "Engineer"
+- `jobtitle`: "Biological engineer" / "Engineer"
+- `jobtitle`: "Genetic engineer" / "Engineer"
+- `jobtitle`: "Biochemical engineer" / "Engineer"
+- `jobtitle`: "Bioprocess engineer" / "Engineer"
+- `jobtitle`: "Medical engineer" / "Engineer"
+- `jobtitle`: "Clinical engineer" / "Engineer"
+- `jobtitle`: "Hospital engineer" / "Engineer"
+- `jobtitle`: "Rehabilitation engineer" / "Engineer"
+- `jobtitle`: "Tissue engineer" / "Engineer"
+- `jobtitle`: "Architectural engineer" / "Engineer"
+- `jobtitle`: "Building engineer" / "Engineer"
+- `jobtitle`: "Construction engineer" / "Engineer"
+- `jobtitle`: "Bridge engineer" / "Engineer"
+- `jobtitle`: "Highway engineer" / "Engineer"
+- `jobtitle`: "Road engineer" / "Engineer"
+- `jobtitle`: "Traffic engineer" / "Engineer"
+- `jobtitle`: "Transportation engineer" / "Engineer"
+- `jobtitle`: "Railway engineer" / "Engineer"
+- `jobtitle`: "Railroad engineer" / "Engineer"
+- `jobtitle`: "Tunnel engineer" / "Engineer"
+- `jobtitle`: "Dam engineer" / "Engineer"
+- `jobtitle`: "Water engineer" / "Engineer"
+- `jobtitle`: "Hydraulic engineer" / "Engineer"
+- `jobtitle`: "Coastal engineer" / "Engineer"
+- `jobtitle`: "Ocean engineer" / "Engineer"
+- `jobtitle`: "Marine engineer" / "Engineer"
+- `jobtitle`: "Naval engineer" / "Engineer"
+- `jobtitle`: "Ship engineer" / "Engineer"
+- `jobtitle`: "Ship's engineer" / "Engineer"
+- `jobtitle`: "Submarine engineer" / "Engineer"
+- `jobtitle`: "Automotive engineer" / "Engineer"
+- `jobtitle`: "Car engineer" / "Engineer"
+- `jobtitle`: "Race engineer" / "Engineer"
+- `jobtitle`: "Race car engineer" / "Car engineer"
+- `jobtitle`: "Formula 1 engineer" / "Engineer"
+- `jobtitle`: "Engine engineer" / "Engineer"
+- `jobtitle`: "Motor engineer" / "Engineer"
+- `jobtitle`: "Diesel engineer" / "Engineer"
+- `jobtitle`: "Aircraft engineer" / "Engineer"
+- `jobtitle`: "Aviation engineer" / "Engineer"
+- `jobtitle`: "Avionics engineer" / "Engineer"
+- `jobtitle`: "Aeronautical engineer" / "Engineer"
+- `jobtitle`: "Astronautical engineer" / "Engineer"
+- `jobtitle`: "Rocket engineer" / "Engineer"
+- `jobtitle`: "Space engineer" / "Engineer"
+- `jobtitle`: "Propulsion engineer" / "Engineer"
+- `jobtitle`: "Satellite engineer" / "Engineer"
+- `jobtitle`: "Drone engineer" / "Engineer"
+- `jobtitle`: "Weapons engineer" / "Engineer"
+- `jobtitle`: "Combat engineer" / "Engineer"
+- `jobtitle`: "Military engineer" / "Engineer"
+- `jobtitle`: "Army engineer" / "Engineer"
+- `jobtitle`: "Power engineer" / "Engineer"
+- `jobtitle`: "Energy engineer" / "Engineer"
+- `jobtitle`: "Solar engineer" / "Engineer"
+- `jobtitle`: "Wind engineer" / "Engineer"
+- `jobtitle`: "Wind turbine engineer" / "Engineer"
+- `jobtitle`: "Oil engineer" / "Engineer"
+- `jobtitle`: "Gas engineer" / "Engineer"
+- `jobtitle`: "Drilling engineer" / "Engineer"
+- `jobtitle`: "Reservoir engineer" / "Engineer"
+- `jobtitle`: "Pipeline engineer" / "Engineer"
+- `jobtitle`: "Geological engineer" / "Engineer"
+- `jobtitle`: "Earthquake engineer" / "Engineer"
+- `jobtitle`: "Fire engineer" / "Engineer"
+- `jobtitle`: "Fire protection engineer" / "Engineer"
+- `jobtitle`: "Safety engineer" / "Engineer"
+- `jobtitle`: "Health and safety engineer" / "Safety engineer"
+- `jobtitle`: "HVAC engineer" / "Engineer"
+- `jobtitle`: "Heating engineer" / "Engineer"
+- `jobtitle`: "Refrigeration engineer" / "Engineer"
+- `jobtitle`: "Thermal engineer" / "Engineer"
+- `jobtitle`: "Plumbing engineer" / "Engineer"
+- `jobtitle`: "Elevator engineer" / "Engineer"
+- `jobtitle`: "Escalator engineer" / "Engineer"
+- `jobtitle`: "Roller coaster engineer" / "Engineer"
+- `jobtitle`: "Theme park engineer" / "Engineer"
+- `jobtitle`: "Ride engineer" / "Engineer"
+- `jobtitle`: "Toy engineer" / "Engineer"
+- `jobtitle`: "Lego engineer" / "Engineer"
+- `jobtitle`: "Optical engineer" / "Engineer"
+- `jobtitle`: "Laser engineer" / "Engineer"
+- `jobtitle`: "Photonics engineer" / "Engineer"
+- `jobtitle`: "Semiconductor engineer" / "Engineer"
+- `jobtitle`: "Chip engineer" / "Engineer"
+- `jobtitle`: "Microchip engineer" / "Engineer"
+- `jobtitle`: "Nano engineer" / "Engineer"
+- `jobtitle`: "Nanotechnology engineer" / "Engineer"
+- `jobtitle`: "Telecommunications engineer" / "Engineer"
+- `jobtitle`: "Telecom engineer" / "Engineer"
+- `jobtitle`: "Radio engineer" / "Engineer"
+- `jobtitle`: "Wireless engineer" / "Engineer"
+- `jobtitle`: "RF engineer" / "Engineer"
+- `jobtitle`: "Phone engineer" / "Engineer"
+- `jobtitle`: "Cable engineer" / "Engineer"
+- `jobtitle`: "Control engineer" / "Engineer"
+- `jobtitle`: "Controls engineer" / "Engineer"
+- `jobtitle`: "Automation engineer" / "Engineer"
+- `jobtitle`: "Mechatronics engineer" / "Engineer"
+- `jobtitle`: "Instrumentation engineer" / "Engineer"
+- `jobtitle`: "Maintenance engineer" / "Engineer"
+- `jobtitle`: "Service engineer" / "Engineer"
+- `jobtitle`: "Operations engineer" / "Engineer"
+- `jobtitle`: "Plant engineer" / "Engineer"
+- `jobtitle`: "Factory engineer" / "Engineer"
+- `jobtitle`: "Industrial design engineer" / "Design engineer"
+- `jobtitle`: "Reliability engineer" / "Engineer"
+- `jobtitle`: "Cost engineer" / "Engineer"
+- `jobtitle`: "Value engineer" / "Engineer"
+- `jobtitle`: "Planning engineer" / "Engineer"
+- `jobtitle`: "Project engineer" / "Engineer"
+- `jobtitle`: "Lead engineer" / "Engineer"
+- `jobtitle`: "Senior engineer" / "Engineer"
+- `jobtitle`: "Junior engineer" / "Engineer"
+- `jobtitle`: "Principal engineer" / "Engineer"
+- `jobtitle`: "Chief engineer" / "Engineer"
+- `jobtitle`: "Staff engineer" / "Engineer"
+- `jobtitle`: "City engineer" / "Engineer"
+- `jobtitle`: "County engineer" / "Engineer"
+- `jobtitle`: "Municipal engineer" / "Engineer"
+- `jobtitle`: "State engineer" / "Engineer"
+- `jobtitle`: "Urban engineer" / "Engineer"
+- `jobtitle`: "Sanitation engineer" / "Engineer"
+- `jobtitle`: "Waste engineer" / "Engineer"
+- `jobtitle`: "Sewage engineer" / "Engineer"
+- `jobtitle`: "Environmental health engineer" / "Engineer"
+- `jobtitle`: "Climate engineer" / "Engineer"
+- `jobtitle`: "Sustainability engineer" / "Engineer"
+- `jobtitle`: "Green engineer" / "Engineer"
+- `jobtitle`: "Social engineer" / "Engineer"
+- `jobtitle`: "Financial engineer" / "Engineer"
+- `jobtitle`: "Data center engineer" / "Engineer"
+- `jobtitle`: "Big data engineer" / "Data engineer"
+- `jobtitle`: "Analytics engineer" / "Engineer"
+- `jobtitle`: "Blockchain engineer" / "Engineer"
+- `jobtitle`: "Cybersecurity engineer" / "Engineer"
+- `jobtitle`: "Information security engineer" / "Security engineer"
+- `jobtitle`: "Penetration testing engineer" / "Engineer"
+- `jobtitle`: "IT engineer" / "Engineer"
+- `jobtitle`: "Desktop engineer" / "Engineer"
+- `jobtitle`: "Information technology engineer" / "Engineer"
+- `jobtitle`: "Google engineer" / "Engineer"
+- `jobtitle`: "Tesla engineer" / "Engineer"
+- `jobtitle`: "NASA engineer" / "Engineer"
+- `jobtitle`: "SpaceX engineer" / "Engineer"
+- `jobtitle`: "Apple engineer" / "Engineer"
+- `jobtitle`: "Microsoft engineer" / "Engineer"
+- `jobtitle`: "Sports engineer" / "Engineer"
+- `jobtitle`: "Sound effects engineer" / "Engineer"
+- `jobtitle`: "Special effects engineer" / "Engineer"
+- `jobtitle`: "Stage engineer" / "Engineer"
+- `jobtitle`: "Reverse engineer" / "Engineer"
+- `jobtitle`: "Steam engineer" / "Engineer"
+- `jobtitle`: "Boiler engineer" / "Engineer"
+- `jobtitle`: "Railroad manager" / "Manager"
+- `jobtitle`: "Engineering project manager" / "Project manager"
+- `jobtitle`: "Engineering technician manager" / "Manager"
 - `doctorjob`: "Plastic surgeon" / "Surgeon"
 - `doctorjob`: "Cardiac surgeon" / "Surgeon"
 - `doctorjob`: "Oral surgeon" / "Surgeon"
@@ -4091,176 +4641,21 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 ## Clean-up log
 
 - `firstjob`: skipped "Something stupid" (empty or blocked word)
-- `zoo`: zoo: "Sable antelope" folded into "Antelope" (a kind of it; herd question)
-- `zoo`: zoo: "Roan antelope" folded into "Antelope" (a kind of it; herd question)
-- `zoo`: zoo: "Bat-eared fox" folded into "Fox" (a kind of it; herd question)
-- `zoo`: zoo: "Vervet monkey" folded into "Monkey" (a kind of it; herd question)
-- `zoo`: zoo: "Colobus monkey" folded into "Monkey" (a kind of it; herd question)
-- `zoo`: zoo: "Marabou stork" folded into "Stork" (a kind of it; herd question)
-- `zoo`: zoo: "Martial eagle" folded into "Eagle" (a kind of it; herd question)
-- `zoo`: zoo: "Fish eagle" folded into "Eagle" (a kind of it; herd question)
-- `zoo`: zoo: "Crowned crane" folded into "Crane" (a kind of it; herd question)
-- `zoo`: zoo: "Clouded leopard" folded into "Leopard" (a kind of it; herd question)
-- `zoo`: zoo: "Sunda clouded leopard" folded into "Leopard" (a kind of it; herd question)
-- `zoo`: zoo: "European wildcat" folded into "Wildcat" (a kind of it; herd question)
-- `zoo`: zoo: "African wildcat" folded into "Wildcat" (a kind of it; herd question)
-- `zoo`: zoo: "Canada lynx" folded into "Lynx" (a kind of it; herd question)
-- `zoo`: zoo: "Eurasian lynx" folded into "Lynx" (a kind of it; herd question)
-- `zoo`: zoo: "Iberian lynx" folded into "Lynx" (a kind of it; herd question)
-- `zoo`: zoo: "White tiger" folded into "Tiger" (a kind of it; herd question)
-- `zoo`: zoo: "Bengal tiger" folded into "Tiger" (a kind of it; herd question)
-- `zoo`: zoo: "Siberian tiger" folded into "Tiger" (a kind of it; herd question)
-- `zoo`: zoo: "Sumatran tiger" folded into "Tiger" (a kind of it; herd question)
-- `zoo`: zoo: "Malayan tiger" folded into "Tiger" (a kind of it; herd question)
-- `zoo`: zoo: "Indochinese tiger" folded into "Tiger" (a kind of it; herd question)
-- `zoo`: zoo: "South China tiger" folded into "Tiger" (a kind of it; herd question)
-- `zoo`: zoo: "Asiatic lion" folded into "Lion" (a kind of it; herd question)
-- `zoo`: zoo: "Barbary lion" folded into "Lion" (a kind of it; herd question)
-- `zoo`: zoo: "Amur leopard" folded into "Leopard" (a kind of it; herd question)
-- `zoo`: zoo: "Persian leopard" folded into "Leopard" (a kind of it; herd question)
-- `zoo`: zoo: "Cave lion" folded into "Lion" (a kind of it; herd question)
-- `zoo`: zoo: "American lion" folded into "Lion" (a kind of it; herd question)
-- `zoo`: zoo: "King cheetah" folded into "Cheetah" (a kind of it; herd question)
-- `zoo`: zoo: "Florida panther" folded into "Panther" (a kind of it; herd question)
-- `zoo`: zoo: "Sun bear" folded into "Bear" (a kind of it; herd question)
-- `zoo`: zoo: "Sloth bear" folded into "Bear" (a kind of it; herd question)
-- `zoo`: zoo: "Pygmy hippo" folded into "Hippo" (a kind of it; herd question)
-- `zoo`: zoo: "White rhino" folded into "Rhino" (a kind of it; herd question)
-- `breakfast`: breakfast: "Bagel and lox" folded into "Lox" (a kind of it; herd question)
-- `breakfast`: breakfast: "Kaya toast" folded into "Toast" (a kind of it; herd question)
-- `breakfast`: breakfast: "Baked beans on toast" folded into "Toast" (a kind of it; herd question)
-- `breakfast`: breakfast: "Vegemite toast" folded into "Toast" (a kind of it; herd question)
-- `breakfast`: breakfast: "Bircher muesli" folded into "Muesli" (a kind of it; herd question)
-- `breakfast`: breakfast: "Natto rice" folded into "Rice" (a kind of it; herd question)
-- `breakfast`: breakfast: "Soy milk" folded into "Milk" (a kind of it; herd question)
-- `breakfast`: breakfast: "Masala dosa" folded into "Dosa" (a kind of it; herd question)
-- `breakfast`: breakfast: "Aloo paratha" folded into "Paratha" (a kind of it; herd question)
-- `breakfast`: breakfast: "Tapioca crepe" folded into "Crepes" (a kind of it; herd question)
-- `pet`: pet: "Box turtle" folded into "Turtle" (a kind of it; herd question)
-- `pet`: pet: "Praying mantis" folded into "Mantis" (a kind of it; herd question)
-- `pet`: pet: "Miniature horse" folded into "Horse" (a kind of it; herd question)
-- `superpower`: superpower: "Animal shapeshifting" folded into "Shapeshifting" (a kind of it; herd question)
-- `superpower`: superpower: "Super luck" folded into "Luck" (a kind of it; herd question)
-- `headwear`: headwear: "Sun hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Chef's hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Trucker hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Panama hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Pith helmet" folded into "Helmet" (a kind of it; herd question)
-- `headwear`: headwear: "Pork pie hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Ten-gallon hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Trapper hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Pillbox hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Floppy hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Straw hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Conical hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Safari hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Campaign hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Bush hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Slouch hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Dad hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Jester hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Wizard hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Sailor hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Captain's hat" folded into "Hat" (a kind of it; herd question)
-- `holiday`: holiday: "King's Birthday" folded into "Birthday" (a kind of it; herd question)
-- `drink`: drink: "Diet Coke" folded into "Coke" (a kind of it; herd question)
-- `drink`: drink: "Vanilla Coke" folded into "Coke" (a kind of it; herd question)
-- `drink`: drink: "Cherry Coke" folded into "Coke" (a kind of it; herd question)
-- `drink`: drink: "Cream soda" folded into "Soda" (a kind of it; herd question)
-- `drink`: drink: "Jones Soda" folded into "Soda" (a kind of it; herd question)
-- `drink`: drink: "Diet Pepsi" folded into "Pepsi" (a kind of it; herd question)
-- `drink`: drink: "Mug Root Beer" folded into "Root beer" (a kind of it; herd question)
-- `drink`: drink: "IBC Root Beer" folded into "Root beer" (a kind of it; herd question)
-- `drink`: drink: "Dad's Root Beer" folded into "Root beer" (a kind of it; herd question)
-- `drink`: drink: "Mexican Coke" folded into "Coke" (a kind of it; herd question)
-- `drink`: drink: "Kola Champagne" folded into "Champagne" (a kind of it; herd question)
-- `drink`: drink: "Blenheim Ginger Ale" folded into "Ginger ale" (a kind of it; herd question)
-- `drink`: drink: "Kickapoo Joy Juice" folded into "Juice" (a kind of it; herd question)
-- `drink`: drink: "Crystal Pepsi" folded into "Pepsi" (a kind of it; herd question)
-- `drink`: drink: "Club-Mate" folded into "Mate" (a kind of it; herd question)
-- `drink`: drink: "Iced coffee" folded into "Coffee" (a kind of it; herd question)
-- `drink`: drink: "Black coffee" folded into "Coffee" (a kind of it; herd question)
-- `drink`: drink: "Irish coffee" folded into "Coffee" (a kind of it; herd question)
-- `drink`: drink: "Turkish coffee" folded into "Coffee" (a kind of it; herd question)
-- `drink`: drink: "Pumpkin spice latte" folded into "Latte" (a kind of it; herd question)
-- `drink`: drink: "Caramel macchiato" folded into "Macchiato" (a kind of it; herd question)
-- `drink`: drink: "Vanilla latte" folded into "Latte" (a kind of it; herd question)
-- `drink`: drink: "Nitro cold brew" folded into "Cold brew" (a kind of it; herd question)
-- `drink`: drink: "Dalgona coffee" folded into "Coffee" (a kind of it; herd question)
-- `drink`: drink: "Cuban coffee" folded into "Coffee" (a kind of it; herd question)
-- `drink`: drink: "Drip coffee" folded into "Coffee" (a kind of it; herd question)
-- `drink`: drink: "Iced latte" folded into "Latte" (a kind of it; herd question)
-- `drink`: drink: "Chai latte" folded into "Latte" (a kind of it; herd question)
-- `drink`: drink: "Dirty chai" folded into "Chai" (a kind of it; herd question)
-- `drink`: drink: "Vietnamese iced coffee" folded into "Coffee" (a kind of it; herd question)
-- `drink`: drink: "Matcha latte" folded into "Latte" (a kind of it; herd question)
-- `drink`: drink: "Oat milk latte" folded into "Latte" (a kind of it; herd question)
-- `drink`: drink: "White mocha" folded into "Mocha" (a kind of it; herd question)
-- `drink`: drink: "Peppermint mocha" folded into "Mocha" (a kind of it; herd question)
-- `drink`: drink: "Eggnog latte" folded into "Latte" (a kind of it; herd question)
-- `drink`: drink: "Shaken espresso" folded into "Espresso" (a kind of it; herd question)
-- `drink`: drink: "Vienna coffee" folded into "Coffee" (a kind of it; herd question)
-- `drink`: drink: "Percolator coffee" folded into "Coffee" (a kind of it; herd question)
-- `drink`: drink: "Cowboy coffee" folded into "Coffee" (a kind of it; herd question)
-- `drink`: drink: "Egg coffee" folded into "Coffee" (a kind of it; herd question)
-- `drink`: drink: "Coffee milk" folded into "Milk" (a kind of it; herd question)
-- `drink`: drink: "Bulletproof coffee" folded into "Coffee" (a kind of it; herd question)
-- `drink`: drink: "Green tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Black tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "White tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Herbal tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Lemon tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Ginger tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Thai tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Milk tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Lavender tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Rose tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Butterfly pea tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Nettle tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Dandelion tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Turmeric tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Cinnamon tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Fennel tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Licorice tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Valerian tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Butter tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Moroccan mint tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Barley tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Corn tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Yuzu tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Tulsi tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Fruit tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Berry tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Apple tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Ginger beer" folded into "Beer" (a kind of it; herd question)
-- `drink`: drink: "Birch beer" folded into "Beer" (a kind of it; herd question)
-- `drink`: drink: "Italian soda" folded into "Soda" (a kind of it; herd question)
-- `drink`: drink: "Mulled wine" folded into "Wine" (a kind of it; herd question)
-- `drink`: drink: "Hard cider" folded into "Cider" (a kind of it; herd question)
-- `drink`: drink: "Long Island iced tea" folded into "Iced tea" (a kind of it; herd question)
-- `drink`: drink: "Rum and Coke" folded into "Coke" (a kind of it; herd question)
-- `drink`: drink: "Vitamin Water" folded into "Water" (a kind of it; herd question)
-- `drink`: drink: "Hawaiian Punch" folded into "Punch" (a kind of it; herd question)
-- `drink`: drink: "Oat milk" folded into "Milk" (a kind of it; herd question)
-- `drink`: drink: "Almond milk" folded into "Milk" (a kind of it; herd question)
-- `drink`: drink: "Soy milk" folded into "Milk" (a kind of it; herd question)
-- `drink`: drink: "Pickle juice" folded into "Juice" (a kind of it; herd question)
-- `drink`: drink: "Prune juice" folded into "Juice" (a kind of it; herd question)
-- `drink`: drink: "Tonic water" folded into "Water" (a kind of it; herd question)
-- `noise`: noise: "Air horn" folded into "Horn" (a kind of it; herd question)
+- `jobanimal`: jobanimal: "Snake milker" folded into "Milker" (a kind of it; herd question)
+- `jobanimal`: jobanimal: "Horse breeder" folded into "Breeder" (a kind of it; herd question)
+- `jobanimal`: jobanimal: "Wildlife vet" folded into "Vet" (a kind of it; herd question)
+- `zoo`: zoo: "Poison dart frog" folded into "Frog" (a kind of it; herd question)
+- `farm`: farm: "Barn swallow" folded into "Swallow" (a kind of it; herd question)
+- `pet`: pet: "Fancy rat" folded into "Rat" (a kind of it; herd question)
 - `teachersays`: skipped "There are no stupid questions" (empty or blocked word)
 - `slang`: skipped "Holy crap" (empty or blocked word)
-- `salonthing`: salonthing: "Tint brush" folded into "Brushes" (a kind of it; herd question)
-- `salonthing`: salonthing: "Straight razor" folded into "Razor" (a kind of it; herd question)
-- `salonthing`: salonthing: "Headrest sink" folded into "Sinks" (a kind of it; herd question)
-- `salonthing`: salonthing: "Old magazines" folded into "Magazines" (a kind of it; herd question)
-- `salonthing`: salonthing: "Hair extensions" folded into "Extensions" (a kind of it; herd question)
-- `salonthing`: salonthing: "Rat tail comb" folded into "Combs" (a kind of it; herd question)
 - `saying`: skipped "Oh crap" (empty or blocked word)
 - `saying`: skipped "Crap" (empty or blocked word)
 - `saying`: skipped "Damn" (empty or blocked word)
 - `saying`: skipped "Stupid table" (empty or blocked word)
 - `saying`: skipped "Stupid chair" (empty or blocked word)
-- `sneakmovie`: dropped alias "food" of "Outside food" (taken or broad)
-- `nightanimal`: nightanimal: "Fennec fox" folded into "Fox" (a kind of it; herd question)
-- `nightanimal`: nightanimal: "Flying fox" folded into "Fox" (a kind of it; herd question)
+- `jobkids`: jobkids: "School principal" folded into "Principal" (a kind of it; herd question)
+- `jobkids`: jobkids: "Girl Scout leader" folded into "Scout leader" (a kind of it; herd question)
+- `jobkids`: jobkids: "Child actor coach" folded into "Coach" (a kind of it; herd question)
+- `jobkids`: jobkids: "Ballet teacher" folded into "Teacher" (a kind of it; herd question)
+- `jobkids`: jobkids: "Swim teacher" folded into "Teacher" (a kind of it; herd question)

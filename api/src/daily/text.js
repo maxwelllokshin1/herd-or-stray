@@ -28,17 +28,30 @@ export function singular(text) {
   })
 }
 
+// The plurals that rule gets wrong, for singular()'s last word: "cooky" (from
+// "cookies") and "cookie" are the same, and so are "knive" and "knife". Only the
+// matcher uses it, as a second try: the bank may list both words.
+const irregular = (text) =>
+  text.replace(/([a-z0-9]+)$/, (word) => {
+    if (word.length > 3 && word.endsWith('ie')) return word.slice(0, -2) + 'y'
+    if (/^(kni|li|wi|midwi|housewi)ve$/.test(word)) return word.slice(0, -2) + 'fe'
+    if (/(lea|loa|shel|hal|cal|wol|el|scar|thie)ve$/.test(word)) return word.slice(0, -2) + 'f'
+    if (word.length > 4 && word.endsWith('men')) return word.slice(0, -3) + 'man'
+    return word
+  })
+
 /**
  * Builds a matcher for one prompt.
  * spellings: [{ spelling (normalized), answerId, kind: 'name' | 'alias' | 'typo' }]
  * broad: normalized terms that are too broad
+ * rules: how freely this question takes specific answers (kinds.js)
  */
 // Matches that fix the player's spelling, narrow a guess down to the listed
 // answer it's a kind of ("russian beet" -> Beet), or read it as a listed answer:
 // the game asks "Did you mean ...?" before locking these in.
 export const SUGGEST_VIA = new Set(['typo', 'general', 'fuzzy', 'ai'])
 
-export function makeMatcher(spellings, broad = []) {
+export function makeMatcher(spellings, broad = [], { kinds = false, extras = [] } = {}) {
   const ai = new Map() // spellings the old AI referee matched to an answer
   const exact = new Map()
   const alias = new Map()
@@ -54,6 +67,21 @@ export function makeMatcher(spellings, broad = []) {
     ;(s.kind === 'name' ? exact : alias).set(s.spelling, s.answerId)
     plural.set(singular(s.spelling), s.answerId)
   }
+  for (const [spelling, id] of [...plural]) if (!plural.has(irregular(spelling))) plural.set(irregular(spelling), id)
+  // the listed answers without the words that add nothing here ("cherry blossom" -> "cherry")
+  const extra = new Set(extras)
+  const bare = (text) => {
+    const words = text.split(' ')
+    while (words.length > 1 && extra.has(words.at(-1))) words.pop()
+    return words.join(' ')
+  }
+  const stripped = new Map()
+  if (extra.size)
+    for (const [spelling, id] of plural) {
+      const b = bare(spelling)
+      // (one that could be two answers is neither)
+      if (b !== spelling) stripped.set(b, stripped.has(b) && stripped.get(b) !== id ? null : id)
+    }
   const broadSet = new Set(broad.flatMap((t) => [t, singular(t)]))
 
   return (input) => {
@@ -62,14 +90,30 @@ export function makeMatcher(spellings, broad = []) {
     // 1. exact, 2. other names, then plurals, 3. known typos
     if (exact.has(text)) return { result: 'match', answerId: exact.get(text), via: 'exact', text }
     if (alias.has(text)) return { result: 'match', answerId: alias.get(text), via: 'alias', text }
-    const one = singular(text)
+    let one = singular(text)
     if (plural.has(one)) return { result: 'match', answerId: plural.get(one), via: 'plural', text }
+    one = irregular(one)
+    if (plural.has(one)) return { result: 'match', answerId: plural.get(one), via: 'plural', text }
+    if (extra.size && !broadSet.has(text) && !broadSet.has(one)) {
+      const b = bare(one)
+      const id = plural.get(b) ?? stripped.get(b)
+      // "rose petals" is a rose; "black", for "black bean", is only a good guess
+      if (id != null && !broadSet.has(b)) return { result: 'match', answerId: id, via: b === one ? 'general' : 'extra', text }
+    }
     if (typo.has(text)) return { result: 'match', answerId: typo.get(text), via: 'typo', text }
     if (ai.has(text)) return { result: 'match', answerId: ai.get(text), via: 'ai', text }
     if (broadSet.has(text) || broadSet.has(one)) return { result: 'too_broad', text }
     // 4. a kind of a listed answer counts as that answer ("monarch butterfly")
-    const kind = kindOf(one, plural)
-    if (kind) return { result: 'match', answerId: kind, via: 'general', text }
+    //    (where that's always true, it's locked in: see kinds.js)
+    const b = bare(one)
+    const kind = kindOf(one, plural) ?? (kinds && b !== one ? kindOf(b, plural) : null)
+    if (kind != null) return { result: 'match', answerId: kind, via: kinds ? 'kind' : 'general', text }
+    if (kinds) {
+      // "manager at CVS", "teacher for kids"
+      const head = singular(text.split(/ (?:at|for|in|with|from|who|that) /)[0])
+      const id = head === one ? null : (plural.get(head) ?? kindOf(head, plural))
+      if (id != null) return { result: 'match', answerId: id, via: 'kind', text }
+    }
     // 5. a slip of the keyboard on a longer word ("spagetti", "brocolli"),
     //    also inside a longer guess ("monarch buterfly")
     const near = closest(one, plural) ?? closestTail(one, plural)
@@ -87,7 +131,7 @@ const NOT_A_KIND = new Set(
   |sea star|star fish|jelly fish|cat fish|lady bug|butter fly|dragon fly|fire fly|fruit fly|pine apple|egg plant|root beer
   |ginger ale|cotton candy|egg roll|spring roll|hot pocket|french toast|water bear|koala bear|moon pie|sweet bread|ice berg
   |horse radish|honey dew|water melon|grape fruit|star fruit|passion fruit|dragon fruit|bread fruit|jack fruit
-  |kiwi fruit|monkey bread|chicken nugget|chicken finger|buffalo wing|sea weed|sea shell|sea monkey|polar express|toy story`
+  |kiwi fruit|monkey bread|chicken nugget|chicken finger|buffalo wing|flying fox|musk rat|bear cat|sea spider|sea pig|sea snail|horse fish|cat bird|prickly pear|love apple|rose wood|sea weed|sea shell|sea monkey|polar express|toy story`
     .split('|')
     .map((t) => t.trim()),
 )

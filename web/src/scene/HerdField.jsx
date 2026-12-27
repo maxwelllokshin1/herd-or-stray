@@ -11,13 +11,17 @@ import { loadBirdFrames } from './bird'
 import { lightFor } from './daylight'
 import { createFarm, nameOf, petLift } from './farm'
 import { dogArt, myDog } from './dogStore'
+import { climateNow, grassShade, inSeason, outside } from './climate'
+import { drawFlag, drawPennant, drawPlant, drawTree } from './plants'
+import { cloudFor, createWeatherArt } from './weatherArt'
+import { isStill } from '../daily/moves'
 import { farmArt, rainbow } from './farmArt'
 import { FEET, frameOf, loadFlockArt } from './flockArt'
 import { HAY, RACK, TROUGH, boulder, bunting, crook, crookCursor, fieldTop, foldPieces, gateFor, gateposts, horizon, paintFarm } from './foldArt'
 import { createHerding } from './herding'
-import { homeArt, smoke } from './homeArt'
+import { homeArt, smoke, washing } from './homeArt'
 import { hash, seeded } from './pixels'
-import { flowerFrame, halved, loadScenery } from './scenery'
+import { flowerFrame, halved, loadScenery, peakOf } from './scenery'
 import { makeSprites } from './sprites'
 import { loadWolfArt } from './wolf'
 import { skiesFor } from './world'
@@ -74,6 +78,7 @@ export default function HerdField({ sheep: colors, level, round, onCount, onStay
     let sea = 0
     let game = null
     let view = null
+    let weather = null
     let skies = null
     let pieces = null
     let gate = null
@@ -128,10 +133,15 @@ export default function HerdField({ sheep: colors, level, round, onCount, onStay
           : [],
       }
       view = paintFarm(W, H, fold, wide ? { x: at.x + home.door.x, y: at.y } : null, game.rocks)
+      weather = createWeatherArt({ W, H, horizon: sea + 2, ground: top, calm: isStill() })
       const grass = view.field.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, W, H).data
       const onDirt = (x, y) => [0, 3, 6, 9].some((d) => { const i = (Math.min(H - 1, y) * W + Math.min(W - 1, x + d)) * 4; return grass[i] > grass[i + 1] })
+      // (in the season's colours, now it's known where the bare earth is)
+      view.field = inSeason(view.field)
+      view.cliffs = view.cliffs.map((c) => inSeason(c, { grass: true }))
       skies = skiesFor(W, sea + 2)
-      pieces = foldPieces(fold)
+      const ring = foldPieces(fold)
+      pieces = { ...ring, floor: inSeason(ring.floor, { grass: true }), back: outside(inSeason(ring.back)), front: outside(inSeason(ring.front)) }
       gate = gateFor(fold.gap * 2 - 6)
       arc = level >= 6 ? rainbow(Math.round(Math.min(W * 0.7, sea * 2.4))) : null
       rocks = game.rocks.map((r, i) => ({ ...r, img: boulder(r.r, i + round) }))
@@ -144,7 +154,7 @@ export default function HerdField({ sheep: colors, level, round, onCount, onStay
         variant: Math.floor(rand() * Math.max(1, flowers.length)),
         phase: Math.floor(rand() * 4000),
       })).filter((p) => (p.y > top + 30 || p.x > W * 0.5) && !onDirt(p.x, p.y - 1) && Math.hypot((p.x - fold.x) / (fold.rx + 14), (p.y - fold.y) / (fold.ry + 18)) > 1 && !rocks.some((r) => Math.hypot(r.x - p.x, r.y - p.y) < r.r + 6))
-      clouds = Array.from({ length: Math.max(3, Math.ceil(W / 70)) }, (_, i) => ({ sprite: sprites.clouds[i % sprites.clouds.length], x: rand() * W, y: Math.round(rand() * sea * 0.62) - 2, speed: 0.03 + rand() * 0.05 }))
+      clouds = Array.from({ length: 2 * Math.max(3, Math.ceil(W / 70)) }, (_, i) => ({ dull: i % 2 === 1, sprite: sprites.clouds[i % sprites.clouds.length], x: rand() * W, y: Math.round(rand() * sea * 0.62) - 2, speed: 0.03 + rand() * 0.05 }))
       gulls = Array.from({ length: W < 200 ? 1 : 3 }, (_, i) => ({ x: rand() * W, y: sea * (0.3 + rand() * 0.4), dir: i % 2 ? 1 : -1, phase: rand() * 300 }))
       flies = Array.from({ length: Math.ceil(W / 14) }, () => ({ x: rand() * W, y: top + rand() * (H - top), phase: rand() * 400 }))
       dust = []
@@ -309,7 +319,7 @@ export default function HerdField({ sheep: colors, level, round, onCount, onStay
       for (const d of dust) d.age++
       dust = dust.filter((d) => d.age < 26)
       for (const c of clouds) {
-        c.x += c.speed
+        c.x += c.speed * (0.6 + climateNow().wind * 2.5)
         if (c.x > W + 4) c.x = -c.sprite[0].width
       }
       for (const b of gulls) {
@@ -387,7 +397,7 @@ export default function HerdField({ sheep: colors, level, round, onCount, onStay
     }
 
     const shadow = (x, y, half) => {
-      ctx.fillStyle = '#2f8a22'
+      ctx.fillStyle = grassShade('#2f8a22')
       ctx.fillRect(Math.round(x) - half, Math.round(y) - 1, half * 2, 2)
     }
 
@@ -402,7 +412,9 @@ export default function HerdField({ sheep: colors, level, round, onCount, onStay
         ctx.globalAlpha = 1
       }
       const sun = drawSun()
-      for (const c of clouds) toned(c.sprite, Math.round(c.x), c.y)
+      weather.drawSky(ctx, time, sky)
+      const dull = climateNow().gloom > 0.35
+      for (const c of clouds) if (dull || !c.dull) toned(cloudFor(c.sprite), Math.round(c.x), c.y)
       drawSea(sun)
       evening(view.cliffs, 0, sun.low)
       // the waves breaking at the foot of the cliffs
@@ -413,7 +425,9 @@ export default function HerdField({ sheep: colors, level, round, onCount, onStay
           if (up > 0.3) ctx.fillRect(x, s.y - (up > 0.85 ? 1 : 0), 4, 1)
           if (up > 0.6) ctx.fillRect(x + 1, s.y + 1, 3, 1)
         }
-      for (const c of castles) ctx.drawImage(c.img, Math.round(c.x - c.img.width / 2), c.y - c.img.height)
+      for (const c of castles) ctx.drawImage(outside(c.img), Math.round(c.x - c.img.width / 2), c.y - c.img.height)
+      for (const c of castles) drawPennant(ctx, c.x - c.img.width / 2 + peakOf(c.img).x, c.y - c.img.height + peakOf(c.img).y, time)
+      weather.drawFog(ctx, time, sea * 0.45, top - sea * 0.4, sky, 0.7)
       if (birdArt)
         for (const b of gulls) {
           const fly = birdArt[b.dir].fly
@@ -442,34 +456,39 @@ export default function HerdField({ sheep: colors, level, round, onCount, onStay
       }
       // the title's fence, along the edge of the cliff (it stops at the fold)
       const rail = sprites.fence
-      for (let x = -4; x < W; x += rail.width) put(top + 1, () => ctx.drawImage(rail, x, top + 6 - rail.height))
+      for (let x = -4; x < W; x += rail.width) put(top + 1, () => ctx.drawImage(outside(rail), x, top + 6 - rail.height))
       // the shepherd's home (run down until your rank does it up), and his things
       const { house } = home
       const base = house.day.height
       put(spots.house.y, () => {
         if (level >= 3) smoke(ctx, spots.house.x + home.smoke.x, spots.house.y - base, time)
-        ctx.drawImage(level < 3 ? house.old : sky > 3.6 ? house.evening : house.day, spots.house.x, spots.house.y - base)
+        ctx.drawImage(outside(level < 3 ? house.old : sky > 3.6 || climateNow().dark ? house.evening : house.day), spots.house.x, spots.house.y - base)
       })
       for (const p of spots.things) {
-        const img = p.what === 'fleeces' ? home.fleeces[Math.floor(time / 34) % 2] : home[p.what]
+        const img = p.what === 'fleeces' ? washing(time) : home[p.what]
         shadows.push([p.x + img.width / 2, p.y, Math.round(img.width / 2) - 1])
         put(p.y, () => ctx.drawImage(img, p.x, p.y - img.height + 1))
       }
-      if (level >= 5) put(top + 10, () => ctx.drawImage(art.cross, Math.round(W * (W < 200 ? 0.9 : W > 400 ? 0.482 : 0.44)), top + 10 - art.cross.height))
-      for (const p of plants)
+      if (W >= 200) {
+        put(top + 9, () => drawFlag(ctx, spots.house.x - 4, top + 10, time, 1, 62))
+        put(top + 8, () => drawTree(ctx, 0, W * 0.955, top + 10, time))
+      }
+      if (level >= 5) put(top + 10, () => ctx.drawImage(outside(art.cross), Math.round(W * (W < 200 ? 0.9 : W > 400 ? 0.482 : 0.44)), top + 10 - art.cross.height))
+      for (const [i, p] of plants.entries())
         put(p.y, () => {
           if (p.kind === 'shamrock') return ctx.drawImage(art.shamrocks[Math.floor((time + p.phase) / 40) % 2], p.x, p.y - 6)
-          const img = scenery?.flowers.length ? flowerFrame(scenery.flowers[p.variant], ((time + p.phase) * 1000) / 60) : sprites.heather[p.variant % 3][Math.floor((time + p.phase) / 36) % 2]
+          if (!scenery?.flowers.length) return drawPlant(ctx, i, p.x, p.y, time)
+          const img = flowerFrame(scenery.flowers[p.variant], ((time + p.phase) * 1000) / 60)
           ctx.drawImage(img, p.x, p.y - img.height)
         })
       for (const r of rocks) {
         shadows.push([r.x + 2, r.y + 1, r.r])
-        put(r.y, () => ctx.drawImage(r.img, Math.round(r.x - r.img.width / 2), r.y - r.img.height + 3))
+        put(r.y, () => ctx.drawImage(outside(r.img), Math.round(r.x - r.img.width / 2), r.y - r.img.height + 3))
       }
 
       const fx = fold.x - pieces.cx
       const fy = fold.y - pieces.cy
-      const lit = game.done && shut > 40
+      const lit = (game.done && shut > 40) || climateNow().dark > 0
       // bunting, from poles stood behind the back wall
       put(BACK - 0.1, () => {
         const poles = [-0.8, 0, 0.8].map((k) => ({ x: Math.round(fold.x + k * fold.rx), foot: Math.round(fold.y - fold.ry * (k ? 0.6 : 1) - 4), y: Math.round(fold.y - fold.ry * (k ? 0.6 : 1) - (k ? 35 : 29)) }))
@@ -599,6 +618,8 @@ export default function HerdField({ sheep: colors, level, round, onCount, onStay
           const size = glow > 0.8 ? 2 : 1
           ctx.fillRect(Math.round(f.x + Math.sin((time + f.phase) / 90) * 12), Math.round(f.y + Math.sin((time + f.phase * 2) / 60) * 6), size, size)
         }
+      weather.drawShade(ctx, sky)
+      weather.drawFall(ctx, time)
       // on a phone there's no pointer, so the crook is drawn by your finger
       const by = touching ? point : held.size ? game.aim : null
       if (by) ctx.drawImage(stick, Math.round(by.x - 4), Math.round(by.y - 32))

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import GearButton from './components/GearButton'
 import PixelIcon from './components/PixelIcon'
+import WeatherSign from './components/WeatherSign'
 import VersionTag from './components/VersionTag'
 import PixelTitle from './components/PixelTitle'
 import DailyScreen from './daily/DailyScreen'
@@ -9,6 +10,7 @@ import Week from './daily/Week'
 import { myFarm, myFlock } from './daily/collection'
 import { gameToday, themeOn, dayAfter, todaysTheme, untilNext } from './daily/themes'
 import { myDog } from './scene/dogStore'
+import { startClimate } from './scene/climate'
 import { setFarm } from './scene/farmStore'
 import Tutorial, { TutorialButton } from './tutorial/Tutorial'
 import PrivacyNotice, { PrivacyLink } from './privacy/Privacy'
@@ -28,6 +30,7 @@ import './App.css'
 
 const FRIENDS = new Set(['join', 'host', 'barn'])
 installButtonSounds() // a soft pop on every button
+startClimate() // the season and the weather in Ireland, for the scenery
 
 // where the game opens: a preview day, an invite link (?flock=CODE), the flock
 // you were in before a refresh, or the title screen
@@ -242,6 +245,7 @@ function TitleScreen({ name, onNameChange, onSelect }) {
             <span className="mode-button__about">Get a code for 2 to 12 friends</span>
           </button>
         </div>
+        <WeatherSign />
       </section>
       <BestDaily farm={farm} onVisit={() => travel('farm')} />
     </main>

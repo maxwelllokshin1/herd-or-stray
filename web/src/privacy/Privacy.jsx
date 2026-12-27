@@ -3,7 +3,8 @@
 //
 // Keep this in step with what the game really does. What's stored is in
 // api/src/schema.sql; only feedback is sent anywhere (to GitHub, by
-// api/src/feedback/feedback.js); deleting is api/src/daily/privacy.js. Friends
+// api/src/feedback/feedback.js; the weather is asked for by the server, with
+// nothing about a player); deleting is api/src/daily/privacy.js. Friends
 // mode's rooms are api/src/friends/ (barn.js, routes.js).
 import { useEffect, useRef } from 'react'
 import DeleteData from './DeleteData'

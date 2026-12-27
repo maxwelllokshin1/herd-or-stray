@@ -2312,7 +2312,15 @@
             "calf",
             "dairy cow",
             "Jersey cow",
-            "Highland cow"
+            "Highland cow",
+            "angus cow",
+            "hereford",
+            "longhorn",
+            "guernsey",
+            "brown swiss",
+            "beef cow",
+            "milk cow",
+            "wagyu"
           ]
         },
         {
@@ -2321,7 +2329,10 @@
           "aliases": [
             "hog",
             "swine",
-            "piglet"
+            "piglet",
+            "berkshire pig",
+            "pot-bellied pig",
+            "hampshire pig"
           ]
         },
         {
@@ -2330,7 +2341,13 @@
           "aliases": [
             "hen",
             "rooster",
-            "chick"
+            "chick",
+            "bantam",
+            "rhode island red",
+            "leghorn",
+            "silkie",
+            "laying hen",
+            "baby chick"
           ]
         },
         {
@@ -2339,7 +2356,12 @@
           "aliases": [
             "lamb",
             "ewe",
-            "ram"
+            "ram",
+            "merino",
+            "suffolk sheep",
+            "mutton",
+            "blackface sheep",
+            "dorset"
           ],
           "typos": [
             "sheap"
@@ -2351,7 +2373,13 @@
           "aliases": [
             "pony",
             "foal",
-            "Draft horse"
+            "Draft horse",
+            "plow horse",
+            "workhorse",
+            "shire horse",
+            "quarter horse",
+            "mustang",
+            "arabian"
           ]
         },
         {
@@ -2360,26 +2388,41 @@
           "aliases": [
             "kid goat",
             "Billy goat",
-            "Nanny goat"
+            "Nanny goat",
+            "nubian",
+            "pygmy goat",
+            "boer goat",
+            "dairy goat"
           ]
         },
         {
           "name": "Duck",
-          "count": 3
+          "count": 3,
+          "aliases": [
+            "mallard",
+            "pekin duck",
+            "muscovy duck"
+          ]
         },
         {
           "name": "Dog",
           "count": 2,
           "aliases": [
             "sheepdog",
-            "farm dog"
+            "farm dog",
+            "border collie",
+            "collie",
+            "australian shepherd",
+            "blue heeler",
+            "great pyrenees"
           ]
         },
         {
           "name": "Cat",
           "count": 1,
           "aliases": [
-            "barn cat"
+            "barn cat",
+            "kitten"
           ]
         },
         {
@@ -2597,7 +2640,10 @@
         },
         {
           "name": "Swallow",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "Barn swallow"
+          ]
         },
         {
           "name": "Possum",
@@ -3083,7 +3129,123 @@
             "yorkie",
             "rottweiler",
             "pit bull",
-            "boxer"
+            "boxer",
+            "Golden retriever",
+            "French bulldog",
+            "Dalmatian",
+            "Great Dane",
+            "Border collie",
+            "Doberman",
+            "Maltese",
+            "Greyhound",
+            "Bernese mountain dog",
+            "Australian shepherd",
+            "Cocker spaniel",
+            "Saint Bernard",
+            "Bloodhound",
+            "Basset hound",
+            "Shiba Inu",
+            "Akita",
+            "Samoyed",
+            "Mastiff",
+            "Newfoundland",
+            "Bichon frise",
+            "Schnauzer",
+            "Jack Russell",
+            "Weimaraner",
+            "Whippet",
+            "Afghan hound",
+            "Cavalier King Charles",
+            "Boston terrier",
+            "Bull terrier",
+            "Goldendoodle",
+            "Cockapoo",
+            "Old English sheepdog",
+            "Malamute",
+            "Papillon",
+            "Havanese",
+            "Lhasa apso",
+            "Pekingese",
+            "Irish setter",
+            "Pointer",
+            "Vizsla",
+            "Irish wolfhound",
+            "Airedale",
+            "Affenpinscher",
+            "Australian Cattle Dog",
+            "Basenji",
+            "Bedlington Terrier",
+            "Belgian Malinois",
+            "Bernedoodle",
+            "Black and Tan Coonhound",
+            "Borzoi",
+            "Bouvier",
+            "Boykin Spaniel",
+            "Briard",
+            "Brittany",
+            "Bullmastiff",
+            "Cairn Terrier",
+            "Cane Corso",
+            "Carolina Dog",
+            "Catahoula",
+            "Cavapoo",
+            "Chesapeake Bay Retriever",
+            "Chinese Crested",
+            "Chow Chow",
+            "Clumber Spaniel",
+            "Coton de Tulear",
+            "Dandie Dinmont",
+            "Dogo Argentino",
+            "English Setter",
+            "Finnish Spitz",
+            "Flat-Coated Retriever",
+            "Foxhound",
+            "Fox Terrier",
+            "German Shorthaired Pointer",
+            "Gordon Setter",
+            "Great Pyrenees",
+            "Harrier",
+            "Italian Greyhound",
+            "Jindo",
+            "Keeshond",
+            "Kelpie",
+            "Komondor",
+            "Kuvasz",
+            "Lagotto Romagnolo",
+            "Leonberger",
+            "Lowchen",
+            "Maltipoo",
+            "Miniature Pinscher",
+            "Morkie",
+            "Neapolitan Mastiff",
+            "Norfolk Terrier",
+            "Norwegian Elkhound",
+            "Nova Scotia Duck Tolling Retriever",
+            "Otterhound",
+            "Pharaoh Hound",
+            "Plott Hound",
+            "Pomsky",
+            "Puggle",
+            "Puli",
+            "Rat Terrier",
+            "Rhodesian Ridgeback",
+            "Saluki",
+            "Schipperke",
+            "Schnoodle",
+            "Scottish Terrier",
+            "Sealyham",
+            "Shar-Pei",
+            "Sheltie",
+            "Silky Terrier",
+            "Skye Terrier",
+            "Staffordshire Terrier",
+            "Tibetan Mastiff",
+            "Welsh Terrier",
+            "West Highland Terrier",
+            "Wheaten Terrier",
+            "Xoloitzcuintli",
+            "Mutt",
+            "Lapdog"
           ]
         },
         {
@@ -3098,7 +3260,76 @@
             "ragdoll",
             "sphynx",
             "bengal",
-            "calico"
+            "calico",
+            "Persian",
+            "British Shorthair",
+            "Scottish Fold",
+            "Russian Blue",
+            "Abyssinian",
+            "Siberian",
+            "Birman",
+            "Burmese",
+            "Himalayan",
+            "Norwegian Forest Cat",
+            "Exotic Shorthair",
+            "American Shorthair",
+            "Devon Rex",
+            "Cornish Rex",
+            "Savannah",
+            "Manx",
+            "Tonkinese",
+            "Turkish Angora",
+            "Egyptian Mau",
+            "Ocicat",
+            "Bombay",
+            "Somali",
+            "Balinese",
+            "Munchkin",
+            "Chartreux",
+            "Snowshoe",
+            "Toyger",
+            "Selkirk Rex",
+            "LaPerm",
+            "Turkish Van",
+            "Oriental Shorthair",
+            "Korat",
+            "Singapura",
+            "Havana Brown",
+            "Ragamuffin",
+            "American Curl",
+            "Japanese Bobtail",
+            "Pixie-bob",
+            "Chausie",
+            "Nebelung",
+            "Peterbald",
+            "Donskoy",
+            "Lykoi",
+            "Burmilla",
+            "Cymric",
+            "Colorpoint Shorthair",
+            "Javanese",
+            "Kurilian Bobtail",
+            "American Bobtail",
+            "Highlander",
+            "Minuet",
+            "Khao Manee",
+            "Sokoke",
+            "Serengeti",
+            "Tuxedo",
+            "Domestic shorthair",
+            "Domestic longhair",
+            "Tortoiseshell",
+            "Orange tabby",
+            "Bambino",
+            "Aegean",
+            "Arabian Mau",
+            "Ukrainian Levkoy",
+            "Thai",
+            "Sphinx",
+            "Tuxedo cat",
+            "Orange cat",
+            "Black cat",
+            "House cat"
           ]
         },
         {
@@ -3110,12 +3341,26 @@
             "guppy",
             "koi",
             "beta fish",
-            "betta fish"
+            "betta fish",
+            "clownfish",
+            "neon tetra",
+            "molly",
+            "oscar",
+            "platy",
+            "discus",
+            "gourami",
+            "cichlid",
+            "fighting fish",
+            "siamese fighting fish"
           ]
         },
         {
           "name": "Hamster",
-          "count": 4
+          "count": 4,
+          "aliases": [
+            "dwarf hamster",
+            "syrian hamster"
+          ]
         },
         {
           "name": "Rabbit",
@@ -3123,7 +3368,11 @@
           "aliases": [
             "bunny",
             "bunny rabbit",
-            "lop"
+            "lop",
+            "holland lop",
+            "lionhead rabbit",
+            "flemish giant",
+            "angora rabbit"
           ]
         },
         {
@@ -3138,7 +3387,13 @@
             "finch",
             "cockatoo",
             "lovebird",
-            "macaw"
+            "macaw",
+            "african grey",
+            "zebra finch",
+            "conure",
+            "lorikeet",
+            "myna",
+            "canary bird"
           ]
         },
         {
@@ -3150,14 +3405,20 @@
           "count": 2,
           "aliases": [
             "tortoise",
-            "Box turtle"
+            "Box turtle",
+            "painted turtle",
+            "russian tortoise"
           ]
         },
         {
           "name": "Snake",
           "count": 1,
           "aliases": [
-            "Corn snake"
+            "Corn snake",
+            "king snake",
+            "milk snake",
+            "garter snake",
+            "boa constrictor"
           ]
         },
         {
@@ -3166,7 +3427,11 @@
           "aliases": [
             "gecko",
             "bearded dragon",
-            "Monitor lizard"
+            "Monitor lizard",
+            "blue-tongued skink",
+            "skink",
+            "anole",
+            "bearded lizard"
           ]
         },
         {
@@ -3175,7 +3440,8 @@
           "aliases": [
             "pony",
             "Mini horse",
-            "Miniature horse"
+            "Miniature horse",
+            "shetland pony"
           ]
         },
         {
@@ -3191,7 +3457,10 @@
         },
         {
           "name": "Rat",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "Fancy rat"
+          ]
         },
         {
           "name": "Hedgehog",
@@ -3202,7 +3471,9 @@
           "count": 1,
           "aliases": [
             "Tree frog",
-            "Poison dart frog"
+            "Poison dart frog",
+            "pacman frog",
+            "african dwarf frog"
           ]
         },
         {
@@ -3587,6 +3858,33 @@
         },
         {
           "name": "Isopods",
+          "count": 1
+        },
+        {
+          "name": "Centipede",
+          "count": 1
+        },
+        {
+          "name": "Pufferfish",
+          "count": 1
+        },
+        {
+          "name": "Seahorse",
+          "count": 1
+        },
+        {
+          "name": "Starfish",
+          "count": 1
+        },
+        {
+          "name": "Beetle",
+          "count": 1,
+          "aliases": [
+            "rhino beetle"
+          ]
+        },
+        {
+          "name": "Butterfly",
           "count": 1
         }
       ]
@@ -11889,18 +12187,82 @@
         },
         {
           "name": "Elephant",
-          "count": 18
+          "count": 18,
+          "aliases": [
+            "african elephant",
+            "asian elephant",
+            "baby elephant"
+          ]
         },
         {
           "name": "Giraffe",
-          "count": 14
+          "count": 14,
+          "aliases": [
+            "baby giraffe",
+            "reticulated giraffe"
+          ]
         },
         {
           "name": "Monkey",
           "count": 12,
           "aliases": [
             "Vervet monkey",
-            "Colobus monkey"
+            "Colobus monkey",
+            "Capuchin",
+            "Spider monkey",
+            "Howler monkey",
+            "Macaque",
+            "Bonobo",
+            "Marmoset",
+            "Tamarin",
+            "Proboscis monkey",
+            "Squirrel monkey",
+            "Rhesus monkey",
+            "Snow monkey",
+            "Colobus",
+            "Langur",
+            "Vervet",
+            "Titi",
+            "Uakari",
+            "Tarsier",
+            "Loris",
+            "Siamang",
+            "Drill",
+            "Rhesus macaque",
+            "Emperor tamarin",
+            "Cotton-top tamarin",
+            "Gray langur",
+            "Snub-nosed monkey",
+            "Golden snub-nosed monkey",
+            "Green monkey",
+            "Mona monkey",
+            "Patas monkey",
+            "Gelada",
+            "Saki",
+            "Titi monkey",
+            "Night monkey",
+            "Woolly monkey",
+            "Muriqui",
+            "Barbary macaque",
+            "Crested macaque",
+            "Pig-tailed macaque",
+            "Talapoin",
+            "De Brazza's monkey",
+            "Mangabey",
+            "Guenon",
+            "Hamadryas baboon",
+            "Olive baboon",
+            "Chacma baboon",
+            "Silverback",
+            "Ring-tailed lemur",
+            "Bush baby",
+            "Curious George",
+            "King Kong",
+            "Rafiki",
+            "Donkey Kong",
+            "Abu",
+            "Caesar",
+            "Bubbles"
           ]
         },
         {
@@ -11919,11 +12281,19 @@
         },
         {
           "name": "Zebra",
-          "count": 6
+          "count": 6,
+          "aliases": [
+            "grevy's zebra"
+          ]
         },
         {
           "name": "Penguin",
-          "count": 4
+          "count": 4,
+          "aliases": [
+            "emperor penguin",
+            "king penguin",
+            "african penguin"
+          ]
         },
         {
           "name": "Bear",
@@ -11939,7 +12309,8 @@
           "count": 3,
           "aliases": [
             "giant panda",
-            "Red panda"
+            "Red panda",
+            "baby panda"
           ]
         },
         {
@@ -11977,7 +12348,79 @@
         },
         {
           "name": "Snake",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "Boa constrictor",
+            "Anaconda",
+            "Garter snake",
+            "Black mamba",
+            "Viper",
+            "Copperhead",
+            "Cottonmouth",
+            "Corn snake",
+            "King snake",
+            "Coral snake",
+            "Sea snake",
+            "Milk snake",
+            "Rat snake",
+            "Taipan",
+            "Adder",
+            "Asp",
+            "Green mamba",
+            "Ball python",
+            "Gopher snake",
+            "Hognose",
+            "Bushmaster",
+            "Sidewinder",
+            "Tree snake",
+            "Grass snake",
+            "Reticulated python",
+            "Burmese python",
+            "Green tree python",
+            "Inland taipan",
+            "Eastern brown snake",
+            "Tiger snake",
+            "Death adder",
+            "Puff adder",
+            "Gaboon viper",
+            "Fer-de-lance",
+            "Krait",
+            "Boomslang",
+            "Twig snake",
+            "Vine snake",
+            "Hognose snake",
+            "Racer",
+            "Whip snake",
+            "Bull snake",
+            "Indigo snake",
+            "Ribbon snake",
+            "Water snake",
+            "Rough green snake",
+            "Ringneck snake",
+            "Kingsnake",
+            "Sand boa",
+            "Rubber boa",
+            "Rosy boa",
+            "Emerald tree boa",
+            "Rainbow boa",
+            "Blind snake",
+            "Thread snake",
+            "Wolf snake",
+            "Cat snake",
+            "Flying snake",
+            "Horned viper",
+            "Saw-scaled viper",
+            "Russell's viper",
+            "Pit viper",
+            "Mojave rattlesnake",
+            "Diamondback",
+            "Timber rattlesnake",
+            "Massasauga",
+            "Mussurana",
+            "Titanoboa",
+            "Nagini",
+            "Kaa"
+          ]
         },
         {
           "name": "Crocodile",
@@ -12116,12 +12559,20 @@
           "count": 1,
           "aliases": [
             "Martial eagle",
-            "Fish eagle"
+            "Fish eagle",
+            "bald eagle",
+            "golden eagle",
+            "harpy eagle"
           ]
         },
         {
           "name": "Owl",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "snowy owl",
+            "barn owl",
+            "great horned owl"
+          ]
         },
         {
           "name": "Vulture",
@@ -12157,7 +12608,10 @@
         },
         {
           "name": "Frog",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "Poison dart frog"
+          ]
         },
         {
           "name": "Tarantula",
@@ -12617,6 +13071,86 @@
           "aliases": [
             "people"
           ]
+        },
+        {
+          "name": "Fish",
+          "count": 1
+        },
+        {
+          "name": "Shark",
+          "count": 1
+        },
+        {
+          "name": "Dolphin",
+          "count": 1
+        },
+        {
+          "name": "Manatee",
+          "count": 1
+        },
+        {
+          "name": "Beaver",
+          "count": 1
+        },
+        {
+          "name": "Skunk",
+          "count": 1
+        },
+        {
+          "name": "Raccoon",
+          "count": 1
+        },
+        {
+          "name": "Swan",
+          "count": 1
+        },
+        {
+          "name": "Hummingbird",
+          "count": 1
+        },
+        {
+          "name": "Macaw",
+          "count": 1
+        },
+        {
+          "name": "Cockatoo",
+          "count": 1
+        },
+        {
+          "name": "Ferret",
+          "count": 1
+        },
+        {
+          "name": "Goat",
+          "count": 1
+        },
+        {
+          "name": "Pony",
+          "count": 1
+        },
+        {
+          "name": "Donkey",
+          "count": 1
+        },
+        {
+          "name": "Musk ox",
+          "count": 1
+        },
+        {
+          "name": "Dhole",
+          "count": 1
+        },
+        {
+          "name": "Bearded dragon",
+          "count": 1
+        },
+        {
+          "name": "Gila monster",
+          "count": 1
+        },
+        {
+          "name": "Chameleon",
+          "count": 1
         }
       ]
     },
@@ -17810,11 +18344,24 @@
       "answers": [
         {
           "name": "Rose",
-          "count": 35
+          "count": 35,
+          "aliases": [
+            "red rose",
+            "white rose",
+            "pink rose",
+            "yellow rose",
+            "wild rose",
+            "tea rose",
+            "climbing rose",
+            "rosebud"
+          ]
         },
         {
           "name": "Tulip",
-          "count": 12
+          "count": 12,
+          "aliases": [
+            "red tulip"
+          ]
         },
         {
           "name": "Daisy",
@@ -17822,7 +18369,10 @@
         },
         {
           "name": "Sunflower",
-          "count": 8
+          "count": 8,
+          "aliases": [
+            "sunflower petals"
+          ]
         },
         {
           "name": "Lily",
@@ -17885,7 +18435,10 @@
         },
         {
           "name": "Hydrangea",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "hydrangea bush"
+          ]
         },
         {
           "name": "Jasmine",
@@ -17893,7 +18446,10 @@
         },
         {
           "name": "Lilac",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "lilac bush"
+          ]
         },
         {
           "name": "Magnolia",
@@ -17901,7 +18457,12 @@
         },
         {
           "name": "Cherry blossom",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "cherry",
+            "cherry flower",
+            "cherry petals"
+          ]
         },
         {
           "name": "Begonia",
@@ -18406,6 +18967,431 @@
         {
           "name": "Wallflower",
           "count": 1
+        },
+        {
+          "name": "Peach blossom",
+          "count": 1
+        },
+        {
+          "name": "Plum blossom",
+          "count": 1
+        },
+        {
+          "name": "Pear blossom",
+          "count": 1
+        },
+        {
+          "name": "Almond blossom",
+          "count": 1
+        },
+        {
+          "name": "Lemon blossom",
+          "count": 1
+        },
+        {
+          "name": "Dogwood",
+          "count": 1,
+          "aliases": [
+            "dogwood blossom"
+          ]
+        },
+        {
+          "name": "Redbud",
+          "count": 1
+        },
+        {
+          "name": "Crabapple blossom",
+          "count": 1
+        },
+        {
+          "name": "Hawthorn",
+          "count": 1,
+          "aliases": [
+            "mayflower"
+          ]
+        },
+        {
+          "name": "Jacaranda",
+          "count": 1
+        },
+        {
+          "name": "Mimosa",
+          "count": 1
+        },
+        {
+          "name": "Acacia",
+          "count": 1,
+          "aliases": [
+            "wattle"
+          ]
+        },
+        {
+          "name": "Crepe myrtle",
+          "count": 1
+        },
+        {
+          "name": "Lime blossom",
+          "count": 1,
+          "aliases": [
+            "linden blossom"
+          ]
+        },
+        {
+          "name": "Tulip tree flower",
+          "count": 1
+        },
+        {
+          "name": "Squash blossom",
+          "count": 1,
+          "aliases": [
+            "zucchini flower",
+            "pumpkin flower"
+          ]
+        },
+        {
+          "name": "Gorse",
+          "count": 1,
+          "aliases": [
+            "furze"
+          ]
+        },
+        {
+          "name": "Broom",
+          "count": 1
+        },
+        {
+          "name": "Cowslip",
+          "count": 1
+        },
+        {
+          "name": "Oxlip",
+          "count": 1
+        },
+        {
+          "name": "Celandine",
+          "count": 1
+        },
+        {
+          "name": "Harebell",
+          "count": 1
+        },
+        {
+          "name": "Campanula",
+          "count": 1,
+          "aliases": [
+            "bellflower",
+            "canterbury bells"
+          ]
+        },
+        {
+          "name": "Agapanthus",
+          "count": 1,
+          "aliases": [
+            "lily of the nile"
+          ]
+        },
+        {
+          "name": "Aconite",
+          "count": 1,
+          "aliases": [
+            "monkshood",
+            "wolfsbane"
+          ]
+        },
+        {
+          "name": "Astilbe",
+          "count": 1
+        },
+        {
+          "name": "Astrantia",
+          "count": 1
+        },
+        {
+          "name": "Aubrieta",
+          "count": 1
+        },
+        {
+          "name": "Bacopa",
+          "count": 1
+        },
+        {
+          "name": "Balloon flower",
+          "count": 1
+        },
+        {
+          "name": "Blanket flower",
+          "count": 1,
+          "aliases": [
+            "gaillardia"
+          ]
+        },
+        {
+          "name": "Borage",
+          "count": 1
+        },
+        {
+          "name": "Candytuft",
+          "count": 1
+        },
+        {
+          "name": "Canna",
+          "count": 1,
+          "aliases": [
+            "canna lily"
+          ]
+        },
+        {
+          "name": "Catchfly",
+          "count": 1
+        },
+        {
+          "name": "Cherry pie",
+          "count": 1
+        },
+        {
+          "name": "Chicory",
+          "count": 1
+        },
+        {
+          "name": "Cineraria",
+          "count": 1
+        },
+        {
+          "name": "Crown imperial",
+          "count": 1
+        },
+        {
+          "name": "Dead nettle",
+          "count": 1
+        },
+        {
+          "name": "Evening primrose",
+          "count": 1
+        },
+        {
+          "name": "Gazania",
+          "count": 1
+        },
+        {
+          "name": "Gentian",
+          "count": 1
+        },
+        {
+          "name": "Geum",
+          "count": 1
+        },
+        {
+          "name": "Globe thistle",
+          "count": 1
+        },
+        {
+          "name": "Globeflower",
+          "count": 1
+        },
+        {
+          "name": "Grape hyacinth",
+          "count": 1,
+          "aliases": [
+            "muscari"
+          ]
+        },
+        {
+          "name": "Heuchera",
+          "count": 1
+        },
+        {
+          "name": "Hyssop",
+          "count": 1
+        },
+        {
+          "name": "Ice plant",
+          "count": 1
+        },
+        {
+          "name": "Ixora",
+          "count": 1
+        },
+        {
+          "name": "Jonquil",
+          "count": 1
+        },
+        {
+          "name": "Kangaroo paw",
+          "count": 1
+        },
+        {
+          "name": "King protea",
+          "count": 1
+        },
+        {
+          "name": "Liatris",
+          "count": 1,
+          "aliases": [
+            "blazing star"
+          ]
+        },
+        {
+          "name": "Mallow",
+          "count": 1
+        },
+        {
+          "name": "Meadowsweet",
+          "count": 1
+        },
+        {
+          "name": "Mexican sunflower",
+          "count": 1
+        },
+        {
+          "name": "Michaelmas daisy",
+          "count": 1
+        },
+        {
+          "name": "Milkweed",
+          "count": 1
+        },
+        {
+          "name": "Mock orange",
+          "count": 1
+        },
+        {
+          "name": "Osteospermum",
+          "count": 1,
+          "aliases": [
+            "african daisy"
+          ]
+        },
+        {
+          "name": "Penstemon",
+          "count": 1
+        },
+        {
+          "name": "Pincushion flower",
+          "count": 1,
+          "aliases": [
+            "scabiosa"
+          ]
+        },
+        {
+          "name": "Pinks",
+          "count": 1
+        },
+        {
+          "name": "Red hot poker",
+          "count": 1
+        },
+        {
+          "name": "Red clover",
+          "count": 1
+        },
+        {
+          "name": "Rose of Sharon",
+          "count": 1
+        },
+        {
+          "name": "Shooting star",
+          "count": 1
+        },
+        {
+          "name": "Speedwell",
+          "count": 1,
+          "aliases": [
+            "veronica"
+          ]
+        },
+        {
+          "name": "Spider lily",
+          "count": 1
+        },
+        {
+          "name": "Spiderwort",
+          "count": 1
+        },
+        {
+          "name": "Spring beauty",
+          "count": 1
+        },
+        {
+          "name": "Star of Bethlehem",
+          "count": 1
+        },
+        {
+          "name": "Stock",
+          "count": 1
+        },
+        {
+          "name": "Strawflower",
+          "count": 1
+        },
+        {
+          "name": "Sweet alyssum",
+          "count": 1,
+          "aliases": [
+            "alyssum"
+          ]
+        },
+        {
+          "name": "Tansy",
+          "count": 1
+        },
+        {
+          "name": "Tea olive",
+          "count": 1
+        },
+        {
+          "name": "Tickseed",
+          "count": 1,
+          "aliases": [
+            "coreopsis"
+          ]
+        },
+        {
+          "name": "Trumpet flower",
+          "count": 1
+        },
+        {
+          "name": "Virginia bluebell",
+          "count": 1
+        },
+        {
+          "name": "Weigela",
+          "count": 1
+        },
+        {
+          "name": "Wild garlic",
+          "count": 1
+        },
+        {
+          "name": "Wood anemone",
+          "count": 1
+        },
+        {
+          "name": "Wood sorrel",
+          "count": 1
+        },
+        {
+          "name": "Zephyr lily",
+          "count": 1
+        },
+        {
+          "name": "Bird's-foot trefoil",
+          "count": 1
+        },
+        {
+          "name": "Ragwort",
+          "count": 1
+        },
+        {
+          "name": "Shamrock",
+          "count": 1
+        },
+        {
+          "name": "Cactus flower",
+          "count": 1
+        },
+        {
+          "name": "Queen of the night",
+          "count": 1
         }
       ]
     },
@@ -18571,7 +19557,13 @@
         },
         {
           "name": "Cashier",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "CVS worker",
+            "Walmart worker",
+            "grocery store worker",
+            "store clerk"
+          ]
         },
         {
           "name": "Baker",
@@ -19921,7 +20913,10 @@
         },
         {
           "name": "Baristas",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "Starbucks worker"
+          ]
         },
         {
           "name": "Pianists",
@@ -20677,7 +21672,14 @@
         },
         {
           "name": "Store manager",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "shop manager",
+            "CVS manager",
+            "Walmart manager",
+            "Target manager",
+            "retail store manager"
+          ]
         },
         {
           "name": "Marketing manager",
@@ -21117,6 +22119,55 @@
           "count": 1,
           "aliases": [
             "queen"
+          ]
+        },
+        {
+          "name": "Assistant manager",
+          "count": 1
+        },
+        {
+          "name": "Shift manager",
+          "count": 1,
+          "aliases": [
+            "shift lead",
+            "shift supervisor"
+          ]
+        },
+        {
+          "name": "Regional manager",
+          "count": 1
+        },
+        {
+          "name": "District manager",
+          "count": 1
+        },
+        {
+          "name": "Pharmacy tech",
+          "count": 1,
+          "aliases": [
+            "pharmacy technician"
+          ]
+        },
+        {
+          "name": "Fast food worker",
+          "count": 1,
+          "aliases": [
+            "McDonald's worker"
+          ]
+        },
+        {
+          "name": "Stocker",
+          "count": 1,
+          "aliases": [
+            "shelf stocker",
+            "stock clerk"
+          ]
+        },
+        {
+          "name": "Warehouse worker",
+          "count": 1,
+          "aliases": [
+            "Amazon worker"
           ]
         }
       ]
@@ -24072,7 +25123,13 @@
           "name": "Cherry tree",
           "count": 2,
           "aliases": [
-            "cherry"
+            "cherry",
+            "cherry blossom",
+            "cherry blossom tree",
+            "sakura",
+            "sakura tree",
+            "cherry petals",
+            "japanese cherry"
           ]
         },
         {
@@ -24144,7 +25201,10 @@
         },
         {
           "name": "Dogwood",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "dogwood tree"
+          ]
         },
         {
           "name": "Hemlock",
@@ -24190,7 +25250,10 @@
         },
         {
           "name": "Orange tree",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "orange blossom"
+          ]
         },
         {
           "name": "Poplar",
@@ -24244,7 +25307,11 @@
         },
         {
           "name": "Hawthorn",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "whitethorn",
+            "mayflower tree"
+          ]
         },
         {
           "name": "Rowan",
@@ -24259,7 +25326,10 @@
         },
         {
           "name": "Peach tree",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "peach blossom"
+          ]
         },
         {
           "name": "Fig tree",
@@ -24305,7 +25375,10 @@
         },
         {
           "name": "Redbud",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "eastern redbud"
+          ]
         },
         {
           "name": "Hornbeam",
@@ -24885,6 +25958,266 @@
         },
         {
           "name": "Whispering pine",
+          "count": 1
+        },
+        {
+          "name": "Blackthorn",
+          "count": 1
+        },
+        {
+          "name": "Elder",
+          "count": 1,
+          "aliases": [
+            "elderberry tree",
+            "elder tree"
+          ]
+        },
+        {
+          "name": "Silver birch",
+          "count": 1
+        },
+        {
+          "name": "White birch",
+          "count": 1
+        },
+        {
+          "name": "Copper beech",
+          "count": 1
+        },
+        {
+          "name": "Wych elm",
+          "count": 1
+        },
+        {
+          "name": "Whitebeam",
+          "count": 1
+        },
+        {
+          "name": "Field maple",
+          "count": 1
+        },
+        {
+          "name": "Norway maple",
+          "count": 1
+        },
+        {
+          "name": "Bigleaf maple",
+          "count": 1
+        },
+        {
+          "name": "Black oak",
+          "count": 1
+        },
+        {
+          "name": "English oak",
+          "count": 1
+        },
+        {
+          "name": "Black willow",
+          "count": 1
+        },
+        {
+          "name": "Lombardy poplar",
+          "count": 1
+        },
+        {
+          "name": "Sitka spruce",
+          "count": 1
+        },
+        {
+          "name": "Jack pine",
+          "count": 1
+        },
+        {
+          "name": "Red pine",
+          "count": 1
+        },
+        {
+          "name": "Pitch pine",
+          "count": 1
+        },
+        {
+          "name": "Black cherry",
+          "count": 1
+        },
+        {
+          "name": "Wild cherry",
+          "count": 1
+        },
+        {
+          "name": "Grapefruit tree",
+          "count": 1
+        },
+        {
+          "name": "Papaya tree",
+          "count": 1
+        },
+        {
+          "name": "Guava tree",
+          "count": 1
+        },
+        {
+          "name": "Lychee tree",
+          "count": 1
+        },
+        {
+          "name": "Jackfruit tree",
+          "count": 1
+        },
+        {
+          "name": "Durian tree",
+          "count": 1
+        },
+        {
+          "name": "Breadfruit tree",
+          "count": 1
+        },
+        {
+          "name": "Carob",
+          "count": 1
+        },
+        {
+          "name": "Argan tree",
+          "count": 1
+        },
+        {
+          "name": "Frankincense tree",
+          "count": 1
+        },
+        {
+          "name": "Quince",
+          "count": 1
+        },
+        {
+          "name": "Medlar",
+          "count": 1
+        },
+        {
+          "name": "Hazelnut tree",
+          "count": 1
+        },
+        {
+          "name": "Macadamia tree",
+          "count": 1
+        },
+        {
+          "name": "Brazil nut tree",
+          "count": 1
+        },
+        {
+          "name": "Royal palm",
+          "count": 1
+        },
+        {
+          "name": "Queen palm",
+          "count": 1
+        },
+        {
+          "name": "Oil palm",
+          "count": 1
+        },
+        {
+          "name": "Wax palm",
+          "count": 1
+        },
+        {
+          "name": "Traveler's palm",
+          "count": 1
+        },
+        {
+          "name": "Royal poinciana",
+          "count": 1,
+          "aliases": [
+            "flamboyant"
+          ]
+        },
+        {
+          "name": "Frangipani tree",
+          "count": 1
+        },
+        {
+          "name": "Golden chain tree",
+          "count": 1,
+          "aliases": [
+            "laburnum"
+          ]
+        },
+        {
+          "name": "Handkerchief tree",
+          "count": 1
+        },
+        {
+          "name": "Katsura",
+          "count": 1
+        },
+        {
+          "name": "Zelkova",
+          "count": 1
+        },
+        {
+          "name": "Persian ironwood",
+          "count": 1
+        },
+        {
+          "name": "Snowbell",
+          "count": 1
+        },
+        {
+          "name": "Fringe tree",
+          "count": 1
+        },
+        {
+          "name": "Witch hazel",
+          "count": 1
+        },
+        {
+          "name": "Lilac tree",
+          "count": 1
+        },
+        {
+          "name": "Strawberry tree",
+          "count": 1,
+          "aliases": [
+            "arbutus"
+          ]
+        },
+        {
+          "name": "Madrone",
+          "count": 1
+        },
+        {
+          "name": "Gum tree",
+          "count": 1,
+          "aliases": [
+            "blue gum"
+          ]
+        },
+        {
+          "name": "Snow gum",
+          "count": 1
+        },
+        {
+          "name": "Quaking bog tree",
+          "count": 1
+        },
+        {
+          "name": "Bristlecone",
+          "count": 1
+        },
+        {
+          "name": "Giving tree",
+          "count": 1
+        },
+        {
+          "name": "Money tree",
+          "count": 1
+        },
+        {
+          "name": "Tree of life",
+          "count": 1
+        },
+        {
+          "name": "Umbrella tree",
           "count": 1
         }
       ]
@@ -88179,20 +89512,37 @@
           "count": 23,
           "aliases": [
             "cattle",
-            "Beef cattle"
+            "Beef cattle",
+            "angus",
+            "wagyu",
+            "hereford",
+            "steer",
+            "dairy cow",
+            "bull"
           ]
         },
         {
           "name": "Pig",
-          "count": 21
+          "count": 21,
+          "aliases": [
+            "berkshire pig",
+            "piglet"
+          ]
         },
         {
           "name": "Chicken",
-          "count": 19
+          "count": 19,
+          "aliases": [
+            "cornish hen",
+            "free range chicken"
+          ]
         },
         {
           "name": "Sheep",
-          "count": 17
+          "count": 17,
+          "aliases": [
+            "merino"
+          ]
         },
         {
           "name": "Goat",
@@ -88306,7 +89656,10 @@
         },
         {
           "name": "Crickets",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "cricket flour"
+          ]
         },
         {
           "name": "Hog",
@@ -88554,6 +89907,42 @@
           "aliases": [
             "some countries"
           ]
+        },
+        {
+          "name": "Octopus",
+          "count": 1
+        },
+        {
+          "name": "Squid",
+          "count": 1
+        },
+        {
+          "name": "Tuna",
+          "count": 1
+        },
+        {
+          "name": "Bass",
+          "count": 1,
+          "aliases": [
+            "sea bass",
+            "striped bass"
+          ]
+        },
+        {
+          "name": "Swan",
+          "count": 1
+        },
+        {
+          "name": "Peacock",
+          "count": 1
+        },
+        {
+          "name": "Ox",
+          "count": 1
+        },
+        {
+          "name": "Iguana",
+          "count": 1
         }
       ]
     },
@@ -95487,11 +96876,17 @@
         },
         {
           "name": "Foxglove",
-          "count": 8
+          "count": 8,
+          "aliases": [
+            "foxglove flower"
+          ]
         },
         {
           "name": "Death cap",
-          "count": 8
+          "count": 8,
+          "aliases": [
+            "death cap mushroom"
+          ]
         },
         {
           "name": "Destroying angel",
@@ -95515,7 +96910,10 @@
         },
         {
           "name": "Azalea",
-          "count": 4
+          "count": 4,
+          "aliases": [
+            "azalea bush"
+          ]
         },
         {
           "name": "Daffodil bulbs",
@@ -95623,7 +97021,8 @@
           "name": "Lilies",
           "count": 1,
           "aliases": [
-            "cats"
+            "cats",
+            "easter lily"
           ]
         },
         {
@@ -95776,6 +97175,122 @@
         {
           "name": "Strychnine tree",
           "count": 1
+        },
+        {
+          "name": "Autumn skullcap",
+          "count": 1
+        },
+        {
+          "name": "Angel wing",
+          "count": 1
+        },
+        {
+          "name": "Baneberry",
+          "count": 1
+        },
+        {
+          "name": "Snakeberry",
+          "count": 1
+        },
+        {
+          "name": "Cassava",
+          "count": 1,
+          "aliases": [
+            "raw cassava"
+          ]
+        },
+        {
+          "name": "Hyacinth",
+          "count": 1
+        },
+        {
+          "name": "Tulip bulbs",
+          "count": 1
+        },
+        {
+          "name": "Iris",
+          "count": 1
+        },
+        {
+          "name": "Snowdrop",
+          "count": 1
+        },
+        {
+          "name": "Bluebell",
+          "count": 1
+        },
+        {
+          "name": "Ragwort",
+          "count": 1
+        },
+        {
+          "name": "Milkweed",
+          "count": 1
+        },
+        {
+          "name": "Horse chestnut",
+          "count": 1,
+          "aliases": [
+            "conkers"
+          ]
+        },
+        {
+          "name": "Ivy",
+          "count": 1,
+          "aliases": [
+            "english ivy"
+          ]
+        },
+        {
+          "name": "Hellebore",
+          "count": 1
+        },
+        {
+          "name": "Peach pits",
+          "count": 1
+        },
+        {
+          "name": "Green potatoes",
+          "count": 1
+        },
+        {
+          "name": "Raw kidney beans",
+          "count": 1
+        },
+        {
+          "name": "Caladium",
+          "count": 1
+        },
+        {
+          "name": "Cowbane",
+          "count": 1
+        },
+        {
+          "name": "Cuckoo pint",
+          "count": 1,
+          "aliases": [
+            "lords and ladies"
+          ]
+        },
+        {
+          "name": "Gympie-gympie",
+          "count": 1
+        },
+        {
+          "name": "Suicide tree",
+          "count": 1
+        },
+        {
+          "name": "Snake plant",
+          "count": 1
+        },
+        {
+          "name": "Toadstool",
+          "count": 1
+        },
+        {
+          "name": "Mushrooms",
+          "count": 1
         }
       ]
     },
@@ -95792,26 +97307,42 @@
       "answers": [
         {
           "name": "Cactus",
-          "count": 22
+          "count": 22,
+          "aliases": [
+            "barrel cactus",
+            "prickly pear",
+            "bunny ear cactus"
+          ]
         },
         {
           "name": "Succulent",
-          "count": 20
+          "count": 20,
+          "aliases": [
+            "sedum",
+            "burro's tail"
+          ]
         },
         {
           "name": "Aloe vera",
           "count": 18,
           "aliases": [
-            "aloe"
+            "aloe",
+            "aloe plant"
           ]
         },
         {
           "name": "Snake plant",
-          "count": 16
+          "count": 16,
+          "aliases": [
+            "mother-in-law's tongue"
+          ]
         },
         {
           "name": "Pothos",
-          "count": 14
+          "count": 14,
+          "aliases": [
+            "devil's ivy"
+          ]
         },
         {
           "name": "Spider plant",
@@ -95825,7 +97356,9 @@
           "name": "Fern",
           "count": 11,
           "aliases": [
-            "boston fern"
+            "boston fern",
+            "sword fern",
+            "kimberly queen fern"
           ]
         },
         {
@@ -95842,7 +97375,10 @@
         },
         {
           "name": "Orchid",
-          "count": 7
+          "count": 7,
+          "aliases": [
+            "moth orchid"
+          ]
         },
         {
           "name": "ZZ plant",
@@ -95854,7 +97390,10 @@
         },
         {
           "name": "Philodendron",
-          "count": 5
+          "count": 5,
+          "aliases": [
+            "pink princess"
+          ]
         },
         {
           "name": "Bamboo",
@@ -96111,6 +97650,146 @@
           "aliases": [
             "chinese money plant"
           ]
+        },
+        {
+          "name": "Rose",
+          "count": 1,
+          "aliases": [
+            "mini rose"
+          ]
+        },
+        {
+          "name": "Lavender",
+          "count": 1
+        },
+        {
+          "name": "Tulips",
+          "count": 1
+        },
+        {
+          "name": "Daffodils",
+          "count": 1
+        },
+        {
+          "name": "Hyacinth",
+          "count": 1
+        },
+        {
+          "name": "Paperwhites",
+          "count": 1
+        },
+        {
+          "name": "Lemon tree",
+          "count": 1
+        },
+        {
+          "name": "Chives",
+          "count": 1
+        },
+        {
+          "name": "Parsley",
+          "count": 1
+        },
+        {
+          "name": "Cilantro",
+          "count": 1
+        },
+        {
+          "name": "Thyme",
+          "count": 1
+        },
+        {
+          "name": "Oregano",
+          "count": 1
+        },
+        {
+          "name": "Baby's tears",
+          "count": 1
+        },
+        {
+          "name": "Baby rubber plant",
+          "count": 1
+        },
+        {
+          "name": "Alocasia",
+          "count": 1,
+          "aliases": [
+            "elephant ear"
+          ]
+        },
+        {
+          "name": "Fittonia",
+          "count": 1
+        },
+        {
+          "name": "Lithops",
+          "count": 1,
+          "aliases": [
+            "living stones"
+          ]
+        },
+        {
+          "name": "Ficus",
+          "count": 1,
+          "aliases": [
+            "weeping fig"
+          ]
+        },
+        {
+          "name": "Goldfish plant",
+          "count": 1
+        },
+        {
+          "name": "Lipstick plant",
+          "count": 1
+        },
+        {
+          "name": "String of hearts",
+          "count": 1
+        },
+        {
+          "name": "Terrarium",
+          "count": 1
+        },
+        {
+          "name": "Moss",
+          "count": 1
+        },
+        {
+          "name": "Impatiens",
+          "count": 1
+        },
+        {
+          "name": "Gloxinia",
+          "count": 1
+        },
+        {
+          "name": "Hibiscus",
+          "count": 1
+        },
+        {
+          "name": "Majesty palm",
+          "count": 1
+        },
+        {
+          "name": "Majesty",
+          "count": 1
+        },
+        {
+          "name": "Sensitive plant",
+          "count": 1
+        },
+        {
+          "name": "Purple shamrock",
+          "count": 1
+        },
+        {
+          "name": "Watermelon peperomia",
+          "count": 1
+        },
+        {
+          "name": "Lemon balm",
+          "count": 1
         }
       ]
     },
@@ -96171,7 +97850,12 @@
         },
         {
           "name": "Cherry",
-          "count": 3
+          "count": 3,
+          "aliases": [
+            "cherry blossom",
+            "cherry blossom tree",
+            "sakura"
+          ]
         },
         {
           "name": "Apple",
@@ -96450,6 +98134,108 @@
         {
           "name": "Baobab",
           "count": 1
+        },
+        {
+          "name": "Silver birch",
+          "count": 1
+        },
+        {
+          "name": "White birch",
+          "count": 1
+        },
+        {
+          "name": "Copper beech",
+          "count": 1
+        },
+        {
+          "name": "Norway maple",
+          "count": 1
+        },
+        {
+          "name": "Black oak",
+          "count": 1
+        },
+        {
+          "name": "Black cherry",
+          "count": 1
+        },
+        {
+          "name": "Elder",
+          "count": 1
+        },
+        {
+          "name": "Blackthorn",
+          "count": 1
+        },
+        {
+          "name": "Whitebeam",
+          "count": 1
+        },
+        {
+          "name": "Black walnut",
+          "count": 1
+        },
+        {
+          "name": "American chestnut",
+          "count": 1
+        },
+        {
+          "name": "Lombardy poplar",
+          "count": 1
+        },
+        {
+          "name": "Katsura",
+          "count": 1
+        },
+        {
+          "name": "Witch hazel",
+          "count": 1
+        },
+        {
+          "name": "Apricot",
+          "count": 1
+        },
+        {
+          "name": "Quince",
+          "count": 1
+        },
+        {
+          "name": "Almond",
+          "count": 1
+        },
+        {
+          "name": "Lilac",
+          "count": 1
+        },
+        {
+          "name": "Jacaranda",
+          "count": 1
+        },
+        {
+          "name": "Laburnum",
+          "count": 1,
+          "aliases": [
+            "golden chain tree"
+          ]
+        },
+        {
+          "name": "Zelkova",
+          "count": 1
+        },
+        {
+          "name": "Black willow",
+          "count": 1
+        },
+        {
+          "name": "Shagbark hickory",
+          "count": 1
+        },
+        {
+          "name": "Princess tree",
+          "count": 1,
+          "aliases": [
+            "paulownia"
+          ]
         }
       ]
     },
@@ -96512,7 +98298,10 @@
         },
         {
           "name": "Holly",
-          "count": 4
+          "count": 4,
+          "aliases": [
+            "holly tree"
+          ]
         },
         {
           "name": "Palm",
@@ -96751,6 +98540,105 @@
         },
         {
           "name": "Banyan",
+          "count": 1
+        },
+        {
+          "name": "Sitka spruce",
+          "count": 1
+        },
+        {
+          "name": "White spruce",
+          "count": 1
+        },
+        {
+          "name": "Black spruce",
+          "count": 1
+        },
+        {
+          "name": "Jack pine",
+          "count": 1
+        },
+        {
+          "name": "Red pine",
+          "count": 1
+        },
+        {
+          "name": "Pitch pine",
+          "count": 1
+        },
+        {
+          "name": "Austrian pine",
+          "count": 1
+        },
+        {
+          "name": "Aleppo pine",
+          "count": 1
+        },
+        {
+          "name": "Concolor fir",
+          "count": 1
+        },
+        {
+          "name": "Nordmann fir",
+          "count": 1
+        },
+        {
+          "name": "Red cedar",
+          "count": 1,
+          "aliases": [
+            "eastern red cedar"
+          ]
+        },
+        {
+          "name": "Port Orford cedar",
+          "count": 1
+        },
+        {
+          "name": "Ivy",
+          "count": 1
+        },
+        {
+          "name": "Lemon tree",
+          "count": 1
+        },
+        {
+          "name": "Orange tree",
+          "count": 1
+        },
+        {
+          "name": "Mango tree",
+          "count": 1
+        },
+        {
+          "name": "Avocado tree",
+          "count": 1
+        },
+        {
+          "name": "Bamboo",
+          "count": 1
+        },
+        {
+          "name": "Tea tree",
+          "count": 1
+        },
+        {
+          "name": "Coconut palm",
+          "count": 1
+        },
+        {
+          "name": "Date palm",
+          "count": 1
+        },
+        {
+          "name": "Strawberry tree",
+          "count": 1
+        },
+        {
+          "name": "Madrone",
+          "count": 1
+        },
+        {
+          "name": "Mistletoe",
           "count": 1
         }
       ]
@@ -124244,7 +126132,9 @@
           "name": "Police dog",
           "count": 16,
           "aliases": [
-            "k9"
+            "k9",
+            "police officer",
+            "police K9"
           ]
         },
         {
@@ -124256,7 +126146,11 @@
           "count": 13,
           "aliases": [
             "sheepdog",
-            "Herding dog"
+            "Herding dog",
+            "herding sheep",
+            "sheep herding",
+            "cattle herding",
+            "shepherd"
           ]
         },
         {
@@ -124273,7 +126167,10 @@
           "aliases": [
             "drug dog",
             "bomb sniffing",
-            "detection dog"
+            "detection dog",
+            "TSA dog",
+            "airport dog",
+            "customs dog"
           ]
         },
         {
@@ -124508,6 +126405,82 @@
         {
           "name": "Lifeguard dog",
           "count": 1
+        },
+        {
+          "name": "Blind assistance",
+          "count": 1,
+          "aliases": [
+            "guide for the blind"
+          ]
+        },
+        {
+          "name": "Movie dog",
+          "count": 1,
+          "aliases": [
+            "TV star"
+          ]
+        },
+        {
+          "name": "Dog influencer",
+          "count": 1,
+          "aliases": [
+            "instagram dog"
+          ]
+        },
+        {
+          "name": "Racing dog",
+          "count": 1,
+          "aliases": [
+            "greyhound racing"
+          ]
+        },
+        {
+          "name": "Ring bearer",
+          "count": 1
+        },
+        {
+          "name": "Nanny dog",
+          "count": 1
+        },
+        {
+          "name": "School therapy dog",
+          "count": 1
+        },
+        {
+          "name": "Hospital dog",
+          "count": 1
+        },
+        {
+          "name": "Firefighter dog",
+          "count": 1
+        },
+        {
+          "name": "Search dog",
+          "count": 1
+        },
+        {
+          "name": "Water dog",
+          "count": 1
+        },
+        {
+          "name": "Farm guard",
+          "count": 1
+        },
+        {
+          "name": "Bird hunting",
+          "count": 1
+        },
+        {
+          "name": "Delivery dog",
+          "count": 1
+        },
+        {
+          "name": "Greeter",
+          "count": 1
+        },
+        {
+          "name": "Turnspit dog",
+          "count": 1
         }
       ]
     },
@@ -124525,6 +126498,17 @@
         {
           "name": "Software engineer",
           "count": 23
+        },
+        {
+          "name": "Manager",
+          "count": 23
+        },
+        {
+          "name": "Engineer",
+          "count": 23,
+          "aliases": [
+            "engineering"
+          ]
         },
         {
           "name": "Civil engineer",
@@ -124701,10 +126685,6 @@
           "count": 1
         },
         {
-          "name": "Manager",
-          "count": 1
-        },
-        {
           "name": "Finance manager",
           "count": 1
         },
@@ -124774,6 +126754,1850 @@
         },
         {
           "name": "Mining engineer",
+          "count": 1
+        },
+        {
+          "name": "Assistant manager",
+          "count": 1
+        },
+        {
+          "name": "Assistant store manager",
+          "count": 1
+        },
+        {
+          "name": "Shift manager",
+          "count": 1
+        },
+        {
+          "name": "Night manager",
+          "count": 1
+        },
+        {
+          "name": "Regional manager",
+          "count": 1
+        },
+        {
+          "name": "District manager",
+          "count": 1
+        },
+        {
+          "name": "Area manager",
+          "count": 1
+        },
+        {
+          "name": "Department manager",
+          "count": 1
+        },
+        {
+          "name": "Floor manager",
+          "count": 1
+        },
+        {
+          "name": "Front desk manager",
+          "count": 1
+        },
+        {
+          "name": "Front office manager",
+          "count": 1
+        },
+        {
+          "name": "Kitchen manager",
+          "count": 1
+        },
+        {
+          "name": "Bar manager",
+          "count": 1
+        },
+        {
+          "name": "Food service manager",
+          "count": 1
+        },
+        {
+          "name": "Catering manager",
+          "count": 1
+        },
+        {
+          "name": "Banquet manager",
+          "count": 1
+        },
+        {
+          "name": "Cafe manager",
+          "count": 1
+        },
+        {
+          "name": "Coffee shop manager",
+          "count": 1
+        },
+        {
+          "name": "Grocery store manager",
+          "count": 1
+        },
+        {
+          "name": "Supermarket manager",
+          "count": 1
+        },
+        {
+          "name": "Retail manager",
+          "count": 1
+        },
+        {
+          "name": "Pharmacy manager",
+          "count": 1
+        },
+        {
+          "name": "Gym manager",
+          "count": 1
+        },
+        {
+          "name": "Pool manager",
+          "count": 1
+        },
+        {
+          "name": "Spa manager",
+          "count": 1
+        },
+        {
+          "name": "Salon manager",
+          "count": 1
+        },
+        {
+          "name": "Theater manager",
+          "count": 1
+        },
+        {
+          "name": "Movie theater manager",
+          "count": 1
+        },
+        {
+          "name": "Casino manager",
+          "count": 1
+        },
+        {
+          "name": "Club manager",
+          "count": 1
+        },
+        {
+          "name": "Nightclub manager",
+          "count": 1
+        },
+        {
+          "name": "Venue manager",
+          "count": 1
+        },
+        {
+          "name": "Fleet manager",
+          "count": 1
+        },
+        {
+          "name": "Logistics manager",
+          "count": 1
+        },
+        {
+          "name": "Supply chain manager",
+          "count": 1
+        },
+        {
+          "name": "Inventory manager",
+          "count": 1
+        },
+        {
+          "name": "Purchasing manager",
+          "count": 1
+        },
+        {
+          "name": "Procurement manager",
+          "count": 1
+        },
+        {
+          "name": "Production manager",
+          "count": 1
+        },
+        {
+          "name": "Factory manager",
+          "count": 1
+        },
+        {
+          "name": "Manufacturing manager",
+          "count": 1
+        },
+        {
+          "name": "Quality manager",
+          "count": 1
+        },
+        {
+          "name": "Safety manager",
+          "count": 1
+        },
+        {
+          "name": "Risk manager",
+          "count": 1
+        },
+        {
+          "name": "Compliance manager",
+          "count": 1
+        },
+        {
+          "name": "Contract manager",
+          "count": 1
+        },
+        {
+          "name": "Portfolio manager",
+          "count": 1
+        },
+        {
+          "name": "Investment manager",
+          "count": 1
+        },
+        {
+          "name": "Fund manager",
+          "count": 1
+        },
+        {
+          "name": "Hedge fund manager",
+          "count": 1
+        },
+        {
+          "name": "Wealth manager",
+          "count": 1
+        },
+        {
+          "name": "Asset manager",
+          "count": 1
+        },
+        {
+          "name": "Money manager",
+          "count": 1
+        },
+        {
+          "name": "Credit manager",
+          "count": 1
+        },
+        {
+          "name": "Loan manager",
+          "count": 1
+        },
+        {
+          "name": "Payroll manager",
+          "count": 1
+        },
+        {
+          "name": "Accounting manager",
+          "count": 1
+        },
+        {
+          "name": "Tax manager",
+          "count": 1
+        },
+        {
+          "name": "Billing manager",
+          "count": 1
+        },
+        {
+          "name": "Insurance manager",
+          "count": 1
+        },
+        {
+          "name": "Claims manager",
+          "count": 1
+        },
+        {
+          "name": "Customer service manager",
+          "count": 1
+        },
+        {
+          "name": "Customer success manager",
+          "count": 1
+        },
+        {
+          "name": "Call center manager",
+          "count": 1
+        },
+        {
+          "name": "Support manager",
+          "count": 1
+        },
+        {
+          "name": "Service manager",
+          "count": 1
+        },
+        {
+          "name": "Client manager",
+          "count": 1
+        },
+        {
+          "name": "Key account manager",
+          "count": 1
+        },
+        {
+          "name": "Business development manager",
+          "count": 1
+        },
+        {
+          "name": "Partnership manager",
+          "count": 1
+        },
+        {
+          "name": "Advertising manager",
+          "count": 1
+        },
+        {
+          "name": "Campaign manager",
+          "count": 1
+        },
+        {
+          "name": "Digital marketing manager",
+          "count": 1
+        },
+        {
+          "name": "SEO manager",
+          "count": 1
+        },
+        {
+          "name": "Email marketing manager",
+          "count": 1
+        },
+        {
+          "name": "PR manager",
+          "count": 1
+        },
+        {
+          "name": "Communications manager",
+          "count": 1
+        },
+        {
+          "name": "Media manager",
+          "count": 1
+        },
+        {
+          "name": "Social manager",
+          "count": 1
+        },
+        {
+          "name": "Web manager",
+          "count": 1
+        },
+        {
+          "name": "Website manager",
+          "count": 1
+        },
+        {
+          "name": "Design manager",
+          "count": 1
+        },
+        {
+          "name": "Creative manager",
+          "count": 1
+        },
+        {
+          "name": "Studio manager",
+          "count": 1
+        },
+        {
+          "name": "Art manager",
+          "count": 1
+        },
+        {
+          "name": "Gallery manager",
+          "count": 1
+        },
+        {
+          "name": "Museum manager",
+          "count": 1
+        },
+        {
+          "name": "Library manager",
+          "count": 1
+        },
+        {
+          "name": "Museum shop manager",
+          "count": 1
+        },
+        {
+          "name": "Location manager",
+          "count": 1
+        },
+        {
+          "name": "Artist manager",
+          "count": 1
+        },
+        {
+          "name": "Music manager",
+          "count": 1
+        },
+        {
+          "name": "Football manager",
+          "count": 1
+        },
+        {
+          "name": "Soccer manager",
+          "count": 1
+        },
+        {
+          "name": "Baseball manager",
+          "count": 1
+        },
+        {
+          "name": "Basketball manager",
+          "count": 1
+        },
+        {
+          "name": "Hockey manager",
+          "count": 1
+        },
+        {
+          "name": "Equipment manager",
+          "count": 1
+        },
+        {
+          "name": "Kit manager",
+          "count": 1
+        },
+        {
+          "name": "Fight manager",
+          "count": 1
+        },
+        {
+          "name": "Camp manager",
+          "count": 1
+        },
+        {
+          "name": "School manager",
+          "count": 1
+        },
+        {
+          "name": "Nurse manager",
+          "count": 1
+        },
+        {
+          "name": "Clinic manager",
+          "count": 1
+        },
+        {
+          "name": "Hospital manager",
+          "count": 1
+        },
+        {
+          "name": "Medical office manager",
+          "count": 1
+        },
+        {
+          "name": "Health information manager",
+          "count": 1
+        },
+        {
+          "name": "Nursing home manager",
+          "count": 1
+        },
+        {
+          "name": "Care home manager",
+          "count": 1
+        },
+        {
+          "name": "Lab manager",
+          "count": 1
+        },
+        {
+          "name": "Laboratory manager",
+          "count": 1
+        },
+        {
+          "name": "Research manager",
+          "count": 1
+        },
+        {
+          "name": "Data manager",
+          "count": 1
+        },
+        {
+          "name": "Database manager",
+          "count": 1
+        },
+        {
+          "name": "Network manager",
+          "count": 1
+        },
+        {
+          "name": "Systems manager",
+          "count": 1
+        },
+        {
+          "name": "Technical manager",
+          "count": 1
+        },
+        {
+          "name": "Release manager",
+          "count": 1
+        },
+        {
+          "name": "Delivery manager",
+          "count": 1
+        },
+        {
+          "name": "Change manager",
+          "count": 1
+        },
+        {
+          "name": "Incident manager",
+          "count": 1
+        },
+        {
+          "name": "Security manager",
+          "count": 1
+        },
+        {
+          "name": "Building manager",
+          "count": 1
+        },
+        {
+          "name": "Apartment manager",
+          "count": 1
+        },
+        {
+          "name": "Housing manager",
+          "count": 1
+        },
+        {
+          "name": "Estate manager",
+          "count": 1
+        },
+        {
+          "name": "Real estate manager",
+          "count": 1
+        },
+        {
+          "name": "Leasing manager",
+          "count": 1
+        },
+        {
+          "name": "Land manager",
+          "count": 1
+        },
+        {
+          "name": "Farm manager",
+          "count": 1
+        },
+        {
+          "name": "Ranch manager",
+          "count": 1
+        },
+        {
+          "name": "Stable manager",
+          "count": 1
+        },
+        {
+          "name": "Kennel manager",
+          "count": 1
+        },
+        {
+          "name": "Zoo manager",
+          "count": 1
+        },
+        {
+          "name": "Park manager",
+          "count": 1
+        },
+        {
+          "name": "Wildlife manager",
+          "count": 1
+        },
+        {
+          "name": "Golf course manager",
+          "count": 1
+        },
+        {
+          "name": "Greenhouse manager",
+          "count": 1
+        },
+        {
+          "name": "Garden center manager",
+          "count": 1
+        },
+        {
+          "name": "Landscape manager",
+          "count": 1
+        },
+        {
+          "name": "Environmental manager",
+          "count": 1
+        },
+        {
+          "name": "Energy manager",
+          "count": 1
+        },
+        {
+          "name": "Waste manager",
+          "count": 1
+        },
+        {
+          "name": "Site manager",
+          "count": 1
+        },
+        {
+          "name": "Maintenance manager",
+          "count": 1
+        },
+        {
+          "name": "Parts manager",
+          "count": 1
+        },
+        {
+          "name": "Auto manager",
+          "count": 1
+        },
+        {
+          "name": "Car dealership manager",
+          "count": 1
+        },
+        {
+          "name": "Garage manager",
+          "count": 1
+        },
+        {
+          "name": "Parking manager",
+          "count": 1
+        },
+        {
+          "name": "Airport manager",
+          "count": 1
+        },
+        {
+          "name": "Airline manager",
+          "count": 1
+        },
+        {
+          "name": "Station manager",
+          "count": 1
+        },
+        {
+          "name": "Train station manager",
+          "count": 1
+        },
+        {
+          "name": "Traffic manager",
+          "count": 1
+        },
+        {
+          "name": "Transport manager",
+          "count": 1
+        },
+        {
+          "name": "Transportation manager",
+          "count": 1
+        },
+        {
+          "name": "Shipping manager",
+          "count": 1
+        },
+        {
+          "name": "Mail room manager",
+          "count": 1
+        },
+        {
+          "name": "Emergency manager",
+          "count": 1
+        },
+        {
+          "name": "Crisis manager",
+          "count": 1
+        },
+        {
+          "name": "City manager",
+          "count": 1
+        },
+        {
+          "name": "Town manager",
+          "count": 1
+        },
+        {
+          "name": "Volunteer manager",
+          "count": 1
+        },
+        {
+          "name": "Training manager",
+          "count": 1
+        },
+        {
+          "name": "Talent acquisition manager",
+          "count": 1
+        },
+        {
+          "name": "Recruiting manager",
+          "count": 1
+        },
+        {
+          "name": "Hiring manager",
+          "count": 1
+        },
+        {
+          "name": "Benefits manager",
+          "count": 1
+        },
+        {
+          "name": "People manager",
+          "count": 1
+        },
+        {
+          "name": "Personnel manager",
+          "count": 1
+        },
+        {
+          "name": "Staffing manager",
+          "count": 1
+        },
+        {
+          "name": "Workforce manager",
+          "count": 1
+        },
+        {
+          "name": "Labor relations manager",
+          "count": 1
+        },
+        {
+          "name": "Diversity manager",
+          "count": 1
+        },
+        {
+          "name": "Travel manager",
+          "count": 1
+        },
+        {
+          "name": "Tourism manager",
+          "count": 1
+        },
+        {
+          "name": "Resort manager",
+          "count": 1
+        },
+        {
+          "name": "Motel manager",
+          "count": 1
+        },
+        {
+          "name": "Hostel manager",
+          "count": 1
+        },
+        {
+          "name": "Cruise manager",
+          "count": 1
+        },
+        {
+          "name": "Housekeeping manager",
+          "count": 1
+        },
+        {
+          "name": "Laundry manager",
+          "count": 1
+        },
+        {
+          "name": "Wedding manager",
+          "count": 1
+        },
+        {
+          "name": "Party manager",
+          "count": 1
+        },
+        {
+          "name": "Merchandise manager",
+          "count": 1
+        },
+        {
+          "name": "Merchandising manager",
+          "count": 1
+        },
+        {
+          "name": "Category manager",
+          "count": 1
+        },
+        {
+          "name": "Pricing manager",
+          "count": 1
+        },
+        {
+          "name": "Fashion manager",
+          "count": 1
+        },
+        {
+          "name": "Boutique manager",
+          "count": 1
+        },
+        {
+          "name": "Bakery manager",
+          "count": 1
+        },
+        {
+          "name": "Deli manager",
+          "count": 1
+        },
+        {
+          "name": "Meat department manager",
+          "count": 1
+        },
+        {
+          "name": "Produce manager",
+          "count": 1
+        },
+        {
+          "name": "Dairy manager",
+          "count": 1
+        },
+        {
+          "name": "Pizza place manager",
+          "count": 1
+        },
+        {
+          "name": "Fast food manager",
+          "count": 1
+        },
+        {
+          "name": "McDonald's manager",
+          "count": 1
+        },
+        {
+          "name": "Starbucks manager",
+          "count": 1
+        },
+        {
+          "name": "Walmart manager",
+          "count": 1
+        },
+        {
+          "name": "Target manager",
+          "count": 1
+        },
+        {
+          "name": "Costco manager",
+          "count": 1
+        },
+        {
+          "name": "CVS manager",
+          "count": 1
+        },
+        {
+          "name": "Walgreens manager",
+          "count": 1
+        },
+        {
+          "name": "Toy store manager",
+          "count": 1
+        },
+        {
+          "name": "Pet store manager",
+          "count": 1
+        },
+        {
+          "name": "Shoe store manager",
+          "count": 1
+        },
+        {
+          "name": "Clothing store manager",
+          "count": 1
+        },
+        {
+          "name": "Bookstore manager",
+          "count": 1
+        },
+        {
+          "name": "Hardware store manager",
+          "count": 1
+        },
+        {
+          "name": "Liquor store manager",
+          "count": 1
+        },
+        {
+          "name": "Convenience store manager",
+          "count": 1
+        },
+        {
+          "name": "Gas station manager",
+          "count": 1
+        },
+        {
+          "name": "Thrift store manager",
+          "count": 1
+        },
+        {
+          "name": "Mall manager",
+          "count": 1
+        },
+        {
+          "name": "Self storage manager",
+          "count": 1
+        },
+        {
+          "name": "Funeral home manager",
+          "count": 1
+        },
+        {
+          "name": "Church manager",
+          "count": 1
+        },
+        {
+          "name": "Nonprofit manager",
+          "count": 1
+        },
+        {
+          "name": "Grant manager",
+          "count": 1
+        },
+        {
+          "name": "Fundraising manager",
+          "count": 1
+        },
+        {
+          "name": "Knowledge manager",
+          "count": 1
+        },
+        {
+          "name": "Records manager",
+          "count": 1
+        },
+        {
+          "name": "Document manager",
+          "count": 1
+        },
+        {
+          "name": "Innovation manager",
+          "count": 1
+        },
+        {
+          "name": "Strategy manager",
+          "count": 1
+        },
+        {
+          "name": "Growth manager",
+          "count": 1
+        },
+        {
+          "name": "Revenue manager",
+          "count": 1
+        },
+        {
+          "name": "Territory manager",
+          "count": 1
+        },
+        {
+          "name": "Export manager",
+          "count": 1
+        },
+        {
+          "name": "Import manager",
+          "count": 1
+        },
+        {
+          "name": "Deputy manager",
+          "count": 1
+        },
+        {
+          "name": "Senior manager",
+          "count": 1
+        },
+        {
+          "name": "Junior manager",
+          "count": 1
+        },
+        {
+          "name": "Middle manager",
+          "count": 1
+        },
+        {
+          "name": "Line manager",
+          "count": 1
+        },
+        {
+          "name": "Task manager",
+          "count": 1
+        },
+        {
+          "name": "Time manager",
+          "count": 1
+        },
+        {
+          "name": "Anger manager",
+          "count": 1
+        },
+        {
+          "name": "Pain manager",
+          "count": 1
+        },
+        {
+          "name": "Household manager",
+          "count": 1
+        },
+        {
+          "name": "House manager",
+          "count": 1
+        },
+        {
+          "name": "Game manager",
+          "count": 1
+        },
+        {
+          "name": "Esports manager",
+          "count": 1
+        },
+        {
+          "name": "Stock manager",
+          "count": 1
+        },
+        {
+          "name": "Stockroom manager",
+          "count": 1
+        },
+        {
+          "name": "Receiving manager",
+          "count": 1
+        },
+        {
+          "name": "Dock manager",
+          "count": 1
+        },
+        {
+          "name": "Yard manager",
+          "count": 1
+        },
+        {
+          "name": "Route manager",
+          "count": 1
+        },
+        {
+          "name": "Vendor manager",
+          "count": 1
+        },
+        {
+          "name": "Relationship manager",
+          "count": 1
+        },
+        {
+          "name": "Private equity manager",
+          "count": 1
+        },
+        {
+          "name": "Computer engineer",
+          "count": 1
+        },
+        {
+          "name": "Hardware engineer",
+          "count": 1
+        },
+        {
+          "name": "Firmware engineer",
+          "count": 1
+        },
+        {
+          "name": "Embedded engineer",
+          "count": 1
+        },
+        {
+          "name": "Electronics engineer",
+          "count": 1
+        },
+        {
+          "name": "Systems engineer",
+          "count": 1
+        },
+        {
+          "name": "Cloud engineer",
+          "count": 1
+        },
+        {
+          "name": "Platform engineer",
+          "count": 1
+        },
+        {
+          "name": "Infrastructure engineer",
+          "count": 1
+        },
+        {
+          "name": "Site reliability engineer",
+          "count": 1
+        },
+        {
+          "name": "Database engineer",
+          "count": 1
+        },
+        {
+          "name": "Web engineer",
+          "count": 1
+        },
+        {
+          "name": "Front-end engineer",
+          "count": 1
+        },
+        {
+          "name": "Back-end engineer",
+          "count": 1
+        },
+        {
+          "name": "Full stack engineer",
+          "count": 1
+        },
+        {
+          "name": "App engineer",
+          "count": 1
+        },
+        {
+          "name": "Mobile engineer",
+          "count": 1
+        },
+        {
+          "name": "IOS engineer",
+          "count": 1
+        },
+        {
+          "name": "Android engineer",
+          "count": 1
+        },
+        {
+          "name": "Game engineer",
+          "count": 1
+        },
+        {
+          "name": "Graphics engineer",
+          "count": 1
+        },
+        {
+          "name": "AI engineer",
+          "count": 1
+        },
+        {
+          "name": "Prompt engineer",
+          "count": 1
+        },
+        {
+          "name": "Broadcast engineer",
+          "count": 1
+        },
+        {
+          "name": "Video engineer",
+          "count": 1
+        },
+        {
+          "name": "Lighting engineer",
+          "count": 1
+        },
+        {
+          "name": "Acoustical engineer",
+          "count": 1
+        },
+        {
+          "name": "Studio engineer",
+          "count": 1
+        },
+        {
+          "name": "Mix engineer",
+          "count": 1
+        },
+        {
+          "name": "Mastering engineer",
+          "count": 1
+        },
+        {
+          "name": "Support engineer",
+          "count": 1
+        },
+        {
+          "name": "Solutions engineer",
+          "count": 1
+        },
+        {
+          "name": "Customer engineer",
+          "count": 1
+        },
+        {
+          "name": "Test engineer",
+          "count": 1
+        },
+        {
+          "name": "QA engineer",
+          "count": 1
+        },
+        {
+          "name": "Design engineer",
+          "count": 1
+        },
+        {
+          "name": "Product engineer",
+          "count": 1
+        },
+        {
+          "name": "Process engineer",
+          "count": 1
+        },
+        {
+          "name": "Production engineer",
+          "count": 1
+        },
+        {
+          "name": "Manufacturing engineer",
+          "count": 1
+        },
+        {
+          "name": "Packaging engineer",
+          "count": 1
+        },
+        {
+          "name": "Plastics engineer",
+          "count": 1
+        },
+        {
+          "name": "Materials engineer",
+          "count": 1
+        },
+        {
+          "name": "Metallurgical engineer",
+          "count": 1
+        },
+        {
+          "name": "Ceramic engineer",
+          "count": 1
+        },
+        {
+          "name": "Textile engineer",
+          "count": 1
+        },
+        {
+          "name": "Paper engineer",
+          "count": 1
+        },
+        {
+          "name": "Food engineer",
+          "count": 1
+        },
+        {
+          "name": "Agricultural engineer",
+          "count": 1
+        },
+        {
+          "name": "Forest engineer",
+          "count": 1
+        },
+        {
+          "name": "Biological engineer",
+          "count": 1
+        },
+        {
+          "name": "Genetic engineer",
+          "count": 1
+        },
+        {
+          "name": "Biochemical engineer",
+          "count": 1
+        },
+        {
+          "name": "Bioprocess engineer",
+          "count": 1
+        },
+        {
+          "name": "Medical engineer",
+          "count": 1
+        },
+        {
+          "name": "Clinical engineer",
+          "count": 1
+        },
+        {
+          "name": "Hospital engineer",
+          "count": 1
+        },
+        {
+          "name": "Rehabilitation engineer",
+          "count": 1
+        },
+        {
+          "name": "Tissue engineer",
+          "count": 1
+        },
+        {
+          "name": "Architectural engineer",
+          "count": 1
+        },
+        {
+          "name": "Building engineer",
+          "count": 1
+        },
+        {
+          "name": "Construction engineer",
+          "count": 1
+        },
+        {
+          "name": "Bridge engineer",
+          "count": 1
+        },
+        {
+          "name": "Highway engineer",
+          "count": 1
+        },
+        {
+          "name": "Road engineer",
+          "count": 1
+        },
+        {
+          "name": "Traffic engineer",
+          "count": 1
+        },
+        {
+          "name": "Transportation engineer",
+          "count": 1
+        },
+        {
+          "name": "Railway engineer",
+          "count": 1
+        },
+        {
+          "name": "Railroad engineer",
+          "count": 1
+        },
+        {
+          "name": "Tunnel engineer",
+          "count": 1
+        },
+        {
+          "name": "Dam engineer",
+          "count": 1
+        },
+        {
+          "name": "Water engineer",
+          "count": 1
+        },
+        {
+          "name": "Hydraulic engineer",
+          "count": 1
+        },
+        {
+          "name": "Coastal engineer",
+          "count": 1
+        },
+        {
+          "name": "Ocean engineer",
+          "count": 1
+        },
+        {
+          "name": "Marine engineer",
+          "count": 1
+        },
+        {
+          "name": "Naval engineer",
+          "count": 1
+        },
+        {
+          "name": "Ship engineer",
+          "count": 1
+        },
+        {
+          "name": "Ship's engineer",
+          "count": 1
+        },
+        {
+          "name": "Submarine engineer",
+          "count": 1
+        },
+        {
+          "name": "Automotive engineer",
+          "count": 1
+        },
+        {
+          "name": "Car engineer",
+          "count": 1
+        },
+        {
+          "name": "Race engineer",
+          "count": 1
+        },
+        {
+          "name": "Race car engineer",
+          "count": 1
+        },
+        {
+          "name": "Formula 1 engineer",
+          "count": 1
+        },
+        {
+          "name": "Engine engineer",
+          "count": 1
+        },
+        {
+          "name": "Motor engineer",
+          "count": 1
+        },
+        {
+          "name": "Diesel engineer",
+          "count": 1
+        },
+        {
+          "name": "Aircraft engineer",
+          "count": 1
+        },
+        {
+          "name": "Aviation engineer",
+          "count": 1
+        },
+        {
+          "name": "Avionics engineer",
+          "count": 1
+        },
+        {
+          "name": "Aeronautical engineer",
+          "count": 1
+        },
+        {
+          "name": "Astronautical engineer",
+          "count": 1
+        },
+        {
+          "name": "Rocket engineer",
+          "count": 1
+        },
+        {
+          "name": "Space engineer",
+          "count": 1
+        },
+        {
+          "name": "Propulsion engineer",
+          "count": 1
+        },
+        {
+          "name": "Satellite engineer",
+          "count": 1
+        },
+        {
+          "name": "Drone engineer",
+          "count": 1
+        },
+        {
+          "name": "Weapons engineer",
+          "count": 1
+        },
+        {
+          "name": "Combat engineer",
+          "count": 1
+        },
+        {
+          "name": "Military engineer",
+          "count": 1
+        },
+        {
+          "name": "Army engineer",
+          "count": 1
+        },
+        {
+          "name": "Power engineer",
+          "count": 1
+        },
+        {
+          "name": "Energy engineer",
+          "count": 1
+        },
+        {
+          "name": "Solar engineer",
+          "count": 1
+        },
+        {
+          "name": "Wind engineer",
+          "count": 1
+        },
+        {
+          "name": "Wind turbine engineer",
+          "count": 1
+        },
+        {
+          "name": "Oil engineer",
+          "count": 1
+        },
+        {
+          "name": "Gas engineer",
+          "count": 1
+        },
+        {
+          "name": "Drilling engineer",
+          "count": 1
+        },
+        {
+          "name": "Reservoir engineer",
+          "count": 1
+        },
+        {
+          "name": "Pipeline engineer",
+          "count": 1
+        },
+        {
+          "name": "Geological engineer",
+          "count": 1
+        },
+        {
+          "name": "Earthquake engineer",
+          "count": 1
+        },
+        {
+          "name": "Fire engineer",
+          "count": 1
+        },
+        {
+          "name": "Fire protection engineer",
+          "count": 1
+        },
+        {
+          "name": "Safety engineer",
+          "count": 1
+        },
+        {
+          "name": "Health and safety engineer",
+          "count": 1
+        },
+        {
+          "name": "HVAC engineer",
+          "count": 1
+        },
+        {
+          "name": "Heating engineer",
+          "count": 1
+        },
+        {
+          "name": "Refrigeration engineer",
+          "count": 1
+        },
+        {
+          "name": "Thermal engineer",
+          "count": 1
+        },
+        {
+          "name": "Plumbing engineer",
+          "count": 1
+        },
+        {
+          "name": "Elevator engineer",
+          "count": 1
+        },
+        {
+          "name": "Escalator engineer",
+          "count": 1
+        },
+        {
+          "name": "Roller coaster engineer",
+          "count": 1
+        },
+        {
+          "name": "Theme park engineer",
+          "count": 1
+        },
+        {
+          "name": "Ride engineer",
+          "count": 1
+        },
+        {
+          "name": "Toy engineer",
+          "count": 1
+        },
+        {
+          "name": "Lego engineer",
+          "count": 1
+        },
+        {
+          "name": "Optical engineer",
+          "count": 1
+        },
+        {
+          "name": "Laser engineer",
+          "count": 1
+        },
+        {
+          "name": "Photonics engineer",
+          "count": 1
+        },
+        {
+          "name": "Semiconductor engineer",
+          "count": 1
+        },
+        {
+          "name": "Chip engineer",
+          "count": 1
+        },
+        {
+          "name": "Microchip engineer",
+          "count": 1
+        },
+        {
+          "name": "Nano engineer",
+          "count": 1
+        },
+        {
+          "name": "Nanotechnology engineer",
+          "count": 1
+        },
+        {
+          "name": "Telecommunications engineer",
+          "count": 1
+        },
+        {
+          "name": "Telecom engineer",
+          "count": 1
+        },
+        {
+          "name": "Radio engineer",
+          "count": 1
+        },
+        {
+          "name": "Wireless engineer",
+          "count": 1
+        },
+        {
+          "name": "RF engineer",
+          "count": 1
+        },
+        {
+          "name": "Phone engineer",
+          "count": 1
+        },
+        {
+          "name": "Cable engineer",
+          "count": 1
+        },
+        {
+          "name": "Control engineer",
+          "count": 1
+        },
+        {
+          "name": "Controls engineer",
+          "count": 1
+        },
+        {
+          "name": "Automation engineer",
+          "count": 1
+        },
+        {
+          "name": "Mechatronics engineer",
+          "count": 1
+        },
+        {
+          "name": "Instrumentation engineer",
+          "count": 1
+        },
+        {
+          "name": "Maintenance engineer",
+          "count": 1
+        },
+        {
+          "name": "Service engineer",
+          "count": 1
+        },
+        {
+          "name": "Operations engineer",
+          "count": 1
+        },
+        {
+          "name": "Plant engineer",
+          "count": 1
+        },
+        {
+          "name": "Factory engineer",
+          "count": 1
+        },
+        {
+          "name": "Industrial design engineer",
+          "count": 1
+        },
+        {
+          "name": "Reliability engineer",
+          "count": 1
+        },
+        {
+          "name": "Cost engineer",
+          "count": 1
+        },
+        {
+          "name": "Value engineer",
+          "count": 1
+        },
+        {
+          "name": "Planning engineer",
+          "count": 1
+        },
+        {
+          "name": "Project engineer",
+          "count": 1
+        },
+        {
+          "name": "Lead engineer",
+          "count": 1
+        },
+        {
+          "name": "Senior engineer",
+          "count": 1
+        },
+        {
+          "name": "Junior engineer",
+          "count": 1
+        },
+        {
+          "name": "Principal engineer",
+          "count": 1
+        },
+        {
+          "name": "Chief engineer",
+          "count": 1
+        },
+        {
+          "name": "Staff engineer",
+          "count": 1
+        },
+        {
+          "name": "City engineer",
+          "count": 1
+        },
+        {
+          "name": "County engineer",
+          "count": 1
+        },
+        {
+          "name": "Municipal engineer",
+          "count": 1
+        },
+        {
+          "name": "State engineer",
+          "count": 1
+        },
+        {
+          "name": "Urban engineer",
+          "count": 1
+        },
+        {
+          "name": "Sanitation engineer",
+          "count": 1
+        },
+        {
+          "name": "Waste engineer",
+          "count": 1
+        },
+        {
+          "name": "Sewage engineer",
+          "count": 1
+        },
+        {
+          "name": "Environmental health engineer",
+          "count": 1
+        },
+        {
+          "name": "Climate engineer",
+          "count": 1
+        },
+        {
+          "name": "Sustainability engineer",
+          "count": 1
+        },
+        {
+          "name": "Green engineer",
+          "count": 1
+        },
+        {
+          "name": "Social engineer",
+          "count": 1
+        },
+        {
+          "name": "Financial engineer",
+          "count": 1
+        },
+        {
+          "name": "Data center engineer",
+          "count": 1
+        },
+        {
+          "name": "Big data engineer",
+          "count": 1
+        },
+        {
+          "name": "Analytics engineer",
+          "count": 1
+        },
+        {
+          "name": "Blockchain engineer",
+          "count": 1
+        },
+        {
+          "name": "Cybersecurity engineer",
+          "count": 1
+        },
+        {
+          "name": "Information security engineer",
+          "count": 1
+        },
+        {
+          "name": "Penetration testing engineer",
+          "count": 1
+        },
+        {
+          "name": "IT engineer",
+          "count": 1
+        },
+        {
+          "name": "Desktop engineer",
+          "count": 1
+        },
+        {
+          "name": "Information technology engineer",
+          "count": 1
+        },
+        {
+          "name": "Google engineer",
+          "count": 1
+        },
+        {
+          "name": "Tesla engineer",
+          "count": 1
+        },
+        {
+          "name": "NASA engineer",
+          "count": 1
+        },
+        {
+          "name": "SpaceX engineer",
+          "count": 1
+        },
+        {
+          "name": "Apple engineer",
+          "count": 1
+        },
+        {
+          "name": "Microsoft engineer",
+          "count": 1
+        },
+        {
+          "name": "Sports engineer",
+          "count": 1
+        },
+        {
+          "name": "Sound effects engineer",
+          "count": 1
+        },
+        {
+          "name": "Special effects engineer",
+          "count": 1
+        },
+        {
+          "name": "Stage engineer",
+          "count": 1
+        },
+        {
+          "name": "Reverse engineer",
+          "count": 1
+        },
+        {
+          "name": "Steam engineer",
+          "count": 1
+        },
+        {
+          "name": "Boiler engineer",
+          "count": 1
+        },
+        {
+          "name": "Railroad manager",
+          "count": 1
+        },
+        {
+          "name": "Engineering project manager",
+          "count": 1
+        },
+        {
+          "name": "Engineering technician manager",
           "count": 1
         }
       ]
@@ -340032,7 +343856,12 @@
           "count": 24,
           "aliases": [
             "tennis shoes",
-            "trainers"
+            "trainers",
+            "nike shoes",
+            "nikes",
+            "air jordans",
+            "adidas shoes",
+            "running sneakers"
           ]
         },
         {
@@ -345508,7 +349337,10 @@
         },
         {
           "name": "Saw",
-          "count": 10
+          "count": 10,
+          "aliases": [
+            "power saw"
+          ]
         },
         {
           "name": "Tape measure",
@@ -345947,7 +349779,13 @@
         },
         {
           "name": "Hand drill",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "Drill",
+            "power drill",
+            "cordless drill",
+            "electric drill"
+          ]
         },
         {
           "name": "Brace and bit",
@@ -347608,7 +351446,11 @@
         },
         {
           "name": "Lego",
-          "count": 12
+          "count": 12,
+          "aliases": [
+            "lego set",
+            "lego bricks"
+          ]
         },
         {
           "name": "Barbie",
@@ -397277,14 +401119,27 @@
             "Dance teacher",
             "Music teacher",
             "Art teacher",
-            "Piano teacher"
+            "Piano teacher",
+            "math teacher",
+            "PE teacher",
+            "gym teacher",
+            "science teacher",
+            "reading teacher",
+            "elementary school teacher",
+            "middle school teacher",
+            "substitute teacher",
+            "pre-K teacher",
+            "ESL teacher",
+            "Ballet teacher",
+            "Swim teacher"
           ]
         },
         {
           "name": "Babysitter",
           "count": 25,
           "aliases": [
-            "nanny"
+            "nanny",
+            "live-in nanny"
           ]
         },
         {
@@ -397301,7 +401156,14 @@
           "aliases": [
             "Youth coach",
             "Gymnastics coach",
-            "Little League coach"
+            "Little League coach",
+            "soccer coach",
+            "basketball coach",
+            "baseball coach",
+            "T-ball coach",
+            "swim coach",
+            "cheer coach",
+            "Child actor coach"
           ]
         },
         {
@@ -397310,15 +401172,25 @@
         },
         {
           "name": "Principal",
-          "count": 3
+          "count": 3,
+          "aliases": [
+            "School principal"
+          ]
         },
         {
           "name": "Children's librarian",
-          "count": 2
+          "count": 2,
+          "aliases": [
+            "kids librarian"
+          ]
         },
         {
           "name": "Tutor",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "math tutor",
+            "reading tutor"
+          ]
         },
         {
           "name": "Social worker",
@@ -397408,7 +401280,10 @@
         },
         {
           "name": "Scout leader",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "Girl Scout leader"
+          ]
         },
         {
           "name": "Children's book author",
@@ -397504,6 +401379,119 @@
         },
         {
           "name": "Lego store employee",
+          "count": 1
+        },
+        {
+          "name": "Preschool director",
+          "count": 1
+        },
+        {
+          "name": "Daycare owner",
+          "count": 1
+        },
+        {
+          "name": "Daycare manager",
+          "count": 1
+        },
+        {
+          "name": "School secretary",
+          "count": 1
+        },
+        {
+          "name": "School psychologist",
+          "count": 1
+        },
+        {
+          "name": "School photographer",
+          "count": 1
+        },
+        {
+          "name": "Playground supervisor",
+          "count": 1
+        },
+        {
+          "name": "Birthday party host",
+          "count": 1
+        },
+        {
+          "name": "Theme park worker",
+          "count": 1,
+          "aliases": [
+            "Disney princess actor"
+          ]
+        },
+        {
+          "name": "Camp director",
+          "count": 1
+        },
+        {
+          "name": "Speech pathologist",
+          "count": 1
+        },
+        {
+          "name": "Pediatric therapist",
+          "count": 1
+        },
+        {
+          "name": "Lactation consultant",
+          "count": 1
+        },
+        {
+          "name": "Governess",
+          "count": 1
+        },
+        {
+          "name": "Children's dentist",
+          "count": 1
+        },
+        {
+          "name": "Orthodontist",
+          "count": 1
+        },
+        {
+          "name": "Baby photographer",
+          "count": 1,
+          "aliases": [
+            "newborn photographer"
+          ]
+        },
+        {
+          "name": "Balloon artist",
+          "count": 1
+        },
+        {
+          "name": "Puppeteer",
+          "count": 1
+        },
+        {
+          "name": "Arcade worker",
+          "count": 1
+        },
+        {
+          "name": "Ice cream truck driver",
+          "count": 1
+        },
+        {
+          "name": "Child advocate",
+          "count": 1
+        },
+        {
+          "name": "Adoption worker",
+          "count": 1
+        },
+        {
+          "name": "Toy store manager",
+          "count": 1
+        },
+        {
+          "name": "School custodian",
+          "count": 1,
+          "aliases": [
+            "school janitor"
+          ]
+        },
+        {
+          "name": "Superintendent",
           "count": 1
         }
       ]
@@ -397763,20 +401751,43 @@
           "name": "Vet",
           "count": 45,
           "aliases": [
-            "veterinarian"
+            "veterinarian",
+            "animal doctor",
+            "animal surgeon",
+            "vet surgeon",
+            "farm vet",
+            "horse vet",
+            "zoo vet",
+            "Wildlife vet"
           ]
         },
         {
           "name": "Zookeeper",
-          "count": 28
+          "count": 28,
+          "aliases": [
+            "zoo worker",
+            "zoo manager"
+          ]
         },
         {
           "name": "Farmer",
-          "count": 17
+          "count": 17,
+          "aliases": [
+            "dairy farmer",
+            "pig farmer",
+            "chicken farmer",
+            "cattle farmer",
+            "poultry farmer",
+            "fish farmer",
+            "alpaca farmer"
+          ]
         },
         {
           "name": "Dog groomer",
-          "count": 11
+          "count": 11,
+          "aliases": [
+            "cat groomer"
+          ]
         },
         {
           "name": "Dog walker",
@@ -397788,7 +401799,11 @@
         },
         {
           "name": "Pet sitter",
-          "count": 3
+          "count": 3,
+          "aliases": [
+            "cat sitter",
+            "dog sitter"
+          ]
         },
         {
           "name": "Marine biologist",
@@ -397800,7 +401815,12 @@
           "aliases": [
             "sheep",
             "sheepherder",
-            "shepherdess"
+            "shepherdess",
+            "herding sheep",
+            "sheep farmer",
+            "sheep herder",
+            "goat herder",
+            "goatherd"
           ]
         },
         {
@@ -397823,7 +401843,8 @@
           "name": "Breeder",
           "count": 1,
           "aliases": [
-            "Dog breeders"
+            "Dog breeders",
+            "Horse breeder"
           ]
         },
         {
@@ -397832,7 +401853,13 @@
         },
         {
           "name": "Vet techs",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "vet nurse",
+            "veterinary technician",
+            "veterinary nurse",
+            "vet assistant"
+          ]
         },
         {
           "name": "Zoo keeper",
@@ -397848,7 +401875,11 @@
         },
         {
           "name": "Dog trainers",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "police dog trainer",
+            "service dog trainer"
+          ]
         },
         {
           "name": "Horse trainers",
@@ -397924,7 +401955,12 @@
         },
         {
           "name": "Animal shelter workers",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "shelter manager",
+            "SPCA worker",
+            "humane society worker"
+          ]
         },
         {
           "name": "Kennel workers",
@@ -397932,7 +401968,13 @@
         },
         {
           "name": "Pet store workers",
-          "count": 1
+          "count": 1,
+          "aliases": [
+            "pet store manager",
+            "pet shop owner",
+            "PetSmart employee",
+            "Petco employee"
+          ]
         },
         {
           "name": "Horse riders",
@@ -398024,6 +402066,175 @@
         },
         {
           "name": "Mushers",
+          "count": 1
+        },
+        {
+          "name": "Sheep shearer",
+          "count": 1,
+          "aliases": [
+            "shearer"
+          ]
+        },
+        {
+          "name": "Milker",
+          "count": 1,
+          "aliases": [
+            "milkmaid",
+            "Snake milker",
+            "snake handler"
+          ]
+        },
+        {
+          "name": "Cat cafe owner",
+          "count": 1
+        },
+        {
+          "name": "Dog daycare worker",
+          "count": 1
+        },
+        {
+          "name": "K9 officer",
+          "count": 1,
+          "aliases": [
+            "police dog handler",
+            "dog handler"
+          ]
+        },
+        {
+          "name": "Snake catcher",
+          "count": 1
+        },
+        {
+          "name": "Alligator wrestler",
+          "count": 1
+        },
+        {
+          "name": "Safari guide",
+          "count": 1
+        },
+        {
+          "name": "Whale watching guide",
+          "count": 1
+        },
+        {
+          "name": "Marine mammal trainer",
+          "count": 1,
+          "aliases": [
+            "seal trainer",
+            "SeaWorld trainer",
+            "orca trainer"
+          ]
+        },
+        {
+          "name": "Aquarist",
+          "count": 1
+        },
+        {
+          "name": "Horse groom",
+          "count": 1,
+          "aliases": [
+            "groomsman"
+          ]
+        },
+        {
+          "name": "Carriage driver",
+          "count": 1
+        },
+        {
+          "name": "Trapper",
+          "count": 1
+        },
+        {
+          "name": "Hunter",
+          "count": 1
+        },
+        {
+          "name": "Fishmonger",
+          "count": 1
+        },
+        {
+          "name": "Crab fisherman",
+          "count": 1,
+          "aliases": [
+            "lobster fisherman"
+          ]
+        },
+        {
+          "name": "Pet psychic",
+          "count": 1
+        },
+        {
+          "name": "Pet therapist",
+          "count": 1,
+          "aliases": [
+            "animal behaviorist",
+            "pet behaviorist"
+          ]
+        },
+        {
+          "name": "Animal rescuer",
+          "count": 1,
+          "aliases": [
+            "animal rescue"
+          ]
+        },
+        {
+          "name": "Pooper scooper",
+          "count": 1
+        },
+        {
+          "name": "Wildlife filmmaker",
+          "count": 1
+        },
+        {
+          "name": "Bird watcher",
+          "count": 1
+        },
+        {
+          "name": "Animal researcher",
+          "count": 1
+        },
+        {
+          "name": "Matador",
+          "count": 1,
+          "aliases": [
+            "bullfighter"
+          ]
+        },
+        {
+          "name": "Rodeo clown",
+          "count": 1
+        },
+        {
+          "name": "Reindeer herder",
+          "count": 1
+        },
+        {
+          "name": "Camel herder",
+          "count": 1
+        },
+        {
+          "name": "Elephant keeper",
+          "count": 1
+        },
+        {
+          "name": "Penguin keeper",
+          "count": 1
+        },
+        {
+          "name": "Animal chiropractor",
+          "count": 1
+        },
+        {
+          "name": "Dog show judge",
+          "count": 1
+        },
+        {
+          "name": "Paleontologist",
+          "count": 1
+        },
+        {
+          "name": "Rat catcher",
           "count": 1
         }
       ]

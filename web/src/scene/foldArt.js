@@ -3,6 +3,7 @@
 // world.js), with a ring of stone for the flock to come home to. Painted by day;
 // the evening comes over it as light (daylight.js), as it does in the daily.
 // Also the shepherd's crook that takes the place of the mouse pointer.
+import { climateNow } from './climate'
 import { blotch, canvas, draw, hash, outlined, sprite } from './pixels'
 
 const K = '#000000' // the outline your sprites have
@@ -361,20 +362,28 @@ export const gateposts = [false, true].map((lit) =>
   ),
 )
 
-const FLAGS = ['#e84a2e', '#ffd23a', '#3f7fd0', '#fff6d8', '#a05ac0', '#4cbc2c']
-/** Bunting from (0, 0) to (w, 0), sagging `sag` in the middle. */
-export function bunting(ctx, x0, y0, x1, y1, sag, time) {
+const FLAGS = {
+  spring: ['#f7a8c4', '#ffd23a', '#8fd0f0', '#fff6d8', '#c89ae0', '#7fe05a'],
+  summer: ['#e84a2e', '#ffd23a', '#3f7fd0', '#fff6d8', '#a05ac0', '#4cbc2c'],
+  autumn: ['#e8781e', '#ffc048', '#a8421a', '#fff6d8', '#8a4a8a', '#a8a840'],
+  winter: ['#e84a2e', '#fff6d8', '#2f8a3a', '#ffd23a', '#e84a2e', '#8fd0f0'],
+}
+/** Bunting from (0, 0) to (w, 0), sagging `sag` in the middle, blown towards `dir`. */
+export function bunting(ctx, x0, y0, x1, y1, sag, time, dir = 1) {
   const w = x1 - x0
+  const { season, wind } = climateNow()
+  const flags = FLAGS[season]
   for (let x = 0; x <= w; x++) {
     const t = x / w
     const y = Math.round(y0 + (y1 - y0) * t + sag * 4 * t * (1 - t))
     ctx.fillStyle = '#4a2c1a'
     ctx.fillRect(x0 + x, y, 1, 1)
     if (x % 9 !== 2 || x > w - 6) continue
-    ctx.fillStyle = FLAGS[Math.floor(x / 9) % FLAGS.length]
-    const blow = Math.floor((time + x * 5) / 18) % 2
+    ctx.fillStyle = flags[Math.floor(x / 9) % flags.length]
+    // (each a moment after the last, as a gust goes by)
+    const blow = Math.round(wind * 2.4 + Math.sin(time / (13 - wind * 7) - (x * dir) / 11) * (0.6 + wind)) * dir
     ctx.fillRect(x0 + x, y + 1, 6, 2)
-    ctx.fillRect(x0 + x + 1, y + 3, 4, 1)
+    ctx.fillRect(x0 + x + 1 + Math.trunc(blow / 2), y + 3, 4, 1)
     ctx.fillRect(x0 + x + 2 + blow, y + 4, 2, 1)
   }
 }

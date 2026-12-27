@@ -2,6 +2,7 @@
 // against the sea wind, a half door with someone looking out over it, the crook
 // leaning ready, and a lean-to for the hay and the fleeces. Round it, what he
 // works with. Black outlines and flat colours, like the sheep and the castles.
+import { climateNow } from './climate'
 import { blotch, draw, hash, outlined } from './pixels'
 
 const WOOD = ['#a87b4c', '#8b6239', '#5f4226']
@@ -154,9 +155,16 @@ const turf = () =>
     }),
   )
 
-/** Fleeces hung out on a line between two posts, blowing a little: two frames. */
-const fleeces = () =>
-  [0, 1].map((blow) =>
+// on the line: fleeces, and jumpers knitted from them once it's cold
+const WASHING = {
+  spring: [['#e4e4e4', '#b0b0b0'], ['#f7a8c4', '#cc7a98'], ['#f3dfae', '#cbb684']],
+  summer: [['#e4e4e4', '#b0b0b0'], ['#f3dfae', '#cbb684'], ['#8a8894', '#66646f']],
+  autumn: [['#e8a050', '#b8702a'], ['#f3dfae', '#cbb684'], ['#a05a3a', '#783c22']],
+  winter: [['#e85a42', '#b03420'], ['#fff6d8', '#d0c4a0'], ['#4a9a5a', '#2f7040']],
+}
+/** The washing on its line between two posts, in each season, blown out by 0 to 3 pixels. */
+const fleeces = (season) =>
+  [0, 1, 2, 3].map((blow) =>
     outlined(
       draw(46, 24, (x, y) => {
         if (y < 1 || y > 22 || x < 1 || x > 44) return null
@@ -164,9 +172,9 @@ const fleeces = () =>
         const sag = 3 + Math.round(Math.sin((x / 45) * Math.PI) * 2)
         const n = Math.floor((x - 5) / 12)
         const i = (x - 5) % 12
-        const shift = y > 10 ? blow : 0
+        const shift = Math.round((blow * Math.max(0, y - sag)) / 11)
         if (n >= 0 && n < 3 && i >= 1 + shift && i < 9 + shift && y >= sag && y < 16 + (i % 3 === 0 ? 1 : 0)) {
-          const [light, shade] = [['#e4e4e4', '#b0b0b0'], ['#f3dfae', '#cbb684'], ['#8a8894', '#66646f']][n]
+          const [light, shade] = WASHING[season][n]
           return y === sag ? '#e84a2e' : (i * 3 + y * 2) % 7 < 2 || y > 13 ? shade : light
         }
         return y === sag ? '#5f4226' : null
@@ -183,7 +191,7 @@ const churn = () => outlined(draw(10, 15, (x, y) => {
 }))
 
 let made = null
-/** { house: { day, evening, old }, door: { x }, smoke: { x }, kennel, turf, fleeces, churn }, painted once. */
+/** { house: { day, evening, old }, door: { x }, smoke: { x }, kennel, turf, churn }, painted once. */
 export function homeArt() {
   made ??= {
     house: { day: house(false, true), evening: house(true, true), old: house(false, false) },
@@ -191,20 +199,28 @@ export function homeArt() {
     smoke: { x: 44 },
     kennel: kennel(),
     turf: turf(),
-    fleeces: fleeces(),
     churn: churn(),
   }
   return made
 }
 
-/** Turf smoke going up from a chimney at (x, y). */
-export function smoke(ctx, x, y, time) {
+const lines = {}
+/** The washing line now. */
+export function washing(time) {
+  const { season, wind } = climateNow()
+  lines[season] ??= fleeces(season)
+  return lines[season][Math.max(0, Math.min(3, Math.round(wind * 2.2 + Math.sin(time / (22 - wind * 13)) * (0.7 + wind * 0.6))))]
+}
+
+/** Turf smoke going up from a chimney at (x, y), and away on the wind (towards `dir`). */
+export function smoke(ctx, x, y, time, dir = 1) {
+  const { wind } = climateNow()
   for (let i = 0; i < 5; i++) {
     const t = ((time + i * 40) % 200) / 200
     ctx.globalAlpha = 0.75 * (1 - t)
     ctx.fillStyle = '#f0ecf6'
     const size = 2 + Math.floor(t * 4)
-    ctx.fillRect(Math.round(x + Math.sin((time + i * 60) / 30) * 2 + t * 9), Math.round(y - 2 - t * 22), size, size)
+    ctx.fillRect(Math.round(x + Math.sin((time + i * 60) / 30) * 2 + t * (5 + wind * 34) * dir), Math.round(y - 2 - t * (24 - wind * 12)), size, size)
   }
   ctx.globalAlpha = 1
 }

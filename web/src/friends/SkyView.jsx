@@ -28,6 +28,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { loadScenery } from '../scene/scenery'
 import { isStill } from '../daily/moves'
+import { landKey, watchClimate } from '../scene/climate'
 import { ART_PX, FIELD_AT, partyField } from './partyField'
 import DogPicture from '../components/DogPicture'
 import Puff from './Puff'
@@ -617,11 +618,13 @@ export default function SkyView({ barn }) {
   useEffect(() => {
     moodRef.current = mood
   }, [mood])
+  const fallRef = useRef(null) // the rain and the snow, over the sheep
   const ownMeadow = !!art.meadow
   useEffect(() => {
     if (ownMeadow) return
     const cnv = ref.current
     const g = cnv.getContext('2d')
+    const air = fallRef.current.getContext('2d')
     const still = isStill()
     let scene = null
     let scenery = null
@@ -633,6 +636,8 @@ export default function SkyView({ barn }) {
       if (!scene) return
       const now = performance.now()
       const time = still ? 0 : Math.floor((now * 60) / 1000)
+      air.clearRect(0, 0, cnv.width, cnv.height)
+      scene.fall(air, time)
       if (moodRef.current !== shown) {
         was = shown
         shown = moodRef.current
@@ -654,15 +659,17 @@ export default function SkyView({ barn }) {
     const make = () => {
       const W = Math.ceil(window.innerWidth / ART_PX)
       const H = Math.ceil(window.innerHeight / ART_PX)
-      scene = partyField(W, H, scenery)
-      cnv.width = W
-      cnv.height = H
+      painted = landKey()
+      scene = partyField(W, H, scenery, still)
+      for (const c of [cnv, air.canvas]) Object.assign(c, { width: W, height: H })
       paint()
       // the other moods, one at a time, before they're wanted
       later.forEach(clearTimeout)
       const made = scene
-      later = ['day', 'night', 'wolf'].flatMap((m) => [0, 1].map((sway) => [m, sway])).map(([m, sway], i) => setTimeout(() => made.ready(m, sway), 2600 + i * 160))
+      later = ['day', 'night', 'wolf'].map((m, i) => setTimeout(() => made.ready(m), 2600 + i * 160))
     }
+    let painted = null // the season (and snow) it's painted in
+    const unwatch = watchClimate(() => scene && landKey() !== painted && make())
     let gone = false
     loadScenery().then((own) => {
       if (gone) return
@@ -678,6 +685,7 @@ export default function SkyView({ barn }) {
     window.addEventListener('resize', onResize)
     return () => {
       gone = true
+      unwatch()
       clearInterval(id)
       clearTimeout(t)
       later.forEach(clearTimeout)
@@ -806,7 +814,10 @@ export default function SkyView({ barn }) {
           {art.night && <div className="sky__field sky__art sky__art--night" style={background(art.night)} />}
         </>
       ) : (
-        <canvas ref={ref} className="sky__field" />
+        <>
+          <canvas ref={ref} className="sky__field" />
+          <canvas ref={fallRef} className="sky__field sky__fall" />
+        </>
       )}
       {art.meadow && !art.night && <div className="sky__night" />}
       {/* it flips between day and night with a flash */}

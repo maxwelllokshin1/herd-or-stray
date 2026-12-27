@@ -8,6 +8,7 @@ import { tinted } from '../friends/art'
 import { dogArt, myDog } from './dogStore'
 import { farmArt, rainbow } from './farmArt'
 import { homeArt, smoke } from './homeArt'
+import { grassShade, outside } from './climate'
 import { sprite } from './pixels'
 import { FEET, MOODS } from './flockArt'
 
@@ -98,7 +99,7 @@ export function createFarm({ rand }) {
         out.push({
           y: 0, // shadows lie under everyone
           draw: (ctx) => {
-            ctx.fillStyle = '#3f8a2a'
+            ctx.fillStyle = grassShade('#3f8a2a')
             ctx.fillRect(Math.round(dog.x) + 4, dog.line, DOG.w - 8, 1)
           },
         })
@@ -119,15 +120,15 @@ export function createFarm({ rand }) {
         out.push({
           y, // where its walls stand, so what's further back goes behind it
           draw: (ctx) => {
-            smoke(ctx, x + home.smoke.x, y - day.height, time)
-            ctx.drawImage(day, x, y - day.height)
+            smoke(ctx, x + home.smoke.x, y - day.height, time, -1)
+            ctx.drawImage(outside(day), x, y - day.height)
           },
         })
       }
       if (level >= 4) {
         for (const s of shamrocks) out.push({ y: s.y, draw: (ctx) => ctx.drawImage(art.shamrocks[Math.floor((time + s.phase) / 40) % 2], s.x, s.y - 6) })
       }
-      if (level >= 5) out.push({ y: groundY + 0.1, draw: (ctx) => ctx.drawImage(art.cross, Math.round(W * 0.24), groundY + 2 - art.cross.height) })
+      if (level >= 5) out.push({ y: groundY + 0.1, draw: (ctx) => ctx.drawImage(outside(art.cross), Math.round(W * 0.24), groundY + 2 - art.cross.height) })
       return out
     },
 

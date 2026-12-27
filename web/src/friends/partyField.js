@@ -7,12 +7,15 @@
 // side: the moon, stars, lit windows and lanterns) and 'wolf' (his night: the
 // same under a red moon). Everything's made of the title's and the farm's own
 // pieces (scene/), so it always looks like the rest of the game.
+import { climateNow, grassShade, inSeason, outside } from '../scene/climate'
+import { drawFlag, drawPennant, drawPlant, drawTree } from '../scene/plants'
+import { cloudFor, createWeatherArt } from '../scene/weatherArt'
 import { farmArt } from '../scene/farmArt'
 import { boulder, bunting, field, gateposts, straightWall } from '../scene/foldArt'
-import { homeArt, smoke } from '../scene/homeArt'
+import { homeArt, smoke, washing } from '../scene/homeArt'
 import { canvas, hash, seeded } from '../scene/pixels'
-import { drawLantern, drawPole, litWindows } from '../scene/roadside'
-import { flowerFrame } from '../scene/scenery'
+import { drawLantern, drawPole, litWindows, swingAt } from '../scene/roadside'
+import { flowerFrame, peakOf } from '../scene/scenery'
 import { makeSprites } from '../scene/sprites'
 import { buildWorld, skiesFor } from '../scene/world'
 
@@ -26,7 +29,6 @@ const MOODS = {
   night: { sky: 6, land: '#5f6cb4', moon: ['#fff6d8', '#e6dcb8'], glow: '#b8c4ff' },
   wolf: { sky: 6, land: '#7c5290', wash: '#7a1838', moon: ['#ff7a5a', '#d84a3a'], glow: '#ff5a4a' },
 }
-const SWAYS = 2 // how many pictures the flowers and the bunting blow about in
 
 function disc(g, cx, cy, r, colour, alpha = 1) {
   g.globalAlpha = alpha
@@ -38,24 +40,26 @@ function disc(g, cx, cy, r, colour, alpha = 1) {
   g.globalAlpha = 1
 }
 
-// a picture with a colour laid over it, only where something's drawn
-function litBy(src, colour) {
-  const c = canvas(src.width, src.height)
+// a picture with a colour laid over it, only where something's drawn (`c`: a canvas to use again)
+function litBy(src, colour, c = canvas(src.width, src.height)) {
   const g = c.getContext('2d')
+  g.globalCompositeOperation = 'copy'
   g.drawImage(src, 0, 0)
   g.globalCompositeOperation = 'multiply'
   g.fillStyle = colour
   g.fillRect(0, 0, c.width, c.height)
   g.globalCompositeOperation = 'destination-in'
   g.drawImage(src, 0, 0)
+  g.globalCompositeOperation = 'source-over'
   return c
 }
 
 /**
- * The scene for a W x H canvas: { paint(ctx, mood, time) }. `scenery`: your own
+ * The scene for a W x H canvas: { paint(ctx, mood, time), fall(ctx, time) (the
+ * rain or snow, for a canvas over the sheep) }. `scenery`: your own
  * castles, flowers and hills (loadScenery), or null while they load.
  */
-export function partyField(W, H, scenery) {
+export function partyField(W, H, scenery, calm = false) {
   const top = Math.round(H * FIELD_AT)
   const wide = W >= 300
   const rand = seeded(31)
@@ -79,8 +83,10 @@ export function partyField(W, H, scenery) {
     const i = (Math.min(H - 1, y) * W + Math.min(W - 1, x + d)) * 4
     return dirt[i] > dirt[i + 1]
   })
+  const turf = inSeason(grass)
+  const weather = createWeatherArt({ W, H, horizon: top, ground: top, calm })
   const flowers = scenery?.flowers ?? []
-  const plants = Array.from({ length: Math.ceil((W * (H - top)) / 1700) }, () => ({
+  const plants = Array.from({ length: Math.ceil((W * (H - top)) / 2300) }, () => ({
     x: Math.round(rand() * W),
     y: Math.round(top + 18 + rand() * (H - top - 18)),
     kind: rand() < 0.4 ? 'shamrock' : 'flower',
@@ -93,23 +99,24 @@ export function partyField(W, H, scenery) {
   const castles = [...(scenery?.castles ?? [])].sort((a, b) => a.width - b.width)
   const castle = castles.length ? castles[Math.floor(castles.length / 2)] : null
 
-  const clouds = Array.from({ length: Math.max(3, Math.ceil(W / 90)) }, (_, i) => ({ pics: sprites.clouds[i % sprites.clouds.length], x: rand() * W, y: Math.round(rand() * top * 0.5) - 3, speed: 0.02 + rand() * 0.035 }))
+  const clouds = Array.from({ length: 2 * Math.max(3, Math.ceil(W / 90)) }, (_, i) => ({ dull: i % 2 === 1, pics: sprites.clouds[i % sprites.clouds.length], x: rand() * W, y: Math.round(rand() * top * 0.5) - 3, speed: 0.02 + rand() * 0.035 }))
   const stars = Array.from({ length: Math.ceil((W * top) / 420) }, () => ({ x: Math.floor(rand() * W), y: Math.floor(rand() * top * 0.75), twinkle: Math.floor(rand() * 200) }))
   const skies = skiesFor(W, top)
 
-  // all that stands on the ground, by day, in one of its SWAYS
-  const land = (sway) => {
+  // the ground and all that stands still on it, by day
+  const land = () => {
     const c = canvas(W, H)
     const g = c.getContext('2d')
     for (const key of ['farMountains', 'nearMountains', 'farHills', 'midHills']) {
       const layer = world[key]
       const up = key.endsWith('Mountains') ? Math.round(top * 0.16) : 0 // (or the hills would hide them)
-      for (let x = 0; x < W; x += layer.period) g.drawImage(layer.canvas, x, -up)
+      const pic = inSeason(layer.canvas)
+      for (let x = 0; x < W; x += layer.period) g.drawImage(pic, x, -up)
     }
-    if (castle) g.drawImage(castle, Math.round(W * (wide ? 0.93 : 0.3) - castle.width / 2), top - castle.height - 4)
-    g.drawImage(grass, 0, 0)
+    if (castle) g.drawImage(outside(castle), Math.round(W * (wide ? 0.93 : 0.3) - castle.width / 2), top - castle.height - 4)
+    g.drawImage(turf, 0, 0)
     // the wall along the back, with its gate for the lane
-    const wall = straightWall(W)
+    const wall = outside(inSeason(straightWall(W)))
     const from = gate.x - gate.gap
     const to = gate.x + gate.gap
     const y = top + 8 - wall.height
@@ -124,40 +131,63 @@ export function partyField(W, H, scenery) {
       g.drawImage(pic, x, top + 10 - pic.height)
     }
     const { house } = home
-    g.fillStyle = '#2f8a22'
+    g.fillStyle = grassShade('#2f8a22')
     g.fillRect(cottage.x + 4, cottage.y - 1, house.day.width - 6, 2)
-    g.drawImage(house.day, cottage.x, cottage.y - house.day.height)
+    g.drawImage(outside(house.day), cottage.x, cottage.y - house.day.height)
     if (wide) {
       g.drawImage(home.churn, cottage.x + house.day.width + 2, cottage.y + 2 - home.churn.height)
-      g.drawImage(art.cross, Math.round(W * 0.9), top + 14 - art.cross.height)
-    }
-    // the fair's bunting, from pole to pole (and off the cottage's roof)
-    for (const p of poles) drawPole(g, p.x, p.y, p.tall)
-    const ends = wide ? [...poles, { x: W + 4, y: top + 4, tall: 34 }] : [{ x: -4, y: top, tall: 34 }, ...poles, { x: W + 4, y: top, tall: 34 }]
-    for (let i = 1; i < ends.length; i++) bunting(g, ends[i - 1].x + 1, ends[i - 1].y - ends[i - 1].tall, ends[i].x, ends[i].y - ends[i].tall, 9, sway * 18)
-    for (const p of [...plants].sort((a, b) => a.y - b.y)) {
-      if (p.kind === 'shamrock') g.drawImage(art.shamrocks[(sway + p.phase) % 2], p.x, p.y - 6)
-      else {
-        const pic = flowers.length ? flowerFrame(flowers[p.pick % flowers.length], p.phase + sway * 500) : sprites.heather[p.pick % 3][(sway + p.phase) % 2]
-        g.drawImage(pic, p.x, p.y - pic.height)
-      }
+      g.drawImage(outside(art.cross), Math.round(W * 0.9), top + 14 - art.cross.height)
     }
     for (const [i, r] of rocks.entries()) {
       const pic = boulder(r.r, i + 2)
-      g.fillStyle = '#2f8a22'
+      g.fillStyle = grassShade('#2f8a22')
       g.fillRect(r.x - r.r + 2, r.y, r.r * 2, 2)
-      g.drawImage(pic, r.x - (pic.width >> 1), r.y - pic.height + 3)
+      g.drawImage(outside(pic), r.x - (pic.width >> 1), r.y - pic.height + 3)
     }
     return c
   }
 
+  // ...and all that the wind moves, painted as it goes: the trees, the flag, the
+  // bunting, the washing and what grows in the grass
+  const ends = wide ? [...poles, { x: W + 4, y: top + 4, tall: 34 }] : [{ x: -4, y: top, tall: 34 }, ...poles, { x: W + 4, y: top, tall: 34 }]
+  const trees = wide ? [0.235, 0.54, 0.965] : [0.93]
+  const backToFront = plants.filter((p) => !rocks.some((r) => Math.abs(r.x - p.x - 8) < r.r + 12 && Math.abs(r.y - p.y) < 12)).sort((a, b) => a.y - b.y)
+  const blowing = (g, time) => {
+    if (castle) {
+      const tip = peakOf(castle)
+      drawPennant(g, Math.round(W * (wide ? 0.93 : 0.3) - castle.width / 2) + tip.x, top - castle.height - 4 + tip.y, time)
+    }
+    for (const [i, k] of trees.entries()) drawTree(g, i, W * k, top + 10, time)
+    drawFlag(g, gate.x - gate.gap - 12, top + 11, time)
+    if (wide) {
+      const line = washing(time)
+      g.drawImage(line, cottage.x + home.house.day.width + 40, top + 13 - line.height)
+    }
+    for (const p of poles) drawPole(g, p.x, p.y, p.tall)
+    for (let i = 1; i < ends.length; i++) bunting(g, ends[i - 1].x + 1, ends[i - 1].y - ends[i - 1].tall, ends[i].x, ends[i].y - ends[i].tall, 9, time)
+    for (const [i, p] of backToFront.entries()) {
+      if (p.kind === 'shamrock') g.drawImage(art.shamrocks[Math.floor((time + p.phase) / 40) % 2], p.x, p.y - 6)
+      else if (!flowers.length) drawPlant(g, i, p.x, p.y, time)
+      else {
+        const pic = flowerFrame(flowers[p.pick % flowers.length], p.phase + (time * 1000) / 60)
+        g.drawImage(pic, p.x, p.y - pic.height)
+      }
+    }
+  }
+  const moving = canvas(W, H)
+  const dimmed = canvas(W, H)
+  const drawBlowing = (g, mood, time) => {
+    const m = moving.getContext('2d')
+    m.clearRect(0, 0, W, H)
+    blowing(m, time)
+    g.drawImage(MOODS[mood].land ? litBy(moving, MOODS[mood].land, dimmed) : moving, 0, 0)
+  }
+
   // (painted the first time each is wanted)
-  const days = []
-  const dayLand = (sway) => (days[sway] ??= land(sway))
   const made = {}
-  const landOf = (mood, sway) => {
-    if (!MOODS[mood].land) return dayLand(sway)
-    return ((made[mood] ??= [])[sway] ??= litBy(dayLand(sway), MOODS[mood].land))
+  const landOf = (mood) => {
+    made.day ??= land()
+    return (made[mood] ??= litBy(made.day, MOODS[mood].land))
   }
 
   /** Draws the whole scene. `time` is in steps of 1/60 s. */
@@ -186,16 +216,22 @@ export function partyField(W, H, scenery) {
       disc(g, sun.x, sun.y, 7, '#fffbe0')
       disc(g, sun.x, sun.y, 5, '#ffffff')
     }
+    weather.drawSky(g, time, m.sky)
+    const { gloom, dark: dim, wind } = climateNow()
     for (const c of clouds) {
-      const pic = c.pics[m.sky]
+      if (c.dull && gloom <= 0.35) continue
+      const pic = cloudFor(c.pics)[m.sky]
       const run = W + pic.width + 20
-      g.drawImage(pic, Math.round(((c.x + time * c.speed) % run) - pic.width - 10), c.y)
+      g.drawImage(pic, Math.round(((c.x + time * c.speed * (0.6 + wind * 2.5)) % run) - pic.width - 10), c.y)
     }
-    g.drawImage(landOf(mood, Math.floor(time / 32) % SWAYS), 0, 0)
+    g.drawImage(landOf(mood), 0, 0)
+    drawBlowing(g, mood, time)
     const roof = cottage.y - home.house.day.height
-    if (dark) g.drawImage(litWindows(), cottage.x, roof)
-    for (const p of poles) drawLantern(g, p.x, p.y, dark ? 1 : 0, p.tall)
+    if (dark || dim) g.drawImage(litWindows(), cottage.x, roof)
+    for (const p of poles) drawLantern(g, p.x, p.y, dark ? 1 : dim, p.tall, swingAt(p.x, time))
     smoke(g, cottage.x + home.smoke.x, roof, time)
+    weather.drawFog(g, time, top * 0.5, top * 0.75, m.sky, 0.6)
+    weather.drawShade(g, m.sky)
   }
-  return { paint, ready: landOf }
+  return { paint, fall: weather.drawFall, ready: landOf }
 }

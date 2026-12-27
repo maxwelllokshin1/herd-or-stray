@@ -200,6 +200,13 @@ export default function SettingsScreen({ onBack, onFeedback, onPrivacy }) {
             BoostSound
           </a>
         </p>
+        <p className="daily-card__small">
+          The weather is real too: it&apos;s what it&apos;s doing at the Cliffs of Moher. Weather data by{' '}
+          <a className="privacy__inline-link" href="https://open-meteo.com/" target="_blank" rel="noreferrer">
+            Open-Meteo.com
+          </a>{' '}
+          (<a className="privacy__inline-link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>, simplified).
+        </p>
       </section>
     </main>
   )

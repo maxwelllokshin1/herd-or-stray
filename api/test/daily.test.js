@@ -7,6 +7,7 @@ import { cardsOf, maxTotalOf, peek } from '../src/daily/cards.js'
 import { themeFor, worksBothWays } from '../src/daily/themes.js'
 import { packOf } from '../src/friends/packs.js'
 import { DAY_LEVELS, LEVELS, checkPrompt, pickFor, readBank, readBlocked, readRetired, spellingsOf } from '../src/daily/content.js'
+import { RULED, rulesFor } from '../src/daily/kinds.js'
 import { addDays } from '../src/daily/clock.js'
 import { clusterGuesses, displayName } from '../src/daily/learn.js'
 
@@ -257,4 +258,45 @@ test('bank: retired questions are gone, and what is left is factual', async () =
   // wording that asks for an opinion, or for anything at all
   const open = /\b(something you'd|something people|something with|a reason|best|worst|favou?rite|you think of|people (love|hate|think))\b/i
   assert.deepEqual(bank.filter((p) => open.test(p.text)).map((p) => p.text), [])
+})
+
+test('a question about a sort of thing takes the specific ones (kinds.js)', async () => {
+  const bank = await readBank()
+  const ask = (id) => {
+    const p = bank.find((x) => x.id === id)
+    return makeMatcher(spellingsOf(p).map((s) => ({ ...s, answerId: s.answer })), (p.broad ?? []).map(normalize), rulesFor(id))
+  }
+  const counts = (id, guess, as) => {
+    const m = ask(id)(guess)
+    assert.equal(m.answerId, as, `${id}: "${guess}" gave ${m.answerId ?? m.result}`)
+    assert.ok(!SUGGEST_VIA.has(m.via), `${id}: "${guess}" was only suggested`)
+  }
+  counts('jobtitle', 'engineer', 'Engineer')
+  counts('jobtitle', 'CVS store manager', 'Store manager')
+  counts('jobtitle', 'manager at a car wash', 'Manager')
+  counts('jobtitle', 'left-handed widget engineer', 'Engineer')
+  counts('job', 'cvs store manager', 'Store manager')
+  counts('jobkids', '3rd grade math teacher', 'Teacher')
+  counts('flower', 'cherry petals', 'Cherry blossom')
+  counts('flower', 'Cherry Blossoms', 'Cherry blossom')
+  counts('flower', 'rose petals', 'Rose')
+  counts('tree', 'cherry blossom', 'Cherry tree')
+  counts('tree', 'oak leaves', 'Oak')
+  counts('zoo', 'baby siberian tiger', 'Tiger')
+  counts('pet', 'golden retriever puppy', 'Dog')
+  counts('farm', 'spotted dairy cow', 'Cow')
+  assert.equal(ask('flower')('flower petals').result, 'not_listed')
+  assert.equal(ask('jobtitle')('job').result, 'too_broad')
+  assert.equal(ask('zoo')('toy tiger').result, 'not_listed')
+  // spelling and feature questions still ask first
+  assert.ok(SUGGEST_VIA.has(ask('bstart')('polar bear').via))
+})
+
+test('every spelling in the bank still finds its own answer, and the rules name real questions', async () => {
+  const bank = await readBank()
+  for (const id of RULED) assert.ok(bank.some((p) => p.id === id), `kinds.js: no question "${id}"`)
+  for (const p of bank.filter((x) => RULED.includes(x.id))) {
+    const m = makeMatcher(spellingsOf(p).map((s) => ({ ...s, answerId: s.answer })), (p.broad ?? []).map(normalize), rulesFor(p.id))
+    for (const s of spellingsOf(p)) assert.equal(m(s.spelling).answerId, s.answer, `${p.id}: "${s.spelling}"`)
+  }
 })

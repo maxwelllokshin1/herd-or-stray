@@ -3,6 +3,7 @@
 // (see text.js). Guesses that aren't on the list are saved as misses
 // (npm run daily -- report) so new answers can be added by hand.
 import { pool } from '../db.js'
+import { rulesFor } from './kinds.js'
 import { makeMatcher } from './text.js'
 
 /**
@@ -14,5 +15,6 @@ export async function resolveGuess(promptId, input) {
   return makeMatcher(
     spellings.rows,
     broad.rows.map((r) => r.term),
+    rulesFor(promptId),
   )(input)
 }

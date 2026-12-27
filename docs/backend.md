@@ -62,6 +62,7 @@ Vite dev server ── proxies /api ──► Express API (:3000 in Docker, :300
 | [api/content/retired.txt](../api/content/retired.txt) | Prompts that are no longer asked: opinions, and ones almost anything could answer. Only factual ones are left (an answer can be looked up). Delete a line to bring one back. |
 | [api/content/blocked-words.txt](../api/content/blocked-words.txt) | Words that may never appear in a prompt or answer. |
 | [api/test/daily.test.js](../api/test/daily.test.js) | Unit tests (matcher, scoring, picker, content checks). |
+| [api/src/weather/weather.js](../api/src/weather/weather.js) | The weather at the Cliffs of Moher, from Open-Meteo, kept for 15 minutes and shared by everyone. Tested in `api/test/weather.test.js`. |
 | [web/src/daily/api.js](../web/src/daily/api.js) | The browser side: every API call, player ID, saved round. |
 | [compose.yaml](../compose.yaml) | The three containers and their settings. |
 
@@ -75,6 +76,7 @@ All are under `/api`. The player ID goes in the **`x-player-id` header**
 | Method & path | Body / query | Does |
 | --- | --- | --- |
 | `GET /api/health` | – | `{ok, db}`; checks the DB with `SELECT 1`. |
+| `GET /api/weather` | – | `{weather: {sky, amount, wind, kmh, temp}}`, or `{weather: null}` if it can't be had (the game shows a fair day). |
 | `GET /api/daily` | `?day=` (preview only) | Today's daily for this player: each question's state, and the result of any answered question. Never the answers. |
 | `POST /api/daily/start` | `{name}` | Creates the player's play for today, saves their name, and shuffles question order. |
 | `POST /api/daily/open` | `{position}` | Starts the timer for question 1–5 (`opened_at`) and returns the prompt text. |

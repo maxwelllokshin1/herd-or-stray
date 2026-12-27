@@ -119,10 +119,11 @@ export async function syncBank(client, bank) {
     const ids = new Map()
     if (answers.size) {
       // a new answer gets its starting count; an existing one keeps what plays added
+      // (unless the bank now starts it higher)
       const { rows } = await client.query(
         `INSERT INTO answers (prompt_id, name, count)
          SELECT $1, name, count FROM unnest($2::text[], $3::int[]) AS t(name, count)
-         ON CONFLICT (prompt_id, name) DO UPDATE SET source = 'bank'
+         ON CONFLICT (prompt_id, name) DO UPDATE SET source = 'bank', count = GREATEST(answers.count, EXCLUDED.count)
          RETURNING id, name`,
         [p.id, [...answers.keys()], [...answers.values()]],
       )
