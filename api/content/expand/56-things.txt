@@ -1,0 +1,866 @@
+# People, music, games, shows, books, brands, myths... (players' request, Dec 2026), hand-written.
+# A surname alone counts where only one person on the list has it.
+
+animatedmovie
+  A Boy Named Charlie Brown; A Charlie Brown Christmas; A Shaun the Sheep Movie; Alpha and Omega; Angry Birds =The Angry Birds Movie; Animal Farm; Anomalisa; Arthur Christmas
+  Balto; Bartok the Magnificent; Batman: Mask of the Phantasm; Beavis and Butt-Head Do America; Belle; Cats Don't Dance; Charlotte's Web; Dog Man
+  Elf Bowling; Escape from Planet Earth; Everyone's Hero; Felix the Cat; Flee; Flushed Away; Free Birds; From Up on Poppy Hill
+  Garfield; Ghost in the Shell; Gnomeo & Juliet; Gulliver's Travels; Happily N'Ever After; Hey Arnold! The Movie; Home; Hoodwinked!
+  How the Grinch Stole Christmas; Igor; Jetsons: The Movie; Jimmy Neutron: Boy Genius; Joseph: King of Dreams; Castle in the Sky =Laputa: Castle in the Sky; Leap!; Look Back
+  Mary and Max; Memoir of a Snail; Migration; Millennium Actress; Monster House; Monsters vs. Aliens; Mr. Peabody & Sherman; Mune
+  My Life as a Zucchini; My Little Pony: The Movie; Nausicaä of the Valley of the Wind; Next Gen; Norm of the North; Once Upon a Forest; Osmosis Jones; PAW Patrol: The Movie
+  Penguins of Madagascar; Perfect Blue; Planet 51; Playmobil: The Movie; Pokémon: The First Movie; Porco Rosso; Postman Pat; Recess
+  Rock-A-Doodle; Rover Dangerfield; Rugrats Movie =The Rugrats Movie; Sherlock Gnomes; Sinbad: Legend of the Seven Seas; Smurfs; Smurfs: The Lost Village; South Park: Bigger, Longer & Uncut
+  Spider-Man: Across the Spider-Verse; Spies in Disguise; SpongeBob SquarePants Movie =The SpongeBob SquarePants Movie; Stand by Me Doraemon; Suzume; Teen Titans Go! To the Movies; Teenage Mutant Ninja Turtles: Mutant Mayhem; Tekkonkinkreet
+  The Addams Family; The Adventures of Tintin; The Boy and the Beast; The Breadwinner; The Cat Returns; The Emoji Movie; The First Slam Dunk; The Garfield Movie
+  The Girl Who Leapt Through Time; The Grinch; The House; The Hunchback of Notre Dame; The Illusionist; The King and I; The Lego Batman Movie; The Little Prince
+  The Nut Job; The Pagemaster; The Pebble and the Penguin; The Phantom Tollbooth; The Pirates! Band of Misfits; The Sea Beast; The Snowman; The Star
+  The Tale of Despereaux; The Tale of the Princess Kaguya; The Thief and the Cobbler; The Transformers: The Movie; The Willoughbys; The Wild Thornberrys Movie; The Wind Rises; Tokyo Godfathers
+  Tom and Jerry: The Movie; Turbo; Ultraman: Rising; UglyDolls; Valiant; Waking Life; Wallace & Gromit: The Curse of the Were-Rabbit; Waltz with Bashir
+  We're Back! A Dinosaur's Story; Weathering with You; Wendell & Wild; When Marnie Was There; Whisper of the Heart; Wish Dragon; Wonder Park; Demon Slayer: Mugen Train
+  Dragon Ball Super: Broly; Jujutsu Kaisen 0; One Piece Film: Red; Cowboy Bebop: The Movie; Metropolis; Ninja Scroll; Vampire Hunter D; Summer Wars
+  Wolf Children; A Silent Voice; Mirai; Transformers One; Looney Tunes: Back in Action; Plankton: The Movie; Abominable; Ruby Gillman
+  Luck; Arctic Dogs; Astro Boy; TMNT; Space Chimps; Barnyard; The Ant Bully; Curious George
+  Clifford's Really Big Movie
+
+astronautfamous
+  Alfred Worden; Anousheh Ansari =Ansari; Barbara Morgan =Morgan; Butch Wilmore =Wilmore; Charles Bolden =Bolden; Pete Conrad =Charles Conrad =Conrad; Charles Duke; David Scott
+  Dennis Tito =Tito; Gene Cernan =Eugene Cernan =Cernan; James Irwin; Katy Perry =Perry; Leland Melvin =Melvin; Luca Parmitano =Parmitano; Matthias Maurer =Maurer; Mike Massimino =Massimino
+  Mike Mullane =Mullane; Nicole Stott =Stott; Oleg Kononenko =Kononenko; Ron McNair; Sunita Williams =Suni Williams =Williams; Terry Virts =Virts; Thomas Stafford; Vladimir Komarov =Komarov
+  Walter Cunningham =Cunningham; William Anders; Yusaku Maezawa =Maezawa; Jeff Bezos =Bezos; Kate Rubins =Rubins; Serena Auñón-Chancellor =Chancellor; Jeanette Epps =Epps; Jasmin Moghbeli =Moghbeli
+  Stephanie Wilson =Wilson; Joan Higginbotham =Higginbotham; Bonnie Dunbar =Dunbar; Anna Fisher =Fisher; Rhea Seddon =Seddon; Claudie Haigneré =Haignere; Ulrich Walter =Walter; Sigmund Jähn =Jahn
+  Wubbo Ockels =Ockels; Dick Gordon =Gordon; Joe Engle =Engle; Frank Rubio =Rubio; Don Pettit =Pettit; Nick Hague =Hague; Drew Feustel =Feustel; Chris Cassidy =Cassidy
+  Randy Bresnik =Bresnik; Jonny Kim =Kim; Chris Ferguson =Ferguson; Lisa Nowak =Nowak; Alan Shepard =Shepard; Andreas Mogensen =Mogensen; Chris Hadfield =Hadfield; Christa McAuliffe =Mcauliffe
+  Christina Koch =Koch; Deke Slayton =Slayton; Edgar Mitchell =Mitchell; Ellen Ochoa =Ochoa; Frank Borman =Borman; Franklin Chang-Diaz =Diaz; Fred Haise =Haise; Gherman Titov =Titov
+  Gordon Cooper =Cooper; Gus Grissom =Grissom; Guion Bluford =Bluford; Harrison Schmitt =Schmitt; Helen Sharman =Sharman; Jack Swigert =Swigert; Jeremy Hansen =Hansen; Jessica Meir =Meir
+  Jim Lovell =Lovell; John Glenn =Glenn; Jose Hernandez =Hernandez; Judith Resnik =Resnik; Julie Payette =Payette; Kalpana Chawla =Chawla; Kathryn Sullivan =Sullivan; Ken Mattingly =Mattingly
+  Liu Yang =Yang; Mae Jemison =Jemison; Marc Garneau =Garneau; Peggy Whitson =Whitson; Rakesh Sharma =Sharma; Reid Wiseman =Wiseman; Rick Husband =Husband; Roberta Bondar =Bondar
+  Rusty Schweickart =Schweickart; Sally Ride =Ride; Samantha Cristoforetti =Cristoforetti; Scott Carpenter =Carpenter; Sergei Krikalev =Krikalev; Story Musgrave =Musgrave; Stuart Roosa =Roosa; Svetlana Savitskaya =Savitskaya
+  Tim Peake =Peake; Thomas Pesquet =Pesquet; Valentina Tereshkova =Tereshkova; Valeri Polyakov =Polyakov; Victor Glover =Glover; Wally Schirra =Schirra; William Shatner =Shatner; Yang Liwei =Liwei
+  Jared Isaacman =Isaacman; Anne McClain =Mcclain; Shannon Lucid =Lucid; Ulf Merbold =Merbold; Alexander Gerst =Gerst; Wang Yaping =Yaping; Bruce McCandless =Mccandless; Laurel Clark =Clark
+  Ilan Ramon =Ramon; Bob Behnken =Behnken; Doug Hurley =Hurley; Koichi Wakata =Wakata; Chiaki Mukai =Mukai; David Saint-Jacques =Jacques; Michael Lopez-Alegria =Alegria; Ellison Onizuka =Onizuka
+  Dick Scobee =Scobee; Michael J. Smith =Smith; Gregory Jarvis =Jarvis; David Brown =Brown; Michael Anderson =Anderson; William McCool =Mccool; Jerry Linenger =Linenger; Ron Evans =Evans
+  Gennady Padalka =Padalka; Elena Kondakova =Kondakova; Wally Funk =Funk; Richard Branson =Branson
+
+author
+  Albert Camus =Camus; Aldous Huxley =Huxley; Amy Tan =Tan; Ann Patchett =Patchett; Anne Frank =Frank; Antoine de Saint-Exupéry =Exupery; Arthur C. Clarke =Clarke; Arthur Miller
+  Audre Lorde =Lorde; Ayn Rand =Rand; Barbara Kingsolver =Kingsolver; Brandon Sanderson =Sanderson; Brené Brown; Cassandra Clare =Clare; Miguel de Cervantes =Cervantes; Charles Bukowski =Bukowski
+  Chuck Palahniuk =Palahniuk; Colson Whitehead =Whitehead; D.H. Lawrence =Lawrence; Daniel Defoe =Defoe; Daphne du Maurier =Maurier; Dave Eggers =Eggers; David Baldacci =Baldacci; David Foster Wallace =Wallace
+  David Sedaris =Sedaris; Dean Koontz =Koontz; Delia Owens =Owens; Diana Gabaldon =Gabaldon; Don DeLillo =Delillo; Fyodor Dostoevsky =Dostoevsky; E.L. James; E.M. Forster =Forster
+  Edith Wharton =Wharton; Eli Wiesel =Wiesel; Emily Henry =Henry; Enid Blyton =Blyton; Eoin Colfer =Colfer; Eric Carle =Carle; Erin Morgenstern =Morgenstern; Flannery O'Connor =Oconnor
+  Fredrik Backman =Backman; Gary Paulsen =Paulsen; George Bernard Shaw =Shaw; Gillian Flynn =Flynn; Graham Greene =Greene; Gustave Flaubert =Flaubert; H.P. Lovecraft =Lovecraft; Hans Christian Andersen =Andersen
+  Harlan Coben =Coben; Henrik Ibsen =Ibsen; Henry David Thoreau =Thoreau; Henry James; Hermann Hesse =Hesse; Honoré de Balzac =Balzac; Hunter S. Thompson =Thompson; Ibram X. Kendi =Kendi
+  Italo Calvino =Calvino; Ivan Turgenev =Turgenev; J.D. Salinger =Salinger; J.M. Barrie =Barrie; Jack Kerouac =Kerouac; Jacqueline Woodson =Woodson; Janet Evanovich =Evanovich; Jean-Paul Sartre =Sartre
+  Jeff Kinney =Kinney; Jhumpa Lahiri =Lahiri; Joan Didion =Didion; Jodi Picoult =Picoult; John Irving =Irving; John le Carré =Carre; John Milton =Milton; John Updike =Updike
+  Jojo Moyes =Moyes; Jonathan Franzen =Franzen; Jonathan Swift =Swift; Joseph Conrad =Conrad; Joseph Heller =Heller; Joyce Carol Oates =Oates; Karin Slaughter =Slaughter; Ken Follett =Follett
+  Ken Kesey =Kesey; Kristin Hannah =Hannah; L.M. Montgomery =Montgomery; Langston Hughes =Hughes; Laura Ingalls Wilder =Wilder; Lee Child =Child; Lemony Snicket =Snicket; Leigh Bardugo =Bardugo
+  Liane Moriarty =Moriarty; Lois Lowry =Lowry; Lorraine Hansberry =Hansberry; Louis Sachar =Sachar; Louise Erdrich =Erdrich; Madeleine L'Engle =Lengle; Malcolm Gladwell =Gladwell; Marcel Proust =Proust
+  Margaret Mitchell =Mitchell; Marilynne Robinson =Robinson; Mary Higgins Clark =Clark; Mary Oliver =Oliver; Mary Pope Osborne =Osborne; Maurice Sendak =Sendak; Michael Connelly =Connelly; Michael Pollan =Pollan
+  Michelle Obama =Obama; Milan Kundera =Kundera; Nicholas Sparks =Sparks; Octavia Butler =Butler; Orson Scott Card =Card; Pablo Neruda =Neruda; Patricia Cornwell =Cornwell; Patricia Highsmith =Highsmith
+  Paula Hawkins =Hawkins; Paulo Coelho =Coelho; Percy Shelley; Philip Pullman =Pullman; Philip Roth; R.L. Stine =Stine; Ralph Waldo Emerson =Emerson; Raymond Chandler =Chandler
+  Rebecca Yarros =Yarros; Robert Jordan =Jordan; Robert Louis Stevenson =Stevenson; Robert Ludlum =Ludlum; Robin Hobb =Hobb; Rudyard Kipling =Kipling; Rupi Kaur =Kaur; S.E. Hinton =Hinton
+  Samuel Beckett =Beckett; Sandra Cisneros =Cisneros; Sarah J. Maas =Maas; Shirley Jackson =Jackson; Sidney Sheldon =Sheldon; Sinclair Lewis; Sophocles; Stephen Hawking =Hawking
+  Stieg Larsson =Larsson; Sue Grafton =Grafton; Sun Tzu =Tzu; Sylvia Plath =Plath; T.S. Eliot; Ta-Nehisi Coates =Coates; Tara Westover =Westover; Taylor Jenkins Reid =Reid
+  Tennessee Williams =Williams; Thomas Hardy =Hardy; Thomas Mann =Mann; Thomas Pynchon =Pynchon; Tom Wolfe =Wolfe; Truman Capote =Capote; Umberto Eco =Eco; Upton Sinclair =Sinclair
+  V.S. Naipaul =Naipaul; Veronica Roth; Virgil; Vladimir Nabokov =Nabokov; Voltaire; Walt Whitman =Whitman; William Blake =Blake; William Faulkner =Faulkner
+  William Golding =Golding; William Gibson =Gibson; William S. Burroughs =Burroughs; William Wordsworth =Wordsworth; Yann Martel =Martel; Yuval Noah Harari =Harari; Dav Pilkey =Pilkey; Mo Willems =Willems
+  Beverly Lewis; Ann M. Martin; Brian Jacques =Jacques; Christopher Paolini =Paolini; Freida McFadden =Mcfadden; Lisa Jewell =Jewell; Richard Osman =Osman; Holly Black
+  Jenny Han =Han; V.E. Schwab =Schwab; Pierce Brown; Andy Weir =Weir; Ernest Cline =Cline; Hugh Howey =Howey; Celeste Ng; Donna Tartt =Tartt
+  Madeline Miller; Anthony Doerr =Doerr; Jacqueline Wilson =Wilson; Gertrude Stein =Stein; Émile Zola =Zola; Guy de Maupassant =Maupassant; Charles Perrault =Perrault; Brothers Grimm =Grimm
+  Aesop; Astrid Lindgren =Lindgren; Tove Jansson =Jansson; Nikolai Gogol =Gogol; Alexander Pushkin =Pushkin; Bertolt Brecht =Brecht; Günter Grass =Grass; Erich Maria Remarque =Remarque
+  Dale Carnegie =Carnegie; Napoleon Hill =Hill; Agatha Christie =Christie; Alexandre Dumas =Dumas; Alice Walker =Walker; Anne Rice =Rice; Anton Chekhov =Chekhov; Arthur Conan Doyle =Doyle
+  Beatrix Potter =Potter; Beverly Cleary =Cleary; Bram Stoker =Stoker; Chinua Achebe =Achebe; Colleen Hoover =Hoover; Cormac McCarthy =Mccarthy; Danielle Steel =Steel; Douglas Adams =Adams
+  Dr. Seuss =Seuss; Emily Dickinson =Dickinson; Frank Herbert =Herbert; Franz Kafka =Kafka; Gabriel Garcia Marquez =Marquez; H.G. Wells =Wells; Harper Lee =Lee; Haruki Murakami =Murakami
+  Herman Melville =Melville; Ian Fleming =Fleming; Ian McEwan =Mcewan; Isaac Asimov =Asimov; Isabel Allende =Allende; Jack London =London; James Baldwin =Baldwin; James Joyce =Joyce
+  James Patterson =Patterson; Jane Austen =Austen; John Grisham =Grisham; Jorge Luis Borges =Borges; Judy Blume =Blume; Jules Verne =Verne; Kazuo Ishiguro =Ishiguro; Khaled Hosseini =Hosseini
+  Kurt Vonnegut =Vonnegut; L. Frank Baum =Baum; Lewis Carroll =Carroll; Louisa May Alcott =Alcott; Margaret Atwood =Atwood; Mark Twain =Twain; Maya Angelou =Angelou; Michael Crichton =Crichton
+  Nathaniel Hawthorne =Hawthorne; Neil Gaiman =Gaiman; Nora Roberts =Roberts; Oscar Wilde =Wilde; Philip K. Dick =Dick; Ralph Ellison =Ellison; Ray Bradbury =Bradbury; Rick Riordan =Riordan
+  Roald Dahl =Dahl; Sally Rooney =Rooney; Salman Rushdie =Rushdie; Shel Silverstein =Silverstein; Stephenie Meyer =Meyer; Suzanne Collins =Collins; Terry Pratchett =Pratchett; Tom Clancy =Clancy
+  Toni Morrison =Morrison; Ursula K. Le Guin =Guin; Victor Hugo =Hugo; Virginia Woolf =Woolf; Zadie Smith =Smith; Zora Neale Hurston =Hurston; Chimamanda Ngozi Adichie =Adichie; A.A. Milne =Milne
+
+band
+  Alabama Shakes; Alice in Chains; Arcade Fire; Audioslave; Avenged Sevenfold; Bad Company; Barenaked Ladies; Black Flag
+  Blondie; Blue Öyster Cult; Blur; Breaking Benjamin; Bush; Cage the Elephant; Cheap Trick; Counting Crows
+  Cream; Creed; Dave Matthews Band; Depeche Mode; Dire Straits; Disturbed; Dream Theater; Duran Duran
+  Electric Light Orchestra =ELO; Evanescence; Fall Out Boy; Florence and the Machine; Foreigner; Franz Ferdinand; Garbage; Ghost
+  Goo Goo Dolls; Grand Funk Railroad; Grateful Dead; Greta Van Fleet; Hall & Oates; Hole; Hootie & the Blowfish; Incubus
+  INXS; Jane's Addiction; Jefferson Airplane; Jethro Tull; Jimmy Eat World; Joy Division; Judas Priest; Kings of Leon
+  King Crimson; Korn; Limp Bizkit; Live; Maneskin; Maroon 5; Marilyn Manson; Matchbox Twenty
+  Megadeth; Misfits; Modest Mouse; Motley Crue; Motörhead; My Chemical Romance; New Order; Nickelback
+  Nine Inch Nails; No Doubt; OneRepublic; Panic! at the Disco; Pantera; Papa Roach; Paramore; Pixies
+  Poison; Primus; Queens of the Stone Age; Quiet Riot; R.e.m.; Rage Against the Machine; Rammstein; Rancid
+  REO Speedwagon; Roxette; Roxy Music; Santana; Scorpions; Sex Pistols; Shinedown; Simple Minds
+  Simple Plan; Skid Row; Skillet; Slayer; Slipknot; Smash Mouth; Social Distortion; Sonic Youth
+  Soundgarden; Steely Dan; Steppenwolf; Stone Temple Pilots; Sublime; Sum 41; Supertramp; Switchfoot
+  System of a Down; Talking Heads; Tears for Fears; Tenacious D; The Allman Brothers Band; The Animals; The B-52s; The Black Crowes
+  The Black Keys; The Byrds; The Cars; The Cranberries; The Cure; The Doobie Brothers; The Fray; The Guess Who
+  The Lumineers; The Monkees; The Moody Blues; The Offspring; The Pretenders; The Smashing Pumpkins; The Smiths; The Stone Roses
+  The Stooges; The Velvet Underground; The White Stripes; The Yardbirds; Thin Lizzy; Third Eye Blind; Thirty Seconds to Mars; Three Days Grace
+  Three Doors Down =3 Doors Down; Tool; Train; Twenty One Pilots; Twisted Sister; Vampire Weekend; Violent Femmes; Whitesnake
+  Wings; Yes; Yellowcard; Babymetal; Bring Me the Horizon; Dropkick Murphys; Flogging Molly; Emerson, Lake & Palmer
+  Faith No More; Gorillaz; Mumford & Sons; Of Monsters and Men; Sleep Token; Stray Cats; Bauhaus; Siouxsie and the Banshees
+  Television; Uriah Heep; Wilco; Pavement; Dinosaur Jr.; Interpol; Tame Impala; Turnstile
+
+blow
+  Alto saxophone; Dulcian; Ney; Quena; Shehnai; Suona; Tenor saxophone; Uilleann pipes
+  Basset horn; Bird whistle; Bombard; Dizi; Jug; Native American flute; Ophicleide; Soprano saxophone
+  Baritone saxophone; Vessel flute; Wagner tuba; Tenor horn; Alto flute; Bass flute; Piccolo trumpet; Pungi
+  Duck call
+
+boardgame
+  Cards Against Humanity; Cashflow; Catchphrase =Catch Phrase; Crokinole; Don't Wake Daddy; Dungeons & Dragons; Guesstures; Mah-jongg
+  Mansions of Madness; Monopoly Deal; Munchkin; Outburst; Parchís; Trouble =Pop-O-Matic Trouble; Scotland Yard; Simon
+  Star Wars Monopoly; Talisman; Terra Mystica; Tic-tac-toe; Wits & Wagers; 5 Second Rule; Acquire; Abalone
+  Cribbage; Cosmic Encounter; Dune; Fury of Dracula; Ghost Castle; Hex; Mice and Mystics; Quarto
+  Rook; Sagrada; Pass the Pigs; Perudo; Payday =Pay Day; Chicken Cha Cha Cha; Girl Talk; Topple
+  Tak; Coup; Buckaroo; Crocodile Dentist; Pop the Pig; Zingo; Ghost Blitz; Heat
+  Great Western Trail; Warhammer; War of the Ring; Royal Game of Ur; Fox and geese; Tripoley; Imperial Assault; Risk Legacy
+  Disney Villainous =Villainous; Horrified; Unstable Unicorns; What Do You Meme; Trekking the National Parks
+
+boat
+  Banana boat; Bowrider; Bumper boat; Cabin cruiser; Canal boat; Caravel; Coast guard cutter =Cutter; Corvette
+  Cruiser; Dory; Dreadnought; Dredger; Duck boat; Felucca; Fireboat; Flatboat
+  Flat-bottom boat; Galley; Glass-bottom boat; Gunboat; Hydroplane; Icebreaker; Inflatable; Jet boat
+  Jon boat; Keelboat; Ketch; Landing craft; Viking ship =Longship; Lobster boat; Man-of-war; Outrigger
+  Outrigger canoe; Paddle boat; Patrol boat; Pinnace; Powerboat; PT boat; Racing shell =Scull; Research vessel
+  Rescue boat; Riverboat; RHIB; Sculling boat; Shrimp boat; Sloop; Superyacht; Swan boat
+  Swift boat; Tall ship; Trimaran; U-boat; Umiak; Vaporetto; Viking longship; Wakeboard boat
+  Water taxi; Whaler; Yawl; Zodiac; Air raft; Bateau; Brig; Brigantine
+  Barque; Carrack; Cog; Currach; Dugout canoe; Drakkar; Express cruiser; Hospital ship
+  Knarr; Lugger; Laser; Lightship; Minesweeper; Moses boat; Optimist; Packet boat
+  Paddle wheeler; Pilothouse; Pirogue; Proa; Quffa; Reed boat; Runabout; Steamship
+  Tender; Tour boat; Troopship; Walkaround; Xebec; Zebec
+
+booksseries
+  39 Clues =The 39 Clues; A Court of Thorns and Roses =ACOTAR; Alex Rider; American Girl; Chaos Walking; Cherub; Children of Blood and Bone; Cirque du Freak
+  Cradle; Crazy Rich Asians; Crossfire; Dark Tower =The Dark Tower; Dragonriders of Pern; Dresden Files =The Dresden Files; Earthsea; Earth's Children
+  Eragon =The Inheritance Cycle; Fablehaven; Fear Street; Fifty Shades of Grey; Gossip Girl; Hercule Poirot; Horrible Histories; How to Train Your Dragon
+  Hyperion; I Am Number Four; I Survived; Inkheart; Jack Ryan; James Bond; Jason Bourne; Jurassic Park
+  Keeper of the Lost Cities; Left Behind; Legend; Lunar Chronicles =The Lunar Chronicles; Magic School Bus; Malazan Book of the Fallen; Maximum Ride; Millennium =The Girl with the Dragon Tattoo
+  Miss Peregrine's Home for Peculiar Children; Mistborn; Mortal Instruments =The Mortal Instruments; Murderbot; Pretty Little Liars; Ranger's Apprentice; Red Queen; Red Rising
+  Robert Langdon =The Da Vinci Code; Sandman; Septimus Heap; Shadow and Bone =Grishaverse; Sisterhood of the Traveling Pants; Sookie Stackhouse; Spiderwick Chronicles =The Spiderwick Chronicles; Stephanie Plum
+  Stormlight Archive =The Stormlight Archive; Sweet Valley High; Sword of Truth; Tarzan; The Bad Guys; The Black Company; The Borrowers; The Cat Who
+  The Dark Is Rising; The Empyrean =Fourth Wing; The First Law; The Folk of the Air; The Infernal Devices; The Kingkiller Chronicle; The Kissing Booth; The Legend of Drizzt
+  The Princess Diaries; The Raven Cycle; The Selection; The Summer I Turned Pretty; The Three-Body Problem; The Underland Chronicles; The Vampire Chronicles; The Vampire Diaries
+  Throne of Glass; To All the Boys I've Loved Before; Trials of Apollo; Heroes of Olympus; Kane Chronicles; Uglies; Vampire Academy; Warriors =Warrior Cats
+  Wayside School; Wool =Silo; Zodiac Academy; Noughts and Crosses; Famous Five; Secret Seven; Malory Towers; The Saxon Stories
+  No. 1 Ladies' Detective Agency; Thursday Murder Club
+
+carbrand
+  Austin-Healey; DeTomaso; Eagle; Geo; Hino; Iveco; KTM; Mack
+  Peterbilt; Pierce-Arrow; Saleen; Scout; Tatra; Wuling; Xiaomi; Cooper
+  Crosley; DS; Ineos; Kenworth; REO; Stutz; Reliant; Simca
+  Talbot; Auburn; Freightliner; ZAZ; Changan; FAW; SAIC; Dongfeng
+  JAC; Zotye; Isdera; Gumpert; W Motors; Zenvo
+
+cardgame
+  500 Rum; Blackjack =21; Bourré; Bullshit; Egyptian Ratscrew =Egyptian Rat Screw; Five card stud; Garbage =Trash; Gin
+  Go Boom; Hand and Foot; Hearthstone; High card; I Doubt It; Indian poker; Irish; James Bond
+  Kings; Let It Ride; Mafia; Magic: The Gathering =Magic; Mao; Monopoly Deal; Munchkin; Napoleon
+  Nerts; Pai gow poker; Pass the Trash; Pokémon; Rage; Red Dog; Ride the Bus; Scat
+  Screw Your Neighbor; Sequence; Sevens; Sixty-six; Slamwich; Snip Snap Snorem; Spot It; Spite and Malice
+  Taco Cat Goat Cheese Pizza; Top Trumps; Tri-peaks =Tripeaks; Twenty-One; Unstable Unicorns; Up and Down the River; Video poker; Wizard
+  Yaniv; Baloot; Bura; Conquian; Dou dizhu; Rat-a-Tat Cat; Sleeping Queens; Fluxx
+  Gwent; Flip 7; Lorcana; Bohnanza; Cuttle; Cassino; Chase the Ace; Chicago
+  Cinch; Faro; Forty-fives; Gops; Pusoy Dos; Tute; Tichu
+
+childrenbook
+  A Bad Case of Stripes; Paddington =A Bear Called Paddington; A Light in the Attic; A Wrinkle in Time; Alexander and the Terrible, Horrible, No Good, Very Bad Day; Angelina Ballerina; Animalia; Anne of Green Gables
+  Are You My Mother?; Are You There God? It's Me, Margaret; Arthur; Babar; Bad Kitty; Bark, George; Bear Snores On; Berenstain Bears =The Berenstain Bears
+  Blueberries for Sal; Brown Bear, Brown Bear, What Do You See?; Bunnicula; Bud, Not Buddy; Because of Winn-Dixie; Caps for Sale; Captain Underpants; Chrysanthemum
+  Cloudy with a Chance of Meatballs; Coraline; Danny the Champion of the World; Dear Zoo; Diary of a Wimpy Kid; Diary of a Worm; Dog Man; Dragons Love Tacos
+  Each Peach Pear Plum; Elephant and Piggie; Eloise; Fancy Nancy; Flat Stanley; Fox in Socks; Freckle Juice; Freight Train
+  Frog and Toad =Frog and Toad Are Friends; Froggy Gets Dressed; Fudge; George's Marvellous Medicine; Geronimo Stilton; Giraffes Can't Dance; Go, Dog. Go!; Good Night, Gorilla
+  Goosebumps; Grandpa Green; Hairy Maclary; Harriet the Spy; Harry Potter; Harry the Dirty Dog; Heidi; Henry and Mudge
+  Hop on Pop; Horton Hatches the Egg; How the Grinch Stole Christmas!; I Spy; I Want My Hat Back; If You Give a Moose a Muffin; If You Give a Pig a Pancake; Ira Sleeps Over
+  Island of the Blue Dolphins; Junie B. Jones; Knuffle Bunny; Lilly's Purple Plastic Purse; Little Bear; Little Blue Truck; Little House on the Prairie; Magic Tree House
+  Mike Mulligan and His Steam Shovel; Millions of Cats; Miss Nelson Is Missing!; Miss Rumphius; Mr. Men; Mr. Popper's Penguins; Mrs. Piggle-Wiggle; My Father's Dragon
+  Nate the Great; No, David!; Number the Stars; Olivia; On Beyond Zebra; One Fish, Two Fish, Red Fish, Blue Fish; Owl Babies; Owl Moon
+  Pat the Bunny; Peter Pan; Percy Jackson; Pinkalicious; Pippi Longstocking; Press Here; Ramona Quimby; Ramona the Pest
+  Redwall; Richard Scarry's Busy, Busy Town; Room on the Broom; Rosie Revere, Engineer; Rosie's Walk; Sarah, Plain and Tall; Shiloh; Skippyjon Jones
+  Splat the Cat; Stick Man; Stone Soup; Superfudge; Swimmy; Sylvester and the Magic Pebble; Tales of a Fourth Grade Nothing; The Adventures of Tintin =Tintin
+  The Baby-Sitters Club; The Bad Guys; The Book with No Pictures; The Borrowers; The Boxcar Children; The Boy Who Harnessed the Wind; The Butter Battle Book; The Chronicles of Narnia
+  The Cricket in Times Square; The Day the Crayons Quit; The Day the Crayons Came Home; The Giver; The Going to Bed Book; The Hobbit; The Very Hungry Caterpillar =The Hungry Caterpillar; The Indian in the Cupboard
+  The Jolly Postman; The Lion, the Witch and the Wardrobe; The Little House; The Little Prince; The Magic School Bus; The Mitten; The Monster at the End of This Book; The Napping House
+  The Phantom Tollbooth; The Poky Little Puppy; The Runaway Bunny; The Secret Garden; The Sneetches; The Snowman; The Spiderwick Chronicles; The Stinky Cheese Man
+  The Story of Ferdinand; Peter Rabbit =The Tale of Peter Rabbit; The Tiger Who Came to Tea; The Trumpet of the Swan; The True Story of the Three Little Pigs; The Twits; The Very Busy Spider; The Very Quiet Cricket
+  The Wheels on the Bus; The Wind in the Willows; The Witches; The Wonderful Wizard of Oz; There Was an Old Lady Who Swallowed a Fly; Thomas the Tank Engine; Tikki Tikki Tembo; Tuck Everlasting
+  Uglies; We're Going on a Bear Hunt; Where the Red Fern Grows; Where the Sidewalk Ends; Where's Spot?; Where's Waldo =Where's Wally?; Zen Shorts; Fantastic Mr. Fox
+  Horrid Henry; Esio Trot
+
+civilization
+  Anatolian; Ancient India; Assyria; Babylon; Carthage; Catalhoyuk; Chimu; Cretan
+  Cycladic; Dilmun; Edomite; Elam; Ghana; Hohokam; Huari =Wari; Ionian
+  Lydia; Macedonia; Mitanni; Mixtec; Nok; Nubia; Ottoman; Parthia
+  Persia; Phoenicia; Phrygia; Punt; Silla; Sparta; Sumer; Trojan =Troy
+  Ur; Vedic; Xia Dynasty; Yangtze; Yellow River; Zulu; Athens; Han Dynasty
+  Qin Dynasty; Ainu; Muisca; Paracas; Mogollon; Saba =Sheba; Moab; Aram
+  Colchis; Dacia; Cucuteni; Vinca; Maurya; Pagan; Gojoseon; Longshan
+  Swahili; Benin; Oxus; Totonac; Huastec; Anglo-Saxon; Germanic; Visigoth
+  Frank
+
+classicbook
+  A Christmas Carol; A Clockwork Orange; A Farewell to Arms; A Little Princess; A Passage to India; A Portrait of the Artist as a Young Man; A Room with a View; A Separate Peace
+  A Tree Grows in Brooklyn; Absalom, Absalom!; Adventures of Huckleberry Finn =Huck Finn; Alice in Wonderland =Alice's Adventures in Wonderland; All Quiet on the Western Front; An American Tragedy; And Then There Were None; Anne of Green Gables
+  Around the World in Eighty Days; As I Lay Dying; Atlas Shrugged; Barchester Towers; Black Beauty; Bleak House; Breakfast at Tiffany's; Brideshead Revisited
+  Buddenbrooks; Candide; Charlotte's Web; Clarissa; Cranford; Daniel Deronda; David Copperfield; Dead Souls
+  Death on the Nile; Demian; Doctor Zhivago; Dr. Jekyll and Mr. Hyde =Jekyll and Hyde; Dubliners; Dune; East of Eden; Ethan Frome
+  Far from the Madding Crowd; Fathers and Sons; Finnegans Wake; For Whom the Bell Tolls; Franny and Zooey; Go Tell It on the Mountain; Gone with the Wind; Hard Times
+  Heidi; Howards End; I, Claudius; In Cold Blood; In Search of Lost Time; Invisible Man; Ivanhoe; Journey to the Center of the Earth
+  Jude the Obscure; Kidnapped; Kim; Lady Chatterley's Lover; Little Dorrit; Little House on the Prairie; Little Men; Lolita
+  Lord Jim; Lost Horizon; Love in the Time of Cholera; Mansfield Park; Moll Flanders; Mrs. Dalloway; Murder on the Orient Express; My Ántonia
+  Native Son; Nicholas Nickleby; Nineteen Eighty-Four; North and South; Northanger Abbey; Nostromo; Notes from Underground; On the Road
+  One Flew Over the Cuckoo's Nest; Our Mutual Friend; Pale Fire; Pamela; Persuasion; Peter Pan; Pinocchio; Robin Hood
+  Schindler's Ark; She; Siddhartha; Silas Marner; Sister Carrie; Sons and Lovers; Steppenwolf; Swann's Way
+  Tender Is the Night; Tess of the d'Urbervilles; Tom Sawyer =The Adventures of Tom Sawyer; The Age of Innocence; The Awakening; The Bell Jar; The Big Sleep; The Brothers Karamazov
+  The Canterbury Tales; The Castle; The Chronicles of Narnia; The Color Purple; The Day of the Triffids; The Fall; The Fountainhead; The Godfather
+  The Good Earth; The Heart Is a Lonely Hunter; The Hound of the Baskervilles; The House of Mirth; The House of the Seven Gables; The Hunchback of Notre-Dame; The Idiot; The Island of Doctor Moreau
+  The Joy Luck Club; The Jungle; The Jungle Book; The Last of the Mohicans; The Legend of Sleepy Hollow; The Leopard; The Lion, the Witch and the Wardrobe; The Little Prince
+  The Lord of the Rings; The Magic Mountain; The Maltese Falcon; The Man in the Iron Mask; The Martian Chronicles; The Master and Margarita; The Mayor of Casterbridge; The Metamorphosis
+  The Mill on the Floss; The Moonstone; The Once and Future King; The Painted Veil; The Phantom of the Opera; The Pilgrim's Progress; The Pickwick Papers; The Plague
+  The Portrait of a Lady; The Prince; The Prince and the Pauper; The Railway Children; The Red and the Black; The Red Badge of Courage; The Remains of the Day; The Scarlet Pimpernel
+  The Secret Agent; The Secret Garden; The Sorrows of Young Werther; The Sound and the Fury; The Stranger; The Tenant of Wildfell Hall; The Thirty-Nine Steps; The Three Musketeers
+  The Time Machine; The Trial; The Turn of the Screw; The War of the Worlds; The Wind in the Willows; The Woman in White; The Wonderful Wizard of Oz =The Wizard of Oz; Their Eyes Were Watching God
+  Things Fall Apart; To the Lighthouse; Tom Jones; Tristram Shandy; Tropic of Cancer; Twenty Thousand Leagues Under the Sea; Ulysses; Uncle Tom's Cabin
+  Under the Volcano; Vanity Fair; Villette; Walden; Watership Down; We; White Fang; Wide Sargasso Sea
+  Winnie-the-Pooh; Women in Love; Zorba the Greek
+
+classicmovie
+  A Fistful of Dollars; A Hard Day's Night; A Place in the Sun; A Star Is Born; A Streetcar Named Desire; A Trip to the Moon; African Queen =The African Queen; Alice in Wonderland
+  All About Eve; All Quiet on the Western Front; All the President's Men; American Graffiti; An Affair to Remember; An American in Paris; Animal House; Around the World in 80 Days
+  Arsenic and Old Lace; Barry Lyndon; Battleship Potemkin; Bicycle Thieves; Birth of a Nation; Blazing Saddles; Breathless; Bride of Frankenstein
+  Bridge on the River Kwai =The Bridge on the River Kwai; Bringing Up Baby; Bullitt; Cabaret; Carrie; Cat on a Hot Tin Roof; Charade; Chitty Chitty Bang Bang
+  City Lights; Cleopatra; Cool Hand Luke; Dawn of the Dead; Death Wish; Deliverance; Dial M for Murder; Dirty Harry
+  Doctor Zhivago; Dog Day Afternoon; Double Indemnity; Dr. No; Duck Soup; East of Eden; Easy Rider; Enter the Dragon
+  Escape from Alcatraz; Fantasia; Fiddler on the Roof; Forbidden Planet; From Here to Eternity; From Russia with Love; Funny Girl; Gaslight
+  Giant; Godzilla; Goldfinger; Guess Who's Coming to Dinner; Guys and Dolls; Harold and Maude; Harvey; Hello, Dolly!
+  High Noon; His Girl Friday; House of Wax; How to Marry a Millionaire; In the Heat of the Night; Invasion of the Body Snatchers; It Happened One Night; Jesus Christ Superstar
+  Kramer vs. Kramer; La Dolce Vita; Lady and the Tramp; Laura; Life of Brian; Little Women; Logan's Run; Love Story
+  Lolita; Mad Max; Marnie; Mean Streets; Meet Me in St. Louis; Metropolis; Midnight Cowboy; Miracle on 34th Street
+  Modern Times; Monty Python and the Holy Grail; Mr. Smith Goes to Washington; Mutiny on the Bounty; Network; Night of the Living Dead; Nosferatu; Notorious
+  Oklahoma!; Old Yeller; Oliver!; On the Waterfront; Once Upon a Time in the West; One Flew Over the Cuckoo's Nest; One Hundred and One Dalmatians =101 Dalmatians; Papillon
+  Patton; Paths of Glory; Pinocchio; Rebecca; Rio Bravo; Robin Hood; Roman Holiday; Rope
+  Rosemary's Baby; Sabrina; Saturday Night Fever; Seven Brides for Seven Brothers; Seven Samurai; Serpico; Shaft; Shane
+  Sleeping Beauty; Smokey and the Bandit; Snow White and the Seven Dwarfs; Soylent Green; Spartacus; Stagecoach; Star Trek: The Motion Picture; Sunset Boulevard
+  Suspiria; Swiss Family Robinson; The 39 Steps; The Apartment; The Aristocats; The Bad News Bears; The Big Sleep; The Blob
+  The Conversation; The Day the Earth Stood Still; The Deer Hunter; The Dirty Dozen; The Fly; The French Connection; The Godfather Part II; The General
+  The Gold Rush; The Good, the Bad and the Ugly; The Grapes of Wrath; The Great Dictator; The Guns of Navarone; The Hustler; The Invisible Man; The Jazz Singer
+  The Jerk; The Jungle Book; The King and I; The Kid; The Longest Day; The Lady Vanishes; The Magnificent Seven; The Maltese Falcon
+  The Man Who Knew Too Much; The Manchurian Candidate; The Mummy; The Music Man; The Muppet Movie; The Odd Couple; The Omen; The Parent Trap
+  The Philadelphia Story; The Pink Panther; The Producers; The Quiet Man; The Red Shoes; The Rocky Horror Picture Show; The Searchers; The Seven Year Itch
+  The Seventh Seal; The Sword in the Stone; The Texas Chain Saw Massacre; The Third Man; The Towering Inferno; The Treasure of the Sierra Madre; The War of the Worlds; The Warriors
+  The Wicker Man; The Wild One; Three Days of the Condor; To Catch a Thief; To Have and Have Not; To Kill a Mockingbird; Tokyo Story; Top Hat
+  Touch of Evil; True Grit; What Ever Happened to Baby Jane?; White Christmas; Who's Afraid of Virginia Woolf?; Willy Wonka & the Chocolate Factory; Wuthering Heights; Yankee Doodle Dandy
+  Yojimbo; Young Frankenstein; You Only Live Twice; Zulu
+
+clothingbrand
+  Aerie; Allbirds; American Apparel; Ann Taylor; Balmain; Bape =A Bathing Ape; Ben Sherman; Billabong
+  Birkenstock; Brooks Brothers; Burlington; C&A; Carter's; Chico's; Christian Louboutin; Comme des Garçons
+  Cotton On; Crocs; DKNY; Dockers; Ecko; Eddie Bauer; Esprit; Everlane
+  Fashion Nova; Fossil; French Connection; Fruit of the Loom; Gymboree; Helly Hansen; Hurley; Izod
+  J.Jill; JanSport; Juicy Couture; Justice; Kate Spade; Kenneth Cole; L.L.Bean; Lands' End
+  Lane Bryant; LOFT; Lucky Brand; Marc Jacobs; Marks & Spencer; Mossimo; Napapijri; Nautica
+  New Era; Next; Oakley; OshKosh B'gosh; Pacsun =Pacific Sunwear; Pendleton; Penguin; Perry Ellis
+  Quiksilver; REI; Rip Curl; River Island; Rocawear; Roots; Roxy; Russell Athletic
+  Sean John; Skechers; Skims; Southern Tide; Spanx; Speedo; Superdry; Talbots
+  Timberland; Tom Ford; Tommy Bahama; Tory Burch; Uggs; Vera Bradley; Victoria's Secret; Vince
+  Vineyard Vines; Volcom; White House Black Market; Yeezy; Savage X Fenty; Buckle; Bonobos; Cavender's
+  Duluth Trading Co.; FUBU; Marmot; Mountain Hardwear; Jockey; Joe Boxer; Lilly Pulitzer; Mitchell & Ness
+  Massimo Dutti; Stradivarius; Benetton; Bebe; Bogner; Tapout; Affliction; JNCO
+  Torrid; Wet Seal; Charlotte Russe; Delia's; Vuori; Alo; Cider; Cuts
+  On; Hoka; Dr. Martens
+
+composer
+  Copland =Aaron Copland; Berg =Alban Berg; Borodin =Alexander Borodin; Alexander Scriabin =Scriabin; Andrew Lloyd Webber =Webber; Anton Bruckner =Bruckner; Dvorak =Antonín Dvořák; Salieri =Antonio Salieri
+  Vivaldi =Antonio Vivaldi; Corelli =Arcangelo Corelli; Aram Khachaturian =Khachaturian; Schoenberg =Arnold Schoenberg; Arthur Sullivan =Sullivan; Bartok =Béla Bartók; Britten =Benjamin Britten; Camille Saint-Saëns
+  Carl Orff =Orff; Carl Philipp Emanuel Bach; Franck =César Franck; Gounod =Charles Gounod; Ives =Charles Ives; Gluck =Christoph Willibald Gluck; Debussy =Claude Debussy; Monteverdi =Claudio Monteverdi
+  Danny Elfman =Elfman; Shostakovich =Dmitri Shostakovich; Scarlatti =Domenico Scarlatti; Duke Ellington =Ellington; Grieg =Edvard Grieg; Elgar =Edward Elgar; Emmanuel Chabrier =Chabrier; Engelbert Humperdinck =Humperdinck
+  Satie =Erik Satie; Felix Mendelssohn; Florence Price =Price; Franz Lehár =Lehar; Liszt =Franz Liszt; Schubert =Franz Schubert; Chopin =Frédéric Chopin; Faure =Gabriel Fauré
+  Gaetano Donizetti =Donizetti; Handel =George Frideric Handel; Gershwin =George Gershwin; Bizet =Georges Bizet; Puccini =Giacomo Puccini; Gian Carlo Menotti =Menotti; Rossini =Gioachino Rossini; Palestrina =Giovanni Pierluigi da Palestrina
+  Verdi =Giuseppe Verdi; Holst =Gustav Holst; Mahler =Gustav Mahler; György Ligeti =Ligeti; Berlioz =Hector Berlioz; Heitor Villa-Lobos; Purcell =Henry Purcell; Stravinsky =Igor Stravinsky
+  Irving Berlin =Berlin; Isaac Albéniz =Albeniz; Offenbach =Jacques Offenbach; Sibelius =Jean Sibelius; Lully =Jean-Baptiste Lully; Rameau =Jean-Philippe Rameau; Pachelbel =Johann Pachelbel; Johann Sebastian Bach
+  Brahms =Johannes Brahms; John Cage =Cage; John Dowland =Dowland; Sousa =John Philip Sousa; John Rutter =Rutter; John Tavener =Tavener; Haydn =Joseph Haydn; Jules Massenet =Massenet
+  Karlheinz Stockhausen =Stockhausen; Kurt Weill =Weill; Bernstein =Leonard Bernstein; Janacek =Leoš Janáček; Ludovico Einaudi =Einaudi; Beethoven =Ludwig van Beethoven; Boccherini =Luigi Boccherini; Luigi Cherubini =Cherubini
+  Manuel de Falla =Falla; Ravel =Maurice Ravel; Max Bruch =Bruch; Max Richter =Richter; Mikhail Glinka =Glinka; Mussorgsky =Modest Mussorgsky; Muzio Clementi =Clementi; Paganini =Niccolò Paganini
+  Nikolai Rimsky-Korsakov; Messiaen =Olivier Messiaen; Respighi =Ottorino Respighi; Paul Dukas =Dukas; Paul Hindemith =Hindemith; Pietro Mascagni =Mascagni; Tchaikovsky =Pyotr Ilyich Tchaikovsky; Ralph Vaughan Williams
+  Wagner =Richard Wagner; Robert Schumann; Ruggero Leoncavallo =Leoncavallo; Barber =Samuel Barber; Samuel Coleridge-Taylor =Taylor; Prokofiev =Sergei Prokofiev; Rachmaninoff =Sergei Rachmaninoff; Stephen Foster =Foster
+  Stephen Sondheim =Sondheim; Reich =Steve Reich; Albinoni =Tomaso Albinoni; Terry Riley =Riley; Thomas Tallis =Tallis; Vincenzo Bellini =Bellini; William Byrd =Byrd; William Walton =Walton
+  Mozart =Wolfgang Amadeus Mozart; Kodaly =Zoltán Kodály; Webern =Anton Webern; Arthur Honegger =Honegger; Smetana =Bedřich Smetana; Carl Czerny =Czerny; Carl Maria von Weber =Weber; Carl Nielsen =Nielsen
+  Chaminade =Cécile Chaminade; Cole Porter =Porter; Darius Milhaud =Milhaud; Edgard Varèse =Varese; Enrique Granados =Granados; Eric Whitacre =Whitacre; Francis Poulenc =Poulenc; Telemann =Georg Philipp Telemann
+  Gregorio Allegri =Allegri; Guillaume de Machaut =Machaut; Howard Shore =Shore; Hugo Wolf =Wolf; James Horner =Horner; Joaquín Rodrigo =Rodrigo; John Field =Field; Josquin des Prez =Prez
+  Karl Jenkins =Jenkins; Krzysztof Penderecki =Penderecki; Léo Delibes =Delibes; Giovanni Battista Pergolesi =Pergolesi; Giacomo Meyerbeer =Meyerbeer; Bernard Herrmann =Herrmann; Joe Hisaishi =Hisaishi; Johann Christian Bach
+  Tan Dun =Dun; Toru Takemitsu =Takemitsu; Michael Nyman =Nyman; Morton Feldman =Feldman; Arvo Part =Part; Ennio Morricone =Morricone; Hans Zimmer =Zimmer; John Adams =Adams
+
+constellation
+
+currency
+  Austral; Cryptocurrency; Dobra; Dogecoin; Australian dollar; Canadian dollar; New Zealand dollar; Hong Kong dollar
+  Singapore dollar; Taiwan dollar; French franc; CFA franc; Gulden; Danish krone; Swedish krona; Norwegian krone
+  Lek; Turkish lira; Italian lira; Livre; Metical; Mexican peso; Philippine peso; Argentine peso
+  Colombian peso; Pound =British pound; Egyptian pound; Yuan =RMB; Indian rupee; Kenyan shilling; Sucre; Tether
+  Thaler; Tögrög; Złoty; Aureus; Bahamian dollar; Barbadian dollar; Jamaican dollar; Belarusian ruble
+  Groat; Guinea; Half crown; Inti; Sen; Sesterce; Solidus; Wampum
+  Zaire; Cowrie shells; Karbovanets; Reichsmark; Continental; Confederate dollar; Lepton
+
+dance
+  Bunny hop; Clog; Contra; Country line dance; Cossack; Folklorico; Freestyle; Headbanging
+  House; Interpretive; Irish dance =Irish step; Jig; Juba; Kathakali; Lap dance; Maypole
+  Pogo; Popping and locking; Shimmy; Soca; Step; Street; Thriller; Turkey trot
+  Turfing; Twist; Watusi; YMCA; Bourrée; Cakewalk; Carioca; Csárdás
+  Farandole; Funky chicken; Galliard; Gumboot; Habanera; Jarabe tapatío =Mexican hat dance; Ländler; Lavani
+  Manipuri; Pavane; Peabody; Rueda; Sardana; Schuhplattler; Sock hop; Strathspey
+  Sun dance; Rain dance; Troika; Zapateado; Tinikling; Kecak; Eskista; Adumu
+
+egyptgod
+  Amun =Amon; Amunet; Anhur; Anput; Bastet =Bast; Bat; Bennu; Buto
+  Duamutef; Hatmehit; Heket; Heqet; Imsety; Iusaaset; Kherty; Mandulis
+  Mehet-Weret; Meskhenet; Mnevis; Nefertem; Nehebkau; Qebehsenuef; Qebui; Reshef
+  Satet =Satis; Serqet =Serket; Serapis; Shed; Shesmu; Sokar; Tutu; Wadj-wer
+  Werethekau; Four sons of Horus; Ennead; Ash; Banebdjedet; Bakha; Hesat; Hemen
+  Ihy; Kebechet; Maahes; Nebethetepet; Nemty; Tayt; Weneg; Yam
+
+empire
+  Aksumite Empire =Aksum; Almohad; Almoravid; Austrian Empire; Belgian colonial empire; Brazilian Empire; Bulgarian Empire; Central African Empire
+  Danish Empire; Gallic Empire; Greek Empire; Habsburg Empire; Hunnic Empire =Huns; Italian Empire; Khwarazmian Empire; Korean Empire
+  Kushan Empire; Latin Empire; Maratha Empire; Maurya Empire =Mauryan Empire; Median Empire; Mexican Empire; Neo-Assyrian Empire; Neo-Babylonian Empire
+  Oman Empire; Oyo Empire; Prussian Empire; Ptolemaic; Rashidun Caliphate; Eastern Roman Empire; Western Roman Empire; Sasanian Empire =Sassanid Empire
+  Scythian; Serbian Empire; Sikh Empire; Song Dynasty; Sokoto Caliphate; Sui Dynasty; Tibetan Empire; Toltec Empire
+  Tongan Empire; Trebizond; Uyghur; Venetian Empire; Zhou Dynasty; Wari Empire; Xiongnu; Gokturk
+  Avar; Athenian Empire; Spartan; Elamite; Ur; Nubian; Kush; Ayyubid
+  Mamluk; Durrani Empire; Delhi Sultanate; Afsharid; Norse =North Sea Empire; American Empire; Lithuanian; Polish-Lithuanian Commonwealth
+  Great Seljuk; Rozvi; Lunda; Luba; Kongo; Comanche; Tarascan
+
+explorer
+  Alexander Mackenzie =Mackenzie; Buzz Aldrin =Aldrin; Ferdinand von Wrangel =Wrangel; Francisco Vázquez de Coronado; George Mallory =Mallory; George Vancouver =Vancouver; Giovanni da Verrazzano =Verrazzano; Jacques Marquette =Marquette
+  James Cameron =Cameron; Jedediah Smith; John Muir =Muir; John Smith; John Wesley Powell =Powell; Juan Ponce de León; Juan Rodríguez Cabrillo =Cabrillo; La Salle =Salle
+  Louis Jolliet =Jolliet; Martin Frobisher =Frobisher; Meriwether Lewis; Nellie Bly =Bly; Pedro Álvares Cabral; Percy Fawcett; Ranulph Fiennes =Fiennes; Richard Byrd =Byrd
+  Richard Francis Burton; Sebastian Cabot; Simon Fraser =Fraser; Sir Walter Raleigh; Vasco Núñez de Balboa =Balboa; William Baffin =Baffin; William Clark; William Dampier =Dampier
+  Willem Barentsz =Barentsz; Bear Grylls =Grylls; Steve Irwin =Irwin; Percy Harrison Fawcett; Diogo Cão =Cao; Douglas Mawson =Mawson; Hiram Bingham =Bingham; John Hanning Speke
+  Alexandra David-Néel =Neel; Junípero Serra =Serra; Pánfilo de Narváez =Narvaez; Álvar Núñez Cabeza de Vaca =Vaca; Prince Henry the Navigator; Pierre-Esprit Radisson =Radisson; Marie Peary; Sylvia Earle =Earle
+  Robert O'Hara Burke =Burke; Louis Antoine de Bougainville =Bougainville; Jean-François de La Pérouse =Perouse; Zhang Qian =Qian; Afanasy Nikitin =Nikitin; Ada Blackjack =Blackjack; Reid Wiseman =Wiseman; Abel Tasman =Tasman
+  Alexander von Humboldt =Humboldt; Amelia Earhart =Earhart; Amerigo Vespucci =Vespucci; Bartolomeu Dias =Dias; James Cook =Cook; Charles Darwin =Darwin; Daniel Boone =Boone; Davy Crockett =Crockett
+  David Livingstone =Livingstone; Edmund Hillary =Hillary; Ernest Shackleton =Shackleton; Francisco Pizarro =Pizarro; Freya Stark =Stark; Fridtjof Nansen =Nansen; Gertrude Bell =Bell; Henry Hudson =Hudson
+  Hernando de Soto =Soto; Ibn Battuta =Battuta; Jacques Cartier =Cartier; Jacques Cousteau =Cousteau; John Franklin =Franklin; Kit Carson =Carson; Leif Erikson =Erikson; Marco Polo =Polo
+  Matthew Henson =Henson; Mungo Park =Park; Neil Armstrong =Armstrong; Roald Amundsen =Amundsen; Robert Ballard =Ballard; Robert Falcon Scott =Scott; Samuel de Champlain =Champlain; Tenzing Norgay =Norgay
+  Thor Heyerdahl =Heyerdahl; Vasco da Gama =Gama; Vitus Bering =Bering; Yuri Gagarin =Gagarin; Zebulon Pike =Pike; Jeanne Baret =Baret; Juan Sebastian Elcano =Elcano; John Fremont =Fremont
+  Charles Lindbergh =Lindbergh; Ida Pfeiffer =Pfeiffer; James Clark Ross =Ross
+
+fabric
+  Buckram; Challis; Chino; Crinoline; Dotted Swiss; Double knit; Duck; Faille
+  Foulard; Gossamer; Grosgrain; Horsehair; Khaki; Latex; Leatherette; Lurex
+  Mackinaw; Moire; Net; Oxford; Paisley; Piqué; Polypropylene; Quilt
+  Sackcloth; Ticking; Tricot; Ultrasuede; Worsted; Baize; Barkcloth; Bombazine
+  Cretonne; Fustian; Kitenge; Nankeen; Oilskin; Osnaburg; Peau de soie; Ponte
+  Samite; Tarlatan; Tyvek; Zibeline; Cowhide; Mulberry silk; Supima; Dri-FIT
+  Polyurethane; Tarp
+
+gameshowtv
+  Beat Bobby Flay; Beat Shazam; Beat the Clock; Blankety Blank; Blind Date; Catch 21; Child Support; Don't Forget the Lyrics!
+  Downfall; Eggheads; Family Feud =Family Fortunes; Family Game Night; Figure It Out; Finders Keepers; Floor is Lava; Friend or Foe?
+  Funhouse =Fun House; American Gladiators =Gladiators; Global Guts =Guts; Greed; High Rollers; Hole in the Wall; Hollywood Game Night; House of Games
+  I'm a Celebrity; Idiotest; It's a Knockout; Jackpot; Joker's Wild =The Joker's Wild; Lego Masters; Love Connection; Million Dollar Password
+  Million Dollar Money Drop; American Ninja Warrior =Ninja Warrior; Only Connect; Oh Sit!; Pyramid =The $10,000 Pyramid; Richard Osman's House of Games; Sale of the Century; Shop 'til You Drop
+  Silent Library; Singled Out; Singo; Street Smarts; Strike It Rich; Studs; Taboo; Tattletales
+  The $64,000 Question; The 1% Club; The Cube; The Gong Show; The Krypton Factor; The Mole; The Moment of Truth; The Singing Bee
+  The Traitors; The Wheel; Think Tank; Tic-Tac-Dough; To Tell the Truth; Truth or Consequences; Trivial Pursuit; Twenty One
+  What's My Line?; Where in the World Is Carmen Sandiego?; Whammy!; Whew!; Win, Lose or Draw; Winning Lines; Would I Lie to You?; You Bet Your Life
+  Snap Decision; America Says; Common Knowledge; Cutthroat Kitchen; Guy's Grocery Games; Remote Control; Raid the Cage; Generation Gap
+  Baggage; People Puzzler; Mastermind =Master Minds; Tug of Words; Blackout; Bumper Stumpers; Definition
+
+gem
+  Amazonite; Ametrine; Azurite; Blue topaz; Calcite; Cat's eye; Celestite; Chrysocolla
+  Danburite; Goldstone; Herkimer diamond; Hiddenite; Howlite; Jet; Moldavite; Mother of pearl
+  Rutilated quartz; Sardonyx; Selenite; Serpentine; Sphalerite; Swarovski crystal; Unakite; Variscite
+  Watermelon tourmaline; Zoisite; Black diamond; Blue diamond; Pink diamond; Rhodolite; Spessartine; Almandine
+  Pyrope; Demantoid; Indicolite; Schorl; Ocean jasper; Mahogany obsidian; Angelite; Aragonite
+  Lepidolite; Prehnite; Seraphinite; Shungite; Scapolite; Spodumene; Tektite; Jeremejevite
+  Sinhalite
+
+greekgod
+  Astraeus; Bia; Calypso; Castor; Ceto; Charon; Chione; Chloris
+  Circe; Cybele; Dike; Eileithyia; Eirene; Euros; Galatea; Glaucus
+  Leucothea; Menoetius; Momus; Uranus =Ouranos; Pallas; Pandora; Phanes; Phorcys
+  Pollux; Styx; Thalassa; Thetis; Typhon; Zelus; Peitho; Philotes
+  Oizys; Lethe; Eunomia; Kratos; Aglaea; Euphrosyne; Alecto; Megaera
+  Tisiphone; Silenus; Alpheus; Achelous; Moros; Geras; Horae; Furies
+
+hat
+  Army cap; Ascot cap; Bandana; Beaver hat; Boonie; Chullo; Coonskin cap; Conical hat =Rice hat =Asian conical hat
+  Cossack hat; Do-rag; Earflap hat; Easter bonnet; Elf hat; Engineer's cap; Firefighter helmet; Fishing hat
+  Forage cap; Gatsby cap; Golf hat; Greek fisherman's cap; Headband; Headscarf; Hijab; Keffiyeh
+  Kippah =Yarmulke; Knit cap; Leprechaun hat; Mob cap; Flat cap =Newsie; Nightcap; Papakha; Peaked cap
+  Phrygian cap; Picture hat; Pileus; Pilgrim hat; Pillbox; Pirate hat; Pointed hat; Police hat
+  Propeller beanie; Ushanka =Russian hat; Shower cap; Skullcap; Southwester =Sou'wester; Stocking cap; Stovepipe; Swim cap
+  Tinfoil hat; Tricorn =Tricorne; Tuque; Tyrolean hat =Alpine hat; Umbrella hat; Welding cap; Winter hat; Beer hat
+  Breton; Cartwheel hat; Christmas hat; Cocktail hat; Cricket cap; Gat; Hennin; Kofia
+  Legionnaire hat; Planter's hat; Gaucho hat; Sikh turban; Tembel; Viking helmet; Football helmet; Bike helmet
+  Cheesehead; Pussyhat; MAGA hat
+
+instrument
+  Alto saxophone; Bandoneon; Baritone; Calliope; Clavinet; Electric piano; English horn =Cor anglais; Fife
+  Mellophone; Mouth organ; Tin whistle =Penny whistle; Rainstick =Rain stick; Uilleann pipes; Whistle; Woodblock =Wood block; Bansuri
+  Shehnai; Duduk; Ney; Zurna; Octobass; Baroque flute; Krummhorn; Ophicleide
+  Shawm; Racket; Sheng; Suona; Kokyu; Omnichord; Jew's harp; Wagner tuba
+  Basset horn; Soprano saxophone; Tenor saxophone; Baritone saxophone; Bass trombone; Lap steel; Dulcitar; Qanun
+  Rabab; Bombo; Quena; Zampona; Pan pipes; Crwth
+
+inventor
+  Bartolomeo Cristofori =Cristofori; Benjamin Banneker =Banneker; Charles Goodyear =Goodyear; Clarence Birdseye =Birdseye; Earl Tupper =Tupper; Edwin Land =Land; Elias Howe =Howe; Elijah McCoy =Mccoy
+  Erno Rubik =Rubik; Ferdinand Porsche =Porsche; George Eastman =Eastman; George Ferris =Ferris; Granville Woods =Woods; Henry Bessemer =Bessemer; Humphry Davy =Davy; Igor Sikorsky =Sikorsky
+  James Hargreaves =Hargreaves; James Naismith =Naismith; James West; Jan Ernst Matzeliger =Matzeliger; Jethro Tull =Tull; John Deere =Deere; John Pemberton =Pemberton; Jonas Salk =Salk
+  King C. Gillette; Kirkpatrick Macmillan =Macmillan; Leo Baekeland =Baekeland; Lewis Latimer =Latimer; Lumière brothers; Mikhail Kalashnikov =Kalashnikov; Momofuku Ando =Ando; Norman Borlaug =Borlaug
+  Otis Boykin =Boykin; Ralph Baer =Baer; Ray Tomlinson =Tomlinson; Richard Gatling =Gatling; Robert Goddard =Goddard; Ruth Handler =Handler; Ruth Wakefield =Wakefield; Sarah Boone =Boone
+  Shigeru Miyamoto =Miyamoto; Thomas Savery =Savery; Vint Cerf =Cerf; Walter Hunt =Hunt; Whitcomb Judson =Judson; William Shockley =Shockley; Frank Whittle =Whittle; Robert Boyle =Boyle
+  Christopher Sholes =Sholes; László Bíró =Biro; Frederick McKinley Jones =Jones; Patricia Bath =Bath; Marie Van Brittan Brown =Brown; Martin Cooper =Cooper; Montgolfier brothers; Adolphe Sax =Sax
+  Antonio Meucci =Meucci; Al Gross =Gross; John Harrington =Harrington; Thomas Crapper =Crapper; Milton Hershey =Hershey; John Harvey Kellogg =Kellogg; Bette Nesmith Graham =Graham; Joseph Bramah =Bramah
+  Emile Berliner =Berliner; Edwin Drake =Drake; Hans Lippershey =Lippershey; Hero of Alexandria =Heron of Alexandria; Al-Jazari =Jazari; Alessandro Volta =Volta; Alexander Fleming =Fleming; Alexander Graham Bell =Bell
+  Blaise Pascal =Pascal; Cai Lun =Lun; Charles Babbage =Babbage; Cyrus McCormick =Mccormick; Dean Kamen =Kamen; Eli Whitney =Whitney; Elisha Otis =Otis; Evangelista Torricelli =Torricelli
+  Garrett Morgan =Morgan; George Stephenson =Stephenson; George Washington Carver =Carver; George Westinghouse =Westinghouse; Gottlieb Daimler =Daimler; Hedy Lamarr =Lamarr; Isaac Singer =Singer; James Dyson =Dyson
+  John Logie Baird =Baird; Josephine Cochrane =Cochrane; Karl Benz =Benz; Leonardo da Vinci =Vinci; Levi Strauss =Strauss; Lonnie Johnson =Johnson; Louis Pasteur =Pasteur; Madam C.J. Walker =Walker
+  Margaret Knight =Knight; Mary Anderson =Anderson; Wright brothers =Wright; Percy Spencer =Spencer; Philo Farnsworth =Farnsworth; Richard Arkwright =Arkwright; Robert Fulton =Fulton; Rudolf Diesel =Diesel
+  Samuel Colt =Colt; Stephanie Kwolek =Kwolek; Steve Wozniak =Wozniak; Thomas Newcomen =Newcomen; Tim Berners-Lee =Lee; Willis Carrier =Carrier; Hiram Maxim =Maxim; Christiaan Huygens =Huygens
+  Bill Gates =Gates; Isaac Newton =Newton; Marie Curie =Curie; Grace Hopper =Hopper; Michael Faraday =Faraday; Ada Lovelace =Lovelace; Elon Musk =Musk; Joseph Lister =Lister
+  Edward Jenner =Jenner; Wilhelm Rontgen =Rontgen; Zhang Heng =Heng; Robert Hooke =Hooke; Antonie van Leeuwenhoek =Leeuwenhoek
+
+kingqueen
+  Akhenaten; King Arthur =Arthur; Boudica; Brian Boru; Catherine de' Medici; Charles I; Charles II; Clovis
+  Cyrus the Great; Darius; David; Edward I =Longshanks; Edward the Confessor; Eleanor of Aquitaine; Empress Matilda; Empress Wu
+  Esther; Ferdinand and Isabella; Francis I; Genghis Khan; George V; Gilgamesh; Guinevere; Hammurabi
+  Harald Bluetooth; Henry II; Henry VII; Herod; Isabella I; James I; Jane Seymour; King John =John
+  Juan Carlos; Khufu; Kublai Khan; Lady Jane Grey; Leonidas; Louis XV; Margrethe II; Mary II
+  Midas; Nebuchadnezzar; Nero; Olaf; Pakal; Queen Camilla; Richard II; Richard III
+  Saladin; Saul; Suleiman the Magnificent; Tsar Nicholas; William III; William IV; Xerxes; Zenobia
+  Harold; Queen Letizia; Queen Noor; Queen Charlotte; Qin Shi Huang; Theodora; Aethelred the Unready; Pharaoh Djoser
+  Prince Rainier; Gustavus Adolphus; Queen Christina; Babur; Ranavalona; Tamar; Rama; Bhumibol
+  Sobhuza; Mswati; Hussein; Faisal; Zog; Leopold II; Albert II; Wilhelmina
+  Beatrix; Juliana
+
+language
+  Afrikaans; Akan; Albanian; Ancient Greek; Aramaic; Armenian; Assamese; Aymara
+  Azerbaijani; Balinese; Bambara; Basque; Belarusian; Bengali =Bangla; Berber; Bhojpuri
+  Bosnian; Breton; Bulgarian; Burmese; Cebuano; Cherokee; Chewa; Coptic
+  Cornish; Corsican; Cree; Creole =Haitian Creole; Croatian; Dari; Dothraki; Dzongkha
+  Estonian; Ewe; Faroese; Fijian; Flemish; Frisian; Fula; Galician
+  Georgian; Gothic; Greenlandic; Guarani; Gujarati; Hausa; Hawaiian; Hmong
+  Hokkien; Igbo; Ilocano; Interlingua; Inuktitut; Javanese; Kannada; Kashmiri
+  Kazakh; Khmer; Kikuyu; Kinyarwanda; Konkani; Kurdish; Kyrgyz; Ladino
+  Lao; Latvian; Lingala; Lithuanian; Luganda; Luxembourgish; Macedonian; Maithili
+  Malagasy; Malayalam; Maltese; Manx; Maori; Marathi; Mayan; Middle English
+  Mohawk; Moldovan; Mongolian; Montenegrin; Nahuatl; Nepali; Occitan; Odia
+  Ojibwe; Old English; Old Norse; Oromo; Papiamento; Pashto; Patois; Pig Latin
+  Quechua; Romansh; Romani; Samoan; Sardinian; Scots; Serbian; Sesotho
+  Setswana; Shona; Sicilian; Sindhi; Sinhala; Slovak; Slovenian; Somali
+  Sumerian; Sundanese; Swiss German; Tahitian; Tajik; Tatar; Tibetan; Tigrinya
+  Tok Pisin; Tongan; Turkmen; Twi; Uyghur; Uzbek; Volapük; Walloon
+  Wolof; Xhosa; Yoruba; Zapotec; Braille; Tswana; Tsonga; Venda
+  Ndebele; Bislama; Chechen; Chuvash; Bashkir; Crimean Tatar; Sami; Sorbian
+  Lakota; Choctaw; Hopi; Apache; Tetum; Acholi; Luo; Krio
+  Neapolitan; Venetian; Bavarian; Shanghainese; Hakka; Taiwanese; Akkadian; Egyptian
+  Na'vi; Valyrian; Pirahã; Ainu; Okinawan
+
+martialart
+  Choi Kwang-Do; Cuong Nhu; Jujutsu; Kajukenbo; Kenpo =Kempo; Praying mantis style; Shidokan; Shorin-ryu
+  Shoot wrestling; Shotokan; Stick fighting; Tae Bo; Taekkyon =Taekkyeon; Thai boxing; Vovinam; Xingyiquan =Xing yi quan
+  Yoseikan budo; Bando; Defendu; Dambe; Engolo; Greco-Roman; Gracie jiu-jitsu; Isshin-ryu
+  Jogo do pau; Jukendo; Kapu Kuialua =Lua; Kino Mutai; Malla-yuddha; Naban; Naginata; Nguni stick fighting
+  Okichitaw; Schwingen; Sikaran; Tahtib; Toyama-ryu; Yaw-Yan; Zui quan; Leopard style
+  Crane style; Tiger style; Snake style; Monkey style; Parkour
+
+musical
+  A Beautiful Noise; A Bronx Tale; A Christmas Story; A Funny Thing Happened on the Way to the Forum; A Gentleman's Guide to Love and Murder; A Strange Loop; Ain't Misbehavin'; Ain't Too Proud
+  Allegiance; Amélie; American Idiot; An American in Paris; Anastasia; Annie Get Your Gun; Anyone Can Whistle; Applause
+  Assassins; Bandstand; Be More Chill; Beautiful; Bells Are Ringing; Big Fish; Big River; Billy Elliot
+  Blood Brothers; Bonnie & Clyde; Brigadoon; Bright Star; Bring It On; Buddy; Camelot; Candide
+  Carrie; Catch Me If You Can; Charlie and the Chocolate Factory; Chess; Chitty Chitty Bang Bang; Cinderella; City of Angels; Crazy for You
+  Damn Yankees; Death Becomes Her; Diana; Dirty Rotten Scoundrels; Doctor Dolittle; Elf; Falsettos; Fame
+  Finding Neverland; Finian's Rainbow; First Date; Flower Drum Song; Footloose; Fosse; Freaky Friday; Funny Face
+  Gentlemen Prefer Blondes; Ghost; Gigi; Grey Gardens; Groundhog Day; Head Over Heels; Hedwig and the Angry Inch; Hell's Kitchen
+  High School Musical; Honeymoon in Vegas; How to Succeed in Business Without Really Trying; Holiday Inn; If/Then; Jagged Little Pill; Jekyll & Hyde; King Kong
+  Kiss of the Spider Woman; La Cage aux Folles; La La Land; Lempicka; Little Women; Mack and Mabel; Mame; Man of La Mancha
+  Maybe Happy Ending; Memphis; Merrily We Roll Along; MJ the Musical =MJ; Spamalot =Monty Python's Spamalot; Natasha, Pierre & the Great Comet of 1812; Nice Work If You Can Get It; Nine
+  No, No, Nanette; Oliver!; On the Town; On Your Feet!; Once on This Island; Once Upon a Mattress; Operation Mincemeat; Pacific Overtures
+  Pal Joey; Parade; Peter Pan; Porgy and Bess; Pretty Woman; Purlie Victorious; Ragtime; Rock of Ages
+  Schmigadoon; Seussical; She Loves Me; Shrek the Musical =Shrek; Shucked; Side Show; Sister Act; Singin' in the Rain
+  Some Like It Hot; Something Rotten!; Spider-Man: Turn Off the Dark; SpongeBob SquarePants; State Fair; Stereophonic; Sunset Boulevard; Sweet Charity
+  The Addams Family; The Band's Visit; The Best Little Whorehouse in Texas; The Bodyguard; The Bridges of Madison County; The Color Purple; The Drowsy Chaperone; The Full Monty
+  The Great Gatsby; The Last Five Years; The Lightning Thief; The Little Mermaid; The Notebook; The Pajama Game; The Prom; The Secret Garden
+  The Threepenny Opera; The Wedding Singer; The Who's Tommy =Tommy; The Wild Party; The Will Rogers Follies; The Wiz; Thoroughly Modern Millie; Titanic
+  Tootsie; Tuck Everlasting; Two Gentlemen of Verona; Urinetown; Victor/Victoria; Water for Elephants; White Christmas; Wonderful Town
+  Xanadu; You're a Good Man, Charlie Brown; Young Frankenstein; 1776; 9 to 5; Buena Vista Social Club; Smash; Boop!
+  Just in Time; Dead Outlaw; Real Women Have Curves; Swept Away; The 25th Annual Putnam County Spelling Bee =Spelling Bee
+
+musicgenre
+  Acid jazz; Britpop; Bubblegum pop; Chillwave; Christian; Contemporary; Dance; Fusion
+  Goth rock; Grindcore; Hardcore punk; Indie pop; Instrumental; Latin jazz; Oldies; Pop rock
+  Power pop; Protest songs; Raï; Regional Mexican; Rocksteady; Sludge metal; Tropical house; Urban
+  Vocal jazz; Waltz; West Coast rap; World; Cool jazz; Gypsy jazz; Bro country; Mumble rap
+  Skiffle; Swamp pop; Kizomba; Kuduro; Mbalax; MPB; Axé; Tropicália
+  Vallenato; Son cubano; Dembow; Duranguense; Trot; Schlager; Nerdcore; Horrorcore
+  Conscious hip hop; Moombahton; Future bass; Riddim; Psytrance; Serialism; Madrigal; Marching band
+  Military music; Lullaby; Elevator music; Adult contemporary; Riot grrrl; Viking metal; Midwest emo; Celtic punk
+  Cowpunk; Psychobilly; Space rock; Slowcore; Acapella
+
+mythcreature
+  Amphisbaena; Angel; Demon; Doppelganger; Dullahan; Easter Bunny; Erymanthian boar; Fury
+  Grim Reaper; Hag; Hobbit; Incubus; Jabberwocky; Merman; Mummy; Nemean lion
+  Orc; Orthrus; Puck; Pooka; Sandman; Santa Claus; Shapeshifter; Slender Man =Slenderman
+  Succubus; Sylph; Undine; Witch; Wizard; Yule cat; Ahool; Black Shuck
+  Boggart; Cuca; Curupira; Dobhar-chú; Domovoy; Ent; Fairy godmother; Flatwoods monster
+  Gashadokuro; Goatman; Jorogumo; Jotunn; Karkadann; Lindworm; Lizard man; Nisse
+  Nuckelavee; Nue; Pontianak; Púca; Rougarou; Salamander; Shinigami; Sun Wukong
+  Tikbalang; Aswang; Umibozu; Vegetable lamb of Tartary; Yara-ma-yha-who; Yuki-onna; Ziz; Zlatorog
+  Gremlin; Cherub; Seraph; Nephilim
+
+norsegod
+  Baldur =Balder; Brokkr; Brunhilde; Frigg =Frigga; Fulla; Gullveig; Hel =Hela; Hlin
+  Hodr =Hod; Huginn; Hugin and Munin; Hymir; Jord; Lif; Lofn; Modgud
+  Muninn; Narfi; Nerthus; Od; Rind; Sjofn; Snotra; Surtr =Surt
+  Syn; Tanngrisnir; Thrud; Ull; Var; Ve; Vili; Vor
+  Thokk; Andvari; Elli; Beyla; Byggvir; Delling; Fjorgyn; Dvalin
+  Eitri; Sindri; Regin; Geri; Freki; Fornjot; Burr; Gna
+  Heidrun; Hraesvelgr; Vafthrudnir
+
+painter
+  Alphonse Mucha =Mucha; Annibale Carracci =Carracci; Barnett Newman =Newman; Canaletto; Chuck Close =Close; Cy Twombly =Twombly; Ellsworth Kelly =Kelly; Emily Carr =Carr
+  Fernand Léger =Leger; Fra Angelico =Angelico; Franz Marc =Marc; Frans Hals =Hals; Gainsborough =Thomas Gainsborough; George Bellows =Bellows; Georges Braque =Braque; Giorgio de Chirico =Chirico
+  Giorgione; Giovanni Bellini =Bellini; Grandma Moses =Moses; Gustave Caillebotte =Caillebotte; Gustave Courbet =Courbet; Hilma af Klint =Klint; Jacob Lawrence =Lawrence; Jasper Johns
+  Jean-François Millet =Millet; Vermeer =Johannes Vermeer; John James Audubon =Audubon; Judith Leyster =Leyster; Kara Walker =Walker; Kehinde Wiley =Wiley; Lee Krasner =Krasner; Leonora Carrington =Carrington
+  Roy Lichtenstein =Lichtenstein; M.C. Escher =Escher; Mantegna; Masaccio; Max Ernst =Ernst; Paolo Uccello =Uccello; Piero della Francesca =Francesca; Pierre Bonnard =Bonnard
+  Remedios Varo =Varo; Robert Motherwell =Motherwell; Robert Rauschenberg =Rauschenberg; Romare Bearden =Bearden; Rosa Bonheur =Bonheur; Botticelli =Sandro Botticelli; Sonia Delaunay =Delaunay; Takashi Murakami =Murakami
+  Thomas Cole =Cole; Thomas Eakins =Eakins; Van Dyck; William Hogarth =Hogarth; Yves Klein =Klein; Alma Thomas =Thomas; Amrita Sher-Gil =Gil; Augustus John
+  Bernini; Correggio; Dante Gabriel Rossetti =Rossetti; Edward Burne-Jones =Jones; Faith Ringgold =Ringgold; Fragonard; Francis Picabia =Picabia; Hans Memling =Memling
+  Ilya Repin =Repin; James Ensor =Ensor; John Everett Millais =Millais; José Clemente Orozco =Orozco; L.S. Lowry =Lowry; Otto Dix =Dix; Parmigianino; Paul Signac =Signac
+  Rogier van der Weyden =Weyden; Tracey Emin =Emin; Veronese; Watteau; Xu Beihong =Beihong; Qi Baishi =Baishi; Raja Ravi Varma =Varma; Rufino Tamayo =Tamayo
+  George Stubbs =Stubbs; Frederic Remington =Remington; Albert Bierstadt =Bierstadt; Wolf Kahn =Kahn; Albrecht Durer =Durer; Amedeo Modigliani =Modigliani; Andrew Wyeth =Wyeth; Artemisia Gentileschi =Gentileschi
+  Berthe Morisot =Morisot; Bob Ross =Ross; Camille Pissarro =Pissarro; Caspar David Friedrich =Friedrich; David Hockney =Hockney; Diego Rivera =Rivera; Diego Velazquez =Velazquez; Edouard Manet =Manet
+  Edward Hopper =Hopper; Egon Schiele =Schiele; El Greco =Greco; Eugene Delacroix =Delacroix; Fernando Botero =Botero; Francis Bacon =Bacon; Francisco Goya =Goya; Gerhard Richter =Richter
+  Grant Wood =Wood; Hans Holbein =Holbein; Helen Frankenthaler =Frankenthaler; Henri de Toulouse-Lautrec =Lautrec; Henri Rousseau =Rousseau; Hieronymus Bosch =Bosch; Jacques-Louis David =David; James Whistler =Whistler
+  Jan van Eyck =Eyck; Joan Miro =Miro; Joan Mitchell =Mitchell; John Constable =Constable; John Singer Sargent =Sargent; Kazimir Malevich =Malevich; Keith Haring =Haring; Da Vinci =Vinci
+  Lucian Freud =Freud; Marc Chagall =Chagall; Marcel Duchamp =Duchamp; Mark Rothko =Rothko; Mary Cassatt =Cassatt; Norman Rockwell =Rockwell; Paul Gauguin =Gauguin; Paul Klee =Klee
+  Peter Paul Rubens =Rubens; Piet Mondrian =Mondrian; Pieter Bruegel =Bruegel; Tamara de Lempicka =Lempicka; Thomas Kinkade =Kinkade; Van Gogh =Gogh; Willem de Kooning =Kooning; William Blake =Blake
+  Winslow Homer =Homer; Yayoi Kusama =Kusama; Kerry James Marshall =Marshall
+
+painting
+  A Bar at the Folies-Bergère; Almond Blossoms; At the Moulin Rouge; Bacchus and Ariadne; Blue Nude; Boulevard Montmartre; Broadway Boogie Woogie; Christ of Saint John of the Cross
+  Composition VIII; Convergence; David with the Head of Goliath; Dance =The Dance; Drowning Girl; Fall of Icarus; Freedom from Want; Ginevra de' Benci
+  Girl Before a Mirror; Girl with Balloon; Golden Adele =Portrait of Adele Bloch-Bauer; Golconda; Hunters in the Snow; Haystacks; I and the Village; Jupiter and Io
+  The Two Fridas =Las dos Fridas; Le Déjeuner sur l'herbe; Luncheon of the Boating Party; Madame X =Portrait of Madame X; Madonna of the Rocks =Virgin of the Rocks; Netherlandish Proverbs; Nude Descending a Staircase; Oath of the Horatii
+  Old Guitarist =The Old Guitarist; Olive Trees; Peasant Wedding; Pinkie; Poppies; Portrait of Dr. Gachet; Rain, Steam and Speed; Rouen Cathedral
+  Self-Portrait with Thorn Necklace and Hummingbird; Sistine Chapel; Sistine Madonna; Skull of a Skeleton with Burning Cigarette; Snap the Whip; Starry Night Over the Rhône; Supper at Emmaus; Swans Reflecting Elephants
+  The Anatomy Lesson of Dr. Nicolaes Tulp; The Astronomer; The Death of Socrates; The Feast in the House of Levi; The Gross Clinic; The Gulf Stream; The Lovers; The Milkmaid
+  The Nightmare; The Potato Eaters; The Problem We All Live With; The Red Studio; The Red Vineyard; The Return of the Prodigal Son; The Sleeping Gypsy; The Storm on the Sea of Galilee
+  The Syndics; The Tower of Babel; The Transfiguration; The Treachery of Images; The Triumph of Death; The Umbrellas; The Weeping Woman =Weeping Woman; The Wedding at Cana
+  The Yellow Christ; Vitruvian Man; View of Toledo; View of Delft; Where Do We Come From? What Are We? Where Are We Going?; Woman I; Woman with a Parasol; Three Musicians
+  Relativity; Whaam!; Look Mickey; A Bigger Splash; Portrait of an Artist; Three Studies of Lucian Freud; Black Square; White on White
+  Red Fuji; Isle of the Dead; The Dream; The Snail; La Grande Odalisque; The Burial of the Count of Orgaz; Assumption of the Virgin; The Tempest
+  Sleeping Venus; The Fall of the Damned
+
+percussion
+  Agogo; Boomwhackers; Clapper; Rainstick =Rain stick; Woodblock =Wood block; Bongo drum; Cimbalom; Ashiko
+  Bombo; Flexatone; Musical saw; Hosho; Water drum
+
+philosopher
+  A.J. Ayer =Ayer; Al-Ghazali =Ghazali; Alan Watts =Watts; Alfred North Whitehead =Whitehead; Anaxagoras; Angela Davis =Davis; Schopenhauer =Arthur Schopenhauer; Spinoza =Baruch Spinoza
+  Pascal =Blaise Pascal; Boethius; Charles Sanders Peirce =Peirce; Cornel West; Daniel Dennett =Dennett; Denis Diderot =Diderot; Donna Haraway =Haraway; Edmund Burke =Burke
+  Emil Cioran =Cioran; Franz Fanon =Fanon; Friedrich Engels =Engels; G.E. Moore =Moore; George Berkeley =Berkeley; Gilles Deleuze =Deleuze; Leibniz =Gottfried Leibniz; Gottlob Frege =Frege
+  Henri Bergson =Bergson; Thoreau =Henry David Thoreau; Hobbes; Iris Murdoch =Murdoch; Jacques Lacan =Lacan; Jürgen Habermas =Habermas; Kierkegaard =Søren Kierkegaard; Lucretius
+  Wittgenstein =Ludwig Wittgenstein; Martha Nussbaum =Nussbaum; Maurice Merleau-Ponty =Ponty; Michel de Montaigne =Montaigne; Protagoras; Emerson =Ralph Waldo Emerson; Descartes =René Descartes; Richard Rorty =Rorty
+  Roland Barthes =Barthes; Rumi; Freud =Sigmund Freud; Simone Weil =Weil; Theodor Adorno =Adorno; W.V. Quine =Quine; Walter Benjamin =Benjamin; William of Ockham
+  Xenophon; Anselm; Antonio Gramsci =Gramsci; Bell hooks =Hooks; Jesus; Gandhi; Sam Harris =Harris; Philippa Foot =Foot
+  Elizabeth Anscombe =Anscombe; Al-Kindi =Kindi; Ibn Khaldun =Khaldun; Duns Scotus =Scotus; Peter Abelard =Abelard; Giordano Bruno =Bruno; Auguste Comte =Comte; Emile Durkheim =Durkheim
+  Max Weber =Weber; Herbert Spencer =Spencer; Johann Fichte =Fichte; Friedrich Schelling =Schelling; Wilhelm Dilthey =Dilthey; José Ortega y Gasset =Gasset; Miguel de Unamuno =Unamuno; George Santayana =Santayana
+  Alain de Botton =Botton; Michael Sandel =Sandel; Saul Kripke =Kripke; Hilary Putnam =Putnam; Thomas Nagel =Nagel; Derek Parfit =Parfit; David Chalmers =Chalmers; Adam Smith =Smith
+  Al-Farabi =Farabi; Albert Camus =Camus; Ayn Rand =Rand; Bertrand Russell =Russell; Carl Jung =Jung; David Hume =Hume; Edmund Husserl =Husserl; Francis Bacon =Bacon
+  Hannah Arendt =Arendt; Jacques Derrida =Derrida; Jean-Jacques Rousseau =Rousseau; Jeremy Bentham =Bentham; John Dewey =Dewey; John Locke =Locke; John Rawls =Rawls; Judith Butler =Butler
+  Karl Marx =Marx; Karl Popper =Popper; Marcus Aurelius =Aurelius; Martin Heidegger =Heidegger; Mary Wollstonecraft =Wollstonecraft; Michel Foucault =Foucault; Noam Chomsky =Chomsky; Peter Singer =Singer
+  Robert Nozick =Nozick; Simone de Beauvoir =Beauvoir; Slavoj Zizek =Zizek; Thomas Aquinas =Aquinas; Thomas Kuhn =Kuhn; Thomas Paine =Paine; Thomas More =More; William James =James
+
+phobia
+  Ablutophobia; Achluophobia; Algophobia; Androphobia; Anthropophobia; Arachibutyrophobia; Autophobia; Bacteriophobia
+  Bathophobia; Bibliophobia; Botanophobia; Cacophobia; Chionophobia; Chromophobia; Chronophobia; Cyberphobia
+  Dendrophobia; Dystychiphobia; Ecophobia; Equinophobia; Ergophobia; Genophobia; Gerascophobia; Gynophobia
+  Heliophobia; Herpetophobia; Hexakosioihexekontahexaphobia; Hydrophobia; Insectophobia; Kakorrhaphiophobia; Koinoniphobia; Lepidopterophobia
+  Leukophobia; Megalophobia; Microphobia; Germs =Germaphobia; Necrophobia; Nosocomephobia; Nosophobia; Obesophobia
+  Panphobia; Papyrophobia; Pathophobia; Pedophobia; Philophobia; Phobophobia; Photophobia; Pogonophobia
+  Pteromerhanophobia; Scolionophobia; Scopophobia; Selenophobia; Social anxiety =Sociophobia; Somniphobia; Submechanophobia; Tachophobia
+  Technophobia; Tokophobia; Tomophobia; Venustraphobia; Vehophobia; Wiccaphobia; Xenophobia; Zoophobia
+  Fear of heights; Fear of spiders; Fear of clowns; Fear of the dark; Fear of flying; Fear of water; Fear of germs; Fear of needles
+  Fear of snakes; Fear of public speaking; Fear of dogs; Fear of holes
+
+poet
+  Ai Qing =Qing; Amiri Baraka =Baraka; Anne Bradstreet =Bradstreet; Banjo Paterson =Paterson; Boris Pasternak =Pasternak; Catullus; Geoffrey Chaucer =Chaucer; Claude McKay =Mckay
+  Countee Cullen =Cullen; Derek Walcott =Walcott; Dorothy Parker =Parker; Edna St. Vincent Millay =Millay; Emma Lazarus =Lazarus; Frank O'Hara =Ohara; Friedrich Schiller =Schiller; Gerard Manley Hopkins =Hopkins
+  Hesiod; Horace; Jack Prelutsky =Prelutsky; James Weldon Johnson =Johnson; John Ashbery =Ashbery; Jorge Luis Borges =Borges; Kahlil Gibran =Gibran; Kobayashi Issa =Issa
+  Leonard Cohen =Cohen; Lucille Clifton =Clifton; Marianne Moore =Moore; Matthew Arnold =Arnold; Mirza Ghalib =Ghalib; Ogden Nash =Nash; Phillis Wheatley =Wheatley; Pushkin
+  Robert Lowell =Lowell; Robert Pinsky =Pinsky; Rupert Brooke =Brooke; Shakespeare; Siegfried Sassoon =Sassoon; Simon Armitage =Armitage; Sonia Sanchez =Sanchez; Theodore Roethke =Roethke
+  Du Fu =Tu Fu; Tupac Shakur =Shakur; W.S. Merwin =Merwin; Warsan Shire =Shire; Wendy Cope =Cope; Wislawa Szymborska =Szymborska; Ada Limón =Limon; Andrew Marvell =Marvell
+  Ben Jonson =Jonson; Carol Ann Duffy =Duffy; Dante Gabriel Rossetti; Edmund Spenser =Spenser; Edward Lear =Lear; Jim Morrison =Morrison; Bob Dylan =Dylan; Pindar
+  Virginia Woolf =Woolf; Walter Scott =Scott; Allama Iqbal =Iqbal; Mary Shelley; Cesar Vallejo =Vallejo; John Clare =Clare; John Betjeman =Betjeman; Alexander Blok =Blok
+  Alexander Pope =Pope; Alfred Tennyson =Tennyson; Allen Ginsberg =Ginsberg; Amanda Gorman =Gorman; Anne Sexton =Sexton; Arthur Rimbaud =Rimbaud; Audre Lorde =Lorde; Billy Collins =Collins
+  Carl Sandburg =Sandburg; Charles Baudelaire =Baudelaire; Charles Bukowski =Bukowski; Dr. Seuss =Seuss; Dylan Thomas =Thomas; E.E. Cummings =Cummings; Edgar Allan Poe =Poe; Elizabeth Bishop =Bishop
+  Emily Dickinson =Dickinson; Ezra Pound =Pound; Federico Garcia Lorca =Lorca; Gwendolyn Brooks =Brooks; Heinrich Heine =Heine; Henry Wadsworth Longfellow =Longfellow; John Donne =Donne; John Keats =Keats
+  John Milton =Milton; Joy Harjo =Harjo; Li Bai =Bai; Lord Byron =Byron; Louise Gluck =Gluck; Mary Oliver =Oliver; Maya Angelou =Angelou; Nikki Giovanni =Giovanni
+  Octavio Paz =Paz; Omar Khayyam =Khayyam; Oscar Wilde =Wilde; Pablo Neruda =Neruda; Paul Laurence Dunbar =Dunbar; Rabindranath Tagore =Tagore; Rainer Maria Rilke =Rilke; Ralph Waldo Emerson =Emerson
+  Robert Burns =Burns; Rudyard Kipling =Kipling; Rupi Kaur =Kaur; Samuel Taylor Coleridge =Coleridge; Seamus Heaney =Heaney; Shel Silverstein =Silverstein; Sylvia Plath =Plath; T.S. Eliot =Eliot
+  W.B. Yeats =Yeats; W.H. Auden =Auden; Wallace Stevens =Stevens; Walt Whitman =Whitman; Wilfred Owen =Owen; William Blake =Blake; William Carlos Williams =Williams; William Wordsworth =Wordsworth
+  Ocean Vuong =Vuong; Anna Akhmatova =Akhmatova; Gabriela Mistral =Mistral; Philip Larkin =Larkin; Paul Verlaine =Verlaine; Robert Louis Stevenson =Stevenson; Victor Hugo =Hugo; Edgar Lee Masters =Masters
+  Lewis Carroll =Carroll; Rita Dove =Dove; Jack Kerouac =Kerouac
+
+rock
+  Alabaster; Amber; Amphibolite; Arkose; Bedrock; Bloodstone; Chalcopyrite; Clay
+  Crystal; Dacite; Diatomite; Diabase; Dolerite; Dunite; Eclogite; Granodiorite
+  Igneous; Kyanite; Limonite; Marl; Metamorphic; Molybdenite; Monzonite; Mylonite
+  Oolite; Pegmatite; Porphyry; Pyroxenite; River rock; Rose quartz; Rutile; Salt
+  Sedimentary; Serpentinite; Siderite; Sphalerite; Stalactite; Stibnite; Syenite; Zeolite
+  Zircon; Anorthosite; Banded iron; Barite; Bornite; Chalcedony; Epidote; Hornblende
+  Ignimbrite; Itacolumite; Komatiite; Moon rock; Novaculite; Phonolite; Plagioclase; Pudding stone
+  Augite; Biotite; Muscovite; Kaolinite; Petrified wood; Tektite; Trachyte; Wollastonite
+
+romangod
+  Abundantia; Cardea; Clementia; Discordia; Epona; Fauna; Felicitas; Honos
+  Invidia; Justitia; Juturna; Larunda; Latona; Libitina; Lucina; Maia
+  Moneta; Morta; Necessitas; Nemesis; Picus; Roma; Salacia; Summanus
+  Tiberinus; Uranus; Vacuna; Veritas; Virtus; Zephyrus; Decima; Nona
+  Parcae; Voluptas; Mater Matuta; Mania; Nerio; Faustitas; Edesia; Bubona
+  Pilumnus
+
+scarymovie
+  American Psycho; Arachnophobia; Audition; Beetlejuice; Birds =The Birds; Bram Stoker's Dracula; Bride of Frankenstein; Cabin Fever
+  Cabin in the Woods; Cape Fear; Christine; Cloverfield; Creep; Creepshow; Day of the Dead; Dead Silence
+  Deep Blue Sea; Don't Breathe; Drag Me to Hell; Event Horizon; Evil Dead; Freddy vs. Jason; Fright Night; Ghost Ship
+  Gremlins; Hell House LLC; Hocus Pocus; Hostel; House of 1000 Corpses; House of Wax; House on Haunted Hill; Hush
+  I Know What You Did Last Summer; I Spit on Your Grave; I Am Legend; Invasion of the Body Snatchers; Jeepers Creepers; Jennifer's Body; Ju-On; King Kong
+  Lake Placid; Land of the Dead; Last House on the Left; Leprechaun; Let the Right One In; Lights Out; Longlegs; Mama
+  Mothman Prophecies; Oculus; Open Water; Orphan; Ouija; Pearl; Phantasm; Piranha
+  Predator; Prom Night; Pumpkinhead; Pulse; REC; Resident Evil; Salem's Lot; Scary Movie
+  Shaun of the Dead; Shutter; Silent Hill; Sinners; Skinamarink; Sleepaway Camp; Sleepy Hollow; Slender Man
+  Split; Stay Alive; Suspiria; The Amityville Horror; The Autopsy of Jane Doe; The Black Phone; The Blob; The Craft
+  The Descent; The Devil's Rejects; The Exorcism of Emily Rose; The Fog; The Haunting; The Hitcher; The Invisible Man; The Lighthouse
+  The Lost Boys; The Menu; The Mist; The Others; The Sixth Sense; The Substance; The Visit; The Wicker Man
+  The Wolf Man; The Woman in Black; Thirteen Ghosts; Trick 'r Treat; Tremors; Truth or Dare; Tusk; Twilight Zone
+  Village =The Village; War of the Worlds; When a Stranger Calls; Wolf Creek; Wrong Turn; You're Next; 28 Weeks Later; 28 Years Later
+  30 Days of Night; 1408; Black Christmas; Black Swan; Blade; Bones and All; Cannibal Holocaust; Cat People
+  Creature from the Black Lagoon; Critters; Crawl; Cube; Eraserhead; Funny Games; Ghostbusters; Happy Death Day
+  Ma; Malignant; Maximum Overdrive; Monster Squad; Martyrs; My Bloody Valentine; Re-Animator; Ready or Not
+  Scanners; Severance; Tarantula; The Cabinet of Dr. Caligari; The Faculty; The Gate; The Human Centipede; The People Under the Stairs
+  Tucker & Dale vs. Evil; Urban Legend; Videodrome; Weapons; White Noise; Winnie the Pooh: Blood and Honey; Zombie
+
+scientist
+  Alexander Graham Bell =Bell; Alfred Nobel =Nobel; Alessandro Volta =Volta; Amedeo Avogadro =Avogadro; Anders Celsius =Celsius; André-Marie Ampère =Ampere; Anthony Fauci =Fauci; Blaise Pascal =Pascal
+  Brian Cox =Cox; Carl Friedrich Gauss =Gauss; Charles Babbage =Babbage; Daniel Fahrenheit =Fahrenheit; David Attenborough =Attenborough; Francis Bacon =Bacon; Frederick Banting =Banting; Fritz Haber =Haber
+  Georg Ohm =Ohm; Georges Cuvier =Cuvier; Georges Lemaître =Lemaitre; Gertrude Elion =Elion; Giordano Bruno =Bruno; Glenn Seaborg =Seaborg; Heinrich Hertz =Hertz; Henri Becquerel =Becquerel
+  Henrietta Lacks =Lacks; Henrietta Leavitt =Leavitt; Humphry Davy =Davy; Hypatia; Avicenna =Ibn Sina =Sina; Jacques Cousteau =Cousteau; James Chadwick =Chadwick; James Hutton =Hutton
+  James Joule =Joule; James Watt =Watt; John Snow; John von Neumann =Neumann; Joseph Lister =Lister; Joseph Priestley =Priestley; Lord Kelvin =Kelvin; Louis Leakey =Leakey
+  Luigi Galvani =Galvani; Mae Jemison =Jemison; Maria Goeppert Mayer =Mayer; Michio Kaku =Kaku; Murray Gell-Mann =Mann; Noam Chomsky =Chomsky; Norman Borlaug =Borlaug; Otto Hahn =Hahn
+  Paracelsus; Percy Julian =Julian; Pierre Curie; Ptolemy; Richard Dawkins =Dawkins; Robert Koch =Koch; Roger Penrose =Penrose; Sally Ride =Ride
+  Stephen Jay Gould =Gould; Subrahmanyan Chandrasekhar =Chandrasekhar; Svante Arrhenius =Arrhenius; Temple Grandin =Grandin; Thales; Wernher von Braun =Braun; Wilhelm Röntgen =Rontgen; William Harvey =Harvey
+  William Herschel; Satyendra Nath Bose =Bose; Mary Anning =Anning; Caroline Herschel; Emmy Noether =Noether; Leonhard Euler =Euler; Edmond Halley =Halley; Hans Geiger =Geiger
+  Hedy Lamarr =Lamarr; Edward Teller =Teller; Leo Szilard =Szilard; E.O. Wilson =Wilson; Alexander von Humboldt =Humboldt; Alhazen; Albert Hofmann =Hofmann; B.F. Skinner =Skinner
+  Carl Jung =Jung; Jean Piaget =Piaget; Craig Venter =Venter; Donna Strickland =Strickland; Emilie du Chatelet =Chatelet; Kip Thorne =Thorne; Hans Christian Ørsted =Rsted; Katalin Karikó =Kariko
+  Ada Lovelace =Lovelace; Alan Turing =Turing; Alexander Fleming =Fleming; Alfred Wegener =Wegener; Antoine Lavoisier =Lavoisier; Antonie van Leeuwenhoek =Leeuwenhoek; Barbara McClintock =Mcclintock; Bill Nye =Nye
+  Carl Linnaeus =Linnaeus; Carl Sagan =Sagan; Dmitri Mendeleev =Mendeleev; Dian Fossey =Fossey; Dorothy Hodgkin =Hodgkin; Edward Jenner =Jenner; Edwin Hubble =Hubble; Enrico Fermi =Fermi
+  Ernest Rutherford =Rutherford; Erwin Schrodinger =Schrodinger; Francis Crick =Crick; George Washington Carver =Carver; Grace Hopper =Hopper; Ivan Pavlov =Pavlov; J.J. Thomson =Thomson; James Clerk Maxwell =Maxwell
+  James Watson =Watson; Jane Goodall =Goodall; Jennifer Doudna =Doudna; John Dalton =Dalton; Jonas Salk =Salk; Katherine Johnson =Johnson; Leonardo da Vinci =Vinci; Linus Pauling =Pauling
+  Lise Meitner =Meitner; Max Born =Born; Max Planck =Planck; Michael Faraday =Faraday; Neil deGrasse Tyson =Tyson; Niels Bohr =Bohr; Paul Dirac =Dirac; Peter Higgs =Higgs
+  Rachel Carson =Carson; Richard Feynman =Feynman; Robert Boyle =Boyle; Robert Hooke =Hooke; Sigmund Freud =Freud; Tu Youyou =Youyou; Tycho Brahe =Brahe; Vera Rubin =Rubin
+  Werner Heisenberg =Heisenberg; Wolfgang Pauli =Pauli; C.V. Raman =Raman; Srinivasa Ramanujan =Ramanujan; Tim Berners-Lee =Lee; Al-Khwarizmi =Khwarizmi; Jocelyn Bell Burnell =Burnell; Ibn al-Haytham =Haytham
+  Emmanuelle Charpentier =Charpentier; A.P.J. Abdul Kalam =Kalam
+
+shoe
+  Athletic shoes; Clarks; Dance shoes; Derby; Duck boots; Football boots; Hunter boots; Keds
+  Louboutins; School shoes; Ski boots; Slingbacks =Sling backs; Soccer cleats; Timberlands; Track spikes; Walking shoes
+  Waders; Wellies =Wellingtons; Winklepickers; Yeezys; Bast shoes; Chopines; Court shoes; Cuban heels
+  D'Orsay pumps; Earth shoes; Elevator shoes; Hey Dudes; Lace-ups; Martini boots; Opanci; Peep toes
+  Pampooties; Poulaine; Sperrys; Skechers; Turf shoes; Valenki; Wrestling shoes; Bridal shoes
+  Glass slipper; Ruby slippers; Hokas; Space boots; Ankle strap heels; Brooks; Reeboks; Adidas
+  Pumas; New Balance; Toms; Chacos
+
+sitcom
+  'Allo 'Allo!; 'Til Death; 2 Broke Girls; 227; 8 Simple Rules; A Different World; A Man on the Inside; According to Jim
+  Alice; ALF; All in the Family; Amen; American Housewife; Are You Being Served?; Baby Daddy; Barney Miller
+  Becker; Benson; Better Off Ted; Better Things; Bless This Mess; Blossom; Bob Hearts Abishola; Bob's Burgers
+  Bosom Buddies; Chico and the Man; Clarissa Explains It All; Coach; Cougar Town; Dad's Army; Dave's World; Designing Women
+  Dharma & Greg; Diff'rent Strokes; Drake & Josh; Drew Carey Show =The Drew Carey Show; Eight Is Enough; Ellen; Empty Nest; Episodes
+  Evening Shade; Extras; Father Knows Best; F Troop; Flight of the Conchords; Fleabag; Fuller House; George Lopez
+  Georgie & Mandy's First Marriage; Get Smart; Gimme a Break!; Girlfriends; Girl Meets World; Good Luck Charlie; Gomer Pyle; Grace and Frankie
+  Grace Under Fire; Green Acres; Grounded for Life; Hangin' with Mr. Cooper; Hannah Montana; Happy Endings; Head of the Class; Herman's Head
+  Hogan's Heroes; Hope & Faith; Hot in Cleveland; House of Payne; How I Met Your Father; ICarly; In Living Color; Joey
+  Kath & Kim; Keeping Up Appearances; Kenan & Kel; King of the Hill; Last Man Standing; Less than Perfect; Lopez vs Lopez; Louie
+  Major Dad; Mama's Family; Man About the House; Maude; Meet the Browns; Melissa & Joey; Men Behaving Badly; Mike & Molly
+  Mister Ed; Mixed-ish; Monk; Mr. Belvedere; Mrs. Brown's Boys; Murphy Brown; My Name Is Earl; My So-Called Life
+  My Three Sons; My Two Dads; My Wife and Kids; Nanny =The Nanny; Ned's Declassified; NewsRadio; Newhart; Not Going Out
+  Nobody Wants This; One Day at a Time; One on One; Only Murders in the Building; Open All Hours; Outnumbered; Parker Lewis Can't Lose; Perfect Strangers
+  Petticoat Junction; Punky Brewster; Raising Hope; Reba; Red Dwarf; Rhoda; Rising Damp; Rules of Engagement
+  Sabrina the Teenage Witch; Sex and the City; Shrinking; Silver Spoons; Soap; Spaced; Speechless; Sports Night
+  Step by Step; Steptoe and Son; Still Game; Still Standing; Suddenly Susan; That '80s Show; That '90s Show; That Girl
+  That's So Raven; The Addams Family; The Beverly Hillbillies; The Bob Newhart Show; The Conners; The Facts of Life; The Flintstones; The Flying Nun
+  The Game; The Golden Palace; The Good Life; The Honeymooners; The Hogan Family; The Inbetweeners; The Jamie Foxx Show; The Larry Sanders Show
+  The Last Man on Earth; The Lucy Show; The Mary Tyler Moore Show; The McCarthys; The Mindy Project; The Millers; The Monkees; The Munsters
+  The Neighborhood; The Neighbors; The New Adventures of Old Christine; The Odd Couple; The Parkers; The Partridge Family; The Ranch; The Real O'Neals
+  The Royle Family; The Sarah Silverman Program; The Steve Harvey Show; The Suite Life of Zack & Cody; The Upshaws; The Vicar of Dibley; The War at Home; The Wayans Bros.
+  The Wonder Years; The Young Ones; Three's Company; Three's a Crowd; Too Close for Comfort; Trailer Park Boys; Trial & Error; Two Pints of Lager
+  Unbreakable Kimmy Schmidt; Undeclared; Undateable; Unhappily Ever After; Up All Night; Veronica's Closet; Victorious; Webster
+  Welcome Back, Kotter; What's Happening!!; Whitney; Who's the Boss?; Wizards of Waverly Place; WKRP in Cincinnati; Workaholics; Yes, Dear
+  Yes Minister; Young & Hungry
+
+sport
+  Acrobatics; Air hockey; Australian rules football =AFL; Ballooning; Bobsledding; Bullfighting; Cross country; Cyclocross
+  Drone racing; Endurance racing; Free diving =Freediving; Freestyle skiing; Greyhound racing; Hiking; Jump rope; Kitesurfing =Kite surfing
+  Log rolling; Mini golf; Motorcycle racing; Mountaineering; Obstacle course racing; Parachuting; Race walking =Racewalking; Roller skating
+  Shuffleboard; Slalom; Street luge; Strongman; Tee-ball; Unicycling; Wingsuit flying; Yoga
+  Zorbing; Camel racing; Dog sledding =Sled dog racing; Pigeon racing; Teqball; Wallball; Fives; Platform tennis
+  Fell running; Trail running; Ultramarathon; IndyCar; Tractor pulling; Wood chopping; Caber toss; Snow kiting =Snowkiting
+  Sand volleyball; Stunt riding
+
+sportslegend
+  Aaron Judge =Judge; Aaron Rodgers =Rodgers; Adam Peaty =Peaty; Adrian Peterson =Peterson; Alex Morgan =Morgan; Alex Rodriguez =A-Rod =Rodriguez; Allen Iverson =Iverson; Aly Raisman =Raisman
+  Andres Iniesta =Iniesta; Andy Murray =Murray; Angel Reese =Reese; Anthony Davis =Davis; Anthony Edwards =Edwards; Anthony Joshua =Joshua; Barry Bonds =Bonds; Bernard Hinault =Hinault
+  Bobby Fischer =Fischer; Boris Becker =Becker; Brandi Chastain =Chastain; Breanna Stewart =Stewart; Brett Favre =Favre; Bubba Wallace =Wallace; Buster Posey =Posey; Caeleb Dressel =Dressel
+  Cam Newton =Newton; Candace Parker; Canelo Alvarez =Alvarez; Carlos Alcaraz =Alcaraz; Carmelo Anthony =Anthony; Charles Barkley; Chloe Kim =Kim; Chris Evert =Evert
+  Chris Paul; Christian McCaffrey =Mccaffrey; Clayton Kershaw =Kershaw; Coco Gauff =Gauff; Conor McGregor =Mcgregor; Connor McDavid =Mcdavid; Cooper Flagg =Flagg; Cy Young
+  Dale Earnhardt Jr.; Damian Lillard =Lillard; Dan Marino =Marino; David Beckham; David Ortiz =Big Papi =Ortiz; Deion Sanders; Dennis Rodman =Rodman; Derrick Rose
+  Diana Taurasi =Taurasi; Dirk Nowitzki =Nowitzki; Drew Brees =Brees; Dwight Howard; Dwyane Wade =Wade; Magic Johnson =Earvin Johnson; Eli Manning; Emmitt Smith =Smith
+  Erling Haaland =Haaland; Evander Holyfield =Holyfield; Fernando Alonso =Alonso; Francesco Totti =Totti; Frank Lampard =Lampard; Freddie Freeman =Freeman; Gabby Douglas =Douglas; Gareth Bale =Bale
+  Garry Kasparov =Kasparov; Gary Player; George Best =Best; George Foreman =Foreman; Georges St-Pierre =Pierre; Gianluigi Buffon =Buffon; Giannis Antetokounmpo =Antetokounmpo; Greg Maddux =Maddux
+  Gronk =Rob Gronkowski; Hakeem Olajuwon =Olajuwon; Harry Kane; Honus Wagner =Wagner; Iga Swiatek =Swiatek; Ichiro Suzuki =Ichiro =Suzuki; Isiah Thomas =Thomas; Israel Adesanya =Adesanya
+  Ja Morant =Morant; Jack Dempsey =Dempsey; Jake Paul; Jalen Brunson =Brunson; Jalen Hurts =Hurts; James Harden =Harden; Jannik Sinner =Sinner; Jason Kelce
+  Jayson Tatum =Tatum; Jeff Gordon =Gordon; Jerry West; Jimmie Johnson; Jimmy Connors =Connors; Joe Frazier =Frazier; Joe Namath =Namath; Joel Embiid =Embiid
+  John Elway =Elway; John Stockton =Stockton; Johnny Unitas =Unitas; Jon Jones; Jordan Spieth =Spieth; Josh Allen; Jude Bellingham =Bellingham; Julius Erving =Dr. J =Erving
+  Justin Jefferson =Jefferson; Karl Malone =Malone; Kawhi Leonard; Ken Griffey Jr. =Griffey; Kerri Walsh Jennings =Jennings; Kevin Durant =Durant; Kevin Garnett =Garnett; Khabib Nurmagomedov =Nurmagomedov
+  Klay Thompson =Thompson; Kylian Mbappe =Mbappe; Kyrie Irving =Irving; Laila Ali; Lamar Jackson; Lamine Yamal =Yamal; Landon Donovan =Donovan; Lindsey Vonn =Vonn
+  Lisa Leslie =Leslie; Luka Doncic =Doncic; Luka Modric =Modric; Manu Ginobili =Ginobili; Marcus Rashford =Rashford; Maria Sharapova =Sharapova; Mario Andretti =Andretti; Mark McGwire =Mcgwire
+  Marshawn Lynch =Lynch; Martina Hingis =Hingis; Mary Lou Retton =Retton; Max Verstappen =Verstappen; Michael Vick =Vick; Michelle Kwan =Kwan; Mike Trout =Trout; Mikaela Shiffrin =Shiffrin
+  Misty May-Treanor =Treanor; Mo Farah =Farah; Mo Salah =Mohamed Salah =Salah; Monica Seles =Seles; Mookie Betts =Betts; Myles Garrett =Garrett; Nancy Kerrigan =Kerrigan; Naomi Osaka =Osaka
+  Nastia Liukin =Liukin; Neymar; Niki Lauda =Lauda; Nikola Jokic =Jokic; Noah Lyles =Lyles; Nolan Ryan =Ryan; O.J. Simpson =Simpson; Odell Beckham Jr.
+  Oksana Baiul =Baiul; Oscar De La Hoya =Hoya; Oscar Pistorius =Pistorius; Oscar Robertson =Robertson; Patrick Mahomes =Mahomes; Patrick Ewing =Ewing; Paul Pierce =Pierce; Paul Pogba =Pogba
+  Peggy Fleming =Fleming; Pete Rose; Phil Mickelson =Mickelson; Randy Moss =Moss; Ray Allen; Ray Lewis; Reggie Jackson; Reggie Miller
+  Reggie White; Rickey Henderson =Henderson; Rod Laver =Laver; Roger Maris =Maris; Roger Staubach =Staubach; Rory McIlroy =Mcilroy; Russell Westbrook =Westbrook; Russell Wilson
+  Ryan Lochte =Lochte; Sabrina Ionescu =Ionescu; Sadio Mane =Mane; Sammy Sosa =Sosa; Sandy Koufax =Koufax; Satchel Paige =Paige; Saquon Barkley; Scottie Pippen =Pippen
+  Scottie Scheffler =Scheffler; Sebastian Vettel =Vettel; Shai Gilgeous-Alexander =Alexander; Son Heung-min =Min; Steve Nash =Nash; Steve Young; Sugar Ray Leonard; Suni Lee =Sunisa Lee
+  Sydney McLaughlin =Mclaughlin; T.J. Watt; Tara Lipinski =Lipinski; Terry Bradshaw =Bradshaw; Thierry Henry =Henry; Tim Tebow =Tebow; Tim Howard; Tony Parker
+  Tony Romo =Romo; Tonya Harding =Harding; Travis Kelce; Travis Pastrana =Pastrana; Trea Turner =Turner; Troy Aikman =Aikman; Ty Cobb =Cobb; Tyreek Hill =Hill
+  Tyson Fury =Fury; Victor Wembanyama =Wembanyama; Vince Carter; Vince Young; Vinicius Junior =Junior; Vladimir Guerrero Jr. =Guerrero; Wayne Rooney =Rooney; Wilma Rudolph =Rudolph
+  Xavi; Yao Ming =Ming; Yogi Berra =Berra; Zach Johnson; Zion Williamson =Williamson; Zlatan Ibrahimovic =Ibrahimovic; Karim Benzema =Benzema; Kevin De Bruyne =Bruyne
+  Robert Lewandowski =Lewandowski; Sergio Ramos =Ramos; Paolo Maldini =Maldini; Roberto Carlos =Carlos; Kaka; Didier Drogba =Drogba; Samuel Eto'o =Etoo; Virat Kohli =Kohli
+  MS Dhoni =Dhoni; Shane Warne =Warne; Jonah Lomu =Lomu; Dan Carter; Siya Kolisi =Kolisi; Carli Lloyd =Lloyd; Hope Solo =Solo; Sam Kerr =Kerr
+  Ilona Maher =Maher; Nathan Chen =Chen; Apolo Ohno =Ohno; Bode Miller; Jordan Chiles =Chiles; Kerri Strug =Strug; Shawn Johnson; Ian Thorpe
+  Missy Franklin =Franklin; Dara Torres =Torres; Sha'Carri Richardson =Richardson; Michael Johnson; Haile Gebrselassie =Gebrselassie; Paavo Nurmi =Nurmi; Emil Zatopek =Zatopek; Steve Prefontaine =Prefontaine
+  Danica Patrick =Patrick; Charles Leclerc =Leclerc; Lando Norris =Norris; Alain Prost =Prost; Valentino Rossi =Rossi; Evel Knievel =Knievel; Bam Margera =Margera; Nyjah Huston =Huston
+  Kelly Clark; Travis Rice; Laird Hamilton; Bethany Hamilton; Alex Honnold =Honnold; Magnus Carlsen =Carlsen; Micah Parsons =Parsons; Joe Burrow =Burrow
+  Dak Prescott =Prescott; J.J. Watt; Larry Fitzgerald =Fitzgerald; Calvin Johnson; LaDainian Tomlinson =Tomlinson; Lawrence Taylor =Taylor; Marshall Faulk =Faulk; Bryce Harper =Harper
+  Juan Soto =Soto; Fernando Tatis Jr. =Tatis; Albert Pujols =Pujols; Miguel Cabrera =Cabrera; Mariano Rivera =Rivera; Randy Johnson; Roger Clemens =Clemens; Pedro Martinez =Martinez
+  Chipper Jones; Cal Ripken Jr. =Ripken; Tony Gwynn =Gwynn; Johnny Bench =Bench; Bob Gibson =Gibson; Rogers Hornsby =Hornsby; Cam Neely =Neely; Jaromir Jagr =Jagr
+  Mark Messier =Messier; Patrick Kane; Auston Matthews =Matthews; Martin Brodeur =Brodeur; Patrick Roy =Roy; Dominik Hasek =Hasek; Brittney Griner =Griner; Sue Bird
+  A'ja Wilson; Sheryl Swoopes =Swoopes; Cheryl Miller; Paige Bueckers =Bueckers; Maya Moore =Moore; Alex Ovechkin =Ovechkin; Allyson Felix =Felix; Andre Agassi =Agassi
+  Arnold Palmer =Palmer; Arthur Ashe =Ashe; Ayrton Senna =Senna; Babe Didrikson Zaharias =Zaharias; Babe Ruth =Ruth; Bill Russell =Russell; Bjorn Borg =Borg; Bobby Orr =Orr
+  Derek Jeter =Jeter; Diego Maradona =Maradona; Eddy Merckx =Merckx; Eliud Kipchoge =Kipchoge; Floyd Mayweather =Mayweather; Franz Beckenbauer =Beckenbauer; Gordie Howe =Howe; Greg Louganis =Louganis
+  Hank Aaron =Aaron; Jack Nicklaus =Nicklaus; Jesse Owens =Owens; Jim Brown =Brown; Joe DiMaggio =Dimaggio; Joe Louis =Louis; Joe Montana =Montana; Johan Cruyff =Cruyff
+  John McEnroe =Mcenroe; Kareem Abdul-Jabbar =Jabbar; Katie Ledecky =Ledecky; Kelly Slater =Slater; Lance Armstrong =Armstrong; Lou Gehrig =Gehrig; Manny Pacquiao =Pacquiao; Mario Lemieux =Lemieux
+  Mark Spitz =Spitz; Martina Navratilova =Navratilova; Megan Rapinoe =Rapinoe; Mia Hamm =Hamm; Michael Phelps =Phelps; Michael Schumacher =Schumacher; Mickey Mantle =Mantle; Mike Tyson =Tyson
+  Nadia Comaneci =Comaneci; Novak Djokovic =Djokovic; Pete Sampras =Sampras; Rafael Nadal =Nadal; Richard Petty =Petty; Roberto Clemente =Clemente; Rocky Marciano =Marciano; Roger Federer =Federer
+  Ronda Rousey =Rousey; Shaquille O'Neal =Oneal; Shohei Ohtani =Ohtani; Sidney Crosby =Crosby; Simone Biles =Biles; Steffi Graf =Graf; Stephen Curry =Curry; Tiger Woods =Woods
+  Tim Duncan =Duncan; Tom Brady =Brady; Tony Hawk =Hawk; Usain Bolt =Bolt; Walter Payton =Payton; Wayne Gretzky =Gretzky; Willie Mays =Mays; Wilt Chamberlain =Chamberlain
+  Zinedine Zidane =Zidane; Sachin Tendulkar =Tendulkar; Don Bradman =Bradman; Abby Wambach =Wambach; LeBron James =James; Kobe Bryant =Bryant; Babe Didrikson =Didrikson; Florence Griffith Joyner =Joyner
+  Jackie Joyner-Kersee =Kersee; Ben Hogan =Hogan; Ronaldo Nazario =Nazario
+
+stringinstrument
+  Baroque guitar; Crwth; Octobass; Qanun; Rabab; Rebec; Sanshin; Hawaiian guitar
+  Stick
+
+superhero
+  Adam Strange; Adam Warlock; Agent Venom; Angel; Animal Man; Aquagirl; Aqualad; Arsenal
+  Atom Eve; Batwing; Ben 10; Big Hero 6; Bishop; Black Adam; Black Knight; Black Lightning
+  Bumblebee; Buzz Lightyear; Captain Britain; Darkhawk; Dazzler; Deadman; Doctor Fate; Doctor Manhattan
+  Doom Patrol; Echo; Elastigirl =Elasti-Girl; Elongated Man; Elektra; Firestar; Goku; Green Hornet
+  Havok; He-Man; Hellcat; Hercules; Homelander; Huntress; Impulse; Iron Heart
+  Iron Patriot; Jesse Quick; Judge Dredd; Justice League; Kate Bishop; Kitty Pryde =Shadowcat; Krypto; Lady Bug =Miraculous Ladybug
+  Lightning Lad; Lone Ranger; Magneto; Mera; Metamorpho; Metro Man; Mister Fantastic =Mr. Fantastic; Mister Miracle
+  Mister Terrific; Mockingbird; Moon Girl; Night Thrasher; Northstar; Okoye; Phoenix; Polaris
+  Power Girl; Powerpuff Girls; Quake; Question =The Question; Red Hulk; Red Robin; Red Tornado; Rorschach
+  Samurai Jack; Sentry; She-Ra; Shuri; Silk; Space Ghost; Spider-Gwen =Ghost-Spider; Spider-Ham
+  Speedy; Stargirl; Static Shock =Static; Steel; Sunspot; Superboy; Teenage Mutant Ninja Turtles =Ninja Turtles; The Phantom
+  The Rocketeer; The Shadow; The Spirit; The Wasp =Wasp; Thunderstrike; US Agent; Valkyrie; Vixen
+  White Tiger; Wonder Girl; Wonder Man; Wong; X-23 =Laura; X-Men; Yelena Belova; Zorro
+  Avengers; Guardians of the Galaxy; Banshee; Forge; Longshot; Magik; Wildcat; Orion
+  Black Cat; Kid Flash; Hourman; Guy Gardner; John Stewart; Hal Jordan; Bananaman; Danger Mouse
+  Jack-Jack; Meteor Man; Blankman; Steelheart; Pantha
+
+techcompany
+  Activision; Alphabet; AOL; Arm; Atlassian; AT&T; Baidu; BlackBerry
+  Block; ByteDance; Canon; Cloudflare; Comcast; Commodore; Compaq; Coinbase
+  Discord; DoorDash; Electronic Arts; Epic Games; Ericsson; Etsy; Evernote; Fitbit
+  Foxconn; Garmin; Gateway; GitHub; GoDaddy; GoPro; Grubhub; HP =Hewlett-Packard
+  HTC; Hulu; Infosys; Intuit; Kodak; Logitech; Lyft; Micron
+  Mozilla; MySpace; Netscape; Palantir; Palm; Philips; Ring; Robinhood
+  Roku; SAP; Sega; Siemens; Skype; Square; Stripe; Sun Microsystems
+  T-Mobile; TCL; Texas Instruments; TSMC; Tumblr; Twitch; Ubisoft; Valve
+  Venmo; Verizon; Vizio; Waymo; WeWork; WhatsApp; Wikipedia; Wipro
+  Xerox; Yelp; YouTube; Zillow; Akamai; ASML; Bose; Bing
+  Broadcom; Corsair; DJI; DeepMind; Fujitsu; Honeywell; Nortel; NEC
+  Razer; Rockstar Games; Roblox; ServiceNow; Snowflake; Sonos; Tata Consultancy Services; Twilio
+  Western Digital; Seagate; SanDisk; Workday; Wix; Squarespace; Unity; Zynga
+  Duolingo; Figma; Canva; Notion; Asana; Perplexity; Nest; Oculus
+  Peloton; Rivian; Blue Origin; Boston Dynamics; CrowdStrike; McAfee; Norton; Symantec
+  VMware; Red Hat; Pixar; Kaspersky; DEC; Cray
+
+videogame
+  Baldur's Gate; Bejeweled; Brawl Stars; Bubble Bobble; Command & Conquer; Crossy Road; Crysis; Day of the Tentacle
+  Days Gone; DayZ; Dead by Daylight; Dead or Alive; Deus Ex; Detroit: Become Human; Diddy Kong Racing; Dishonored
+  Double Dragon; Duke Nukem; Ea fc; Escape from Tarkov; F-Zero; Goat Simulator; Gone Home; Guild Wars
+  Harvest Moon; Hay Day; Helldivers; Hitman; Hogwarts Legacy; Hotline Miami; Just Cause; Katamari Damacy
+  Lego Star Wars; Life Is Strange; Little Big Planet; Mafia; Marvel Rivals; Marvel vs. Capcom; Microsoft Flight Simulator; Missile Command
+  Monument Valley; NBA Jam; Nier Automata; Ninja Gaiden; Nintendogs; No Man's Sky; Overcooked; Outlast
+  Ori and the Blind Forest; PaRappa the Rapper; Papers, Please; Peggle; Persona; Phasmophobia; Pitfall; Puyo Puyo
+  Rayman; Rust; Saints Row; Sea of Thieves; Shadow of the Colossus; Skate; Skylanders; Slay the Spire
+  Spelunky; Spider-Man; Stray; Subnautica; Super Meat Boy; Super Monkey Ball; The Stanley Parable; Titanfall
+  Twisted Metal; Unreal Tournament; Untitled Goose Game; Vampire Survivors; Wii Play; World of Tanks; Wwe 2k; Xenoblade Chronicles
+  Zaxxon; Zoo Tycoon; Balatro; Black Myth Wukong; Clair Obscur; Heroes of the Storm; Hello Kitty Island Adventure; Cities: Skylines
+  Crusader Kings; Europa Universalis; Factorio; Farming Simulator; Garry's Mod; Kerbal Space Program; Lies of P; Mario Tennis
+  Mario Golf; Poptropica; Wizard101; Carmen Sandiego; Putt-Putt; Reader Rabbit; Pajama Sam; Freddi Fish
+  JumpStart; Math Blaster; Zork; Defender; Joust; Paperboy; Gauntlet; Rampage
+  Tempest; Pole Position; Altered Beast; Golden Axe; Streets of Rage; Ecco the Dolphin; Earthworm Jim; Battletoads
+  Metal Slug; Time Crisis; House of the Dead; Cruis'n USA; Crazy Taxi; Jet Set Radio; Shenmue; Okami
+  Viewtiful Joe; Devil May Cry; Bayonetta; Dead Rising; Dead Island; Dying Light; The Division; Hollow Knight Silksong
+  Split Fiction; A Way Out; Unravel; Disco Elysium; Return of the Obra Dinn; The Outer Worlds; Quantum Break; Psychonauts
+  Grim Fandango; Monkey Island
+
+worldleader
+  Benito Mussolini =Mussolini; Benjamin Netanyahu =Netanyahu; Boris Johnson; Boris Yeltsin =Yeltsin; Che Guevara =Guevara; Chiang Kai-shek =Shek; David Ben-Gurion =Gurion; Deng Xiaoping =Xiaoping
+  Donald Trump =Trump; Dwight Eisenhower =Eisenhower; Emmanuel Macron =Macron; Eva Perón; Francisco Franco =Franco; Franklin D. Roosevelt =FDR; Gamal Abdel Nasser =Nasser; Giuseppe Garibaldi =Garibaldi
+  Hirohito; Hugo Chávez =Chavez; Idi Amin =Amin; Jacinda Ardern =Ardern; Nehru =Jawaharlal Nehru; Joe Biden =Biden; John F. Kennedy =JFK =Kennedy; Josip Broz Tito =Tito
+  Justin Trudeau =Trudeau; Kim Il Sung =Sung; Kim Jong Il; Kim Jong Un; Kwame Nkrumah =Nkrumah; Lech Wałęsa =Esa; Leonid Brezhnev =Brezhnev; Mobutu
+  Muammar Gaddafi =Gaddafi; Neville Chamberlain =Chamberlain; Nicolás Maduro =Maduro; Nikita Khrushchev =Khrushchev; Olof Palme =Palme; Patrice Lumumba =Lumumba; Pol Pot =Pot; Porfirio Díaz =Diaz
+  Queen Elizabeth =Elizabeth; Robert Mugabe =Mugabe; Saddam Hussein =Hussein; Salvador Allende =Allende; Shinzo Abe =Abe; Slobodan Milošević =Milosevic; Suleiman; Thomas Sankara =Sankara
+  Tony Blair =Blair; Václav Havel =Havel; Vladimir Putin =Putin; Volodymyr Zelensky =Zelensky; William the Conqueror; Woodrow Wilson =Wilson; Xi Jinping =Jinping; Yasser Arafat =Arafat
+  Yitzhak Rabin =Rabin; Zhou Enlai =Enlai; Anwar Sadat =Sadat; Aung San Suu Kyi =Kyi; Ayatollah Khomeini =Khomeini; Bashar al-Assad =Assad; Benazir Bhutto =Bhutto; Bill Clinton =Clinton
+  Clement Attlee =Attlee; David Cameron =Cameron; Desmond Tutu =Tutu; Dalai Lama =Lama; Ellen Johnson Sirleaf =Sirleaf; Ferdinand Marcos =Marcos; François Mitterrand =Mitterrand; Augusto Pinochet =Pinochet
+  Nicolae Ceaușescu =Ceausescu; Hosni Mubarak =Mubarak; Hideki Tojo =Tojo; Jimmy Carter =Carter; Jomo Kenyatta =Kenyatta; Juan Perón; Julius Nyerere =Nyerere; Ataturk =Kemal Atatürk
+  Kofi Annan =Annan; Lee Kuan Yew =Yew; Lula; Lyndon Johnson; Narendra Modi =Modi; Harry Truman =Truman; Helmut Kohl =Kohl; Konrad Adenauer =Adenauer
+  Willy Brandt =Brandt; Pancho Villa =Villa; Emiliano Zapata =Zapata; Pope John Paul II; Richard Nixon =Nixon; Sukarno; Suharto; Sun Yat-sen =Sen
+  Toussaint Louverture =Louverture; Viktor Orbán =Orban; George W. Bush =Bush; Marcus Aurelius =Aurelius; Moctezuma; Oliver Cromwell =Cromwell; Robespierre; Tsar Nicholas II
+  Yuri Andropov =Andropov; Abraham Lincoln =Lincoln; Angela Merkel =Merkel; Charles de Gaulle =Gaulle; Fidel Castro =Castro; George Washington =Washington; Golda Meir =Meir; Haile Selassie =Selassie
+  Ho Chi Minh =Minh; Julius Caesar =Caesar; Mao Zedong =Zedong; Margaret Thatcher =Thatcher; Mikhail Gorbachev =Gorbachev; Nelson Mandela =Mandela; Otto von Bismarck =Bismarck; Queen Victoria =Victoria
+  Ronald Reagan =Reagan; Simon Bolivar =Bolivar; Thomas Jefferson =Jefferson; Winston Churchill =Churchill; Benjamin Franklin =Franklin
+
+wrestling
+  Adam Cole =Cole; AJ Lee =Lee; Alexa Bliss; Beth Phoenix =Phoenix; Goldberg =Bill Goldberg; Braun Strowman =Strowman; Bray Wyatt =Wyatt; British Bulldog =Bulldog
+  Bully Ray =Ray; Carmella; Chris Benoit =Benoit; Darby Allin =Allin; Dean Malenko =Malenko; Diamond Dallas Page; Dolph Ziggler =Ziggler; Dominik Mysterio
+  D-Von Dudley =Dudley; El Santo =Santo; George Hackenschmidt =Hackenschmidt; George "The Animal" Steele =Steele; Giant Gonzalez =Gonzalez; Goldust; Harley Race =Race; Hiroshi Tanahashi =Tanahashi
+  Honky Tonk Man; Iron Sheik =Sheik; Jake the Snake Roberts =Jake Roberts; JBL; Jeff Hardy; Jeff Jarrett =Jarrett; Hacksaw Jim Duggan =Jim Duggan =Duggan; Jimmy Snuka =Snuka
+  Jinder Mahal =Mahal; Karrion Kross =Kross; Ken Shamrock =Shamrock; Lex Luger =Luger; Lou Thesz =Thesz; Mankind =Cactus Jack; Matt Hardy; Matt Riddle =Riddle
+  Mil Mascaras =Mascaras; Ted DiBiase =Million Dollar Man =Dibiase; Mr. Perfect =Perfect; MVP; Mr. McMahon =Vince McMahon; Natalya; Nia Jax =Jax; Nikki Bella
+  Brie Bella; Owen Hart; Papa Shango =Shango; Paul Orndorff =Orndorff; Paul Heyman =Heyman; Rick Rude =Rude; Rick Steiner; Road Dogg =Dogg
+  Rob Van Dam =RVD =Dam; Ron Simmons =Simmons; Rusev; Ryback; Sabu; Samoa Joe =Joe; Santino Marella =Marella; Scott Steiner
+  Shane McMahon; Shayna Baszler =Baszler; Shinsuke Nakamura =Nakamura; Shelton Benjamin =Benjamin; Sid Vicious =Vicious; Sika; Solo Sikoa =Sikoa; Stacy Keibler =Keibler
+  Steph McMahon =Stephanie McMahon; Tatanka; Taz; Terry Funk =Funk; The Great Khali =Khali; The Miz; Tito Santana =Santana; Tiffany Stratton =Stratton
+  Torrie Wilson =Wilson; Umaga; Vader; Val Venis =Venis; Wade Barrett =Barrett; William Regal =Regal; Zack Ryder =Ryder; Bam Bam Bigelow =Bigelow
+  Doink the Clown; Hornswoggle; The Boogeyman; Jimmy Hart; King Kong Bundy =Bundy; Koko B. Ware =Ware; Nikolai Volkoff =Volkoff; Dynamite Kid =Kid
+  Tully Blanchard =Blanchard; Arn Anderson =Anderson; Miss Elizabeth =Elizabeth; Mae Young; Fabulous Moolah =Moolah; Wendi Richter =Richter; Blue Demon =Demon; Giant Baba =Baba
+  Antonio Inoki =Inoki; Jushin Liger =Liger; Great Muta =Muta; Swerve Strickland =Strickland; Hangman Adam Page; Toni Storm =Storm; Britt Baker =Baker; Ricochet
+  Penta; AJ Styles =Styles; Becky Lynch =Lynch; Bianca Belair =Belair; Bobby Heenan =Heenan; Bobby Lashley =Lashley; Brock Lesnar =Lesnar; Bruno Sammartino =Sammartino
+  Chris Jericho =Jericho; CM Punk =Punk; Daniel Bryan =Bryan; Dean Ambrose =Ambrose =Moxley; Drew McIntyre =Mcintyre; The Rock =Johnson; Eddie Guerrero =Guerrero; Finn Balor =Balor
+  Gorgeous George =George; Hulk Hogan =Hogan; Jade Cargill =Cargill; Jerry Lawler =Lawler; John Cena =Cena; Kazuchika Okada =Okada; Kenny Omega =Omega; Kevin Nash =Nash
+  Kevin Owens =Owens; Kofi Kingston =Kingston; Kurt Angle =Angle; LA Knight =Knight; Liv Morgan =Morgan; Logan Paul =Paul; Mark Henry =Henry; Mick Foley =Foley
+  Randy Orton =Orton; Scott Hall =Ramon =Hall; Rhea Ripley =Ripley; Ricky Steamboat =Steamboat; Roman Reigns =Reigns; Ronda Rousey =Rousey; Sami Zayn =Zayn; Sasha Banks =Banks
+  Sgt. Slaughter =Slaughter; Seth Rollins =Rollins; Shawn Michaels =Michaels; Stone Cold Steve Austin =Austin; Trish Stratus =Stratus; X-Pac =Pac; Xavier Woods =Woods; Orange Cassidy =Cassidy
+  Bad Bunny =Bunny

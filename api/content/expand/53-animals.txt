@@ -1,0 +1,1781 @@
+# Every kind of animal and bug (players' request, Dec 2026). A group's own name is listed ("Warbler",
+# "Wrasse"), so each species in it counts (kinds.js); a species is listed whole where its last word is no
+# animal by itself ("Red admiral") or the question is about spelling. Checked against public checklists:
+# eBird/Clements (birds), Mammal Diversity Database (mammals), iNaturalist and Wikipedia (the rest).
+
+bird
+  Ostrich; Cassowary; Emu; Kiwi; Rhea; Tinamou; Nothura; Screamer
+  Goose; Duck; Brant; Swan; Shelduck; Teal; Garganey; Shoveler
+  Gadwall; Wigeon; Mallard; Pintail; Pochard; Canvasback; Redhead; Hardhead
+  Scaup; Eider; Scoter; Bufflehead; Goldeneye; Smew; Merganser; Brushturkey
+  Malleefowl; Maleo; Megapode; Guan; Curassow; Chachalaca; Guineafowl; Partridge
+  Quail; Bobwhite; Pheasant; Tragopan; Monal; Turkey; Grouse; Ptarmigan
+  Capercaillie; Fireback; Vietnamese crested Argus; Malaysian crested Argus; Great Argus; Peacock; Peafowl; Spurfowl
+  Junglefowl; Francolin; Snowcock; Chukar; Pigeon; Dove; Bronzewing; Dodo
+  Solitaire; Bleeding-heart; Mesite; Sandgrouse; Bustard; Houbara; Florican; Turaco
+  Go-away-bird; Plantain-eater; Cuckoo; Ani; Roadrunner; Coua; Coucal; Malkoha
+  Koel; Nightjar; Nighthawk; Pauraque; Poorwill; Chuck-will's-widow; Whip-poor-will; Potoo
+  Oilbird; Frogmouth; Swift; Spinetail; Needletail; Swiftlet; Treeswift; Crimson topaz
+  Fiery topaz; Jacobin; Sicklebill; Hermit; Barbthroat; Lancebill; Daggerbill; Visorbearer
+  Violetear; Sungem; Hummingbird; Purple-crowned fairy; Black-eared fairy; Goldenthroat; Awlbill; Jamaican mango
+  Black-throated mango; Green-throated mango; Green-breasted mango; Veraguan mango; Hispaniolan mango; Puerto Rican mango; Green mango; Purple-throated Carib
+  Green-throated Carib; Sunangel; Firecrown; Thorntail; Coquette; Piedtail; Sylph; Red-tailed comet
+  Bronze-tailed comet; Gray-bellied comet; Hillstar; Avocetbill; Trainbearer; Thornbill; Buffy helmetcrest; Blue-bearded helmetcrest
+  White-bearded helmetcrest; Green-bearded helmetcrest; Bearded mountaineer; Metaltail; Puffleg; Spatuletail; Shining sunbeam; White-tufted sunbeam
+  Purple-backed sunbeam; Black-hooded sunbeam; Bronzy Inca; Brown Inca; Black Inca; Collared Inca; Green Inca; Gould's Inca
+  Starfrontlet; Velvetbreast; Sapphirewing; Buff-tailed coronet; Chestnut-breasted coronet; Velvet-purple coronet; Racket-tail; Whitetip
+  Velvet-browed brilliant; Pink-throated brilliant; Rufous-webbed brilliant; Black-throated brilliant; Jewelfront; Fawn-breasted brilliant; Green-crowned brilliant; Empress brilliant
+  Violet-fronted brilliant; Brazilian ruby; Starthroat; Mountain-gem; Woodstar; Sheartail; Emerald; Sabrewing
+  Plovercrest; Blossomcrown; Plumeleteer; Woodnymph; Snowcap; Streamertail; Sapphire; Goldentail
+  Rail; Flufftail; Crake; Weka; Nativehen; Waterhen; Gallinule; Sora
+  Moorhen; Coot; Swamphen; Takahe; Watercock; Finfoot; Sungrebe; Limpkin
+  Trumpeter; Crane; Brolga; Plover; Sheathbill; Thick-knee; Stilt; Avocet
+  Ibisbill; Oystercatcher; Dotterel; Killdeer; Lapwing; Wrybill; Plains-wanderer; Seedsnipe
+  Jacana; Sandpiper; Curlew; Whimbrel; Godwit; Dowitcher; Snipe; Woodcock
+  Phalarope; Tattler; Redshank; Yellowlegs; Greenshank; Willet; Turnstone; Knot
+  Surfbird; Ruff; Stint; Sanderling; Dunlin; Buttonquail; Courser; Pratincole
+  Jaeger; Skua; Auklet; Puffin; Murrelet; Guillemot; Razorbill; Auk
+  Dovekie; Murre; Gull; Kittiwake; Skimmer; Noddy; Tern; Flamingo
+  Grebe; Hoatzin; Kagu; Sunbittern; Tropicbird; Loon; Penguin; Albatross
+  Fulmar; Petrel; Prion; Shearwater; Openbill; Stork; Jabiru; Adjutant
+  Frigatebird; Booby; Gannet; Anhinga; Darter; Cormorant; Shag; Ibis
+  Spoonbill; Heron; Bittern; Egret; Hamerkop; Shoebill; Pelican; Condor
+  Vulture; Secretarybird =Secretary bird; Osprey; Kite; Baza; Griffon; Eagle; Bateleur
+  Hawk; Goshawk; Buzzard; Sparrowhawk; Besra; Shikra; Harrier; Owl
+  Owlet; Boobook; Morepork; Mousebird; Trogon; Quetzal; Hoopoe; Woodhoopoe
+  Scimitarbill; Hornbill; Bee-eater; Tody; Motmot; Kingfisher; Kookaburra; Roller
+  Dollarbird; Puffbird; Monklet; Nunlet; Nunbird; Jacamar; Barbet; Tinkerbird
+  Toucanet; Aracari; Toucan; Honeybird; Honeyguide; Wryneck; Piculet; Woodpecker
+  Sapsucker; Flameback; Yellownape; Flicker; Seriema; Falcon; Falconet; Caracara
+  Kestrel; Merlin; Hobby; Gyrfalcon; Kea; Kaka; Kakapo; Cockatiel
+  Cockatoo; Galah; Corella; Parrot; Racquet-tail; Eclectus; Parakeet; Kakariki
+  Ringneck; Rosella; Bluebonnet; Guaiabero; Budgerigar; Lorikeet; Lory; Lovebird
+  Parrotlet; Amazon; Macaw; Wren; Rifleman; Broadbill; Sapayoa; Asity
+  Pitta; Antwren; Antshrike; Bushbird; Antvireo; Stipplethroat; Antbird; Fire-eye
+  Bare-eye; Crescentchest; Antpitta; Gnateater; Huet-huet; Turca; Tapaculo; Gallito
+  Bamboowren; Bristlefront; Antthrush; Leaftosser; Miner; Woodcreeper; Scythebill; Xenops
+  Palmcreeper; Treerunner; Earthcreeper; Chilia; Tuftedcheek; Barbtail; Hornero; Streamcreeper
+  Rushbird; Reedhaunter; Cinclodes; Foliage-gleaner; Treehunter; Recurvebill; Hookbill; Groundcreeper
+  Woodhaunter; Rayadito; Wiretail; Thornbird; Firewood-gatherer; Brushrunner; Canastero; Thistletail
+  Graveteiro; Plushcrown; Graytail; Prickletail; Softtail; Cacholote; Manakin; Berryeater
+  Fruiteater; Cotinga; Plantcutter; Cock-of-the-rock; Piha; Fruitcrow; Umbrellabird; Capuchinbird
+  Bellbird; Tityra; Schiffornis; Mourner; Purpletuft; Laniisoma; Xenopsaris; Becard
+  Sharpbill; Flycatcher; Piprites; Calyptura; Spadebill; Tyrant; Tyrannulet; Antpipit
+  Bentbill; Twistwing; Flatbill; Tachuri; Doradito; Elaenia; Pewee; Phoebe
+  Negrito; Diucon; Monjita; Attila; Sirystes; Casiornis; Kiskadee; Kingbird
+  Lyrebird; Scrub-bird; Catbird; Bowerbird; Treecreeper; Grasswren; Emuwren; Fairywren
+  Myza; Spinebill; Honeyeater; Tui; Melidectes; Wattlebird; Gibberbird; Chat
+  Straightbill; Myzomela; Mao; Friarbird; Bristlebird; Pardalote; Goldenface; Fernwren
+  Pilotbird; Redthroat; Warbler; Heathwren; Fieldwren; Weebill; Scrubwren; Rockwarbler
+  Scrubtit; Whiteface; Gerygone; Babbler; Logrunner; Chowchilla; Minivet; Cuckooshrike
+  Triller; Cicadabird; Whitehead; Yellowhead; Pipipi; Sittella; Whipbird; Wedgebill
+  Ploughbill; Berrypecker; Erpornis; Peppershrike; Greenlet; Brownlet; Vireo; Pitohui
+  Shrikethrush; Whistler; Morningbird; Oriole; Figbird; Piopio; Boatbill; Woodswallow
+  Peltops; Butcherbird =Shrike; Magpie; Currawong; Berryhunter; Shrike; Wattle-eye; Batis
+  Helmetshrike; Woodshrike; Philentoma; Newtonia; Vanga; Bristlehead; Iora; Brubru
+  Puffback; Tchagra; Bushshrike; Boubou; Gonolek; Bokmakierie; Fantail; Silktail
+  Drongo; Balicassiao; Manucode; Bird-of-paradise; Parotia; Lophorina; Riflebird; Paradigalla
+  Astrapia; Ifrita; Monarch; Elepaio; Shrikebill; Chough; Apostlebird; Melampitta
+  Jayshrike; Fiscal; Jay; Treepie; Bushcrow; Nutcracker; Piapiac; Jackdaw
+  Crow; Rook; Raven; Satinbird; Longbill; Kokako; Saddleback; Huia
+  Stitchbird; Robin; Tomtit; Flyrobin; Jacky-winter; Rockfowl; Rockjumper; Hyliota
+  Tit; Chickadee; Titmouse; Verdin; Lark; Bushlark; Skylark; Reedling
+  Nicator; Crombec; Rockrunner; Grassbird; Jery; Eremomela; Prinia; Green longtail
+  Apalis; Camaroptera; Tailorbird; Cisticola; Millerbird; Spinifexbird; Fernbird; Malia
+  Songlark; Thicketbird; Emutail; Donacobius; Oxylabes; Bernieria; Thamnornis; Madagascar yellowbrow
+  Tetraka; Cupwing; Martin; Saw-wing; Swallow; Greenbul; Bulbul; Bristlebill
+  Brownbul; Leaf-love; Finchbill; Chiffchaff; Hylia; Stubtail; Tesia; Bushtit
+  Blackcap; Parisoma; Whitethroat; Myzornis; Fulvetta; Wrentit; Parrotbill; Yuhina
+  White-eye; Heleia; Black-eye; Speirops; Silvereye; Laughingthrush; Illadopsis; Cutia
+  Crocias; Sibia; Barwing; Minla; Leiothrix; Mesia; Liocichla; Chatterer
+  Hwamei; Babax; Kinglet; Goldcrest; Flamecrest; Firecrest; Wallcreeper; Nuthatch
+  Creeper; Gnatwren; Gnatcatcher; Elachura; Dipper; Oxpecker; Rhabdornis; Myna
+  Starling; Coleto; Mockingbird; Thrasher; Trembler; Grandala; Bluebird; Kamao
+  Amaui; Olomao; Omao; Puaiohi; Thrush; Geomalia; Fruit-hunter; Cochoa
+  Veery; Blackbird; Redwing; Fieldfare; Ouzel; Silverbird; Alethe; Shama
+  Sholakili; Niltava; Akalat; Shortwing; Nightingale; Redstart; Bluethroat; Forktail
+  Firethroat; Blackthroat; Rubythroat; Bluetail; Whinchat; Bushchat; Stonechat; Wheatear
+  Blackstart; Waxwing; Kauai oo; Oahu oo; Bishop's oo; Hawaii oo; Kioea; Phainopepla
+  Palmchat; Hylocitrea; Hypocolius; Sugarbird; Spot-throat; Dapple-throat; Flowerpecker; Mistletoebird
+  Sunbird; Spiderhunter; Leafbird; Pinktail; Weaver; Malimbe; Quelea; Fody
+  Northern red bishop; Southern red bishop; Zanzibar red bishop; Black-winged bishop; Black bishop; Yellow-crowned bishop; Fire-fronted bishop; Golden-backed bishop
+  Yellow bishop; Widowbird; Munia; Firetail; Finch; Silverbill; Mannikin; Sparrow
+  Parrotfinch; Oliveback; Waxbill; Twinspot; Crimsonwing; Antpecker; Nigrita; Quailfinch
+  Locustfinch; Avadavat; Grenadier; Cordonbleu; Bluebill; Seedcracker; Pytilia; Firefinch
+  Whydah; Indigobird; Accentor; Dunnock; Ibon; Rockfinch; Snowfinch; Wagtail
+  Short-tail; Pipit; Madanga; Longclaw; Chaffinch; Brambling; Euphonia; Chlorophonia
+  Grosbeak; Hawfinch; Poo-uli; Akikiki; Alauahio; Kakawahie; Palila; Ula-ai-hawane
+  Akohekohe; Honeycreeper; Apapane; Iiwi; Mamo; Ou; Nukupuu; Akiapolaau
+  Akialoa; Anianiau; Amakihi; Akekee; Akepa; Rosefinch; Bullfinch; Greenfinch
+  Seedeater; Canary; Citril; Serin; Siskin; Twite; Linnet; Redpoll
+  Crossbill; Goldfinch; Longspur; Bunting; Yellowhammer; Chlorospingus; Brushfinch; Junco
+  Towhee; Tanager; Spindalis; Wrenthrush; Bobolink; Meadowlark; Cacique; Oropendola
+  Troupial; Cowbird; Grackle; Baywing; Marshbird; Ovenbird; Waterthrush; Yellowthroat
+  Parula; Whitestart; Cardinal; Pyrrhuloxia; Dickcissel; Hemispingus; Pardusco; Dacnis
+  Conebill; Flowerpiercer; Plushcap; Cnemoscopus; Grassquit; Bananaquit; Orangequit; Saltator
+
+birdprey
+  Condor; Vulture; Secretarybird =Secretary bird; Osprey; Kite; Baza; Griffon; Eagle
+  Bateleur; Hawk; Goshawk; Buzzard; Sparrowhawk; Besra; Shikra; Harrier
+  Owl; Owlet; Boobook; Morepork; Falcon; Falconet; Caracara; Kestrel
+  Merlin; Hobby; Gyrfalcon
+
+seabird
+  Screamer; Duck; Goose; Brant; Swan; Shelduck; Teal; Garganey
+  Shoveler; Gadwall; Wigeon; Mallard; Pintail; Pochard; Canvasback; Redhead
+  Hardhead; Scaup; Eider; Scoter; Bufflehead; Goldeneye; Smew; Merganser
+  Rail; Crake; Weka; Nativehen; Waterhen; Gallinule; Sora; Moorhen
+  Coot; Swamphen; Takahe; Watercock; Bush-hen; Limpkin; Crane; Brolga
+  Sheathbill; Thick-knee; Stilt; Avocet; Oystercatcher; Plover; Dotterel; Killdeer
+  Lapwing; Wrybill; Jacana; Sandpiper; Curlew; Whimbrel; Godwit; Dowitcher
+  Snipe; Woodcock; Phalarope; Tattler; Redshank; Yellowlegs; Greenshank; Willet
+  Turnstone; Knot; Surfbird; Ruff; Stint; Sanderling; Dunlin; Courser
+  Pratincole; Jaeger; Skua; Auklet; Puffin; Murrelet; Guillemot; Razorbill
+  Auk; Dovekie; Murre; Gull; Kittiwake; Skimmer; Noddy; Tern
+  Flamingo; Grebe; Tropicbird; Loon; Penguin; Albatross; Fulmar; Petrel
+  Prion; Shearwater; Openbill; Stork; Jabiru; Adjutant; Frigatebird; Booby
+  Gannet; Anhinga; Darter; Cormorant; Shag; Ibis; Spoonbill; Heron
+  Bittern; Egret; Hamerkop; Shoebill; Pelican; Osprey; Kingfisher; Kookaburra
+  Dipper
+
+colorfulbird
+  Partridge; Pheasant; Tragopan; Monal; Turkey; Grouse; Prairie-chicken; Ptarmigan
+  Capercaillie; Fireback; Vietnamese crested Argus; Malaysian crested Argus; Great Argus; Peacock; Peafowl; Spurfowl
+  Junglefowl; Francolin; Snowcock; Quail; Chukar; Turaco; Go-away-bird; Plantain-eater
+  Trogon; Quetzal; Hoopoe; Bee-eater; Tody; Motmot; Kingfisher; Kookaburra
+  Roller; Dollarbird; Jacamar; Barbet; Tinkerbird; Toucanet; Aracari; Toucan
+  Kea; Kaka; Kakapo; Cockatiel; Cockatoo; Galah; Corella; Parrot
+  Racquet-tail; Eclectus; Parakeet; Kakariki; Ringneck; Rosella; Bluebonnet; Guaiabero
+  Budgerigar; Lorikeet; Lory; Lovebird; Parrotlet; Amazon; Macaw; Broadbill
+  Pitta; Manakin; Berryeater; Fruiteater; Cotinga; Plantcutter; Cock-of-the-rock; Piha
+  Fruitcrow; Umbrellabird; Capuchinbird; Bellbird; Grasswren; Emuwren; Fairywren; Pitohui
+  Oriole; Figbird; Piopio; Paradise-crow; Manucode; Bird-of-paradise; Parotia; Sicklebill
+  Lophorina; Riflebird; Paradigalla; Astrapia; Myzornis; Babbler; Fulvetta; Wrentit
+  Parrotbill; Sunbird; Spiderhunter; Leafbird; Munia; Firetail; Finch; Silverbill
+  Mannikin; Sparrow; Parrotfinch; Oliveback; Waxbill; Twinspot; Crimsonwing; Antpecker
+  Nigrita; Quailfinch; Locustfinch; Avadavat; Grenadier; Cordonbleu; Bluebill; Seedcracker
+  Pytilia; Firefinch; Warbler; Tanager; Spindalis; Chat; Blackbird; Bobolink
+  Meadowlark; Cacique; Oropendola; Troupial; Cowbird; Grackle; Baywing; Marshbird
+  Grosbeak; Cardinal; Pyrrhuloxia; Seedeater; Bunting; Dickcissel; Hemispingus; Pardusco
+  Dacnis; Honeycreeper; Conebill; Flowerpiercer; Plushcap; Cnemoscopus; Grassquit; Bananaquit
+  Orangequit; Bullfinch; Saltator
+
+zoo
+  Bat =Myotis =Serotine =Pipistrelle =Noctule =Barbastelle =Rousette; Platypus; Echidna; Opossum; Mole; Mulgara; Ampurta; Kaluta
+  Kowari; Quoll; Dasyure; Dibbler; Phascogale; Pseudantechinus; Tasmanian devil; Antechinus
+  Planigale; Kultarr; Dunnart; Ningaui; Numbat; Thylacine; Bandicoot; Wablo
+  Bilby; Possum; Kangaroo; Wallaby; Dingiso; Monjon; Nabarlek; Pademelon
+  Wallaroo; Quokka; Bettong; Woylie; Potoroo; Glider; Cuscus; Koala
+  Wombat; Armadillo; Pichi; Sloth; Anteater; Tamandua; Sengi; Tenrec
+  Aardvark; Elephant; Hyrax; Dugong; Sea cow; Manatee; Colugo; Treeshrew
+  Monkey; Lesula; Mangabey; Macaque; Drill; Mandrill; Baboon; Kipunji
+  Gelada; Colobus; Likweli; Guereza; Langur; Douc; Gorilla; Bonobo
+  Chimpanzee; Orangutan; Gibbon; Siamang; Howler; Muriqui; Marmoset; Tamarin
+  Capuchin; Titi; Uacari; Saki; Tarsier; Aye-aye; Lemur; Indri
+  Sifaka; Galago; Loris; Angwantibo; Potto; Rabbit; Hare; Jackrabbit
+  Tapeti; Cottontail; Pika; Gundi; Kha-nyou; Pig; Cavy; Mara
+  Capybara; Paca; Agouti; Acouchi; Chinchilla; Viscacha; Pacarana; Porcupine
+  Rat; Tuco-tuco; Hutia; Coypu; Punare; Guiara; Degu; Coruro
+  Noki; Beaver; Dormouse; Squirrel; Marmot; Woodchuck; Chipmunk; Anomalure
+  Zenkerella; Springhare; Gopher; Mouse; Jerboa; Vole; Lemming; Muskrat
+  Hamster; Woodrat; Deermouse; Akodont; Hocicudo; Pericote; Conyrat; Ammodile
+  Gerbil; Jird; Tateril; Thallomys; Hadromys; Zokor; Hedgehog; Moonrat
+  Gymnure; Shrew; Desman; Nesophontes; Solenodon; Pangolin; Panda; Skunk
+  Badger; Tayra; Wolverine; Marten; Sable; Fisher; Zorilla; Polecat
+  Weasel; Grison; Otter; Ermine; Ferret; Mink; Olingo; Olinguito
+  Ringtail; Cacomistle; Coati; Kinkajou; Raccoon; Walrus; Seal; Bear
+  Jackal; Coyote; Wolf; Dhole; Fox; Warrah; Culpeo; Cheetah
+  Caracal; Wildcat; Jaguarundi; Colocolo; Kodkod; Oncilla; Ocelot; Margay
+  Serval; Bobcat; Puma; Lion; Jaguar; Leopard; Tiger; Linsang
+  Fossa; Fosa; Falanouc; Fanaloka; Vontsira; Boky; Mongoose; Cusimanse
+  Meerkat; Hyena; Aardwolf; Genet; Oyan; Civet; Binturong; Rhinoceros
+  Tapir; Ass; Wild horse; Zebra; Onager; Kiang; Hippopotamus; Whale
+  Tucuxi; Beluga; Narwhal; Porpoise; Vaquita; Franciscana; Baiji; Impala
+  Hartebeest; Hirola; Wildebeest; Tsessebe; Bontebok; Dibatag; Springbok; Blackbuck
+  Gazelle; Chinkara; Gerenuk; Saiga; Oribi; Beira; Dik-dik; Steenbok
+  Grysbok; Aoudad; Tahr; Takin; Goat; Tur; Markhor; Ibex
+  Argali; Sheep; Mouflon; Urial; Chamois; Serow; Goral; Muskox =Musk ox
+  Chiru; Duiker; Addax; Antelope; Bluebuck; Oryx; Gemsbok; Suni
+  Klipspringer; Waterbuck; Kob; Lechwe; Puku; Rhebok; Reedbuck; Nilgai
+  Chowsingha; Bison; Wisent; Gayal; Gaur; Yak; Banteng; Aurochs
+  Kouprey; Buffalo; Anoa; Tamaraw; Saola; Nyala; Gedemsa; Eland
+  Bongo; Kudu; Bushbuck; Sitatunga; Moose; Deer; Brocket; Huemul
+  Pudu; Caribou; Chital; Wapiti; Barasingha; Sambar; Muntjac; Giraffe
+  Okapi; Pronghorn; Chevrotain; Babirusa; Warthog; Hog; Bushpig; Peccary
+  Camel; Llama; Guanaco; Alpaca; Vicuña; Bat =flying fox =fruit bat =vampire bat
+
+rodent
+  Gundi; Kha-nyou; Cavy; Mara; Capybara; Paca; Agouti; Acouchi
+  Chinchilla; Viscacha; Pacarana; Porcupine; Rat; Tuco-tuco; Hutia; Coypu
+  Punare; Guiara; Degu; Coruro; Noki; Beaver; Dormouse; Squirrel
+  Marmot; Woodchuck; Chipmunk; Anomalure; Zenkerella; Springhare; Gopher; Mouse
+  Jerboa; Vole; Lemming; Muskrat; Hamster; Woodrat; Deermouse =Deer mouse; Akodont
+  Hocicudo; Pericote; Conyrat; Ammodile; Gerbil; Jird; Tateril; Thallomys
+  Hadromys; Zokor
+
+monkey
+  Monkey; Lesula; Mangabey; Macaque; Drill; Mandrill; Baboon; Kipunji
+  Gelada; Colobus; Likweli; Guereza; Langur; Douc; Gorilla; Bonobo
+  Chimpanzee; Orangutan; Gibbon; Siamang; Howler; Muriqui; Marmoset; Tamarin
+  Capuchin; Titi; Uacari; Saki; Tarsier; Aye-aye; Lemur; Indri
+  Sifaka; Galago; Loris; Angwantibo; Potto
+
+whale
+  Bowhead whale; Southern right whale; North Atlantic right whale; North Pacific right whale; Common minke whale; Antarctic minke whale; Sei whale; Bryde's whale
+  Eden's whale; Blue whale; Omura's whale; Fin whale; Rice's whale; Gray whale; Humpback whale; Pygmy right whale
+  Eastern Pacific long-beaked common dolphin; Panglobal common dolphin; Fraser's dolphin; Tucuxi; Guiana dolphin; Indo-Pacific humpback dolphin; Indian humpback dolphin; Australian humpback dolphin
+  Atlantic humpback dolphin; Pantropical spotted dolphin; Clymene dolphin; Striped dolphin; Atlantic spotted dolphin; Spinner dolphin; Indo-Pacific bottlenose dolphin; Tamanend's bottlenose dolphin
+  Common bottlenose dolphin; Pygmy killer whale; Short-finned pilot whale; Long-finned pilot whale; Risso's dolphin; Irrawaddy dolphin; Australian snubfin dolphin; Melon-headed whale
+  False killer whale; Rough-toothed dolphin; White-beaked dolphin; Atlantic white-sided dolphin; Resident killer whale; Common killer whale; Bigg's killer whale; Pacific white-sided dolphin
+  Dusky dolphin; Peale's dolphin; Commerson's dolphin; Hourglass dolphin; Chilean dolphin; Heaviside's dolphin; Hector's dolphin; Northern right-whale dolphin
+  Southern right-whale dolphin; Beluga; Narwhal; Yangtze finless porpoise; Indo-Pacific finless porpoise; East Asian finless porpoise; Spectacled porpoise; Harbor porpoise
+  Vaquita; Burmeister's porpoise; Dall's porpoise; Araguaian river dolphin; Bolivian river dolphin; Amazon river dolphin; Orinoco river dolphin; Franciscana
+  Baiji; Pygmy sperm whale; Dwarf sperm whale; Sperm whale; Ganges river dolphin; Indus river dolphin; Arnoux's beaked whale; Baird's beaked whale
+  Least beaked whale; Northern bottlenose whale; Southern bottlenose whale; Longman's beaked whale; Sowerby's beaked whale; Andrews's beaked whale; Hubbs's beaked whale; Blainville's beaked whale
+  Ramari's beaked whale; Gervais's beaked whale; Ginkgo-toothed beaked whale; Gray's beaked whale; Hector's beaked whale; Deraniyagala's beaked whale; Strap-toothed whale; True's beaked whale
+  Perrin's beaked whale; Pygmy beaked whale; Stejneger's beaked whale; Spade-toothed whale; Shepherd's beaked whale; Cuvier's beaked whale
+
+watermammal
+  Bowhead whale; Southern right whale; North Atlantic right whale; North Pacific right whale; Common minke whale; Antarctic minke whale; Sei whale; Bryde's whale
+  Eden's whale; Blue whale; Omura's whale; Fin whale; Rice's whale; Gray whale; Humpback whale; Pygmy right whale
+  Eastern Pacific long-beaked common dolphin; Panglobal common dolphin; Fraser's dolphin; Tucuxi; Guiana dolphin; Indo-Pacific humpback dolphin; Indian humpback dolphin; Australian humpback dolphin
+  Atlantic humpback dolphin; Pantropical spotted dolphin; Clymene dolphin; Striped dolphin; Atlantic spotted dolphin; Spinner dolphin; Indo-Pacific bottlenose dolphin; Tamanend's bottlenose dolphin
+  Common bottlenose dolphin; Pygmy killer whale; Short-finned pilot whale; Long-finned pilot whale; Risso's dolphin; Irrawaddy dolphin; Australian snubfin dolphin; Melon-headed whale
+  False killer whale; Rough-toothed dolphin; White-beaked dolphin; Atlantic white-sided dolphin; Resident killer whale; Common killer whale; Bigg's killer whale; Pacific white-sided dolphin
+  Dusky dolphin; Peale's dolphin; Commerson's dolphin; Hourglass dolphin; Chilean dolphin; Heaviside's dolphin; Hector's dolphin; Northern right-whale dolphin
+  Southern right-whale dolphin; Beluga; Narwhal; Yangtze finless porpoise; Indo-Pacific finless porpoise; East Asian finless porpoise; Spectacled porpoise; Harbor porpoise
+  Vaquita; Burmeister's porpoise; Dall's porpoise; Araguaian river dolphin; Bolivian river dolphin; Amazon river dolphin; Orinoco river dolphin; Franciscana
+  Baiji; Pygmy sperm whale; Dwarf sperm whale; Sperm whale; Ganges river dolphin; Indus river dolphin; Arnoux's beaked whale; Baird's beaked whale
+  Least beaked whale; Northern bottlenose whale; Southern bottlenose whale; Longman's beaked whale; Sowerby's beaked whale; Andrews's beaked whale; Hubbs's beaked whale; Blainville's beaked whale
+  Ramari's beaked whale; Gervais's beaked whale; Ginkgo-toothed beaked whale; Gray's beaked whale; Hector's beaked whale; Deraniyagala's beaked whale; Strap-toothed whale; True's beaked whale
+  Perrin's beaked whale; Pygmy beaked whale; Stejneger's beaked whale; Spade-toothed whale; Shepherd's beaked whale; Cuvier's beaked whale; Dugong; Steller's sea cow
+  Amazonian manatee; West Indian manatee; West African manatee; South American fur seal; New Zealand fur seal; Galapagos fur seal; Antarctic fur seal; Juan fernandez fur seal
+  Afro-Australian fur seal; Guadalupe fur seal; Subantarctic fur seal; Northern fur seal; Steller sea lion; Australian sea lion; South American sea lion; New Zealand sea lion
+  California sea lion; Japanese sea lion; Galapagos sea lion; Leopard seal; Weddell seal; Crabeater seal; Ross seal; Northern elephant seal
+  Southern elephant seal; Mediterranean monk seal; Hawaiian monk seal; Caribbean monk seal; Hooded seal; Bearded seal; Ribbon seal; Harp seal
+  Gray seal; Spotted seal; Harbor seal; Caspian seal; Ringed seal; Saimaa seal; Baikal seal; Water shrew
+  Desman; Muskrat; Coypu =nutria; Water vole; Capybara; Water opossum =yapok; River otter; Giant otter
+  Water buffalo; Aquatic genet; Water chevrotain; Rakali; Marsh rabbit; Swamp rabbit; Mink; Otter shrew
+  Fishing cat
+
+bigcat
+  Cheetah; African golden cat; Caracal; Bay cat; Asian golden cat; Chinese mountain cat; Jungle cat; African wildcat
+  Sand cat; Black-footed cat; European wildcat; Jaguarundi; Pantanal cat; Central Chilean colocolo; Uruguayan colocolo; Northern colocolo
+  Geoffroy's cat; Kodkod; Atlantic forest oncilla; Andean mountain cat; Southern colocolo; Ocelot; Clouded oncilla; Savanna oncilla
+  Margay; Serval; Canadian lynx; Eurasian lynx; Iberian lynx; Bobcat; Pallas's cat; Marbled cat
+  Mainland leopard cat; Sunda leopard cat; Flat-headed cat; Rusty-spotted cat; Fishing cat; Puma; Sunda clouded leopard; Mainland clouded leopard
+  Lion; Jaguar; Leopard; Tiger; Snow leopard
+
+pouch
+  Opossum; Mulgara; Ampurta; Kaluta; Kowari; Quoll; Dasyure; Dibbler
+  Phascogale; Pseudantechinus; Tasmanian devil; Antechinus; Planigale; Kultarr; Dunnart; Ningaui
+  Numbat; Thylacine; Bandicoot; Wablo; Bilby; Possum; Kangaroo; Wallaby
+  Dingiso; Monjon; Nabarlek; Pademelon; Wallaroo; Quokka; Bettong; Woylie
+  Potoroo; Glider; Cuscus; Koala; Wombat; Tasmanian tiger =thylacine
+
+horns
+  Impala; Hartebeest; Hirola; Wildebeest; Tsessebe; Bontebok; Dibatag; Springbok
+  Blackbuck; Gazelle; Chinkara; Gerenuk; Saiga; Oribi; Beira; Dik-dik
+  Steenbok; Grysbok; Aoudad; Tahr; Takin; Goat; Tur; Markhor
+  Ibex; Argali; Sheep; Mouflon; Urial; Chamois; Serow; Goral
+  Muskox =Musk ox; Chiru; Duiker; Addax; Antelope; Bluebuck; Oryx; Gemsbok
+  Suni; Klipspringer; Waterbuck; Kob; Lechwe; Puku; Rhebok; Reedbuck
+  Nilgai; Chowsingha; Bison; Wisent; Gayal; Gaur; Yak; Banteng
+  Aurochs; Kouprey; Domestic cattle; Buffalo; Anoa; Tamaraw; Saola; Nyala
+  Gedemsa; Eland; Bongo; Kudu; Bushbuck; Sitatunga; Pronghorn
+
+herdanimal
+  Zebra; Onager; Kiang; Impala; Hartebeest; Hirola; Wildebeest; Tsessebe
+  Bontebok; Dibatag; Springbok; Blackbuck; Gazelle; Chinkara; Gerenuk; Saiga
+  Oribi; Beira; Dik-dik; Steenbok; Grysbok; Aoudad; Tahr; Takin
+  Tur; Markhor; Ibex; Argali; Sheep; Mouflon; Urial; Chamois
+  Serow; Goral; Muskox =Musk ox; Chiru; Duiker; Addax; Antelope; Bluebuck
+  Oryx; Gemsbok; Suni; Klipspringer; Waterbuck; Kob; Lechwe; Puku
+  Rhebok; Reedbuck; Nilgai; Chowsingha; Bison; Wisent; Gayal; Gaur
+  Yak; Banteng; Aurochs; Kouprey; Buffalo; Anoa; Tamaraw; Saola
+  Nyala; Gedemsa; Eland; Bongo; Kudu; Bushbuck; Sitatunga; Moose
+  Deer; Brocket; Huemul; Pudu; Caribou; Chital; Wapiti; Barasingha
+  Sambar; Muntjac; Pronghorn; Babirusa; Warthog; Hog; Bushpig; Pig
+  Peccary; Camel; Llama; Guanaco; Alpaca; Vicuña; Donkey; Mule
+  Walrus; Vicuna
+
+bug
+  Bee; Monarch; Red admiral; Small white; Painted lady; Fritillary; Swallowtail; Blue dasher
+  Common blue; Speckled wood; Pondhawk; Butterfly; Underwing; Whitetail; Red-spotted admiral; Mantis
+  Fiery skipper; Meadow brown; Pearl crescent; Buckeye; Moth; Firebug; Silver-spotted skipper; Wasp
+  Lanternfly; Western conifer seed bug; Mourning cloak; Large milkweed bug; Small tortoiseshell; Hairstreak; Green-veined white; Huron skipper
+  Skimmer; European comma; Hornet; Small copper; Sphinx; American lady; Margined calligrapher; Jewelwing
+  Orange sulphur; Tailed-blue; Small heath; Grasshopper; Meadowhawk; Chafer; North American wheel bug; Darner
+  Darter; Forktail; Brimstone; Damselfly; Ant; Dock bug; Large white; Amberwing
+  Hackberry emperor; Cloudless sulphur; White peacock; Question mark; Marbled white; Holly blue; Hawkmoth =Hawk moth; Viceroy
+  Yellowjacket =Yellow jacket; Large skipper; Zabulon skipper; Sloe bug; Forest bug; Clouded sulphur; Cockroach; Wall brown
+  Ringlet; Blue featherleg; Bluet; Spittlebug; Banded demoiselle; American dagger; Eastern calligrapher; Willow beauty
+  Jersey tiger; Lesser grass blue; Halloween pennant; Peck's skipper; Eggfly; American snout; Orange-tip; Small milkweed bug
+  Aphid; Clouded yellow; Elegant grass-veneer; Essex skipper; Powdered dancer; Eastern comma; Beautiful demoiselle; Checkered white
+  Black witch; Firefly; Pale beauty; Broad scarlet; Katydid; Wandering glider; Duskywing; Clearwing
+  Sleepy orange; Bordered patch; Clouded skipper; Wood-nymph; Chalky percher; Blue-fronted dancer; Variable dancer; Heart and dart
+  Blowfly; Summer azure; Riband wave; Burnet; Ladybird; Longwing; Checkered-skipper; Planthopper
+  Earwig; Little wood satyr; Long-tailed skipper; Dun skipper; Northern crescent; Dainty sulphur; Ceraunus blue; Pea blue
+  White-spotted sawyer; Leafhopper; Woodland skipper; Hawker; Heliconian; Lemon migrant; Common grass yellow; Globetail
+  Weevil; Common heath; Bent-lined carpet; Eggar; Tawny coster; Common tan wave; White-dotted prominent; Great southern white
+  Common evening brown; Walkingstick =Stick insect; Brown Argus; Small engrailed; Tawny emperor; Phaon crescent; Pale grass blue; Northern pearly-eye
+  Latticed heath; Red-shouldered bug; Square-spot rustic; Garden grass-veneer; Least skipper; North American common gray; Marine blue; Double-striped pug
+  Orange swift; Chaser; Common brown; Lorquin's admiral; Little yellow; Double-banded grass-veneer; Froghopper; California tortoiseshell
+  Single-dotted wave; Silvery blue; Tulip-tree beauty; Checkerspot; North American tarnished plant bug; Cicada; Rubyspot; Blue-ringed dancer
+  Porcelain gray; Black saddlebags; Silver-studded blue; Cockchafer; Bicolored sallow; Blue emperor; Streaktail; Vivid dancer
+  Bluetail; Small dusty wave; Banded peacock; Rush veneer; White ermine; Brown-shaded gray; Tortrix; One-spotted variant
+  Lemon pansy; Pygmy-blue; Hammertail; Black-veined white; Angle shades; Echo azure; Buff-tip; Ditch jewel
+  Sooty copper; Chocolate pansy; Cricket; Straw-barred pearl; Mosquito; Dark arches; Crimson marsh glider; Calico pennant
+  Chalk-fronted corporal; Reakirt's blue; Burnet companion; Dorantes longtail; Anglewing; Common marble; Hobomok skipper; Maize calligrapher
+  Mother of pearl; Garden tiger; Small skipper; Dobsonfly; Mayfly; Adonis blue; Dragonlet; Locust borer
+  Harlequin bug; Chalkhill blue; Shieldbug =Shield bug; Spreadwing; Rosy tabby; Green pug; Conehead; Acmon blue
+  Blood vein; Red peacock; Wavy-lined emerald; False milkweed bug; West coast lady; Common sailer; Gray cracker; Straw dot
+  Birch catkin bug; Umber skipper; Whiteface; Vine's rustic; Palmfly; Jagged ambush bug; Common grass-veneer; Mylitta crescent
+  Plains Cupid; Red-spotted plant bug; Scarce copper; Cabbage bug; Long-necked seed bug; Peacock pansy; Red postman; Small magpie
+  Bluebottle; Carolina satyr; Sharpshooter; Wart-biter; Wandering percher; Changeable grass-veneer; Dropwing; Light emerald
+  Common crow; Bird-cherry ermine; Garden carpet; Psyllid; Shuttle-shaped dart; Blue marsh hawk; Great mormon; Alfalfa plant bug
+  Common picture wing; Indian milkweed bug; Fishfly; Blue-tipped dancer; Rusty dot pearl; White-point; Common parasol; Common quaker
+  Meadow Argus; Pearly heath; Small grey; California sister; Hebrew character; Mottled umber; Common angle; Tachinid
+  Blue pansy; Masked Hunter; Baltimore snout; Silverspot; Tailed jay; Bright-line brown-eye; American copper; Spotted sulphur
+  Tawny-edged skipper; Clouded border; Large mossy glyph; Silverfish; Eufala skipper; Meadow plant bug; Northern azure; Master's dart
+  Four-spotted pennant; Mallow skipper; Ocola skipper; Pearl veneer; Four-lined plant bug; Cloudywing; Scorpionfly; Dogface
+  Midge; Pale oak beauty; Brown pansy; Geranium bronze; Texan crescent; Box bug; Blue tiger; Yellow admiral
+  Common Morpho; Compton tortoiseshell; Locust; Groundbug; Four-spotted footman; Dark-barred twin-spot carpet; Green comma; Cream-spot tiger
+  Scarlet tiger; Dusky dancer; Boisduval's blue; Lacewing; Owlet; Field crescent; Grey pansy; Dot-lined angle
+  Mazarine blue; White-margined burrowing bug; Scotch Argus; Cassius blue; Dingy skipper; Scarab; Saddled prominent; Least carpet
+  Milbert's tortoiseshell; Blue corporal; Tiny grass blue; Willow clytra; Buff ermine; Subterranean dart; Red saddlebags; Lime seed bug
+  Common cerulean; Common five-ring; Grayling; Bushbrown; Portland ribbon wave; Unicorn prominent; Broad-necked root borer; Beewolf
+  Southern white admiral; Texas gray; Knot-horn; Aphideater; Green-eyed white; Lovebug; California bordered plant bug; Leafminer
+  Black-dotted glyph; Belted grass-veneer; Pierrot; Looper; Termite; Yellow-banded dart; Eurasian white admiral; Tussock
+  Pincertail; Hoary footman; Long-legged tabby; Topiary grass-veneer; Mottled beauty; Large tortoiseshell; Red-fringed emerald; Dun-bar
+  Scissor grinder; Flounced rustic; Delaware skipper; Squash bug; Common wainscot; Common hedge blue; Daggerwing; Subtropical lady
+  Flatwing; Common leopard; Speckled yellow; Marbled white-spot; Barklouse; Prionid; Coronet; Angulose prominent
+  Clouded drab; Crimson-speckled flunkey; Mottled emigrant; Red-based Jezebel; Hyaline grass bug; Common footman; Glassywing; Satyr comma
+  Flame-shouldered dart; Southern emerald; Pioneer white; Broken-dash; Indian cabbage white; Barred yellow; American sharp-angled carpet; Lancet clubtail
+  Scarlet percher; Hoary comma; Shaded broad-bar; Nettle-tap; Bent-line gray; Smoothwing; Common jay; Mealybug destroyer
+  Gram blue; Grateful midget; Drab brown wave; Treehopper; Black arches; Kudzu bug; Emerald ash borer; Two-lined burrowing bug
+  Baskettail; Small blue; Rosy footman; Large copper; Pondskater; Three spotted nettle bug; Two-spotted grass bug; Glassy tiger
+  Green silver-lines; Northern blue; Springwater dancer; Dragonhunter; Black-and-red bug; Caper white; Orange-barred sulphur; Yellow featherlegs
+  Mirid; Grizzled skipper; Carolina saddlebags; Scorched carpet; Kiowa dancer; White-striped black; Silkmoth =Silk moth; Broken-backed bug
+  Leafwing; Dragonfly; Sawfly; Northern plushback; Parent bug; Setwing; Mapwing; Three-spotted grass yellow
+  Pennsylvania ambush bug; Indian palm bob; Bath white; Plane lace bug; Hemlock woolly adelgid; African grass blue; Fiery searcher; Dingy footman
+  Small fan-footed wave; Black-shouldered spinyleg; Downy emerald; Tau emerald; Feathered thorn; Wandering midget; Little grey; Pallas' sailer
+  Zebra blue; Horntail; Whirlabout; Small phoenix; Cloaked minor; Cutworm; Common baron; Arran brown
+  Yellow pansy; Damselbug; Common halfband; Common four-ring; Chestnut bob; Russet percher; Orange footman; Spined soldier bug
+  Copper demoiselle; Cottony cushion scale; Treble lines; Purplish copper; Appalachian brown; Tree-lichen beauty; Cloaked marvel; Scarce tortoiseshell
+  Brown elfin; Sootywing; Yellow-barred longhorn; Asian comma; Common white wave; Coromandel marsh dart; Lineblue; Hook-tip
+  Clouded plant bug; Ribbed pine borer; Common gull; Mottled prominent; Common line blue; Punchinello; Large gray dagger; Mestra
+  Small quaker; Large tabby; Buff footman; Formosan swift; Atala; Smeared dagger; Green carpet; Empress leilia
+  Purple emperor; Blue-tailed forest hawk; Grape Phylloxera; Barred grass-veneer; Wandering ringtail; Tortoise bug; Margined white; Greenish blue
+  Conchuela bug; Cactus coreid bug; Common branded skipper; Passionvine hopper; Long dash; Brown longtail; Lime-speck pug; Silver-ground carpet
+  Physocephala; Spot-winged glider; Fan-foot; Striped blue crow; Clouded buff; Pond olive; Scorpion; Lyside sulphur
+  Elbow-striped grass-veneer; Orange wing; Plain-tailed hanging thief; Common archduke; Two-tailed pasha; Pannaria wave; Yellow satin veneer; Narrow-winged grey
+  Two-lined leatherwing; Hardwood stump borer; Texas bow-legged bug; Brown-backed red marsh hawk; Oak lace bug; Eastern bordered plant bug; Household casebearer; Variable cracker
+  Small branded swift; Ferruginous bee-grabber; Sigmoid prominent; Orange-belted leafwalker; Metalmark; Common jester; Common rustic; Variegated midget
+  Eastern striped albatross; Lewes wave; Common yellow conch; Grey dagger; Hoverfly; Rusty-tipped page; Chestnut heath; Brazilian lady
+  Buttoned snout; Mottled gray carpet; White-striped longtail; Lime blue; Gray-edged snout; Lesser emperor; Harpalus; Tree cattle
+  Dark cerulean; Northern fruit bug; Dark grass blue; Morning-glory prominent; Toothed brown carpet; Dirce beauty; Firetail; Orbweaver =Orb weaver
+  Spider; Harvestman; Noble false widow; Combfoot; Tick; Brown widow; Micrathena; Adanson's house jumper
+  Mite; White banded house jumper; Barn funnel weaver; Bronze hopper; Tarantula; Brown recluse; Laceweaver; South American toothed hacklemesh weaver
+  Argiope; Common housefly catcher; Telamonia; Copper sun jumper; Meshweaver; Phintella; Neoscona; Heavy-bodied jumper
+  Sheetweaver; Mediterranean recluse; White garland house hopper; Sea-green northern jumper; Pseudoscorpion; Orb-weaver; Two-tubercled orb-web; Vleispider
+  Tylorida; Feather-legged lace weaver; Huntsman; Graceful-legs lynx; Corinnomma; Whipscorpion =Whip scorpion; Metallic blue jumper; Toothed weaver
+  Heavy jumper; Degeer's thickjaw; Alder vein angle gall; Katipō; Thorelliola; Cobweaver; Millipede; Centipede
+  Common pink flat-back; Pachyiulus; Lithobius; Log lurker; Cryptops; Schendyla; Mukade; Songololo
+  Acanthoiulus; Woodlouse =sowbug =sow bug; Earthworm; Vinegaroon; Solifuge =sun spider =wind scorpion; Chinch bug; Hornworm =tomato hornworm; Armyworm
+  Bagworm; Corn earworm; Cabbage worm; Webworm; Tent caterpillar; Spongy moth =gypsy moth; Codling moth; Miller moth
+  Emperor moth; Drain fly; Cluster fly; Greenbottle =green bottle fly; Flesh fly; Bee fly; Soldier fly; Stalk-eyed fly
+  Stable fly; Louse fly; Warble fly; Snakefly; Alderfly; Owlfly; Snow flea; Webspinner
+  Bristletail; Firebrat; Potter wasp; Gall wasp; Fig wasp; Spider wasp; Ichneumon wasp =ichneumon; Rove beetle
+  Ground beetle; Carpet beetle; Blister beetle; Soldier beetle; Whirligig beetle; Diving beetle; Titan beetle; Ironclad beetle
+  Elephant beetle; Flour beetle; Jewel beetle; Cucumber beetle; Christmas beetle; Cockchafer =may bug =maybug =doodlebug; Water scorpion; Toe-biter
+  Leaf insect =walking leaf; Lubber grasshopper =lubber; Mormon cricket; Camel cricket; Bush cricket; Orchid mantis; Hissing cockroach =madagascar hissing cockroach; German cockroach
+  Palmetto bug; Pharaoh ant; Sugar ant; Weaver ant; Honeypot ant; Crazy ant; Fishing spider; Trapdoor spider
+  Crab spider; Cellar spider; Huntsman spider; Redback spider =redback; Banana spider; Funnel-web spider =funnel web; Hobo spider; Barn spider
+  Brazilian wandering spider =wandering spider; Garden spider; Water spider; Peacock spider; Goliath birdeater =bird eating spider =birdeater; Deer tick; Dog tick; Lone star tick
+  Bot fly larva; Pondskater =pond skater =water skeeter; Phylloxera; Lacebug =lace bug; Damsel bug =Damselbug; Plant bug; Wheel bug; Ambush bug
+  Milkweed bug; Conenose bug; Toad bug; Giant weta; Pine beetle; Deathwatch beetle; Museum beetle; Oil beetle
+  Cardinal beetle; Pinacate beetle =stink beetle; Burying beetle; Checkered beetle; Leaf beetle; Fungus gnat; Buffalo gnat; Sand flea
+  Rat flea; Cat flea; Crab louse; Cabbage white; Morpho butterfly =blue morpho; Birdwing butterfly =birdwing; Owl butterfly; Zebra longwing
+  Glasswing butterfly =glasswing; Cecropia moth; Polyphemus moth; Io moth; Burnet moth; Cinnabar moth; Tussock moth; Tiger moth
+  Peppered moth; Rosy maple moth; Hummingbird hawk-moth
+
+insectfly
+  Bee; Monarch; Red admiral; Small white; Painted lady; Fritillary; Swallowtail; Blue dasher
+  Common blue; Speckled wood; Pondhawk; Butterfly; Underwing; Whitetail; Red-spotted admiral; Fiery skipper
+  Meadow brown; Pearl crescent; Buckeye; Moth; Firebug; Silver-spotted skipper; Wasp; Western conifer seed bug
+  Mourning cloak; Large milkweed bug; Small tortoiseshell; Hairstreak; Green-veined white; Huron skipper; Skimmer; European comma
+  Hornet; Small copper; Sphinx; American lady; Margined calligrapher; Green shield bug; Jewelwing; Orange sulphur
+  Tailed-blue; European striped shield bug; Small heath; Meadowhawk; Chafer; North American wheel bug; Darner; Darter
+  Forktail; Brimstone; Damselfly; Eastern boxelder bug; Dock bug; Large white; Amberwing; Hackberry emperor
+  Cloudless sulphur; White peacock; Question mark; Marbled white; Holly blue; Hawkmoth =Hawk moth; Viceroy; Yellowjacket =Yellow jacket
+  Large skipper; Zabulon skipper; Sloe bug; Forest bug; Clouded sulphur; Wall brown; Ringlet; Blue featherleg
+  Bluet; Banded demoiselle; American dagger; Eastern calligrapher; Willow beauty; Jersey tiger; Lesser grass blue; Halloween pennant
+  Gatekeeper; Peck's skipper; Eggfly; Orange-tip; Small milkweed bug; Clouded yellow; Elegant grass-veneer; Map
+  Essex skipper; Powdered dancer; Eastern comma; Beautiful demoiselle; Checkered white; Black witch; Firefly; Pale beauty
+  Broad scarlet; Nomad; Wandering glider; Duskywing; Clearwing; Sleepy orange; Bordered patch; Clouded skipper
+  Wood-nymph; Chalky percher; Blue-fronted dancer; Variable dancer; Heart and dart; Blowfly; Summer azure; Riband wave
+  Burnet; Ladybird; Longwing; Checkered-skipper; Little wood satyr; Long-tailed skipper; Dun skipper; Northern crescent
+  Dainty sulphur; Ceraunus blue; Pea blue; White-spotted sawyer; Woodland skipper; Hawker; Heliconian; Lemon migrant
+  Common grass yellow; Globetail; Weevil; Common heath; Bent-lined carpet; Eggar; Tawny coster; Common tan wave
+  White-dotted prominent; Great southern white; Eastern leaf-footed bug; Common evening brown; Brown Argus; Small engrailed; Tawny emperor; Phaon crescent
+  Pale grass blue; Northern pearly-eye; Latticed heath; Red-shouldered bug; Garden grass-veneer; Least skipper; North American common gray; Marine blue
+  Double-striped pug; Orange swift; Chaser; Common brown; Giant leaf-footed bug; Lorquin's admiral; Little yellow; Double-banded grass-veneer
+  California tortoiseshell; Single-dotted wave; Silvery blue; Tulip-tree beauty; Checkerspot; North American tarnished plant bug; Rubyspot; Blue-ringed dancer
+  Porcelain gray; Black saddlebags; Silver-studded blue; Cockchafer; Bicolored sallow; Blue emperor; Streaktail; Vivid dancer
+  Bluetail; Small dusty wave; Banded peacock; Rush veneer; White ermine; Brown-shaded gray; Tortrix; One-spotted variant
+  Lemon pansy; Pygmy-blue; Malachite; Hammertail; Black-veined white; Angle shades; Echo azure; Buff-tip
+  Ditch jewel; Sooty copper; Chocolate pansy; Straw-barred pearl; Mosquito; Dark arches; Crimson marsh glider; Calico pennant
+  Chalk-fronted corporal; Reakirt's blue; Burnet companion; Dorantes longtail; North American common water strider; Common marble; Hobomok skipper; Maize calligrapher
+  Mother of pearl; Garden tiger; Small skipper; Adonis blue; Dragonlet; Locust borer; Harlequin bug; Chalkhill blue
+  Vestal; Shieldbug; Spreadwing; Rosy tabby; Green pug; Acmon blue; Blood vein; Red peacock
+  Wavy-lined emerald; False milkweed bug; West coast lady; Common sailer; Gray cracker; Straw dot; Birch catkin bug; Umber skipper
+  Whiteface; Palmfly; Jagged ambush bug; Common grass-veneer; Mylitta crescent; Plains Cupid; Red-spotted plant bug; Scarce copper
+  Cabbage bug; Long-necked seed bug; Peacock pansy; Red postman; Small magpie; Bluebottle; Carolina satyr; Wandering percher
+  Changeable grass-veneer; Hawthorn shield bug; Dropwing; Light emerald; Common crow; Bird-cherry ermine; Garden carpet; Shuttle-shaped dart
+  Blue marsh hawk; Great mormon; Snout; Alfalfa plant bug; Common picture wing; Indian milkweed bug; Glow-worm; Blue-tipped dancer
+  Rusty dot pearl; White-point; Common parasol; Common quaker; Meadow Argus; Pearly heath; Small grey; California sister
+  Hebrew character; Mottled umber; Common angle; Tachinid; Blue pansy; Masked Hunter; Silverspot; Tailed jay
+  Bright-line brown-eye; American copper; Spotted sulphur; Tawny-edged skipper; Clouded border; Large mossy glyph; Eufala skipper; Meadow plant bug
+  Northern azure; Master's dart; Four-spotted pennant; Mallow skipper; Ocola skipper; Pearl veneer; Four-lined plant bug; Cloudywing
+  Red shield bug; Dogface; Midge; Pale oak beauty; Brown pansy; Geranium bronze; Texan crescent; Box bug
+  Blue tiger; Yellow admiral; Common Morpho; Compton tortoiseshell; Groundbug; Four-spotted footman; Dark-barred twin-spot carpet; Green comma
+  Cream-spot tiger; Western boxelder bug; Scarlet tiger; Dusky dancer; Boisduval's blue; Owlet; Field crescent; Grey pansy
+  Dot-lined angle; Mazarine blue; White-margined burrowing bug; Scotch Argus; Cassius blue; Dingy skipper; Scarab; Saddled prominent
+  Least carpet; Milbert's tortoiseshell; Blue corporal; Tiny grass blue; Willow clytra; Buff ermine; Subterranean dart; Red saddlebags
+  Lime seed bug; Common cerulean; Common five-ring; Grayling; Bushbrown; Portland ribbon wave; Unicorn prominent; Tanner
+  Broad-necked root borer; Beewolf; Southern white admiral; Texas gray; Knot-horn; Uncertain; Aphideater; Green-eyed white
+  Lovebug; California bordered plant bug; Leafminer; Black-dotted glyph; Belted grass-veneer; Pierrot; Looper; Bishop's mitre shield bug
+  Yellow-banded dart; Eurasian white admiral; Tussock; Pincertail; Psyche; Hoary footman; Long-legged tabby; Topiary grass-veneer
+  Mottled beauty; Large tortoiseshell; Red-fringed emerald; Dun-bar; Delaware skipper; Squash bug; Common wainscot; Common hedge blue
+  Daggerwing; Subtropical lady; Lackey; Flatwing; Common leopard; Speckled yellow; Marbled white-spot; Prionid
+  Coronet; Angulose prominent; Clouded drab; Crimson-speckled flunkey; Mottled emigrant; Red-based Jezebel; Hyaline grass bug; Common footman
+  Glassywing; Satyr comma; Flame-shouldered dart; Flame; Southern emerald; Pioneer white; Broken-dash; Indian cabbage white
+  Barred yellow; American sharp-angled carpet; Lancet clubtail; Scarlet percher; Hoary comma; Shaded broad-bar; Nettle-tap; Bent-line gray
+  Smoothwing; Common jay; Mealybug destroyer; Gram blue; Grateful midget; Drab brown wave; Black arches; Kudzu bug
+  Emerald ash borer; Two-lined burrowing bug; Baskettail; Small blue; Rustic; Rosy footman; Large copper; Pondskater
+  Three spotted nettle bug; Two-spotted grass bug; Apollo; Glassy tiger; Green silver-lines; Dryad; Northern blue; Springwater dancer
+  Dragonhunter; Black-and-red bug; Caper white; Orange-barred sulphur; Yellow featherlegs; Mirid; Grizzled skipper; Carolina saddlebags
+  Scorched carpet; Kiowa dancer; White-striped black; Silkmoth =Silk moth; Broken-backed bug; Leafwing; Dragonfly; Sawfly
+  Northern plushback; Parent bug; Setwing; Mapwing; Three-spotted grass yellow; Pennsylvania ambush bug; Indian palm bob; Bath white
+  Plane lace bug; African grass blue; Fiery searcher; Dingy footman; Small fan-footed wave; Gorse shield bug; Black-shouldered spinyleg; Downy emerald
+  Tau emerald; Feathered thorn; Wandering midget; Little grey; Pallas' sailer; Zebra blue; Horntail; Whirlabout
+  Small phoenix; Passenger; Cloaked minor; Cutworm; Common baron; American giant water bug; Arran brown; Yellow pansy
+  Damselbug; Common halfband; Common four-ring; Chestnut bob; Russet percher; Orange footman; Birch shield bug; Spined soldier bug
+  Copper demoiselle; Chestnut; Treble lines; Purplish copper; Appalachian brown; Tree-lichen beauty; Rhopalid; Cloaked marvel
+  Scarce tortoiseshell; Brown elfin; Sootywing; Yellow-barred longhorn; Asian comma; Western leaf-footed bug; Common white wave; Coromandel marsh dart
+  Lineblue; Hook-tip; Clouded plant bug; Ribbed pine borer; Common gull; Mottled prominent; Common line blue; Punchinello
+  Large gray dagger; Mestra; Vernal shield bug; Small quaker; Large tabby; Buff footman; Formosan swift; Atala
+  Smeared dagger; Green carpet; Empress leilia; Purple emperor; Blue-tailed forest hawk; Barred grass-veneer; Wandering ringtail; Tortoise bug
+  Margined white; Greenish blue; Conchuela bug; Cactus coreid bug; Common branded skipper; Long dash; Brown longtail; Lime-speck pug
+  Silver-ground carpet; Physocephala; Spot-winged glider; Fan-foot; Striped blue crow; Clouded buff; Scorpion; Lyside sulphur
+  Elbow-striped grass-veneer; Orange wing; Plain-tailed hanging thief; Common archduke; Two-tailed pasha; Pannaria wave; Yellow satin veneer; Narrow-winged grey
+  Two-lined leatherwing; Hardwood stump borer; Texas bow-legged bug; Twister; Brown-backed red marsh hawk; Oak lace bug; Eastern bordered plant bug; Household casebearer
+  Variable cracker; Small branded swift; Ferruginous bee-grabber; Sigmoid prominent; Orange-belted leafwalker; Metalmark; Common jester; Variegated midget
+  Eastern striped albatross; Lewes wave; Common yellow conch; Grey dagger; Hoverfly; Rusty-tipped page; Chestnut heath; Brazilian lady
+  Mottled gray carpet; White-striped longtail; Lime blue; Lesser emperor; Harpalus; Dark cerulean; Northern fruit bug; Dark grass blue
+  Morning-glory prominent; Toothed brown carpet; Dirce beauty; Firetail; Spongy moth =gypsy moth; Codling moth; Miller moth; Emperor moth
+  Drain fly; Cluster fly; Greenbottle =green bottle fly; Flesh fly; Bee fly; Soldier fly; Stalk-eyed fly; Stable fly
+  Warble fly; Snakefly; Alderfly; Owlfly; Potter wasp; Gall wasp; Fig wasp; Spider wasp
+  Ichneumon wasp =ichneumon; Rove beetle; Ground beetle; Carpet beetle; Blister beetle; Soldier beetle; Whirligig beetle; Diving beetle
+  Titan beetle; Elephant beetle; Flour beetle; Jewel beetle; Cucumber beetle; Christmas beetle; Cockchafer =may bug =maybug =doodlebug; Pine beetle
+  Deathwatch beetle; Museum beetle; Oil beetle; Cardinal beetle; Burying beetle; Checkered beetle; Leaf beetle; Fungus gnat
+  Buffalo gnat; Cabbage white; Morpho butterfly =blue morpho; Birdwing butterfly =birdwing; Owl butterfly; Zebra longwing; Glasswing butterfly =glasswing; Cecropia moth
+  Polyphemus moth; Io moth; Burnet moth; Cinnabar moth; Tussock moth; Tiger moth; Peppered moth; Rosy maple moth
+  Hummingbird hawk-moth
+
+reptile
+  Slider; Lizard; Turtle; Anole; Alligator; Watersnake =Water snake; Iguana; Brownsnake
+  Ratsnake =Rat snake; Racer; Gecko; Skink; Slowworm =Slow worm; Rattlesnake; Tortoise; Monitor
+  Copperhead; Milksnake =Milk snake; Whiptail; Cottonmouth; Softshell; Greensnake; Adder; Basilisk
+  Cooter; Crocodile; Agama; Terrapin; Psammodromus; Racerunner; Japalure; Earthsnake
+  Tegu; Python; Bluetongue; Shingleback; Caiman; Coachwhip; Cornsnake =Corn snake; Wormsnake
+  Blindsnake =Blind snake; Chuckwalla; Crevice swift; Boa; Sunskink; Terciopelo; Chameleon; Asp
+  Ameiva; Viper; Jacky dragon; Whipsnake =Whip snake; Boa constrictor; Foxsnake; Kingsnake; Massasauga
+  Mabuya; Sidewinder; Coralsnake =Coral snake; Keelback; Queensnake; Pitviper =Pit viper; Krait; Monster
+  Bronzeback; Lancehead; Emerald swift; Rock dragon; Sideneck; Ctenotus; Komodo dragon; Boomslang
+  Tuatara; Cobra; Scarletsnake; Common slug-eater; Shadeskink; Liophis; Anaconda; Nightsnake
+  Mudsnake; Land mullet; Coolskink; Mountain dragon; Dtella; Skaapsteker; Long-nosed dragon; Southeast Asian bockadam
+  Frilled dragon; Littersnake; Borneo forest dragon; Boyd's forest dragon; Nobbi dragon; Mamushi; Treerunner; Painted dragon
+  Gharial; Dugite; Scaly-foot; Steppe runner; Threadsnake =Thread snake; Dormilona; Eastern bandy bandy; Terrestrial snail sucker
+  Cuvier's Madagascar swift; Catesby's snail-eater; Slater's ring-tailed dragon; Goanna; Sandfish; Habu; Thorny dragon; Flying lizard
+  Armadillo lizard; Satanic leaf-tailed gecko; Day gecko; Wall lizard; Sand lizard; Perentie; Radiated tortoise; Desert tortoise
+  Sulcata tortoise; Mata mata; Kemp's ridley; Olive ridley; Flatback turtle; Map turtle; Wood turtle; Spotted turtle
+  Snake-necked turtle; Worm lizard =amphisbaenian
+
+snake
+  Watersnake =Water snake; Brownsnake; Ratsnake =Rat snake; Rattlesnake; Copperhead; Milksnake =Milk snake; Cottonmouth; Greensnake
+  Adder; Earthsnake; Python; Coachwhip; Cornsnake =Corn snake; Wormsnake; Blindsnake =Blind snake; Boa
+  Terciopelo; Asp; Viper; Whipsnake =Whip snake; Boa constrictor; Foxsnake; Kingsnake =King snake; Massasauga
+  Sidewinder; Coralsnake =Coral snake; Keelback; Queensnake; Pitviper =Pit viper; Krait; Bronzeback; Lancehead
+  Boomslang; Cobra; Scarletsnake; Common slug-eater; Liophis; Anaconda; Nightsnake; Mudsnake
+  Skaapsteker; Southeast Asian bockadam; Littersnake; Mamushi; Dugite; Threadsnake =Thread snake; Dormilona; Eastern bandy bandy
+  Terrestrial snail sucker; Catesby's snail-eater; Boiga; Bushmaster; Canebrake; Cantil; Cascabel; Cobra de capello
+  Egg-eater; Fer-de-lance; Habu; Himehabu; Hundred pacer; Jararacussu; King brown; Lora
+  Lyresnake; Machete savane; Mamba; Mussurana; Ammodytes; Racer; Raddysnake; Rattler
+  Rinkhals; River jack; Taipan; Polonga; Titanoboa; Urutu; Fifty pacer; Moccasin
+  Wutu; Yarara
+
+oceananimal
+  Ray =batoid; Bass; Leatherjacket; Idol; Porgy; Wrasse; Stickleback; Seabream
+  Sculpin; Barracuda; Tang; Cornetfish; Lionfish; Porcupinefish; Salmon; Butterflyfish
+  Pinfish; Damselfish; Parrotfish; Snapper; Puffer; Grouper; Sergeant; Globefish
+  Anemonefish; Goby; Grunt; Mummichog; Trumpetfish; Dascyllus; Drum; Trevally
+  Angelfish; Boxfish; Hawkfish; Lined bristletooth; Moray; Shanny; Surgeonfish; Tarpon
+  Houndfish; Seadragon; Garibaldi; Eel; Mola; Triggerfish; Goatfish; Unicornfish
+  Chromis; Old wife; Cowfish; Filefish; Burrfish; Bream; Blenny; Menhaden
+  Seahorse; Damsel; Toby; Toadfish; Lingcod; Scorpionfish; Blackeye thicklip; Groper
+  Trunkfish; Jack; Batfish; Seabass; Sheepshead; Needlefish; Opaleye; Comber
+  Mudskipper; Sharksucker; Cardinalfish; Triplefin; Seatrout; Morwong; Lizardfish; Rockfish
+  Porkfish; Brassy drummer; Hogfish; Flounder; Bluefish; Yellowtail coris; Sweetlips; Croaker
+  Mojarra; Cabezon; Surfperch; Frogfish; Clingfish; Herring; Bannerfish; Cockscomb
+  Luderick; Grunter; Silverside; Anthias; Blue runner; Spadefish; Greenling; Gunnel
+  Snook; Bogue; Squirrelfish; Hoppfish; Coralgrouper; Mado; Dusky Gregory; White-ear
+  Pigfish; Rabbitfish; Silver sweep; Moony; Graysby; Bigeye; Pipefish; Conger
+  Spinefoot; Alewife; Flathead; Scad; Dolphinfish; Doctorfish; Beaugregory; Acapulco major
+  Clown coris; Ghostpipefish; Pompano; Fusilier; Sheephead; Rockcod; Tomtate; Sea sweep
+  Tarwhine; Scalyfin; Clownfish; Moonlighter; Amberjack; Kingfish; Midshipman; Cunner
+  Taiwan horse mouth; Ladyfish; Dartfish; Cod; Sailor's choice; Talma; Bullseye; Foxface
+  Fangblenny; Archerfish; Molly miller; Razorfish; Mackerel; Anchovy; Gurnard; Scat
+  Indian ocean humbug; Permit; Sergeant baker; Seaperch; Soldierfish; Barred thicklip; Garfish; Brown meagre
+  Coney; Prickleback; Sharpbelly; Rock beauty; Hulafish; Hairtail; Halibut; Whiting
+  Ruffe; Sandgoby; Threefin; Creolefish; Southern blue devil; Anglerfish; Lyretail; Sturgeon
+  Kelpfish; Weever; Soapfish; Pomfred; Tuna; Twister; Sandperch; Klipfish
+  Silver drummer; Herring cale; Rock cale; Rockskipper; Stonefish; Tautog; Royal gramma; Fortescue
+  Pollock; Basslet; Kingcroaker; Sardine; Wolffish; Silverbiddy; Kōkopu; Dentex
+  Sanddab; Tripletail; Tubesnout; Rainbow cale; Boarfish; Galápagos Gregory; Blubberlip; Stripey
+  Jenny; Smallspotted dart; Twospot bristletooth; Aholehole; Blackfish; Albacore; Alfonsino; Alligatorfish
+  Sole; Angler; Icefish; Codlet; Char; Searobin; Armorhead; Glassfish
+  Bonito; Saury; Prowfish; Ayu; Oilfish; Bandfish; Bangus; Dragonfish
+  Houndshark; Barfish; Barracudina; Barramundi; Barreleye; Ray; Beachsalmon; Sandfish
+  Beardfish; Bichir; Squaretail; Pomfret; Billfish; Scabbardfish; Blackchin; Blobfish
+  Blowfish; Trevalla; Boafish; Bocaccio; Boga; Duck; Bonefish; Bonnetmouth
+  Bonytail; Bonytongue; Brill; Bristlemouth; Corydoras; Lamprey; Brotula; Butterfish
+  Flyingfish; Candiru; Candlefish; Capelin; Carpetshark =Carpet shark; Carpsucker; Catalufa; Catla
+  Cavefish; Chimaera; Cherubfish; Chubsucker; Cisco; Cobia; Coelacanth; Coffinfish
+  Coley; Squawfish; Combfish; Tunny; Crestfish; Cusk; Cutlassfish; Dab
+  Dealfish; Pupfish; Stingray; Demoiselle; Devario; Dhufish; Dogfish; Dory
+  Dottyback; Dragonet; Driftfish; Duckbill; Eelpout; Elasmobranch; Elver; Emperor
+  Escolar; Eulachon; Fangtooth; Featherback; Fierasfer; Fingerfish; Firefish; Flagblenny
+  Flagfin; Flagfish; Flagtail; Flatfish; Footballfish; Brooder; Hatchetfish; Garpike
+  Gibberfish; Dojo; Gombessa; Goosefish; Graveldiver; Grayling; Greeneye; Grenadier
+  Grunion; Guitarfish; Gulper; Haddock; Hagfish; Hake; Halfbeak; Halfmoon
+  Halosaur; Hamlet; Hammerjaw; Handfish; Hoki; Horsefish; Huchen; Humuhumunukunukuapua'a
+  Ilish; Inanga; Inconnu; Dempsey; Jackfish; Jawfish; Jewelfish; Jewfish
+  Kahawai; Kaluga; Kanyu; Herrings; Knifejaw; Koi; Kokanee; Lampfish
+  Lancetfish; Lanternfish; Leaffish; Lenok; Lightfish; Limia; Ling; Longfin
+  Mudsucker; Loosejaw; Louvar; Lumpsucker; Mahi-mahi; Mandarinfish; Manefish; Marblefish
+  Marlin; Medaka; Medusafish; Milkfish; Deep; Monkfish; Moonfish; Mora
+  Mouthbrooder; Mrigal; Mudfish; Mullet; Noodlefish; Daggertooth; Sea robin =Searobin; Stargazer
+  Notothen; Nurseryfish; Oarfish; Oldwife =Old wife; Opah; Roughy; Velvetfish; Orfe
+  Rudderfish; Viperfish; Panga; Parore; Peamouth; Pearleye; Pearlfish; Pencilfish
+  Pencilsmelt; Pikeblenny; Pikeperch; Pilchard; Pineapplefish; Pineconefish; Píntano; Pirarucu
+  Plaice; Platyfish; Pleco; Poacher; Pollyfish; Ponyfish; Powen; Pricklefish
+  Pufferfish; Quillback; Quillfish; Ragfish; Ratfish; Rattail; Redfish; Whalefish
+  Reedfish; Remora; Ribbonfish; Ricefish; Ridgehead; Rockling; Rohu; Ronquil
+  Roosterfish; Ropefish; Roundhead; Sábalo; Sabertooth; Sablefish; Stromateidae; Splittail
+  Sailfish; Salamanderfish; Sandburrower; Sand lance; Sandroller; Sand tiger; Tilefish; Fringehead
+  Sauger; Sawfish; Scup; Sea devil; Sea dragon =Seadragon; Sea raven; Sea snail; Sea toad
+  Seamoth; Sergeant major; Shark; Sheatfish; Shrimpfish; Sillago; Silver dollar; Skate
+  Skilfish; Sleeper; Slickhead; Slimehead; Slipmouth; Smelt; Snailfish; Snipefish
+  Varden; Spearfish; Spiderfish; Spikefish; Spinyfin; Spookfish; Sprat; Springfish
+  Squeaker; Steelhead; Stingfish; Swallower; Swampfish; Sweeper; Swordfish; Tailor
+  Taimen; Tapetail; Telescopefish; Tenpounder; Tenuis; Thornfish; Threadfin; Thread-tail
+  Tigerfish; Tigerperch; Ruff; Tonguefish; Tope; Torpedo; Trahira; Treefish
+  Triplespine; Trout-perch; Trumpeter; Tubeblenny; Tube-eye; Tube-snout =Tubesnout; Tubeshoulder; Turbot
+  Uaru; Vanjaram; Lanternshark =Lantern shark; Vendace; Wahoo; Wallago; Walu; Waryfish
+  Waspfish; Weeverfish; Whiff; Whitebait; Wobbegong; Wormfish; Wrymouth; Yellowtail
+  Yellow weaver; Oto; Turkeyfish; Ziege; Zingel; Name; Species; Southern fiddler
+  Stingaree; Bonnethead; Whipray; Elephantfish; Mako; Maskray; Whaler; Porbeagle
+  Fanskate; Megalodon; Panray; Numbfish; Wedgefish; Fanray; Spurdog; Sandskate
+  Clam; Mussel; Periwinkle; Nudibranch; Oyster; Dorid; Chiton; Slippersnail
+  Whitelip; Cuttlefish; Tegula; Octopus; Seahare =Sea hare; Dogwinkle; Dogwhelk; Whelk
+  Shark eye; Limpet; Surfclam; Wavy turban; Scallop; Quahog; Cockle; Atlantic jackknife
+  Dendronotid; Littleneck; Blood ark; Glossy pillar; Coquina; Dirona; Cart-rut shell; Common jingle
+  Aeolid; Aglaja; Florida cross-barred Venus; Warrener; Lettered olive; Ponderous ark; Lined top shell; Spanish shawl
+  Sea goddess; Moonsnail; Doris; Horn shell; Blue dragon; Abalone; Topshell; Monodont
+  Striped Venus; Macoma; Conniwink; Topsnail; Beanclam; Rayed trough shell; Winkle; Paperbubble
+  Falsejingle; Transverse ark; Noah's ark shell; Ormer; Cowrie; Nerite; Squid; Coryphella
+  Ceratosoma; Cerith; California cone; Hornmouth; Eastern banded tulip; Hammerhead Doto; Phyllidia; Chromodoris
+  Dove-shell; Incongruous ark; Eastern oyster drill; Angelwing; Hypselodoris; Polycera; Tagelus; Eastern auger
+  Felimare; Goniobranch; Stiff pen shell; Spike; West Indian top shell; Rangia; European painted top shell; Circular ear shell
+  Sapsucker; Murex; Rough turban shell; Lady-in-waiting Venus; Goniobranchus; Piddock; Anemone cone; Cadlina
+  Cominella; Cut trough shell; Atlantic kitten's paw; Tritonid; Turkey wing; Banded ark; Pipi; Cardita
+  Pelican's-foot; Spiny jewel box; Common tower shell; Angular unicorn; Dovesnail; True tulip; Onchidoris; Bulin
+  Pullet carpet shell; Hiatella; Sea lemon; Caloria; Large necklace shell; Nembrotha; Turret shell; Lacuna
+  Otter shell; Creeper; Paua; Coronated cone; Sea swallow; Grooved carpet shell; Cook's turban; Flabellina
+  Aeolis; Pacific gaper; Southern gaper; Common West Indian bubble; Facelinid; Pleurobranch; Aphelodoris; Rough star shell
+  Sawtooth pen shell; Banded wedge shell; Noble pen shell; Crab; Barnacle; Wharf louse; Prawn; Lobster
+  Shrimp; Isopod; California beach flea; European sand hopper; Pacific beach hopper; Surf hermit; Pale beach hopper; Little nipper
+  Barnacles; Anemone; By-the-wind sailor; Cannonball jelly; Egg-yolk jelly; Stinger; Lion's mane jelly; Compass jelly
+  Dustbin-lid jelly; Sea nettle; Sea fan; Man-o-war; Blue button; Bay nettle; Victoria's crystal jelly; Barrel jelly
+  Coral; Blue jelly; Mangrove upside-down jelly; Hydroid; Blue blubber jelly; Fried egg jelly; Polyp; Sea mat
+  Mushroom jelly; Zoanthids; Sea-whip; Lined water jelly; Jellyfish; Jelly blubber; Sea pen; Medusa
+  Haeckel's jelly; Gorgonian; Hydromedusa; Sea whip; Bluebottle; Dead man's fingers; Sea finger; Sea pansy
+  Spotted jelly; Marbled jelly; Gregarious jelly; Sea star; Bat star; Sea urchin; Leather star; Mottled star
+  Sea cucumber; Indo-Pacific rock-boring urchin; Linckia; Starfish; Six-rayed star; Black longspine urchin; Atlantic rock-boring urchin; Collector urchin
+  Cushion star; Henricia; Sea potato; Red pencil urchin; Crown-of-thorns; Shingle urchin; Central American rock-boring urchin; Kina
+  Pacific blood star; Rose sun star; Sea egg; Indo-Pacific sand star; Purple-brown urchin; Rainbow star; Biscuit star; Vermilion star
+  Serpent star; Bennett's bushy feather star; South American multiradiate sun star; Gunn's six-armed star; Pot-hole urchin; Blue-black urchin; Slate pencil urchin; Striped sun star
+  Indo-Pacific comb star; Cake urchin; Red comb star; Gulf sun star; Blue-spotted urchin; Salmacis; Variable bushy feather star; Elegant feather star
+  Beautiful feather star; Plain sand star; Flower urchin; Common feather star; Slime star; Large spiny star; Red-tipped urchin; Eastern pencil urchin
+  Mediterranean feather star; Red sun star; Groove burrowing urchin; Gorgon's head; Purple sun star; Reef urchin; Northern blood star; Luidia
+  Short-spined urchin; Velcro star; Spiny sand star; Brittle-star; Giant basket star; Brownfish; Featherstar; Fireworm
+  Tubeworm =Tube worm; Fanworm; California sandcastle worm; Lugworm; Red-spotted horseshoe; Redhead worm; Honeycomb worm; Coil worm
+  Sand mason worm; Clam worm; Spoonworm; Pile worm; Orange fire worm; Green worm; Pacific peanut worm; Split-crown feather duster
+  Grey worm; Eighteen-scaled worm; Fringed filament worm; Fifteen-scaled worm; Plumed worm; Green paddle worm; Sand fan worm; New Zealand paddle worm
+  Southern worm; Reef-worm; Ragworm; Green stink worm; Chestnut worm; Square-tailed worm; Twelve-scaled worm; West Atlantic sandcastle worm
+  Peacock worm; Rosy-tipped worm; Scaleworm; Bat star worm; Star feather worm; Filigree worm; Large jumping worm; White worm
+  Sludge worm; Octagonal-tailed worm; Black-headed worm; Sea mouse; Coral-worm; Compost worm; Fat innkeeper worm; Bristle cage worm
+  Polychaete; Basket-top spaghetti worm; Sand striker; Common peanut worm; Rustic jumping worm; Compact jumping worm; Bristle-worm; Darklined fire worm
+  Bloodworm; Ice cream cone worm; Aeolosoma worm; Little tree worm; Green leaf worm; Small fire worm; Trumpet worm; Soda straw worm
+  Langoustine; Spiny lobster; Squat lobster; Fiddler crab; Blue crab; Snow crab; Dungeness crab; Decorator crab
+  Porcelain crab; Pea crab; Boxer crab =pom pom crab; Cleaner shrimp; Skeleton shrimp; Amphipod; Sea louse; Sunflower sea star
+  Crown-of-thorns starfish =crown of thorns; Feather star =Featherstar; Basket star; Heart urchin; Sea apple; Sea biscuit; Fire coral; Brain coral
+  Staghorn coral; Elkhorn coral; Zoanthid; Sea wasp; Irukandji; By-the-wind sailor =velella; Siphonophore; Mimic octopus
+  Giant Pacific octopus; Humboldt squid; Bobtail squid; Flying squid; Argonaut =paper nautilus; Giant clam; Razor clam; Surf clam =Surfclam
+  Top shell =Topshell; Turban snail; Triton; Cone snail; Moon snail =Moonsnail; Olive snail; Ark clam; Pen shell
+  Shipworm; Bobbit worm; Fan worm =Fanworm; Scale worm =Scaleworm; Spoon worm =Spoonworm; Peanut worm; Ribbon worm; Arrow worm
+  Acorn worm; Zooplankton; Lancelet; Pyrosome; Tunicate; Bryozoan; Trilobite; Ammonite
+  Sea cow; Saltwater croc; Gull; Tern; Puffin; Cormorant; Gannet; Booby
+  Petrel; Shearwater; Frigatebird; Fulmar; Guillemot; Razorbill; Dolphin; Porpoise
+  Sea lion; Fur seal; Harp seal; Harbor seal; Grey seal; Monk seal; Weddell seal; Bearded seal
+  Ringed seal; Steller's sea cow; Bowhead whale; Southern right whale; North Atlantic right whale; North Pacific right whale; Common minke whale; Antarctic minke whale
+  Sei whale; Bryde's whale; Eden's whale; Blue whale; Omura's whale; Fin whale; Rice's whale; Gray whale
+  Humpback whale; Pygmy right whale; Eastern Pacific long-beaked common dolphin; Panglobal common dolphin; Fraser's dolphin; Tucuxi; Guiana dolphin; Indo-Pacific humpback dolphin
+  Indian humpback dolphin; Australian humpback dolphin; Atlantic humpback dolphin; Pantropical spotted dolphin; Clymene dolphin; Striped dolphin; Atlantic spotted dolphin; Spinner dolphin
+  Indo-Pacific bottlenose dolphin; Tamanend's bottlenose dolphin; Common bottlenose dolphin; Pygmy killer whale; Short-finned pilot whale; Long-finned pilot whale; Risso's dolphin; Irrawaddy dolphin
+  Australian snubfin dolphin; Melon-headed whale; False killer whale; Rough-toothed dolphin; White-beaked dolphin; Atlantic white-sided dolphin; Resident killer whale; Common killer whale
+  Bigg's killer whale; Pacific white-sided dolphin; Dusky dolphin; Peale's dolphin; Commerson's dolphin; Hourglass dolphin; Chilean dolphin; Heaviside's dolphin
+  Hector's dolphin; Northern right-whale dolphin; Southern right-whale dolphin; Beluga; Narwhal; Yangtze finless porpoise; Indo-Pacific finless porpoise; East Asian finless porpoise
+  Spectacled porpoise; Harbor porpoise; Vaquita; Burmeister's porpoise; Dall's porpoise; Araguaian river dolphin; Bolivian river dolphin; Amazon river dolphin
+  Orinoco river dolphin; Franciscana; Baiji; Pygmy sperm whale; Dwarf sperm whale; Sperm whale; Ganges river dolphin; Indus river dolphin
+  Arnoux's beaked whale; Baird's beaked whale; Least beaked whale; Northern bottlenose whale; Southern bottlenose whale; Longman's beaked whale; Sowerby's beaked whale; Andrews's beaked whale
+  Hubbs's beaked whale; Blainville's beaked whale; Ramari's beaked whale; Gervais's beaked whale; Ginkgo-toothed beaked whale; Gray's beaked whale; Hector's beaked whale; Deraniyagala's beaked whale
+  Strap-toothed whale; True's beaked whale; Perrin's beaked whale; Pygmy beaked whale; Stejneger's beaked whale; Spade-toothed whale; Shepherd's beaked whale; Cuvier's beaked whale
+
+seacreature
+  Clam; Mussel; Periwinkle; Nudibranch; Oyster; Dorid; Chiton; Slippersnail
+  Whitelip; Cuttlefish; Tegula; Octopus; Seahare =Sea hare; Dogwinkle; Dogwhelk; Whelk
+  Shark eye; Limpet; Surfclam; Wavy turban; Scallop; Quahog; Cockle; Atlantic jackknife
+  Dendronotid; Littleneck; Blood ark; Glossy pillar; Coquina; Dirona; Cart-rut shell; Common jingle
+  Aeolid; Aglaja; Florida cross-barred Venus; Warrener; Lettered olive; Ponderous ark; Lined top shell; Spanish shawl
+  Sea goddess; Moonsnail; Doris; Horn shell; Blue dragon; Abalone; Topshell; Monodont
+  Striped Venus; Macoma; Conniwink; Topsnail; Beanclam; Rayed trough shell; Winkle; Paperbubble
+  Falsejingle; Transverse ark; Noah's ark shell; Ormer; Cowrie; Nerite; Squid; Coryphella
+  Ceratosoma; Cerith; California cone; Hornmouth; Eastern banded tulip; Hammerhead Doto; Sea snail; Phyllidia
+  Chromodoris; Dove-shell; Incongruous ark; Eastern oyster drill; Angelwing; Hypselodoris; Polycera; Tagelus
+  Eastern auger; Felimare; Goniobranch; Stiff pen shell; Spike; West Indian top shell; Rangia; European painted top shell
+  Circular ear shell; Sapsucker; Murex; Rough turban shell; Lady-in-waiting Venus; Goniobranchus; Piddock; Anemone cone
+  Cadlina; Cominella; Cut trough shell; Atlantic kitten's paw; Tritonid; Turkey wing; Banded ark; Pipi
+  Cardita; Pelican's-foot; Spiny jewel box; Common tower shell; Angular unicorn; Dovesnail; True tulip; Onchidoris
+  Bulin; Pullet carpet shell; Hiatella; Sea lemon; Caloria; Large necklace shell; Nembrotha; Turret shell
+  Lacuna; Otter shell; Creeper; Paua; Coronated cone; Sea swallow; Grooved carpet shell; Cook's turban
+  Flabellina; Aeolis; Pacific gaper; Southern gaper; Common West Indian bubble; Facelinid; Pleurobranch; Aphelodoris
+  Rough star shell; Sawtooth pen shell; Banded wedge shell; Noble pen shell; Crab; Barnacle; Wharf louse; Prawn
+  Lobster; Shrimp; Isopod; California beach flea; European sand hopper; Pacific beach hopper; Surf hermit; Pale beach hopper
+  Little nipper; Barnacles; Anemone; By-the-wind sailor; Cannonball jelly; Egg-yolk jelly; Stinger; Lion's mane jelly
+  Compass jelly; Dustbin-lid jelly; Sea nettle; Sea fan; Man-o-war; Blue button; Bay nettle; Victoria's crystal jelly
+  Barrel jelly; Coral; Blue jelly; Mangrove upside-down jelly; Hydroid; Blue blubber jelly; Fried egg jelly; Polyp
+  Sea mat; Mushroom jelly; Zoanthids; Sea-whip; Lined water jelly; Jellyfish; Jelly blubber; Sea pen
+  Medusa; Haeckel's jelly; Gorgonian; Hydromedusa; Sea whip; Bluebottle; Dead man's fingers; Sea finger
+  Sea pansy; Spotted jelly; Marbled jelly; Gregarious jelly; Sea star; Bat star; Sea urchin; Leather star
+  Mottled star; Sea cucumber; Indo-Pacific rock-boring urchin; Linckia; Starfish; Six-rayed star; Black longspine urchin; Atlantic rock-boring urchin
+  Collector urchin; Cushion star; Henricia; Sea potato; Red pencil urchin; Crown-of-thorns; Shingle urchin; Central American rock-boring urchin
+  Kina; Pacific blood star; Rose sun star; Sea egg; Indo-Pacific sand star; Purple-brown urchin; Rainbow star; Biscuit star
+  Vermilion star; Serpent star; Bennett's bushy feather star; South American multiradiate sun star; Gunn's six-armed star; Pot-hole urchin; Blue-black urchin; Slate pencil urchin
+  Striped sun star; Indo-Pacific comb star; Cake urchin; Red comb star; Gulf sun star; Blue-spotted urchin; Salmacis; Variable bushy feather star
+  Elegant feather star; Beautiful feather star; Plain sand star; Flower urchin; Common feather star; Slime star; Large spiny star; Red-tipped urchin
+  Eastern pencil urchin; Mediterranean feather star; Red sun star; Sandfish; Groove burrowing urchin; Gorgon's head; Purple sun star; Reef urchin
+  Northern blood star; Luidia; Short-spined urchin; Velcro star; Spiny sand star; Brittle-star; Giant basket star; Brownfish
+  Featherstar; Fireworm; Tubeworm =Tube worm; Fanworm; California sandcastle worm; Lugworm; Red-spotted horseshoe; Redhead worm
+  Honeycomb worm; Coil worm; Sand mason worm; Clam worm; Spoonworm; Pile worm; Orange fire worm; Green worm
+  Pacific peanut worm; Split-crown feather duster; Grey worm; Eighteen-scaled worm; Fringed filament worm; Fifteen-scaled worm; Plumed worm; Green paddle worm
+  Sand fan worm; New Zealand paddle worm; Southern worm; Reef-worm; Ragworm; Green stink worm; Chestnut worm; Square-tailed worm
+  Twelve-scaled worm; West Atlantic sandcastle worm; Peacock worm; Rosy-tipped worm; Scaleworm; Bat star worm; Star feather worm; Filigree worm
+  Large jumping worm; White worm; Sludge worm; Octagonal-tailed worm; Black-headed worm; Sea mouse; Coral-worm; Compost worm
+  Fat innkeeper worm; Bristle cage worm; Polychaete; Basket-top spaghetti worm; Sand striker; Common peanut worm; Rustic jumping worm; Compact jumping worm
+  Bristle-worm; Darklined fire worm; Bloodworm; Ice cream cone worm; Aeolosoma worm; Little tree worm; Green leaf worm; Small fire worm
+  Trumpet worm; Soda straw worm; Langoustine; Spiny lobster; Squat lobster; Fiddler crab; Blue crab; Snow crab
+  Dungeness crab; Decorator crab; Porcelain crab; Pea crab; Boxer crab =pom pom crab; Cleaner shrimp; Skeleton shrimp; Amphipod
+  Sea louse; Sunflower sea star; Crown-of-thorns starfish =crown of thorns; Feather star =Featherstar; Basket star; Heart urchin; Sea apple; Sea biscuit
+  Fire coral; Brain coral; Staghorn coral; Elkhorn coral; Zoanthid; Sea wasp; Irukandji; By-the-wind sailor =velella
+  Siphonophore; Mimic octopus; Giant Pacific octopus; Humboldt squid; Bobtail squid; Flying squid; Argonaut =paper nautilus; Giant clam
+  Razor clam; Surf clam =Surfclam; Top shell =Topshell; Turban snail; Triton; Cone snail; Moon snail =Moonsnail; Olive snail
+  Ark clam; Pen shell; Shipworm; Bobbit worm; Fan worm =Fanworm; Scale worm =Scaleworm; Spoon worm =Spoonworm; Peanut worm
+  Ribbon worm; Arrow worm; Acorn worm; Zooplankton; Lancelet; Pyrosome; Tunicate; Bryozoan
+  Trilobite; Ammonite; Sea cow; Saltwater croc; Gull; Tern; Puffin; Cormorant
+  Gannet; Booby; Petrel; Shearwater; Frigatebird; Fulmar; Guillemot; Razorbill
+  Dolphin; Porpoise; Sea lion; Fur seal; Harp seal; Harbor seal; Grey seal; Monk seal
+  Weddell seal; Bearded seal; Ringed seal; Steller's sea cow; Bowhead whale; Southern right whale; North Atlantic right whale; North Pacific right whale
+  Common minke whale; Antarctic minke whale; Sei whale; Bryde's whale; Eden's whale; Blue whale; Omura's whale; Fin whale
+  Rice's whale; Gray whale; Humpback whale; Pygmy right whale; Eastern Pacific long-beaked common dolphin; Panglobal common dolphin; Fraser's dolphin; Tucuxi
+  Guiana dolphin; Indo-Pacific humpback dolphin; Indian humpback dolphin; Australian humpback dolphin; Atlantic humpback dolphin; Pantropical spotted dolphin; Clymene dolphin; Striped dolphin
+  Atlantic spotted dolphin; Spinner dolphin; Indo-Pacific bottlenose dolphin; Tamanend's bottlenose dolphin; Common bottlenose dolphin; Pygmy killer whale; Short-finned pilot whale; Long-finned pilot whale
+  Risso's dolphin; Irrawaddy dolphin; Australian snubfin dolphin; Melon-headed whale; False killer whale; Rough-toothed dolphin; White-beaked dolphin; Atlantic white-sided dolphin
+  Resident killer whale; Common killer whale; Bigg's killer whale; Pacific white-sided dolphin; Dusky dolphin; Peale's dolphin; Commerson's dolphin; Hourglass dolphin
+  Chilean dolphin; Heaviside's dolphin; Hector's dolphin; Northern right-whale dolphin; Southern right-whale dolphin; Beluga; Narwhal; Yangtze finless porpoise
+  Indo-Pacific finless porpoise; East Asian finless porpoise; Spectacled porpoise; Harbor porpoise; Vaquita; Burmeister's porpoise; Dall's porpoise; Araguaian river dolphin
+  Bolivian river dolphin; Amazon river dolphin; Orinoco river dolphin; Franciscana; Baiji; Pygmy sperm whale; Dwarf sperm whale; Sperm whale
+  Ganges river dolphin; Indus river dolphin; Arnoux's beaked whale; Baird's beaked whale; Least beaked whale; Northern bottlenose whale; Southern bottlenose whale; Longman's beaked whale
+  Sowerby's beaked whale; Andrews's beaked whale; Hubbs's beaked whale; Blainville's beaked whale; Ramari's beaked whale; Gervais's beaked whale; Ginkgo-toothed beaked whale; Gray's beaked whale
+  Hector's beaked whale; Deraniyagala's beaked whale; Strap-toothed whale; True's beaked whale; Perrin's beaked whale; Pygmy beaked whale; Stejneger's beaked whale; Spade-toothed whale
+  Shepherd's beaked whale; Cuvier's beaked whale
+
+shark
+  Whitetip reef shark; Small-spotted catshark; Nurse shark; Blacktip reef shark; Port Jackson shark; Whale shark; Leopard shark; Sand tiger shark
+  Spotted wobbegong; Common blacktip shark; Bull shark; Grey reef shark; Dusky smooth-hound; Horn shark; Great white shark; Zebra shark
+  Angelshark =Angel shark; Sandbar shark; Atlantic sharpnose shark; Caribbean reef shark; Blue shark; Tawny nurse shark; Lemon shark; Nursehound
+  Puffadder shyshark; Gulf wobbegong; Tiger shark; Ornate wobbegong; Blind shark; Spiny dogfish; Crested hornshark; Epaulette shark
+  Galápagos shark; Brown-banded bamboo shark =Brownbanded bamboo shark; Swellshark =Swell shark; Tasselled wobbegong; Dark shyshark; School shark; Sicklefin lemon shark; North Pacific spiny dogfish
+  Pyjama shark; Basking shark; Broadnose sevengill shark; Silky shark; New Zealand draughtboard shark; Bronze whaler; Pelagic thresher shark; Cobbler wobbegong
+  Draughtboard shark; Dusky shark; Common smooth-hound; Spotted estuary smooth-hound; Spinner shark; Thresher shark; Silvertip shark; Blacknose shark
+  Spot-tail shark; Milk shark; Salmon shark; Leopard catshark; Pacific angelshark; Oceanic whitetip shark; Bluntnose sixgill shark; Finetooth shark
+  Redspotted catshark; Varied carpetshark; Indonesian speckled carpetshark; Australian angelshark; White-spotted bamboo shark; Spotted gully shark; Gummy shark; Starry smooth-hound
+  Gray smooth-hound; Brown smooth-hound; Spadenose shark; Brown shyshark; Coral catshark; Galápagos bullhead shark; Pigeye shark; Smalltooth cookiecutter shark
+  Pacific nurse shark; Grey bamboo shark; Bigeye houndshark; Pacific spadenose shark; Gulf catshark; Blackmouth catshark; Western wobbegong; Bigeye thresher shark
+  Banded houndshark; Black dogfish; Black-spotted catshark; Snaggletooth shark; Blainville's dogfish; Australian blacktip shark; Kitefin shark; Sharpnose sevengill shark
+  Pacific sharpnose shark; Chilean angelshark; Chain catshark; Nervous shark; Duhamel's catshark; Greenland shark; Whiskery shark; Rusty carpetshark
+  Northern wobbegong; Velvet belly lantern shark =Velvet belly lanternshark; Japanese wobbegong; Japanese bullhead shark; Hardnose shark; Speckled smooth-hound; Indonesian wobbegong; Sliteye shark
+  Little gulper shark; Atlantic angelshark; Prickly shark; Angular angelshark; Brown catshark; Birdbeak dogfish; Goblin shark; Blackspotted smooth-hound
+  Speckled carpetshark; Narrownose smooth-hound; Spotted-belly catshark; Arabian carpetshark; Starspotted smooth-hound; Zebra hornshark; Grey sharpnose shark; Eastern Australian angelshark
+  Short-tail nurse shark; Graceful shark; Caribbean sharpnose shark; Angular roughshark; Brazilian sharpnose shark; Pacific sleeper shark; Leafscale gulper shark; Network wobbegong
+  Whitecheek shark; Halmahera epaulette shark; Mexican horn shark; Blackspot shark; Japanese spurdog; Japanese angelshark; Japanese swellshark; Spotless smooth-hound
+  Sicklefin weasel shark; Tope =school shark; Smooth-hound; Hybodus; Stethacanthus; Cladoselache; Night shark; Bronze whaler =copper shark
+  Bigeye thresher; Pelagic thresher; Weasel shark; Viper shark; Ninja lanternshark; Lantern shark =lanternshark; Spurdog; Houndshark =hound shark
+  Carpet shark =carpetshark; Saw shark =sawshark; Roughshark =rough shark; Angel shark =angelshark; Swell shark =swellshark; Horn shark =hornshark; Catshark =cat shark
+
+fish
+  Grouper; Mullet; Sea bass; Pickerel; Muskie =muskellunge; Burbot; Char; Dace
+  Roach; Tench; Bluefish; Amberjack; Hamachi; Trevally; Jack; Porgy =scup
+  Drum; Red drum; Weakfish; Sea trout; Sablefish; Pacific cod; Cusk; Ling
+  Coley =saithe; Pilchard; Sprat; Whitebait; Sardinella; Capelin; Eulachon; Mooneye
+  Cisco; Vendace; Grayling; Zander; Gurnard; Sea robin; Dory; Brill
+  Dab; Megrim; Lemon sole; Petrale sole; Sand dab; Marlin; Sailfish; Spearfish
+  Moonfish; Parrotfish; Triggerfish; Hogfish; Wrasse; Tautog =blackfish; Snakehead; Basa
+  Swai; Bangus; Galunggong; Lapu-lapu; Garfish; Saury; Flying fish; Skipjack
+  Yellowfin tuna; Bigeye tuna; Frigate tuna; Spanish mackerel; King mackerel; Horse mackerel; Ayu; Fugu =pufferfish
+  Hoki; Orange roughy; Patagonian toothfish; Rockling; Wolffish; Ocean perch; Nile perch; Yellow perch
+  White bass; Striped bass; Sockeye =sockeye salmon; Coho =coho salmon; Chinook =king salmon; Pink salmon; Chum salmon; Atlantic salmon
+  Kokanee; Lamprey; Conger eel; Shark; Stingray; Dogfish; Bummalo =bombay duck; Rui
+  Catla; Pacu; Arapaima; Peacock bass; Snook; Permit; Bonefish; Tarpon
+  Threadfin; Scad; Emperor; Sweetlips; Goatfish; Red mullet; Cutlassfish =beltfish; Buffalo fish
+  Freshwater drum; Bowfin; Gar; Paddlefish; Sucker; Alewife; Menhaden; Kahawai
+  Tarakihi; Gemfish; Flathead; Morwong; Trumpeter; Cusk eel; Kingklip; Snoek
+  Hairtail; Croaker; Meagre; Dentex; Bogue; Sargo; Gilthead bream; Red snapper
+  Lane snapper; Cutthroat trout; Brook trout; Brown trout; Lake trout; Golden trout
+
+eggsnotbird
+  Toad; Frog; Bullfrog; Salamander; Newt; Spring peeper; Treefrog; Ensatina
+  Spadefoot; Froglet; Coqui; Axolotl; Mudpuppy; Amphiuma; Toadlet; Rainfrog
+  Black-spotted rock skipper; Hellbender; Siren; Glassfrog; Olm; Mantella; Slider; Lizard
+  Turtle; Anole; Alligator; Watersnake; Iguana; Brownsnake; Ratsnake; Racer
+  Gecko; Skink; Australian water dragon; Tortoise; Monitor; Copperhead; Milksnake; Whiptail
+  Cottonmouth; Softshell; Greensnake; Basilisk; Cooter; Crocodile; Agama; Terrapin
+  Psammodromus; Racerunner; Japalure; Earthsnake; Tegu; Python; Bluetongue; Shingleback
+  Caiman; Coachwhip; Cornsnake; Wormsnake; Blindsnake; Chuckwalla; Crevice swift; Eastern bearded dragon
+  Sunskink; Terciopelo; Chameleon; Asp; Ameiva; Central bearded dragon; Jacky dragon; Whipsnake
+  Foxsnake; Kingsnake; Massasauga; Mabuya; Sidewinder; Coralsnake; Keelback; Queensnake
+  Krait; Monster; Bronzeback; Lancehead; Emerald swift; Rock dragon; Sideneck; Ctenotus
+  Komodo dragon; Boomslang; Tuatara; Cobra; Scarletsnake; Common slug-eater; Shadeskink; Liophis
+  Asian water dragon; Nightsnake; Mudsnake; Coolskink; Mountain dragon; Dtella; Skaapsteker; Long-nosed dragon
+  Southeast Asian bockadam; Northern water dragon; Frilled dragon; Littersnake; Borneo forest dragon; Boyd's forest dragon; Nobbi dragon; Mamushi
+  Dwarf bearded dragon; Treerunner; Painted dragon; Gharial; Dugite; Scaly-foot; Steppe runner; Threadsnake
+  Dormilona; Eastern bandy bandy; Javan flying dragon; Cuvier's Madagascar swift; Catesby's snail-eater; Slater's ring-tailed dragon; Beetle; Dragonfly
+  Wasp; Cricket; Grasshopper; Mantis; Louse; Silverfish; Centipede; Millipede
+  Cuttlefish; Nautilus; Salmon; Tuna; Bluegill; Bass; Carp; Trout
+  Mosquitofish; Sunfish; Pumpkinseed; Goldfish; Leatherjacket; Chub; Pike; Catfish
+  Idol; Perch; Porgy; Wrasse; Stickleback; Seabream; Crappie; Sculpin
+  Barracuda; Tang; Cornetfish; Lionfish; Porcupinefish; Tilapia; Butterflyfish; Pinfish
+  Damselfish; Darter; Parrotfish; Snapper; Puffer; Grouper; Rudd; Sergeant
+  Globefish; Anemonefish; Goby; Grunt; Mummichog; Warmouth; Shad; Roach
+  Bullhead; Gar; Guppy; Trumpetfish; Shiner; Dascyllus; Cichlid; Drum
+  Trevally; Angelfish; Boxfish; Minnow; Hawkfish; Lined bristletooth; Moray; Molly
+  Shanny; Stoneroller; Surgeonfish; Dace; Tarpon; Walleye; Houndfish; Seadragon
+  Garibaldi; Eel; Mola; Triggerfish; Goatfish; Unicornfish; Killifish; Chromis
+  Old wife; Cowfish; Filefish; Burrfish; Bream; Blenny; Snakehead; Menhaden
+  Seahorse; Damsel; Toby; Toadfish; Lingcod; Bleak; Scorpionfish; Blackeye thicklip
+  Groper; Trunkfish; Jack; Batfish; Seabass; Pickerel; Sheepshead; Needlefish
+  Opaleye; Comber; Mudskipper; Sharksucker; Topminnow; Cardinalfish; Triplefin; Seatrout
+  Morwong; Fallfish; Lizardfish; Rockfish; Porkfish; Brassy drummer; Hogfish; Flounder
+  Bluefish; Yellowtail coris; Sweetlips; Croaker; Mojarra; Cabezon; Frogfish; Clingfish
+  Herring; Mudminnow; Bannerfish; Cockscomb; Luderick; Grunter; Silverside; Anthias
+  Blue runner; Spadefish; Greenling; Gunnel; Snook; Bogue; Squirrelfish; Gudgeon
+  Hoppfish; Coralgrouper; Mado; Dusky Gregory; White-ear; Pigfish; Rabbitfish; Silver sweep
+  Oscar; Moony; Tench; Graysby; Bigeye; Swordtail; Pipefish; Conger
+  Logperch; Spinefoot; Alewife; Flathead; Scad; Dolphinfish; Bowfin; Doctorfish
+  Beaugregory; Acapulco major; Zebrafish; Clown coris; Ghostpipefish; Pompano; Fusilier; Sheephead
+  Rockcod; Tomtate; Sea sweep; Tarwhine; Weatherfish; Scalyfin; Clownfish; Moonlighter
+  Amberjack; Kingfish; Midshipman; Cunner; Taiwan horse mouth; Ladyfish; Dartfish; Cod
+  Sailor's choice; Talma; Galaxias; Bullseye; Foxface; Bitterling; Fangblenny; Archerfish
+  Zander; Molly miller; Razorfish; Mackerel; Anchovy; Gurnard; Scat; Indian ocean humbug
+  Permit; Sergeant baker; Seaperch; Soldierfish; Barred thicklip; Garfish; Brown meagre; Pikeminnow
+  Coney; Prickleback; Sharpbelly; Rock beauty; Hulafish; Hairtail; Stonecat; Halibut
+  Whiting; Redhorse; Tetra; Piranha; Ruffe; Gourami; Sandgoby; Threefin
+  Creolefish; Southern blue devil; Anglerfish; Lyretail; Pacu; Sturgeon; Kelpfish; Weever
+  Loach; Soapfish; Pomfred; Twister; Burbot; Madtom; Sandperch; Klipfish
+  Silver drummer; Herring cale; Rock cale; Rockskipper; Stonefish; Tautog; Barbel; Royal gramma
+  Fortescue; Pollock; Barb; Basslet; Kingcroaker; Prochilod; Sardine; Guapote
+  Wolffish; Silverbiddy; Kōkopu; Dentex; Smallmouth buffalo; Sanddab; Tripletail; Tubesnout
+  Rainbow cale; Muskellunge; Boarfish; Galápagos Gregory; Blubberlip; Stripey; Jenny; Smallspotted dart
+  Twospot bristletooth; Lungfish; Aholehole; Blackfish; Albacore; Alfonsino; Alligatorfish; Sole
+  Angler; Icefish; Codlet; Arapaima; Char; Searobin; Armorhead; Arowana
+  Glassfish; Bonito; Saury; Prowfish; Ayu; Oilfish; Bandfish; Bangus
+  Dragonfish; Houndshark; Barfish; Barracudina; Barramundi; Danio; Barreleye; Ray
+  Beachsalmon; Sandfish; Beardfish; Betta; Bichir; Squaretail; Bigmouth buffalo; Pomfret
+  Billfish; Scabbardfish; Blackchin; Blobfish; Blowfish; Trevalla; Knifefish; Boafish
+  Bocaccio; Boga; Duck; Bonefish; Bonnetmouth; Bonytail; Bonytongue; Brill
+  Bristlemouth; Corydoras; Lamprey; Brotula; Butterfish; Flyingfish; Candiru; Candlefish
+  Capelin; Carpetshark; Carpsucker; Catalufa; Catla; Cavefish; Rainbowfish; Chimaera
+  Cherubfish; Chubsucker; Cisco; Cobia; Coelacanth; Coffinfish; Coley; Squawfish
+  Combfish; Tunny; Crestfish; Cusk; Cutlassfish; Dab; Dealfish; Pupfish
+  Stingray; Demoiselle; Devario; Dhufish; Discus; Dogfish; Dorado; Dory
+  Dottyback; Dragonet; Driftfish; Duckbill; Eelpout; Elasmobranch; Elver; Emperor
+  Escolar; Eulachon; Fangtooth; Featherback; Fierasfer; Fingerfish; Firefish; Flagblenny
+  Flagfin; Flagfish; Flagtail; Flatfish; Footballfish; Brooder; Hatchetfish; Garpike
+  Gibberfish; Dojo; Goldeye; Gombessa; Goosefish; Graveldiver; Grayling; Greeneye
+  Grenadier; Grunion; Guitarfish; Gulper; Haddock; Hagfish; Hake; Halfbeak
+  Halfmoon; Halosaur; Hamlet; Hammerjaw; Handfish; Hoki; Horsefish; Huchen
+  Humuhumunukunukuapua'a; Ide; Ilish; Inanga; Inconnu; Dempsey; Jackfish; Jawfish
+  Jewelfish; Jewfish; Kahawai; Kaluga; Kanyu; Herrings; Knifejaw; Koi
+  Kokanee; Kokopu; Whitefish; Lampfish; Lancetfish; Lanternfish; Leaffish; Lenok
+  Lightfish; Limia; Ling; Livebearer; Longfin; Mudsucker; Loosejaw; Louvar
+  Lumpsucker; Mahi-mahi; Mahseer; Mandarinfish; Manefish; Marblefish; Marlin; Medaka
+  Medusafish; Milkfish; Deep; Monkfish; Mooneye; Moonfish; Mora; Mouthbrooder
+  Mrigal; Mudfish; Mullet; Nase; Rivuline; Noodlefish; Daggertooth; Sea robin =Searobin
+  Stargazer; Notothen; Nurseryfish; Oarfish; Oldwife =Old wife; Opah; Roughy; Velvetfish
+  Orfe; Rudderfish; Viperfish; Paddlefish; Panga; Parore; Peamouth; Pearleye
+  Pearlfish; Pencilfish; Pencilsmelt; Pikeblenny; Pikeperch; Pilchard; Pineapplefish; Pineconefish
+  Píntano; Pirarucu; Plaice; Platy; Platyfish; Pleco; Poacher; Pollyfish
+  Ponyfish; Powen; Pricklefish; Pufferfish; Quillback; Quillfish; Ragfish; Rasbora
+  Ratfish; Rattail; Redfish; Whalefish; Reedfish; Remora; Ribbonfish; Ricefish
+  Ridgehead; Rockling; Rohu; Ronquil; Roosterfish; Ropefish; Roundhead; Sábalo
+  Sabertooth; Sablefish; Stromateidae; Splittail; Sailfish; Salamanderfish; Sandburrower; Sand lance
+  Sandroller; Sand tiger; Tilefish; Fringehead; Sauger; Sawfish; Scup; Sea devil
+  Sea dragon =Seadragon; Sea raven; Seamoth; Sergeant major; Shark; Sheatfish; Shrimpfish; Sillago
+  Silver dollar; Skate; Skilfish; Sleeper; Slickhead; Slimehead; Slipmouth; Smelt
+  Snailfish; Snipefish; Varden; Spearfish; Spiderfish; Spikefish; Spinyfin; Splitfin
+  Spookfish; Sprat; Springfish; Squeaker; Steelhead; Stingfish; Sucker; Swallower
+  Swampfish; Sweeper; Swordfish; Tailor; Taimen; Tapetail; Telescopefish; Tenpounder
+  Tenuis; Thornfish; Threadfin; Thread-tail; Tigerfish; Tigerperch; Ruff; Tonguefish
+  Tope; Torpedo; Trahira; Treefish; Triplespine; Trumpeter; Tubeblenny; Tube-eye
+  Tube-snout =Tubesnout; Tubeshoulder; Turbot; Uaru; Vanjaram; Lanternshark; Vendace; Vimba
+  Wahoo; Wallago; Walu; Waryfish; Waspfish; Weeverfish; Whiff; Whitebait
+  Wobbegong; Wormfish; Wrymouth; Yellowtail; Yellow weaver; Oto; Turkeyfish; Ziege
+  Zingel; Name; Species; Bee; Monarch; Fritillary; Swallowtail; Pondhawk
+  Butterfly; Underwing; Whitetail; Buckeye; Moth; Firebug; Lanternfly; Hairstreak
+  Skimmer; Hornet; Sphinx; Jewelwing; Tailed-blue; Meadowhawk; Chafer; Darner
+  Forktail; Brimstone; Damselfly; Ant; Amberwing; Hawkmoth; Viceroy; Yellowjacket
+  Cockroach; Ringlet; Bluet; Spittlebug; Eggfly; Orange-tip; Firefly; Katydid
+  Duskywing; Clearwing; Wood-nymph; Blowfly; Burnet; Ladybird; Longwing; Checkered-skipper
+  Planthopper; Earwig; Leafhopper; Hawker; Heliconian; Globetail; Weevil; Eggar
+  Walkingstick; Chaser; Froghopper; Checkerspot; Cicada; Rubyspot; Cockchafer; Streaktail
+  Bluetail; Tortrix; Pygmy-blue; Hammertail; Buff-tip; Mosquito; Anglewing; Dobsonfly
+  Mayfly; Dragonlet; Shieldbug; Spreadwing; Conehead; Whiteface; Palmfly; Bluebottle
+  Sharpshooter; Wart-biter; Dropwing; Psyllid; Fishfly; White-point; Tachinid; Silverspot
+  Cloudywing; Scorpionfly; Dogface; Midge; Locust; Groundbug; Lacewing; Owlet
+  Scarab; Bushbrown; Beewolf; Knot-horn; Lovebug; Leafminer; Pierrot; Looper
+  Termite; Tussock; Pincertail; Dun-bar; Daggerwing; Flatwing; Barklouse; Prionid
+  Coronet; Glassywing; Broken-dash; Nettle-tap; Smoothwing; Treehopper; Baskettail; Pondskater
+  Dragonhunter; Mirid; Silkmoth; Leafwing; Sawfly; Setwing; Mapwing; Horntail
+  Whirlabout; Cutworm; Damselbug; Sootywing; Lineblue; Hook-tip; Punchinello; Mestra
+  Atala; Physocephala; Fan-foot; Scorpion; Metalmark; Hoverfly; Harpalus; Firetail
+  Orbweaver; Spider; Harvestman; Combfoot; Tick; Micrathena; Mite; Tarantula
+  Laceweaver; Argiope; Telamonia; Meshweaver; Phintella; Neoscona; Sheetweaver; Pseudoscorpion
+  Orb-weaver =Orbweaver; Vleispider; Tylorida; Huntsman; Corinnomma; Whipscorpion; Katipō; Thorelliola
+  Cobweaver; Pachyiulus; Lithobius; Cryptops; Schendyla; Mukade; Songololo; Acanthoiulus
+  Crayfish; Barnacle; Krill; Conch; Whelk; Periwinkle; Sea star; Pterodactyl
+  Tyrannosaurus
+
+nolegs
+  Earthworm; Boa constrictor; Tuna; Goldfish; Piranha; Barracuda; Flounder; Salmon
+  Trout; Cod; Carp; Bass; Perch; Tilapia; Halibut; Sturgeon
+  Swordfish; Marlin; Sardine; Anchovy; Pufferfish; Anglerfish; Lionfish; Conch
+  Whelk; Limpet; Abalone; Cockle; Periwinkle; Nautilus; Salp; Sea squirt
+  Sea pen; Portuguese man o' war; Lugworm; Heartworm; Hookworm; Pinworm; Fluke; Hydra
+  Siphonophore; Bluegill; Mosquitofish; Sunfish; Pumpkinseed; Leatherjacket; Chub; Pike
+  Catfish; Idol; Porgy; Wrasse; Stickleback; Seabream; Crappie; Sculpin
+  Tang; Cornetfish; Porcupinefish; Butterflyfish; Pinfish; Damselfish; Darter; Parrotfish
+  Snapper; Puffer; Grouper; Rudd; Sergeant; Globefish; Anemonefish; Goby
+  Grunt; Mummichog; Warmouth; Shad; Roach; Bullhead; Gar; Guppy
+  Trumpetfish; Shiner; Dascyllus; Cichlid; Drum; Trevally; Angelfish; Boxfish
+  Minnow; Hawkfish; Lined bristletooth; Moray; Molly; Shanny; Stoneroller; Surgeonfish
+  Dace; Tarpon; Walleye; Houndfish; Seadragon; Garibaldi; Eel; Mola
+  Triggerfish; Goatfish; Unicornfish; Killifish; Chromis; Old wife; Cowfish; Filefish
+  Burrfish; Bream; Blenny; Snakehead; Menhaden; Seahorse; Damsel; Toby
+  Toadfish; Lingcod; Bleak; Scorpionfish; Blackeye thicklip; Groper; Trunkfish; Jack
+  Batfish; Seabass; Pickerel; Sheepshead; Needlefish; Opaleye; Comber; Mudskipper
+  Sharksucker; Topminnow; Cardinalfish; Triplefin; Seatrout; Morwong; Fallfish; Lizardfish
+  Rockfish; Porkfish; Brassy drummer; Hogfish; Bluefish; Yellowtail coris; Sweetlips; Croaker
+  Mojarra; Cabezon; Surfperch; Frogfish; Clingfish; Herring; Mudminnow; Bannerfish
+  Cockscomb; Luderick; Grunter; Silverside; Anthias; Blue runner; Spadefish; Greenling
+  Gunnel; Snook; Bogue; Squirrelfish; Gudgeon; Hoppfish; Coralgrouper; Mado
+  Dusky Gregory; White-ear; Pigfish; Rabbitfish; Silver sweep; Oscar; Moony; Tench
+  Graysby; Bigeye; Swordtail; Pipefish; Conger; Logperch; Spinefoot; Alewife
+  Flathead; Scad; Dolphinfish; Bowfin; Doctorfish; Beaugregory; Acapulco major; Zebrafish
+  Clown coris; Ghostpipefish; Pompano; Fusilier; Sheephead; Rockcod; Tomtate; Sea sweep
+  Tarwhine; Weatherfish; Scalyfin; Clownfish; Moonlighter; Amberjack; Kingfish; Midshipman
+  Cunner; Taiwan horse mouth; Ladyfish; Dartfish; Sailor's choice; Talma; Galaxias; Bullseye
+  Foxface; Bitterling; Fangblenny; Archerfish; Zander; Molly miller; Razorfish; Mackerel
+  Gurnard; Scat; Indian ocean humbug; Permit; Sergeant baker; Seaperch; Soldierfish; Barred thicklip
+  Garfish; Brown meagre; Pikeminnow; Coney; Prickleback; Sharpbelly; Rock beauty; Hulafish
+  Hairtail; Stonecat; Whiting; Redhorse; Tetra; Ruffe; Gourami; Sandgoby
+  Threefin; Creolefish; Southern blue devil; Lyretail; Pacu; Kelpfish; Weever; Loach
+  Soapfish; Pomfred; Twister; Burbot; Madtom; Sandperch; Klipfish; Silver drummer
+  Herring cale; Rock cale; Rockskipper; Stonefish; Tautog; Barbel; Royal gramma; Fortescue
+  Pollock; Barb; Basslet; Kingcroaker; Prochilod; Guapote; Wolffish; Silverbiddy
+  Kōkopu; Dentex; Smallmouth buffalo; Sanddab; Tripletail; Tubesnout; Rainbow cale; Muskellunge
+  Boarfish; Galápagos Gregory; Blubberlip; Stripey; Jenny; Smallspotted dart; Twospot bristletooth; Lungfish
+  Aholehole; Blackfish; Albacore; Alfonsino; Alligatorfish; Sole; Angler; Icefish
+  Codlet; Arapaima; Char; Searobin; Armorhead; Arowana; Glassfish; Bonito
+  Saury; Prowfish; Ayu; Oilfish; Bandfish; Bangus; Dragonfish; Houndshark
+  Barfish; Barracudina; Barramundi; Danio; Barreleye; Ray; Beachsalmon; Sandfish
+  Beardfish; Betta; Bichir; Squaretail; Bigmouth buffalo; Pomfret; Billfish; Scabbardfish
+  Blackchin; Blobfish; Blowfish; Trevalla; Knifefish; Boafish; Bocaccio; Boga
+  Duck; Bonefish; Bonnetmouth; Bonytail; Bonytongue; Brill; Bristlemouth; Corydoras
+  Lamprey; Brotula; Butterfish; Flyingfish; Candiru; Candlefish; Capelin; Carpetshark
+  Carpsucker; Catalufa; Catla; Cavefish; Rainbowfish; Chimaera; Cherubfish; Chubsucker
+  Cisco; Cobia; Coelacanth; Coffinfish; Coley; Squawfish; Combfish; Tunny
+  Crestfish; Cusk; Cutlassfish; Dab; Dealfish; Pupfish; Stingray; Demoiselle
+  Devario; Dhufish; Discus; Dogfish; Dorado; Dory; Dottyback; Dragonet
+  Driftfish; Duckbill; Eelpout; Elasmobranch; Elver; Emperor; Escolar; Eulachon
+  Fangtooth; Featherback; Fierasfer; Fingerfish; Firefish; Flagblenny; Flagfin; Flagfish
+  Flagtail; Flatfish; Footballfish; Brooder; Hatchetfish; Garpike; Gibberfish; Dojo
+  Goldeye; Gombessa; Goosefish; Graveldiver; Grayling; Greeneye; Grenadier; Grunion
+  Guitarfish; Gulper; Haddock; Hagfish; Hake; Halfbeak; Halfmoon; Halosaur
+  Hamlet; Hammerjaw; Handfish; Hoki; Horsefish; Huchen; Humuhumunukunukuapua'a; Ide
+  Ilish; Inanga; Inconnu; Dempsey; Jackfish; Jawfish; Jewelfish; Jewfish
+  Kahawai; Kaluga; Kanyu; Herrings; Knifejaw; Koi; Kokanee; Kokopu
+  Whitefish; Lampfish; Lancetfish; Lanternfish; Leaffish; Lenok; Lightfish; Limia
+  Ling; Livebearer; Longfin; Mudsucker; Loosejaw; Louvar; Lumpsucker; Mahi-mahi
+  Mahseer; Mandarinfish; Manefish; Marblefish; Medaka; Medusafish; Milkfish; Deep
+  Monkfish; Mooneye; Moonfish; Mora; Mouthbrooder; Mrigal; Mudfish; Mullet
+  Nase; Rivuline; Noodlefish; Daggertooth; Sea robin =Searobin; Stargazer; Notothen; Nurseryfish
+  Oarfish; Oldwife =Old wife; Opah; Roughy; Velvetfish; Orfe; Rudderfish; Viperfish
+  Paddlefish; Panga; Parore; Peamouth; Pearleye; Pearlfish; Pencilfish; Pencilsmelt
+  Pikeblenny; Pikeperch; Pilchard; Pineapplefish; Pineconefish; Píntano; Pirarucu; Plaice
+  Platy; Platyfish; Pleco; Poacher; Pollyfish; Ponyfish; Powen; Pricklefish
+  Quillback; Quillfish; Ragfish; Rasbora; Ratfish; Rattail; Redfish; Whalefish
+  Reedfish; Remora; Ribbonfish; Ricefish; Ridgehead; Rockling; Rohu; Ronquil
+  Roosterfish; Ropefish; Roundhead; Sábalo; Sabertooth; Sablefish; Stromateidae; Splittail
+  Sailfish; Salamanderfish; Sandburrower; Sand lance; Sandroller; Sand tiger; Tilefish; Fringehead
+  Sauger; Sawfish; Scup; Sea devil; Sea dragon =Seadragon; Sea raven; Sea toad; Seamoth
+  Sergeant major; Shark; Sheatfish; Shrimpfish; Sillago; Silver dollar; Skate; Skilfish
+  Sleeper; Slickhead; Slimehead; Slipmouth; Smelt; Snailfish; Snipefish; Varden
+  Spearfish; Spiderfish; Spikefish; Spinyfin; Splitfin; Spookfish; Sprat; Springfish
+  Squeaker; Steelhead; Stingfish; Sucker; Swallower; Swampfish; Sweeper; Tailor
+  Taimen; Tapetail; Telescopefish; Tenpounder; Tenuis; Thornfish; Threadfin; Thread-tail
+  Tigerfish; Tigerperch; Ruff; Tonguefish; Tope; Torpedo; Trahira; Treefish
+  Triplespine; Trumpeter; Tubeblenny; Tube-eye; Tube-snout =Tubesnout; Tubeshoulder; Turbot; Uaru
+  Vanjaram; Lanternshark; Vendace; Vimba; Wahoo; Wallago; Walu; Waryfish
+  Waspfish; Weeverfish; Whiff; Whitebait; Wobbegong; Wormfish; Wrymouth; Yellowtail
+  Yellow weaver; Oto; Turkeyfish; Ziege; Zingel; Name; Species; Watersnake
+  Brownsnake; Ratsnake; North American racer; Rattlesnake; Copperhead; Milksnake; Cottonmouth; Greensnake
+  Adder; Earthsnake; Python; Coachwhip; Cornsnake; Wormsnake; Blindsnake; Boa
+  Terciopelo; Asp; Viper; Whipsnake; Foxsnake; Kingsnake; Massasauga; Striped racer
+  Sidewinder; Coralsnake; Keelback; Queensnake; Pitviper; Krait; Bronzeback; Lancehead
+  Boomslang; Cobra; Scarletsnake; Common slug-eater; Liophis; Speckled racer; Anaconda; Nightsnake
+  Mudsnake; Salmon-bellied racer; Skaapsteker; Chilean green racer; Southeast Asian bockadam; Patagonian racer; Littersnake; Mamushi
+  Lichtenstein's green racer; Dugite; Puerto Rican racer; Threadsnake; Dormilona; Eastern bandy bandy; Boddaert's tropical racer; Catesby's snail-eater
+  Southern fiddler; Stingaree; Scalloped hammerhead; Bonnethead; Whipray; Elephantfish; Mako; Maskray
+  Smooth hammerhead; Great hammerhead; Whaler; Porbeagle; Fanskate; Megalodon; Panray; Numbfish
+  Wedgefish; Fanray; Spurdog; Sandskate
+
+nocturnal
+  Barn owl; Great horned owl; Screech owl; Tawny owl; Barred owl; Badger; Aardwolf; Bat-eared fox
+  Red fox; Potto; Galago; Angwantibo; Olingo; Olinguito; Ringtail; Cacomistle
+  Coati; Beaver; Flying squirrel; Jerboa; Gerbil; Kangaroo rat; Chinchilla; Dormouse
+  Mole; Shrew; Vole; Wood rat =pack rat; Paca; Springhare; Rabbit; Hare
+  Tapir; Hippo; Red panda; Clouded leopard; Margay; Serval; Caracal; Sand cat
+  Black-footed cat; Pallas's cat; Fishing cat; Puma =mountain lion =cougar; Cheetah; Sloth; Anteater; Numbat
+  Wallaby; Kangaroo; Potoroo; Bettong; Cuscus; Greater glider; Feathertail glider; Spotted-tail quoll
+  Colugo; Solenodon; Tenrec; Moonrat; Linsang; Fossa; Polecat; Ferret
+  Weasel; Stoat; Marten; Mink; Otter; Raccoon dog; Dhole; Dingo
+  Warthog; Wild boar; Bushpig; Woodcock; Stone curlew; Nightingale; Little penguin; Shearwater
+  Boobook =morepork; Kiwi; Night parrot; Poorwill; Chuck-will's-widow; Stick insect; Katydid; Mole cricket
+  Cicada; Earwig; Silverfish; Mosquito; Bedbug =bed bug; Dung beetle; June bug; Stag beetle
+  Centipede; Millipede; Luna moth; Hawk moth; Death's-head hawkmoth; Antlion; Lacewing; Orb weaver
+  Wolf spider; Camel spider; Vinegaroon; Harvestman; Woodlouse; Leopard gecko; Tokay gecko; Crested gecko
+  Krait; Boa; Rattlesnake; Copperhead; Milk snake; King snake; Coral snake; Night snake
+  Gila monster; Tuatara; Caiman; Red-eyed tree frog; Cane toad; Spadefoot toad; Salamander; Newt
+  Axolotl; Moray eel; Lionfish; Squirrelfish; Soldierfish; Lobster; Crayfish; Hermit crab
+  Squid; Whitetip reef shark; Leopard shark; Horseshoe crab
+
+hibernate
+  Ground squirrel; Arctic ground squirrel; Marmot; Hedgehog; Dormouse; Jumping mouse; Fat-tailed dwarf lemur; Echidna
+  Poorwill =common poorwill; Box turtle; Painted turtle; Snapping turtle; Tortoise; Garter snake; Rattlesnake; Copperhead
+  Adder; Wood frog; Toad; Newt; Salamander; Ladybug; Bumblebee queen; Wasp
+  Hornet; Stink bug; Woolly bear; Mourning cloak; Snail; Slug; Earthworm; Hamster
+  Prairie dog; Woodchuck; Grizzly bear; Black bear; Brown bear; Little brown bat; Pipistrelle; Horseshoe bat
+  Badger; Raccoon; Skunk; Chipmunk; Pygmy possum; Tenrec; Birch mouse; Souslik
+  Lizard; Crocodile; Alligator; Bullfrog; Leopard frog; Spring peeper; Carp; Paper wasp
+  Centipede; Spider; Mole cricket; Lungfish
+
+australiaanimal
+  Australian magpie; Laughing kookaburra; Superb fairywren; Koala; Australian wood duck; Rainbow lorikeet; Eastern grey kangaroo; Australian ibis
+  Noisy miner; Sulphur-crested cockatoo; Pacific black duck; Magpie-lark; White-faced heron; Galah; Tawny frogmouth; Willie wagtail
+  Silver gull; Little pied cormorant; Crimson rosella; Australian pelican; Crested pigeon; Grey fantail; Dusky moorhen; Red wattlebird
+  Common brown; Australian brushturkey; Black swan; Swamp wallaby; Australasian swamphen; Grey butcherbird; Australian king parrot; Pied currawong
+  Welcome swallow; New Holland honeyeater; Eastern yellow robin; Great egret; Common brushtail possum; Australian painted lady; Lace monitor; Australasian darter
+  Yellow-tailed black cockatoo; Eastern rosella; Little black cormorant; Little corella; Australian water dragon; Bluefin leatherjacket; Eastern ring-tailed possum; Wandering percher
+  Golden whistler; Blue skimmer; Chestnut teal; Gray shrikethrush; Bogong moth; Australian green tree frog; Meadow Argus; Sacred kingfisher
+  Red-browed finch; White-browed scrubwren; Greater crested tern; Red-rumped parrot; Large spotted ladybird; Silvereye; Eurasian coot; Australasian grebe
+  Brown thornbill; Common bronzewing; Black-faced cuckooshrike; Saint Andrew's cross spider; Common bluetongue; Pied oystercatcher; Carpet python; Lesser grass blue
+  Whistling kite; Blue-faced honeyeater; White banded house jumper; White-bellied sea-eagle; Bush stone-curlew; Small transverse ladybird beetle; Rainbow bee-eater; Eastern water skink
+  Satin bowerbird; Grey teal; Common flatwing; Eastern spinebill; Australasian figbird; Rufous whistler; Australian bluetail; Yellow-faced honeyeater
+  Little wattlebird; Orchard swallowtail; Brown honeyeater; Tiger spider; Lewin's honeyeater; Royal spoonbill; Pied butcherbird; Scarlet percher
+  Straw-necked ibis; Emu; Nankeen kestrel; Apple looper; Fiery skimmer; Red-necked wallaby; White-plumed honeyeater; Yellow-banded dart
+  Striped marsh frog; Gang-gang cockatoo; Giant grasshopper; Common assassin bug; Tau emerald; Pied stilt; Spotted pardalote; Yellow admiral
+  Eastern bearded dragon; Common eastern froglet; Peron's tree frog; Brown cutworm; Plantain moth; Australian raven; Pacific gull; Striated pardalote
+  Little raven; Christmas jewel spider; Eastern dwarf tree frog; Red-bellied black snake; Masked lapwing; Caper white; Grey-headed flying-fox; Wandering ringtail
+  Hardhead; Eastern bush orbweaver; Great cormorant; Australian golden orbweaver; Fungus-eating ladybird; Bronze hopper; Singing honeyeater; Southern meat ant
+  False garden mantis; Southern marbled gecko; Noisy friarbird; Variable ladybird beetle; Long-billed corella; Buff-banded rail; Pied cormorant; Hibiscus harlequin bug
+  White-throated treecreeper; Black-shouldered kite; Banded sugar ant; Australian common crow; Common evening brown; Jacky dragon; Great eggfly; Pale-flecked garden sunskink
+  Peaceful dove; Scarlet robin; Southern flat oyster; Shingleback; Brown falcon; Nankeen night heron; Heliotrope moth; Australian garden mantis
+  Yellow-rumped thornbill; Redback spider; Spangled drongo; Jungle huntsman spider; Eastern short-necked turtle; Musk lorikeet; Brown ringlet; Sooty oystercatcher
+  Southern brown tree frog; Eastern snake-necked turtle; Torresian crow; White-winged chough; Black kite; Red-backed fairywren; Saltwater crocodile; Globefish
+  Superb lyrebird; Green-head ant; Variegated limpet; Bar-shouldered dove; Hoary-headed grebe; Black-fronted dotterel; Australian stick mantis; White-necked heron
+  Australian emerald dragonfly; Eastern banjo frog; Harlequin red bug; Plague soldier beetle; Australian boobook; Red-lined looper; Little egret; Grass webworm moth
+  Red-capped plover; Fan-tailed cuckoo; Australian ringneck; Common halfband; Australian emperor; Common tree snake; Olive-backed oriole; Giant golden orbweaver
+  Spotted marsh frog; Dark-flecked garden sunskink; Wedge-tailed eagle; Leaf-curling spider; Magpie goose; Variegated fairywren; Golden stag beetle; Australian shelduck
+  Eastern brown snake; Red triangle slug; Pale-headed rosella; Agile wallaby; Aurora bluetail; Ornate burrowing frog; Cotton web spinner; Platypus
+  Common warrener; Orchid dupe wasp; Grey house spider; Asian weaver ant; Bar-tailed godwit; Dusky woodswallow; Eleven-armed sea star; Scarlet myzomela
+  Carpet sea star; Australian magpie moth; Lesser wanderer; Brown goshawk; Black house spider; Dainty tree frog; Elegant snake-eyed skink; Green sea turtle
+  Tiger snake; Australian reed warbler; Mistletoebird; Short-beaked echidna; Silver orb spider; Rufous net-casting spider; Australian pipit; White-breasted woodswallow
+  Swordgrass brown; Green grocer; Brown cuckoo-dove; Cart-rut shell; Eastern whipbird; Double-barred finch; Purple rock crab; Osprey
+  Rufous-bellied pademelon; White-eared honeyeater; Asian magpie moth; Wide-brand grass-dart; Honeybrown beetle; Port Jackson shark; Enamelled spider; Australian razor clam
+  Giant green slantface; Saunders' case moth; Lime swallowtail; Powerful owl; Blue-spotted hawker; Bare-nosed wombat; Fiddler beetle; Austral ellipsidion
+  Long-nosed lycid beetle; Plumed egret; Washerwoman; Blotched bluetongue; Flame robin; Metallic shield bug; Green-blotched moth; Cotton tipworm moth
+  Leaden flycatcher; Pacific koel; Splendid ochre; Crusader bug; Red-necked stint; Chalky percher; Bark-mimicking grasshopper; Red jewel bug
+  Common grass yellow; Lychee stink bug; Forest kingfisher; Zebra top snail; Botany bay diamond weevil; Old wife; Australian garden orb weaver; Apostlebird
+  Little friarbird; Cape barren goose; Klug's xenica; Yellowfin bream; Eastern cattle-egret; Striped-mouth conniwink; Golden-headed cisticola; Spiny-cheeked honeyeater
+  Black flying-fox; Striated thornbill; Garden soldier fly; Grey currawong; Waratah anemone; Brown shield bug; Smooth toadfish; Yellow-billed spoonbill
+  Weedy seadragon; Little heron; Great barred frog; Black prince; Brahminy kite; Pacific reef heron; Brolga; Pheasant coucal
+  Common sydney octopus; Inch ant; Red-capped robin; Australian giant cuttlefish; Azure kingfisher; Orange palm dart; Red-tailed black cockatoo; Hooded plover
+  Bag-shelter moth; Striped ladybird; Scaly-breasted lorikeet; Jumping jack ant; Eastern blue groper; Eastern stony-creek frog; Variable cutworm; Comb-crested jacana
+  Caspian tern; Social huntsman spider; Glossy black cockatoo; Slender ringtail; Tortoise-shelled lady beetle; Australian rufous fantail; Passionvine hopper; Graphic flutterer
+  Cowboy beetle; Black-and-white tiger moth; Plumed whistling-duck; White-cheeked honeyeater; Red and blue damsel; Common anthelid moth; Purple-winged mantis; Orange-footed scrubfowl
+  Tasmanian nativehen; Orange assassin bug; Bronze orange bug; Black-margined nudibranch; Swamp harrier; Oriental dollarbird; Little blue periwinkle; Blacklip abalone
+  Red-legged pademelon; Sahul sunbird; Golden-tailed spiny ant; Floury baker; Central bearded dragon; Ringed xenica; Long-tailed Bombyx; Spotted ground swift spider
+  Blue ringtail; Silver princess; Golden-tailed sugar ant; Splendid fairywren; Margin-winged stick insect; Inchman ant; Jovial jumping spider; White-headed pigeon
+  Zebra finch; Slender skimmer; Weebill; Red morwong; Channel-billed cuckoo; Sharp-tailed sandpiper; Bigbelly seahorse; Punctate flower chafer
+  Eastern red scorpionfish; Black Jezebel; Yellow-throated miner; Pink-eared duck; Lowlands copperhead; Mallee grass mantis; Robust ctenotus; Jacky winter
+  Eastern saw-shelled turtle; Staircase abalone; White-naped honeyeater; Australasian gannet; Tree martin; Great crested grebe; Sand monitor; Humpback whale
+  Wallacea bluebottle; Short-tailed ceratosoma; Far eastern curlew; Bell miner; Lemon migrant; White-throated honeyeater; Blue eyes lacewing; Hawaiian beet webworm moth
+  Blue-billed duck; Wonga pigeon; Brown tree snake; Australian armyworm; Eastern billabongfly; Yellow-bellied water skink; Motorbike frog; Gray-crowned babbler
+  Black-scaped bull ant; Eastern shovelnose stingaree; Common glider; Southern cassowary; Small tabby; Rakali; Glasswing; Bassian thrush
+  Badge huntsman spider; Musk duck; White-lipped tree frog; Cunningham's skink; Crimsonband wrasse; Brown-lined paperbubble; Pome looper; Burton's legless lizard
+  Southern brown bandicoot; Conical moon snail; Saltbush blue; Black-faced cormorant; Common stingaree; Vine hawkmoth; Australian garden maggot; Long-nosed bandicoot
+  Helena gum moth; Australian paper wasp; Brown treecreeper; Crescent honeyeater; Imperial Jezebel; White-speckled seahare; Australasian snapper; Red and blue beetle
+  Whiptail wallaby; Orange threadtail; Clown Doris; East-Australian stripey; Australian hobby; Neat epidesmia; Little penguin; Sooty orbweaver
+  Fraser's banded snail; Blue wanderer; Bynoe's gecko; Native drone fly; Dwarf cushion star; Carnaby's black cockatoo; Blue blubber jelly; Australasian shoveler
+  Red arrow; Green rosella; Southern water skink; Southern mole cricket; Regent bowerbird; Eucalyptus variegated beetle; White-browed babbler; Common imperial blue
+  Green snakelock anemone; Weasel shadeskink; Sixspine leatherjacket; Yellow thornbill; Blacksaddle goatfish; Southern pygmy leatherjacket; Little shrikethrush; Mealybug destroyer
+  Grey huntsman; White-fronted chat; Emperor gum moth; Crimson tiger moth; Speckled rock anemone; Common keelback; Pea blue; Australian tiger
+  Fanbelly leatherjacket; Spengler's trumpet snail; Greater glider; White-bellied cuckooshrike; Diamond comb-footed spider; Pond moth; Common brown crane fly; Kelp gull
+  Collared sparrowhawk; Northern saint Andrew's cross spider; Chestnut-breasted Munia; Lydia lichen moth; White's seahorse; White-ear; Australian mado; Blue garden flatworm
+  Massive garden jumping spider; Buff-rumped thornbill; Tobacco looper; Great bowerbird; Torresian imperial pigeon; Forest scorpion; Australian blue riverdamsel; Quokka
+  Broad-palmed rocket frog; Eurasian whimbrel; Spotted wobbegong; Orange bushbrown; Grey-tailed tattler; Peregrine falcon; Pacific baza; Black-headed skimmer
+  Short-tail stingray; Shining bronze cuckoo; Varied triller; Sapphire rockmaster; Tailed forest spider; Knobbled orbweaver; Mulberry whelk; Sinister moth
+  Southern eagle ray; Orange-footed centipede; Brown gerygone; Speckled orbweaver; Castor semi-looper; King's skink; Splendid goniobranch; Brown-headed honeyeater
+  Horehound bug; Yellowfin leatherjacket; Red-winged parrot; Striped mosquito; Fire-flag plume moth; Northern brown bandicoot; White-winged triller; Purple-backed fairywren
+  Spotted lichen moth; White antennae wasp moth; Black nerite; Fairy martin; Luderick; Yellow-faced whipsnake; Black-faced percher; Magpie perch
+  Land mullet; Brown quail; Dusky flathead; Western Pacific purple sea urchin; Indo-Pacific bottlenose dolphin; Australian long-finned eel; Radjah shelduck; Varied dusky-blue
+  Short-eared brush-tailed possum; Bluestriped goatfish; Australian tern; Snakehead cowrie; Eastern small-eyed snake; Red kangaroo; Blue-winged kookaburra; Southern snake mantis
+  Square-tailed kite; Large-billed scrubwren; Circular ear shell; Bluespotted goatfish; Australian bustard; Heath monitor; Little mask philenora; Slender green orbweaver
+  Brown flower beetle; Zebrafish; Buchanan's snake-eyed skink; Metallic coolskink; Eroded cowrie; Duck billed beetle; Southern Maori wrasse; Australian bush rat
+  Greenish meadow katydid; Hairy mussel; Shaw's cowfish; Ornate cowfish; Rough turban shell; Long-nosed fur seal; Tasmanian devil; Pittosporum beetle
+  Thick-tailed barking gecko; Tropical rockmaster; Fallen bark looper; Topknot pigeon; Giant bulldog ant; Schellenberg's soldier bug; Yellow-striped Hunter; Estuary cobbler
+  Senator wrasse; Sydney cardinalfish; Restless flycatcher; Southern ribbed top snail; Lineated cominella; Anemone cone; Sydney cockle; Yellowtail scad
+  Pacific golden-plover; Mountain dragon; Wompoo fruit dove; Australian crake; Grey goshawk; Cairns birdwing; Spur legged phasmid; Charcoal stingless bee
+  Australian red bull ant; Quenda; Common wallaroo; Banded ark; Painted apple moth; Red-necked pademelon; Bennett's hypselodoris; Snakeskin chiton
+  Pale-yellow robin; Beach stone-curlew; Eastern double drummer; Sugarcane looper; Tailed emperor; Eastern barn owl; Commercial scallop; Western striped grunter
+  Green catbird; Australian jumper ant; Copper-tailed ctenotus; Yellow-tufted honeyeater; Tyde's sand wasp; Rose robin; Freshwater crocodile; Pipi
+  Long broad-headed bug; Giant sugar ant; Latham's snipe; Varied sittella; Broad-tailed gecko; Spectacled flying-fox; Variable wolf spider; Elephant snail
+  Black currawong; Hooded robin; Southern reef squid; Red-spotted Jezebel; Green jewel bug; Brownspotted wrasse; Ruddy turnstone; Little eagle
+  Brown bunyip; Yellow-throated scrubwren; White's skink; Red bull ant; Batwing moth; Black-headed sugar ant; Bush cockroach; Double-rayed sunset clam
+  Common peacock spider; Crimson finch; Red-eyed tree frog; Black butcherbird; Eastern morwong; Tasmanian ladybird; Black-tailed nativehen; Rufous songlark
+  Shouldered brown; Australian owlet-nightjar; Common toadfish; Dotted paropsine leaf beetle; Australian blue dragon; Tarwhine; Moon wrasse; Black-faced monarch
+  Pacific emerald dove; Convolvulus hawkmoth; Red-headed spider ant; Yellow-footed antechinus; Wandering whistling-duck; Western talma; Black-faced woodswallow; Cream-spotted ichneumon
+  Gray wall jumping spider; Stinking longicorn; Budgerigar; Gold-mouthed conniwink; Emerald tip beetle; Whiskered tern; Red-kneed dotterel; Poinciana longicorn
+  Red-tipped crab spider; Mourning cuttlefish; Grenadier; Iridescent semi-slug; Yellow-headed leafhopper; Halfbanded seaperch; Australian scrub python; Australian sea lion
+  Two-spined spider; Cyclops jumping spider; Sergeant baker; Striped false limpet; Cockatiel; Poroporo fruit borer; Queen scallop; Red-tipped shadefly
+  Northern water dragon; Southern gaper; Highlands copperhead; Tawny coster; Tusked frog; Green garden looper; Wattle tick scale; White-browed woodswallow
+  Dusky myzomela; Banjo ray; Stern jumping spider; Eastern shriketit; Red-capped parrot; Noisy Pitta; Squirrel glider; Closed-litter rainbow skink
+  Superb jumping spider; Horsfield's bronze cuckoo; White-winged fairywren; Great knot; Double-spotted cicada; Red-winged fairywren; Threadfin butterflyfish; Common greenshank
+  Australian wood cockroach; Smooth-handed ghost crab; Red-necked avocet; Eastern hulafish; Scarlet-sided banjo frog; Obscure nudibranch; Mountain katydid; Indo-Pacific sergeant major
+  Striped rocket frog; Ornate facelinid; Southern man-o-war; Graceful cowrie; Daemel's spiny ant; Red-lined bubble snail; Western grey kangaroo; Gunther's wrasse
+  Glossy ibis; Pancake aphelodoris; Inland thornbill; Mulga parrot; Australian logrunner; White-spotted puffer; Albert's lyrebird; Hercules club mud whelk
+  Fruit-tree root weevil; Small dusky-blue; Swamp tigertail; Metallic starling; Robust gecko; Longfin pike; Southern bar-sided skink; Nobbi dragon
+  Curlew sandpiper; Boyd's forest dragon; Australian spectacled monarch; Arrowhead rockmaster; Whitewater rockmaster; Forest raven; Bluethroat wrasse; Australian black nerite
+  Yellow-plumed honeyeater; Brown soldier bug; Funnel ant; She-oak moth; Major skink; Australian horse conch; Bottlebrush sawfly; Longleaf wattle gall wasp
+  Painted-lady pheasant shell; Common eucalyptus longhorn; Wandering midget; Lichen-eating caterpillar; Tawny grassbird; Snakeskin wrasse; Scarlet Jezebel; Northern grass pyrgomorph
+  Common bandwing grasshopper; Sydney rock oyster; Bean leafroller; Southern bell frog; Frilled dragon; Verreaux's tree frog; Gold ring cowrie; Little red flying-fox
+  Green oriole; Dowdy plume moth; Diamond firetail; Black sea cucumber; Australian yellow-winged locust; Painted dragon; Joseph's coat moth; By-the-wind sailor
+  White-striped anemone; Ipsilon dart moth; Blue-speckled forest skink; Australian swamp rat; Australian mud whelk; Black-headed strobe ant; Eastern pomfred; Blue pansy
+  Eastern smooth boxfish; Brown fur seal; Bluestreak cleaner wrasse; Red-headed centipede; Freckled duck; Chestnut-rumped thornbill; Scissortail sergeant; Elegant parrot
+  Military turban; Pittosporum leaf-gall fly; Sugar glider; Superb parrot; Replete anthelid; Black rock skink; Mistletoe moth; Golden-crowned snake
+  Rainforest stony-creek frog; Blue-spotted cornetfish; Walckenaer's studded triangular spider; Diamond dove; Eastern tree dtella; Green pygmy-goose; Southern broad-nosed spiny ant; Little grassbird
+  Clown bug; Tiger longhorn; Southeastern morethia skink; Herring cale; Southern blue devil; Tree skink; Fickert's tamopsis; Fuscous honeyeater
+  Little marbled scorpion; Pink-tongued skink; White-stemmed Acacia moth; Giant rainforest mantis; Deepwater burrfish; Citrus planthopper; Pallid cuckoo; Brush-tailed Phascogale
+  Eastern fortescue; Mango planthopper; Richmond birdwing; Blackspotted wrasse; Bronze needle; Torresian kingfisher; Children's python; Pyramidal Theridion
+  Pink cockatoo; Scorpion-tailed spider; Common scaly-foot; Yellow-throated honeyeater; Ribbed cominella; Golden grass carpet; Cashew beetle; Spotted harrier
+  Blunt-end seahare; Banded garden spider; Short-tailed shearwater; Banks' brown; Yellow honeyeater; Spinifex pigeon; Striped honeyeater; Wonder brown
+  Silver moony; Green treehopper; Black bream; Black-flanked rock wallaby; Moaning frog; Pied heron; Red-backed kingfisher; Western rosella
+  Slender tree frog; Double-spined dolly ant; Australian striped hawk moth; Double-banded plover; Common gum-tree bug; Helmeted friarbird; Little tern; Ram's horn squid
+  Lesueur's stony-creek frog; Shining flycatcher; Oriental latrine fly; Mango flower beetle; White-breasted robin; Jade Hunter; Walking seahare; Violet sea snail
+  Eastern bandy bandy; Rainbow cale; Eastern stone gecko; Eyespot anthelid moth; Ulysses butterfly; Sahul brush cuckoo; Zebra volute; Gully shadeskink
+  Moorish idol; Yellow wattlebird; Scaly limpet; Painted buttonquail; Spotted scrubwren; Sea mullet; Pittosporum shield bug; Wavy top
+  Striped eel catfish; Allied rock wallaby; Gulf wobbegong; Peron's pleurobranch; Tyler's laughing tree frog; Mertens' water monitor; Mulga snake; Yellow boxfish
+  Lemon damsel; Variegated avatha; Victoria's riflebird; Black noddy; White drummer; Southern grass skink; Zebra blue; Swift parrot
+  Blue-winged parrot; Leaf green tree frog; Brush bronzewing; Black-headed python; Pyramid noddiwink; Pink robin; Brown bubble shell; Green-eyed tree frog
+  White-throated gerygone; Southern whiteface; White-gaped honeyeater; Ragged snake-eyed skink; Podsucking bug; Fawn-footed melomys; Rose-coloured barnacle; Red-fingered marsh crab
+  Slater's ring-tailed dragon; Red-winged stick insect; Southwestern crevice skink; Lemon-bellied flyrobin; Black-necked stork; West Australian seahorse; Southwestern snake-necked turtle; Common sandpiper
+  Southern spotted velvet gecko; Spotted python; Marsh snake; Side-lined emerald; Brown bean bug; Narrow-brand grass-dart; Horned blenny; Greater bluebonnet
+  Kookaburra; Fairywren; Duck; Lorikeet; Kangaroo; Ibis; Cockatoo; Heron
+  Frogmouth; Wagtail; Cormorant; Rosella; Pelican; Pigeon; Fantail; Moorhen
+  Wattlebird; Brushturkey; Swan; Wallaby; Swamphen; Butcherbird; Parrot; Currawong
+  Swallow; Honeyeater; Robin; Egret; Possum; Darter; Corella; Leatherjacket
+  Whistler; Skimmer; Teal; Shrikethrush; Moth; Kingfisher; Finch; Scrubwren
+  Tern; Ladybird; Coot; Grebe; Thornbill; Bronzewing; Cuckooshrike; Spider
+  Bluetongue; Oystercatcher; Python; Kite; Sea-eagle; Stone-curlew; Bee-eater; Skink
+  Bowerbird; Flatwing; Spinebill; Figbird; Bluetail; Swallowtail; Spoonbill; Kestrel
+  Looper; Grasshopper; Stilt; Pardalote; Froglet; Cutworm; Raven; Lapwing
+  Flying-fox; Orbweaver; Ant; Mantis; Gecko; Friarbird; Rail; Treecreeper
+  Eggfly; Sunskink; Dove; Oyster; Falcon; Drongo; Turtle; Ringlet
+  Chough; Crocodile; Lyrebird; Limpet; Dotterel; Dragonfly; Boobook; Plover
+  Cuckoo; Ringneck; Oriole; Eagle; Goose; Shelduck; Slug; Spinner
+  Warrener; Wasp; Godwit; Woodswallow; Myzomela; Wanderer; Goshawk; Warbler
+  Echidna; Pipit; Grocer; Cuckoo-dove; Whipbird; Crab; Pademelon; Grass-dart
+  Clam; Slantface; Owl; Hawker; Wombat; Ellipsidion; Flycatcher; Koel
+  Ochre; Stint; Snail; Weevil; Xenica; Bream; Cattle-egret; Conniwink
+  Cisticola; Anemone; Toadfish; Seadragon; Prince; Coucal; Octopus; Cuttlefish
+  Groper; Jacana; Flutterer; Whistling-duck; Scrubfowl; Nativehen; Nudibranch; Harrier
+  Dollarbird; Periwinkle; Abalone; Sunbird; Bombyx; Princess; Insect; Morwong
+  Sandpiper; Seahorse; Chafer; Scorpionfish; Copperhead; Ctenotus; Gannet; Martin
+  Whale; Bluebottle; Ceratosoma; Curlew; Lacewing; Armyworm; Billabongfly; Babbler
+  Stingaree; Cassowary; Thrush; Wrasse; Paperbubble; Lizard; Bandicoot; Hawkmoth
+  Maggot; Seahare; Snapper; Threadtail; Doris; Hobby; Epidesmia; Penguin
+  Shoveler; Arrow; Cricket; Shadeskink; Goatfish; Huntsman; Chat; Keelback
+  Sparrowhawk; Munia; Mado; Flatworm; Scorpion; Riverdamsel; Whimbrel; Wobbegong
+  Bushbrown; Tattler; Baza; Stingray; Triller; Rockmaster; Whelk; Ray
+  Centipede; Gerygone; Semi-looper; Goniobranch; Mosquito; Nerite; Whipsnake; Perch
+  Quail; Flathead; Eel; Dusky-blue; Cowrie; Bustard; Philenora; Coolskink
+  Rat; Katydid; Mussel; Cowfish; Seal; Cardinalfish; Cominella; Cockle
+  Scad; Golden-plover; Crake; Birdwing; Phasmid; Bee; Wallaroo; Hypselodoris
+  Chiton; Scallop; Grunter; Catbird; Snipe; Sittella; Squid; Turnstone
+  Bunyip; Cockroach; Songlark; Owlet-nightjar; Monarch; Antechinus; Talma; Ichneumon
+  Longicorn; Semi-slug; Leafhopper; Seaperch; Shadefly; Shriketit; Pitta; Knot
+  Cicada; Butterflyfish; Greenshank; Avocet; Hulafish; Facelinid; Man-o-war; Aphelodoris
+  Logrunner; Puffer; Tigertail; Starling; Pike; Sawfly; Caterpillar; Grassbird
+  Pyrgomorph; Leafroller; Firetail; Locust; Pomfred; Boxfish; Anthelid; Cornetfish
+  Dtella; Pygmy-goose; Tamopsis; Burrfish; Planthopper; Phascogale; Fortescue; Needle
+  Theridion; Scaly-foot; Shearwater; Moony; Treehopper; Butterfly; Volute; Idol
+  Buttonquail; Top; Catfish; Pleurobranch; Avatha; Riflebird; Noddy; Noddiwink
+  Whiteface; Melomys; Barnacle; Flyrobin; Stork; Blenny; Bluebonnet; Monte
+  Mole; Mulgara; Ampurta; Kaluta; Kowari; Quoll; Dasyure; Dibbler
+  Pseudantechinus; Planigale; Kultarr; Dunnart; Ningaui; Numbat; Thylacine; Wablo
+  Bilby; Dingiso; Monjon; Nabarlek; Bettong; Woylie; Potoroo; Glider
+  Cuscus
+
+desertanimal
+  Fennec; Aardwolf; Bat-eared fox; Cape fox; Swift fox; Pocket mouse; Grasshopper mouse; Jird
+  Sand rat; Gundi; Degu; Ground squirrel; Antelope squirrel; Cottontail; Desert cottontail; Mule deer
+  Onager; Wild ass; Wild horse; Burro; Springbok; Gemsbok; Arabian oryx; Scimitar oryx
+  Eland; Saiga; Ibex; Nubian ibex; Aoudad; Guanaco; Vicuna; Cheetah
+  Leopard; Lion; Puma; Ocelot; Mountain goat; Marsupial mole; Hopping mouse; Euro
+  Dunnart; Quoll; Kowari; Ningaui; Perentie; Goanna; Monitor lizard; Desert monitor
+  Shingleback; Agama; Uromastyx; Gecko; Skink; Sandfish; Collared lizard; Leopard lizard
+  Whiptail; Zebra-tailed lizard; Fringe-toed lizard; Spiny lizard; Bearded dragon; Desert tortoise; Sulcata tortoise; Horned viper
+  Puff adder; Gopher snake; Coachwhip; King snake; Coral snake; Glossy snake; Egyptian cobra; Cobra
+  Inland taipan; Mojave rattlesnake; Diamondback; Rosy boa; Sand boa; Quail; Gambel's quail; Dove
+  Mourning dove; Raven; Red-tailed hawk; Harris's hawk; Falcon; Kestrel; Caracara; Condor
+  Thrasher; Curve-billed thrasher; Gnatcatcher; Phainopepla; Verdin; Hummingbird; Costa's hummingbird; Flicker
+  Nighthawk; Poorwill; Courser; Bustard; Houbara; Lark; Wheatear; Sociable weaver
+  Secretary bird; Zebra finch; Budgerigar =budgie; Galah; Turkey vulture; Owl; Pygmy owl; Great horned owl
+  Bat; Pallid bat; Mosquito; Fly; Tarantula hawk; Honeypot ant; Velvet ant; Termite
+  Grasshopper; Cricket; Black widow; Wolf spider; Vinegaroon; Giant hairy scorpion; Bark scorpion; Deathstalker
+  Millipede; Desert millipede; Blister beetle; Pinacate beetle; Scarab beetle; Fairy shrimp; Pupfish; Desert pupfish
+  Couch's spadefoot; Water-holding frog; Red-spotted toad; Rain frog
+
+arcticanimal
+  Wolf; Grizzly; Brown bear; Black bear; Red fox; Stoat; Weasel; Marten
+  Mink; Otter; Sea otter; Caribou; Elk; Vole; Shrew; Hare
+  Porcupine; Hooded seal; Harbor seal; Fur seal; Steller sea lion; Spotted seal; Ribbon seal; Gray whale
+  Fin whale; Sei whale; Right whale; Sperm whale; Pilot whale; Bottlenose whale; Dolphin; Porpoise
+  Harbor porpoise; Loon; Swan; Tundra swan; Goose; Brant; Barnacle goose; Canada goose
+  White-fronted goose; Duck; King eider; Long-tailed duck; Harlequin duck; Scoter; Gull; Glaucous gull
+  Sabine's gull; Ross's gull; Kelp gull; Kittiwake; Tern; Antarctic tern; Guillemot; Murre
+  Razorbill; Auk; Little auk =dovekie; Auklet; Jaeger; Fulmar; Shearwater; Storm petrel
+  Giant petrel; Cape petrel; Prion; Sheathbill =snowy sheathbill; Shag =antarctic shag; Cormorant; Wandering albatross; Sandpiper
+  Plover; Golden plover; Turnstone; Knot; Dunlin; Sanderling; Phalarope; Whimbrel
+  Godwit; Eagle; Bald eagle; Golden eagle; Peregrine falcon; Rough-legged hawk; Short-eared owl; Lapland longspur
+  Redpoll; Wheatear; Pipit; Sandhill crane; Squid; Colossal squid; Octopus; Starfish
+  Jellyfish; Lion's mane jellyfish; Sea urchin; Sea cucumber; Crab; King crab; Snow crab; Shrimp
+  Clam; Copepod; Isopod; Amphipod; Sponge; Sea butterfly; Sea angel; Salmon
+  Cod; Halibut; Grayling; Capelin; Herring; Skate; Lanternfish; Toothfish
+  Springtail; Tardigrade; Midge; Antarctic midge; Mosquito; Bumblebee; Arctic bumblebee; Spider
+  Wood frog; Husky; Malamute; Yak; Bison; Muskrat; Beaver; Marmot
+
+rainforestanimal
+  Jaguarundi; Oncilla; Puma; Black panther; Leopard cat; Bush dog; Giant otter; River otter
+  Peccary; Bearded pig; Red river hog; Babirusa; Duiker; Chevrotain =mouse deer; Muntjac; Brocket deer
+  Bushbuck; Elephant; Sumatran rhino; Javan rhino; Hippo; Porcupine; Squirrel; Giant squirrel
+  Rat; Colugo =flying lemur; Tree kangaroo; Cuscus; Possum; Echidna; Sifaka; Indri
+  Loris; Potto; Galago =bushbaby; Night monkey =owl monkey; Titi monkey; Uakari; Saki; Woolly monkey
+  Colobus monkey; Guenon; Mangabey; Macaque; Langur; Siamang; Olingo; Olinguito
+  Tayra; Civet; Genet; Linsang; Mongoose; Fossa; Opossum; Silky anteater
+  Tamandua; Giant anteater; Giant armadillo; Fishing bat; Fruit bat; Dolphin; Eagle; Hawk
+  King vulture; Owl; Spectacled owl; Potoo; Trogon; Motmot; Jacamar; Curassow
+  Guan; Tinamou; Trumpeter; Cotinga; Manakin; Cock-of-the-rock; Tanager; Honeycreeper
+  Antbird; Oropendola; Aracari; Parakeet; Cockatoo; Lorikeet; Lory; Hornbill
+  Turaco; Pitta; Sunbird; Kingfisher; Peacock; Junglefowl; Bowerbird; Lyrebird
+  Snake; Emerald tree boa; Green tree python; Bushmaster; Fer-de-lance; Coral snake; Vine snake; Eyelash viper
+  Gaboon viper; King cobra; Lizard; Anole; Skink; Tegu; Monitor lizard; Green iguana
+  Flying dragon; Leaf-tailed gecko; Turtle; Tortoise; Matamata; Frog; Red-eyed tree frog; Toad
+  Cane toad; Caecilian; Salamander; Butterfly; Birdwing butterfly; Owl butterfly; Glasswing butterfly; Moth
+  Atlas moth; Beetle; Hercules beetle; Rhinoceros beetle; Titan beetle; Ant; Termite; Wasp
+  Bee; Orchid bee; Mosquito; Cicada; Cricket; Katydid; Grasshopper; Stick insect
+  Leaf insect; Praying mantis; Orchid mantis; Dragonfly; Firefly; Spider; Goliath birdeater; Wandering spider
+  Orb weaver; Scorpion; Centipede; Millipede; Leech; Snail; Velvet worm; Peanut bug =lanternfly
+  Assassin bug; Stingray; Tambaqui; Pacu; Neon tetra; Discus; Angelfish; Catfish
+  Peacock bass; Candiru; Arowana; Otter; Bear; Spectacled bear; Fox; Wild boar
+
+spots
+  Spotted hyena; Spotted turtle; Leopard tortoise; Spotted owl; Chital; Fawn; White-tailed deer fawn; Tapir calf
+  Paca; Lynx; Lion cub; Oncilla; Kodkod; Geoffroy's cat; Pallas's cat; Rusty-spotted cat
+  Fishing cat; Linsang; Cuscus; Spotted seal; Harbor seal; Knabstrupper; English setter; Great Dane
+  Australian cattle dog; Spotted python; Children's python; Anaconda; Corn snake; Milk snake; Ball python; Spotted salamander
+  Newt; Red-spotted newt; Octopus; Blue-ringed octopus; Cowrie; Leopard slug; Zebra shark; Catshark
+  Epaulette shark; Manta ray; Trunkfish; Triggerfish; Clown triggerfish; Grouper; Coral grouper; Flounder
+  Spotted gar; Discus; Mandarinfish; Leopard moth; Fritillary; Monarch butterfly; Peacock butterfly; Buckeye butterfly
+  Domino beetle; Tortoise beetle; Spotted lanternfly; Cucumber beetle; Loon; Killdeer; Spotted sandpiper; Kestrel
+  Snowy owl; Flicker; Pardalote; Quail; Guineafowl =Guinea fowl; Turkey; Peacock; Pheasant
+  Sparrow; Goat; Guinea pig; Mouse; Rat; Dolphin calf; Atlantic spotted dolphin; Whale
+  Ground squirrel; Thirteen-lined ground squirrel; Lizard; Iguana; Skink; Perentie; Turtle; Spotted dove
+  Crab; Moon jelly; Spider; Tokay gecko; Bullfrog; Toad; Crappie; Pike
+  Koi; Lungfish; Horse; Dog; Cat
+
+changecolor
+  Octopus; Cuttlefish; Squid; Anole; Arctic fox; Arctic hare; Snowshoe hare; Ptarmigan
+  Ermine =stoat; Flounder; Seahorse; Crab spider; Goldenrod crab spider; Golden tortoise beetle; Hercules beetle; Tree frog
+  Gray tree frog; Peacock flounder; Mimic octopus; Blue-ringed octopus; Hogfish; Parrotfish; Wrasse; Damselfish
+  Tilapia; Cichlid; Stickleback; Fiddler crab; Ghost crab; Prawn; Shrimp; Panther chameleon
+  Veiled chameleon; Bearded dragon; Agama; Crested gecko; Mediterranean gecko; Leaf-tailed gecko; Day gecko; Iguana
+  Horned lizard; Flying dragon; Collared lemming; Djungarian hamster =siberian hamster; Reindeer; Long-tailed weasel; Goldfinch; Flamingo
+  Scarlet tanager; Mallard; Snow bunting; Grouper; Goby; Goosefish; Frogfish; Scorpionfish
+  Stonefish; Sole; Halibut; Turbot; Plaice; Pygmy seahorse; Leafy sea dragon; Neon tetra
+  Betta; Salmon; Mahi mahi; Sailfish; Marlin; Tuna; Spanish dancer; Stick insect
+  Mantis; Grasshopper; Locust; Caterpillar; Peppered moth; Jellyfish; Coral; Sea urchin
+  Rhinoceros viper; Oenpelli python; Boa; Green tree python; Emerald tree boa; Rattlesnake; Bronzeback; Newt
+  Salamander; Axolotl; Toad; Reed frog; Tarsier; Turkey; Ferret; Horse
+  Siamese cat
+
+flies
+  Sparrow; Robin; Crow; Raven; Hawk; Falcon; Owl; Pigeon
+  Dove; Seagull; Duck; Goose; Swan; Parrot; Hummingbird; Vulture
+  Condor; Heron; Stork; Crane; Pelican; Albatross; Swallow; Swift
+  Finch; Cardinal; Blue jay; Woodpecker; Kingfisher; Magpie; Starling; Osprey
+  Kestrel; Toucan; Flamingo; Puffin; Moth; Wasp; Hornet; Dragonfly
+  Ladybug; Mosquito; Beetle; Firefly; Gnat; Cicada; Locust; Grasshopper
+  Mayfly; Termite; Bumblebee; Horsefly; Flying squirrel; Flying fish; Flying fox; Pterodactyl
+  Canary; Parakeet; Macaw; Cockatoo; Bluebird; Lark; Warbler; Thrush
+  Oriole; Wren
+
+dogbreed
+  Appenzeller =appenzeller sennenhund; Entlebucher =entlebucher mountain dog; Greater Swiss Mountain Dog =swissy; Akbash; Alopekis; Anatolian Shepherd; Kangal; Armenian Gampr
+  Azawakh; Barbet; Beauceron; Picardy Shepherd =berger picard; Bergamasco; Blue Lacy =lacy; Boerboel; Bolognese
+  Bolonka; Bracco Italiano; Braque Francais; Brussels Griffon =griffon; Canaan Dog; Caucasian Shepherd =ovcharka; Central Asian Shepherd =alabai; Chinook
+  Cirneco dell'Etna; Curly-Coated Retriever; Czechoslovakian Wolfdog; Danish-Swedish Farmdog; Deutscher Jagdterrier =jagdterrier; Deerhound =scottish deerhound; Drever; Dunker
+  Dutch Shepherd; Estrela Mountain Dog; Eurasier; Field Spaniel; Fila Brasileiro; Finnish Lapphund =lapphund; Finnish Hound; Glen of Imaal Terrier
+  Greenland Dog; Hamiltonstovare; Hokkaido; Hovawart; Huntaway; Ibizan Hound =podenco; Icelandic Sheepdog; Irish Terrier
+  Irish Water Spaniel; Jamthund; Japanese Chin; Japanese Spitz; Kai Ken; Karelian Bear Dog; Karakachan; Kerry Blue Terrier
+  King Charles Spaniel; Kishu Ken =kishu; Kokoni; Kooikerhondje; Koolie; Kromfohrlander; Laika; Lakeland Terrier
+  Lancashire Heeler; Large Munsterlander =munsterlander; Lurcher; Manchester Terrier; Maremma Sheepdog =maremma; McNab; Mudi; Mountain Cur =cur
+  Norwegian Buhund =buhund; Norwegian Lundehund =lundehund; Norwich Terrier; Parson Russell Terrier; Patterdale Terrier; Peruvian Hairless Dog; Petit Basset Griffon Vendeen =pbgv; Pinscher
+  Podengo =portuguese podengo; Polish Lowland Sheepdog; Porcelaine; Portuguese Water Dog; Presa Canario; Dogue de Bordeaux =french mastiff; Pudelpointer; Pumi
+  Pungsan; Pyrenean Shepherd; Rafeiro do Alentejo; Rajapalayam; Redbone Coonhound; Bluetick Coonhound =bluetick; Treeing Walker Coonhound =walker hound; English Coonhound
+  Russian Toy; Sapsali; Sarplaninac; Schapendoes; Scottish Collie; Segugio Italiano; Shikoku; Silken Windhound
+  Sloughi; Slovak Cuvac; Small Munsterlander; Smooth Collie; Rough Collie; Spanish Mastiff; Spanish Water Dog; Spinone Italiano =spinone
+  Spitz; Springer Spaniel =english springer spaniel; Welsh Springer Spaniel; Stabyhoun; Standard Poodle; Toy Poodle; Miniature Schnauzer; Giant Schnauzer
+  Standard Schnauzer; Sussex Spaniel; Swedish Vallhund =vallhund; Swedish Lapphund; Taigan; Tazy; Teddy Roosevelt Terrier; Thai Ridgeback
+  Tibetan Spaniel; Tibetan Terrier; Tornjak; Tosa =tosa inu; Toy Fox Terrier; Volpino Italiano; Wetterhoun; Wirehaired Pointing Griffon
+  German Wirehaired Pointer; Wirehaired Vizsla; Yakutian Laika; Border Terrier; Australian Terrier; Cesky Terrier; American Bulldog; American Bully =xl bully
+  American Eskimo Dog =eskimo dog; American Foxhound; English Foxhound; American Water Spaniel; American Hairless Terrier; Alaskan Klee Kai =klee kai; Alaskan Husky; Aussiedoodle
+  Sheepadoodle; Yorkipoo; Shihpoo =shih poo; Peekapoo; Chiweenie; Chorkie; Cavachon; Pomchi
+  Jackapoo; Jug; Zuchon; Whoodle; Irish Doodle; Newfypoo; Borderdoodle; Labsky
+  Beaglier; Frug; Dingo; New Guinea Singing Dog; Indian Pariah Dog =pariah dog; Mudhol Hound; Rampur Hound =rampur greyhound; Kombai
+  Chippiparai; Kanni; Bakharwal; Bully Kutta; Phu Quoc Ridgeback; Broholmer; Hygen Hound; Basset Fauve de Bretagne
+  Bavarian Mountain Hound; Black Mouth Cur; Feist; Leopard Cur; Stephens Cur; Talbot; Molossus; Turnspit
+  Alaunt; Hairless Khala; Pomapoo; Mongrel; Aidi; Schipperke; Doberman =dobermann; Smoushond
+  Markiesje; Norrbottenspets; Kintamani; Askal =aspin; Bloodhound; Dachsbracke; Kunming wolfdog; Catalan Sheepdog
+  Majorca Shepherd; Perro de Presa Mallorquin; Donggyeongi; Jeju dog; Styrian Hound; Transylvanian Hound; Serbian Hound; Polish Hound
+  Polish Hunting Dog; Greek Harehound; Greek Shepherd; Croatian Sheepdog; Bohemian Shepherd; Bucovina Shepherd; Carpathian Shepherd; White Shepherd
+  King Shepherd; Shiloh Shepherd; Bosnian Hound; Austrian Black and Tan Hound; Artois Hound; Ariegeois; Billy; Poitevin
+  Grand Bleu de Gascogne; Petit Bleu de Gascogne; Gascon Saintongeois; Braque d'Auvergne; Braque du Bourbonnais; Braque Saint-Germain; French Spaniel; Blue Picardy Spaniel
+  Pont-Audemer Spaniel; Pointer; Bankhar; Himalayan Sheepdog; Seppala Siberian Sleddog; Mackenzie River Husky; Sakhalin Husky; Volkosoby
+  Saarloos Wolfdog; Tamaskan; Northern Inuit Dog; Utonagan
+
+catbreed
+  Abyssinian; American Bobtail; American Curl; American Shorthair; American Wirehair; Aegean; Arabian Mau; Asian
+  Australian Mist; Balinese; Bambino; Bengal; Birman; Bombay; Brazilian Shorthair; British Longhair
+  British Shorthair; Burmese; Burmilla; California Spangled; Chantilly-Tiffany =tiffany; Chartreux; Chausie; Cheetoh
+  Colorpoint Shorthair; Cornish Rex; Cymric; Cyprus; Devon Rex; Domestic Longhair; Domestic Shorthair; Donskoy
+  Dragon Li; Dwelf; Egyptian Mau; Exotic Shorthair; Foldex; German Rex; Havana Brown; Highlander
+  Himalayan; Japanese Bobtail; Javanese; Kanaani; Khao Manee; Kinkalow; Korat; Korean Bobtail
+  Kurilian Bobtail; LaPerm; Lambkin; Lykoi =werewolf cat; Maine Coon; Manx; Mekong Bobtail; Minskin
+  Minuet =napoleon; Moggy; Munchkin; Nebelung; Neva Masquerade; Norwegian Forest Cat; Ocicat; Ojos Azules
+  Oriental Shorthair; Oriental Longhair; Persian; Peterbald; Pixie-bob; Ragamuffin; Ragdoll; Raas
+  Russian Blue; Russian White; Savannah; Scottish Fold; Scottish Straight; Selkirk Rex; Serengeti; Siamese
+  Siberian; Singapura; Snowshoe; Sokoke; Somali; Sphynx; Suphalak; Thai
+  Tonkinese; Toybob; Toyger; Turkish Angora; Turkish Van; Turkish Vankedisi; Ukrainian Levkoy; York Chocolate
+  Traditional Persian; Tuxedo; Calico; Tortoiseshell; Tabby; Bicolor
+
+dinosaur
+  Abelisaurus; Achelousaurus; Afrovenator; Agustinia; Alamosaurus; Alioramus; Alxasaurus; Anchiceratops
+  Anchiornis; Anzu; Archaeoceratops; Arrhinoceratops; Atrociraptor; Austroraptor; Avaceratops; Avimimus
+  Bambiraptor; Barosaurus; Beipiaosaurus; Brachylophosaurus; Buitreraptor; Camptosaurus; Caudipteryx; Cetiosaurus
+  Citipati; Conchoraptor; Dacentrurus; Dakotaraptor; Diabloceratops; Dicraeosaurus; Dryosaurus; Edmontonia
+  Einiosaurus; Elasmosaurus; Epidexipteryx; Europasaurus; Fukuiraptor; Futalognkosaurus; Gargoyleosaurus; Garudimimus
+  Gasosaurus; Gastonia; Giraffatitan; Gorgosaurus; Gryposaurus; Guanlong; Halszkaraptor; Haplocanthosaurus
+  Heterodontosaurus; Huayangosaurus; Hylaeosaurus; Hypacrosaurus; Irritator; Jobaria; Kosmoceratops; Kritosaurus
+  Lambeosaurine; Leaellynasaura; Lesothosaurus; Liopleurodon; Lythronax; Majungasaurus; Masiakasaurus; Massospondylus
+  Mei long; Monolophosaurus; Muttaburrasaurus; Nanotyrannus; Nasutoceratops; Neovenator; Nothronychus; Omeisaurus
+  Ornitholestes; Orodromeus; Othnielia; Pachyrhinosaurus; Panoplosaurus; Pelecanimimus; Polacanthus; Pteranodon
+  Raptor; Regaliceratops; Rugops; Saltasaurus; Saurornithoides; Saurornitholestes; Saurophaganax; Scelidosaurus
+  Scipionyx; Scutellosaurus; Segnosaurus; Seismosaurus; Shantungosaurus; Shunosaurus; Shuvuuia; Sinoceratops
+  Sinornithosaurus; Sinraptor; Sinovenator; Staurikosaurus; Stegoceras; Stokesosaurus; Struthiosaurus; Stygimoloch
+  Supersaurus; Talarurus; Tenontosaurus; Thescelosaurus; Torvosaurus; Tsintaosaurus; Tuojiangosaurus; Turiasaurus
+  Udanoceratops; Ultrasaurus; Vulcanodon; Wuerhosaurus; Xiaosaurus; Yinlong; Zalmoxes; Zuul
+  Sauropod; Theropod; Ceratopsian; Dimorphodon; Tapejara; Kronosaurus; Stegosaurus =stegosaur; Ankylosaurus =ankylosaur
+  T rex =tyrannosaur; Hadrosaurus =hadrosaur; Plesiosaurus =plesiosaur; Mosasaurus =mosasaur; Ichthyosaurus =ichthyosaur
+
+pet
+  Budgie =budgerigar; Cockatiel; Canary; Finch; Lovebird; Macaw; Parrot; Parakeet
+  Cockatoo; Conure; Quail; Guinea fowl; Goldfish; Betta =betta fish; Koi; Guppy
+  Molly; Platy; Swordtail; Gourami; Cichlid; Discus; Oscar; Danio
+  Loach; Pleco; Corydoras; Clownfish; Corn snake; King snake; Milk snake; Garter snake
+  Hognose snake; Bearded dragon; Gecko; Skink; Tegu; Monitor lizard; Uromastyx; Anole
+  Water dragon; Tortoise; Box turtle; Tree frog; Pacman frog; Dart frog; Fire-bellied toad; Dormouse
+  Jerboa; Cavy; Pony; Mule; Zebra; Miniature horse; Potbellied pig =Pig; Pygmy goat
+  Emu; Ostrich; Otter; Fennec fox; Genet; Ocelot; Meerkat; Marmoset
+  Tamarin; Lemur; Bush baby; Slow loris; Spider; Praying mantis; Ladybug; Caterpillar
+  Ants; Worm; Slug; Triops; Crab; Leech; Mongoose; Deer
+  Reindeer; Beaver; Groundhog; Chipmunk; Mink; Rhea; Pheasant; Swan
+  Mynah =mynah bird; Starling; Falcon; Kingsnake =Snake; Rosy boa; Anaconda; Cobra; Rattlesnake
+  Viper
+
+bstart
+  Bean-goose; Brant; Bufflehead; Brushturkey; Bobwhite; Bamboo-partridge; Bush-quail; Bronzewing
+  Bleeding-heart; Brown-dove; Blue-pigeon; Bustard; Bronze-cuckoo; Barbthroat; Black-eared fairy; Black-throated mango
+  Bronze-tailed comet; Buffy helmetcrest; Blue-bearded helmetcrest; Bearded mountaineer; Black-hooded sunbeam; Bronzy Inca; Brown Inca; Black Inca
+  Buff-tailed coronet; Black-throated brilliant; Brazilian ruby; Blossomcrown; Bush-hen; Brolga; Buttonquail; Booby
+  Bittern; Baza; Bateleur; Buzzard; Besra; Buzzard-eagle; Bay-owl; Boobook
+  Bee-eater; Barbet; Black-cockatoo; Bluebonnet; Budgerigar; Broadbill; Banded-Pitta; Bushbird
+  Bare-eye; Bamboowren; Bristlefront; Barred-woodcreeper; Barbtail; Brushrunner; Berryeater; Bellbird
+  Becard; Bristle-tyrant; Bentbill; Beardless-tyrannulet; Black-tyrant; Bush-tyrant; Bowerbird; Bristlebird
+  Babbler; Berrypecker; Brownlet; Boatbill; Butcherbird; Berryhunter; Batis; Bristlehead
+  Brubru; Bushshrike; Boubou; Bokmakierie; Blue-fantail; Balicassiao; Bird-of-paradise; Blue-magpie
+  Bushcrow; Black-tit; Bushlark; Brush-warbler; Bracken-warbler; Bernieria; Bulbul; Bristlebill
+  Bearded-greenbul; Brownbul; Bushtit; Blackcap; Black-eye; Barwing; Babax; Bluebird
+  Blackbird; Black-flycatcher; Bluethroat; Blackthroat; Bluetail; Bush-robin; Bushchat; Black-chat
+  Blackstart; Bishop's oo; Buffalo-weaver; Black-winged bishop; Black bishop; Bluebill; Brambling; Bullfinch
+  Bunting; Brushfinch; Bobolink; Baywing; Bananaquit; Bandicoot; Bilby; Bettong
+  Baboon; Bonobo; Beaver; Badger; Bear; Bobcat; Boky; Binturong
+  Beluga; Bolivian river dolphin; Baiji; Bontebok; Blackbuck; Beira; Bluebuck; Bison
+  Banteng; Buffalo; Bongo; Bushbuck; Brocket; Barasingha; Babirusa; Bushpig
+  Brownsnake; Basilisk; Barred grass snake; Bluetongue; Blindsnake; Boa; Boa constrictor; Black-necked garter snake
+  Bronzeback; Brown tree snake; Boomslang; Borneo forest dragon; Boyd's forest dragon; Balkan whip snake; Black-striped snake; Black-headed snake
+  Blood snake; Bullfrog; Black-spotted rock skipper; Bluegill; Bass; Barracuda; Butterflyfish; Bullhead
+  Boxfish; Burrfish; Bream; Blenny; Bleak; Blackeye thicklip; Batfish; Brassy drummer
+  Bluefish; Bannerfish; Blue runner; Bogue; Bigeye; Bowfin; Beaugregory; Boxlip mullet
+  Big-scale sand smelt; Bullseye; Bitterling; Barred thicklip; Brown meagre; Burbot; Barbel; Barb
+  Basslet; Boarfish; Blubberlip; Blackfish; Bonito; Bala shark; Bamboo shark; Bandfish
+  Bangus; Barfish; Barracudina; Barramundi; Barreleye; Basking shark; Beachsalmon; Beardfish
+  Betta; Bichir; Bicolor goat fish; Bigmouth buffalo; Billfish; Black swallower; Blackchin; Blacktip reef shark
+  Blind shark; Blobfish; Blowfish; Blue shark; Boafish; Bocaccio; Boga; Bonefish
+  Bonnethead shark; Bonnetmouth; Bonytail; Bonytongue; Bramble shark; Brill; Bristlemouth; Broadband dogfish
+  Brotula; Buffalo fish; Bull shark; Bullhead shark; Butterfish; Brooder; Bonnethead; Blood ark
+  Blue dragon; Beanclam; Banded ark; Bulin; Banded wedge shell; Barnacle; Barnacles; By-the-wind sailor
+  Blue button; Bay nettle; Barrel jelly; Blue jelly; Blue blubber jelly; Bluebottle; Bat star; Black longspine urchin
+  Banded brittle star; Brown brittle star; Biscuit star; Bennett's bushy feather star; Blue-black urchin; Black spiny brittle star; Blue-spotted urchin; Beautiful feather star
+  Blue bat star; Brittle-star; Brownfish; Blue tube worm; Blue-grey worm; Bat star worm; Black-headed worm; Bristle cage worm
+  Basket-top spaghetti worm; Bristle-worm; Bloodworm; Bee; Blue dasher; Butterfly; Brown marmorated stink bug; Buckeye
+  Bush-cricket; Brimstone; Bathroom moth fly; Blue featherleg; Bluet; Banded demoiselle; Black soldier fly; Beautiful demoiselle
+  Black witch; Broad scarlet; Bordered patch; Blue-fronted dancer; Blowfly; Burnet; Bent-lined carpet; Brown Argus
+  Blue-ringed dancer; Black saddlebags; Bronze ground beetle; Bicolored sallow; Blue emperor; Banded peacock; Brown-shaded gray; Black-veined white
+  Buff-tip; Burnet companion; Black-striped longhorn beetle; Blood vein; Birch catkin bug; Bird-cherry ermine; Black-shouldered drone fly; Broad centurion fly
+  Blue marsh hawk; Bee-eating beetle; Bronze beetle; Blue-tipped dancer; Black oil beetle; Blue pansy; Baltimore snout; Bright-line brown-eye
+  Banded longhorn beetle; Brown pansy; Black-headed cardinal beetle; Box bug; Blue tiger; Big-headed ground beetle; Boisduval's blue; Black horse fly
+  Brown stink bug; Black snail beetle; Blue corporal; Buff ermine; Bushbrown; Broad-necked root borer; Beewolf; Black-dotted glyph
+  Belted grass-veneer; Black-punctured leaf beetle; Bishop's mitre shield bug; Bronzed tiger beetle; Barklouse; Broken-dash; Barred yellow; Bent-line gray
+  Black arches; Baskettail; Bloody-nosed beetle; Black-and-red bug; Broken-backed bug; Bath white; Black-shouldered spinyleg; Birch shield bug
+  Brown elfin; Buff footman; Blue-tailed forest hawk; Barred grass-veneer; Brown longtail; Blackspotted longhorn beetle; Black-margined flower fly; Brown-backed red marsh hawk
+  Brazilian lady; Buttoned snout; Brown widow; Barn funnel weaver; Bronze hopper; Brown recluse; Blue crab; Boxer crab =pom pom crab
+  Basket star; Brain coral; By-the-wind sailor =velella; Bobtail squid; Bobbit worm; Bryozoan; Bagworm; Bee fly
+  Bristletail; Blister beetle; Bush cricket; Banana spider; Barn spider; Brazilian wandering spider =wandering spider; Bot fly larva; Burying beetle
+  Buffalo gnat; Birdwing butterfly =birdwing; Burnet moth; Bowhead whale; Bryde's whale; Blue whale; Bigg's killer whale; Burmeister's porpoise
+  Baird's beaked whale; Blainville's beaked whale; Black swallowtail; Brown-belted bumble bee; Buff-tailed bumble bee; Banded tussock moth; Bald-faced hornet; Blue-tailed damselfly
+  Black-tailed skimmer; Box tree moth; Blue blowfly; Blue-winged grasshopper; Bicolored striped sweat bee; Black-tailed bumble bee; Bluegrass webworm moth; Broad-bodied chaser
+  Bronzed cutworm moth; Bristly cutworm moth; Blue-winged scoliid wasp; Blinded sphinx; Bee moth; Band-winged dragonlet; Black vine weevil; Black-shouldered shieldbug
+  Black firefly; Broad-tipped conehead; Brimstone moth; Black-bordered lemon moth; Beet armyworm moth; Bedstraw hawkmoth; Blue-eyed ensign wasp; Black meadowhawk
+  Blue skimmer; Blackberry looper moth; Bogong moth; Black-and-gold bumble bee; Bald eagle; Barn swallow; Blue jay; Black-headed gull
+  Black-crowned night heron; Black-capped chickadee; Brown pelican; Black vulture; Black kite; Brown-headed cowbird; Black phoebe; Black redstart
+  Belted kingfisher; Black-necked stilt; Barred owl; Baltimore oriole; Blue-winged teal; Black-winged stilt; Blue-gray gnatcatcher; Black-bellied plover
+  Black-bellied whistling-duck; Bewick's wren; Brewer's blackbird; Black-and-white warbler; Brown thrasher; Burrowing owl; Black-billed magpie; Bohemian waxwing
+  Brown creeper; Black swan; Boat-tailed grackle; Black-headed grosbeak; Broad-winged hawk; Blue grosbeak; Black-chinned hummingbird; Broad-billed hummingbird
+  Black-tailed godwit; Blue-gray tanager; Black-throated green warbler; Bonaparte's gull; Bank swallow; Black woodpecker; Black skimmer; Black drongo
+  Brandt's cormorant; Black oystercatcher; Bullock's oriole; Brahminy kite; Barnacle goose; Blackburnian warbler; Brown-eared bulbul; Black tern
+  Black-throated sparrow; Blue-headed vireo; Bronzed cowbird; Bay-breasted warbler; Band-tailed pigeon; Blue rock-thrush; Black-winged kite; Bar-tailed godwit
+  Booted eagle; Black-throated blue warbler; Black-legged kittiwake; Brown shrike; Barrow's goldeneye; Black-crested titmouse; Blackpoll warbler; Blyth's reed warbler
+  Black-collared starling; Bare-faced ibis; Blue-black grassquit; Blue-and-yellow macaw; Black turnstone; Brown thornbill; Black stork; Blacksmith lapwing
+  Broad-tailed hummingbird; Black-faced cuckooshrike; Bare-throated tiger-heron; Blue-faced honeyeater; Black-throated gray warbler; Bush stone-curlew; Blue-tailed bee-eater; Black grouse
+  Black bulbul; Black guillemot; Brown honeyeater; Baird's sandpiper; Black-naped oriole; Brown-headed nuthatch; Blue-footed booby; Black scoter
+  Black-headed heron; Brown booby; Black-tailed gull; Boat-billed flycatcher; Berylline hummingbird; Blue-and-white swallow; Buff-banded rail; Brewer's sparrow
+  Brown-throated sunbird; Baya weaver; Blue duck; Blue dacnis; Brown jay; Bearded vulture; Brown-hooded gull; Brown-crested flycatcher
+  Buff-necked ibis; Brazilian teal; Black-shouldered kite; Bull-headed shrike; Booted warbler; Brown-hooded kingfisher; Brown falcon; Brown-chested martin
+  Bell's vireo; Black-fronted dotterel; Black-headed ibis; Bar-shouldered dove; Blue-winged warbler; Black-chested buzzard-eagle; Black-naped monarch; Barred antshrike
+  Bar-headed goose; Black-billed thrush; Bronze mannikin; Black-headed trogon; Bearded reedling; Black-faced bunting; Black-browed albatross; Black-faced spoonbill
+  Black-necked swan; Blue-and-yellow tanager; Brown noddy; Buff-throated saltator; Boat-billed heron; Brown hare; Brown rat; Bighorn sheep
+  Black-tailed jackrabbit; Brown bear; Black rat; Black-tailed prairie dog; Brown-throated three-toed sloth; Brush rabbit; Bare-nosed wombat; Big brown bat
+  Brown fur seal; Bank vole; Black-backed jackal; Botta's pocket gopher; Black capuchin; Black-tufted-ear marmoset; Blue monkey; Brown hyaena
+  Bush duiker; Bonnet macaque; Brazilian Guinea pig; Banded mongoose; Black flying-fox; Baird's tapir; Bengal sacred langur; Bornean orangutan
+  Brazilian squirrel; Black rhinoceros; Barbary macaque; Brown capuchin; Black-and-gold howler monkey; Belding's ground squirrel; Big-eared opossum; Black giant squirrel
+  Bobak marmot; Bushy-tailed woodrat; Brown long-eared bat; Black agouti; Bat-eared fox; Bush hyrax; Barbary ground squirrel; Black-capped squirrel monkey
+  Brown howler monkey; Black wildebeest; Blue duiker; Brush-tailed Phascogale; Black-and-white ruffed lemur; Black-flanked rock wallaby; Bharal; Big-eared woodrat
+  Bohor reedbuck; Brown anole; Black spiny-tailed iguana; Banded watersnake; Brown basilisk; Blanding's turtle; Broad-headed skink; Brahminy blindsnake
+  Blainville's horned lizard; Bark anole; Border anole; Blue-green smooth-throated lizard; Broad-banded copperhead; Bengal monitor; Bocage's wall lizard; Brown watersnake
+  Brown spotted pitviper; Blotched bluetongue; Black kingsnake; Broad-snouted caiman; Black girdled lizard; Burmese python; Ball python; Brown-eared anole
+  Baumann's crested lizard; Blue spiny lizard; Bornean keeled pit viper; Burton's legless lizard; Bridled forest gecko; Black-bellied slider; Bynoe's gecko; Balkan green lizard
+  Buff striped keelback; Brazilian giant tortoise; Blue-throated keeled lizard; Black-tailed brush lizard; Buchanan's snake-eyed skink; Beauty ratsnake; Black river turtle; Blemished anole
+  Broad-tailed gecko; Black caiman; Blanchard's cricket frog; Blue-spotted salamander; Boreal chorus frog; Black-spotted frog; Blue ridge two-lined salamander; Black-bellied slender salamander
+  Barking tree frog; Bosca's newt; Boreal digging frog; Brilliant forest frog; Blue ridge dusky salamander; Blacksmith tree frog; Banana tree dwelling frog; Broad-palmed rocket frog
+  Bella vista toad; Beautiful cane toad; Brown trout; Bluefin leatherjacket; Brook trout; Black crappie; Blue-spotted cornetfish; Bluestreak cleaner wrasse
+  Brown bullhead; Blue-barred parrotfish; Bluefin trevally; Bluntnose minnow; Blackspotted puffer; Bluestriped grunt; Bird wrasse; Bluespine unicornfish
+  Banded killifish; Blue-green chromis; Black bullhead; Blackspot sergeant; Bigbelly seahorse; Blacksaddle toby; Bridled monocle bream; Black scorpionfish
+  Bar jack; Brook stickleback; Black goby; Black triggerfish; Blacklip butterflyfish; Blackstripe topminnow; Blue tilapia; Bigeye trevally
+  Blue weed-whiting; Barred mudskipper; Bengal sergeant; Black-faced blenny; Brown tang; Bluestriped snapper; Banded butterflyfish; Blacksaddle goatfish
+  Blackback butterflyfish; Black drum; Blue catfish; Black sea bass; Blacktip grouper; Blackback anemonefish; Blacktail snapper; Bluestriped goatfish
+  Blackeye goby; Bermuda chub; Banded darter; Blackspot snapper; Banded sculpin; Bluespotted goatfish; Blue-headed wrasse; Bluehead chub
+  Blue chromis; Brown wrasse; Brown-lipped snail; Black slug; Button's banana slug; Blue mussel; Bush snail; Black tegula
+  Branched dendronotid; Black leather chiton; Black-margined nudibranch; Barnacle-eating dorid; Banded dye-murex; Black-velvet leatherleaf; Black-headed slug; Baltic macoma
+  Blue top snail; Black seahare; Brickwork woodlouse; Blueband hermit crab; Blue land crab; Banded coral shrimp; Bowed fiddler crab; Bay barnacle
+  Baltic isopod; Blackback land crab; Brown land crab; Brooding anemone; Bubble-tip anemone; Branching fire coral; Blue linckia; Black sea urchin
+  Black sea cucumber; Banded sea urchin; Bold jumping spider; Banded garden spider; Banded harvestman; Bronze jumping spider; Brilliant jumping spider; Buzzing spider
+  Bowl-and-doily spider; Boreal combfoot; Black cherry leaf gall mite; Black laceweaver; Broad-faced sac spider; Buttonhook leafbeetle jumping spider; Basilica orbweaver; Box elder pouch gall mite
+  Bordered orbweaver; Black cobweb spider; Banded fishing spider; Black house spider; Black-striped orchard spider; Bluespotted fantail ray; Bat ray; Broad cowtail stingray
+  Blotched fantail ray; Banjo ray; Big skate; Blackchin guitarfish; Brown-banded bamboo shark; Bluntnose stingray; Blonde skate; Broadnose sevengill shark
+  Bronze whaler; Bullseye round stingray; Black stingray; Bluespotted maskray; Banded guitarfish; Blacknose shark; Bowmouth guitarfish; Bluntnose sixgill shark
+  Brown smooth-hound; Brown shyshark; Bentfin devil ray; Bullnose eagle ray; Bullseye electric ray; Bignose fanskate; Blue stingray; Bigeye houndshark
+  Brazilian guitarfish; Banded stingaree; Blackmouth catshark; Bigeye thresher shark; Banded houndshark; Black dogfish; Black-spotted catshark; Bearded fireworm
+  Blow lugworm; Brown leech; Brown centipede; Bumblebee millipede; Blunt-tailed snake millipede; Brown cutworm; Banded sugar ant; Brown ringlet
+  Brown goshawk; Brown cuckoo-dove; Blue-spotted hawker; Bark-mimicking grasshopper; Botany bay diamond weevil; Bengal tiger; Black panther; Black rhino
+  Beluga whale; Bearded dragon; Black mamba; Black widow; Bush baby; Box jellyfish; Bactrian camel; Betta fish
+  Barn owl; Border collie; Beagle; Bulldog; Boxer; Bloodhound; Bombardier beetle; Bullet ant
+  Botfly; Bed bug; Bush dog; Blesbok
+
+animalletterc
+  Cassowary; Crested-tinamou; Canvasback; Curassow; Chachalaca; Capercaillie; Chukar; Collared-dove
+  Cuckoo-dove; Crowned-pigeon; Cuckoo; Coua; Coucal; Chuck-will's-widow; Crimson topaz; Coquette
+  Collared Inca; Chestnut-breasted coronet; Crake; Coot; Crowned-crane; Crane; Curlew; Crab-plover
+  Courser; Cormorant; Cattle-egret; Condor; Cuckoo-hawk; Chanting-goshawk; Cuckoo-roller; Caracara
+  Cockatiel; Cockatoo; Corella; Crescentchest; Chilia; Cinclodes; Canastero; Cacholote
+  Cotinga; Cock-of-the-rock; Capuchinbird; Calyptura; Chat-tyrant; Casiornis; Catbird; Chat
+  Chowchilla; Cuckooshrike; Cicadabird; Currawong; Chough; Crow; Canary-flycatcher; Chickadee
+  Crombec; Camaroptera; Cisticola; Cupwing; Crag-martin; Chiffchaff; Cutia; Crocias
+  Chatterer; Creeper; Coleto; Cochoa; Cave-chat; Cliff-chat; Crimsonwing; Cordonbleu
+  Cuckoo-finch; Chaffinch; Chlorophonia; Canary; Citril; Crossbill; Chlorospingus; Chat-tanager
+  Cacique; Cowbird; Cardinal; Conebill; Cnemoscopus; Cactus-finch; Cuscus; Colugo
+  Colobus; Chimpanzee; Capuchin; Cottontail; Cavy; Capybara; Chinchilla; Coypu
+  Coruro; Chipmunk; Conyrat; Cacomistle; Coati; Coyote; Culpeo; Cheetah
+  Caracal; Colocolo; Canadian lynx; Cusimanse; Civet; Clymene dolphin; Common bottlenose dolphin; Commerson's dolphin
+  Chilean dolphin; Chinkara; Chamois; Chiru; Chowsingha; Caribou; Chital; Chevrotain
+  Camel; Common garter snake; Copperhead; Cottonmouth; Cooter; Crocodile; California king snake; Caiman
+  Common ribbon snake; Coachwhip; Cornsnake =Corn snake; Chuckwalla; Crevice swift; Checkered garter snake; Chameleon; Central bearded dragon
+  Common tree snake; Common blunt-headed tree snake; Coralsnake =Coral snake; Common sharp-tailed snake; Central American indigo snake; Chicken snake; Ctenotus; Chinese green snake
+  Cobra; Common slug-eater; Cape house snake; Common wolf snake; Cloudy snail-eating snake; Coolskink; Coast night snake; Common brown water snake
+  Copperhead rat snake; Common bronzeback tree snake; Cat snake; Cuvier's Madagascar swift; Catesby's snail-eater; Coqui; Common squeaker; Carp
+  Chub; Catfish; Crappie; Cornetfish; Cichlid; Chromis; Cowfish; Comber
+  Cardinalfish; Croaker; Cabezon; Clingfish; Cockscomb; Coralgrouper; Conger; Clown coris
+  Clownfish; Cunner; Cod; Coney; Chinese sleeper; Creolefish; Codlet; Char
+  Corydoras; Candiru; Candlefish; Capelin; Carpetshark =Carpet shark; Carpsucker; Cat shark =Catshark; Catalufa
+  Catla; Cavefish; Chimaera; Cherubfish; Chubsucker; Cisco; Cobia; Coelacanth
+  Coffinfish; Coley; Collared dogfish; Combfish; Cookiecutter shark; Cow shark; Crestfish; Crocodile shark
+  Cusk; Cusk-eel; Cutlassfish; Clam; Chiton; Cuttlefish; Cockle; Coquina
+  Cart-rut shell; Common jingle; Conniwink; Cowrie; Coryphella; Ceratosoma; Cerith; California cone
+  Chromodoris; Circular ear shell; Cadlina; Cominella; Cut trough shell; Cardita; Common tower shell; Caloria
+  Coronated cone; Cook's turban; Common West Indian bubble; Common spider conch; Crab; California beach flea; Common moon jelly; Cannonball jelly
+  Compass jelly; Coral; Collector urchin; Cushion star; Common brittle star; Crown-of-thorns; Common biscuit star; Central American rock-boring urchin
+  Common sand dollar; Cake urchin; Common feather star; Commensal brittle star; Cake sand dollar; California sandcastle worm; Caribbean Christmas tree worm; Coil worm
+  Clam worm; California Christmas tree worm; Chestnut worm; Coral-worm; Compost worm; Common peanut worm; Compact jumping worm; Calcareous tube worm
+  Common blue; Common drone fly; Convergent lady beetle; Common red soldier beetle; Chafer; Common European greenbottle fly; Cloudless sulphur; Clouded sulphur
+  Cockroach; Common house fly; Clouded yellow; Common green june beetle; Checkered white; Clearwing; Clouded skipper; Chalky percher
+  Checkered-skipper; Ceraunus blue; Common grass yellow; Common heath; Common tan wave; Common evening brown; Chaser; Common brown
+  California tortoiseshell; Checkerspot; Cicada; Cockchafer; Chocolate pansy; Cricket; Common picture-winged fly; Crimson marsh glider
+  Calico pennant; Chalk-fronted corporal; Common marble; Colorado potato beetle; Chalkhill blue; Conehead; Common sailer; Common grass-veneer
+  Cabbage bug; Carolina satyr; Common cardinal beetle; Changeable grass-veneer; Common crow; Common picture wing; Common parasol; Common quaker
+  California sister; Common angle; Clouded border; Cloudywing; Common Morpho; Compton tortoiseshell; Cream-spot tiger; Cassius blue
+  Common cerulean; Common five-ring; California bordered plant bug; Common wainscot; Common hedge blue; Common leopard; Coronet; Clouded drab
+  Crimson-speckled flunkey; Common malachite-beetle; Common footman; Common jay; Common brown click beetle; Caper white; Carolina saddlebags; Common assassin bug
+  Capricorn beetle; Cloaked minor; Cutworm; Common baron; Common tiger fly; Common halfband; Common four-ring; Chestnut bob
+  Common flower fly; Copper demoiselle; Cottony cushion scale; Cloaked marvel; Clubbed mydas fly; Common white wave; Coromandel marsh dart; Clouded plant bug
+  Common gull; Common line blue; Common lagoon fly; Conchuela bug; Cactus coreid bug; Common branded skipper; Clouded buff; Common archduke
+  Common jester; Common rustic; Common yellow conch; Chestnut heath; Compost fly; Common sun beetle; Combfoot; Common housefly catcher
+  Copper sun jumper; Common web-spider; Corinnomma; Cobweaver; Centipede; Common pink flat-back; Cryptops; Cleaner shrimp
+  Crown-of-thorns starfish =crown of thorns; Cone snail; Chinch bug; Corn earworm; Cabbage worm; Codling moth; Cluster fly; Carpet beetle
+  Cucumber beetle; Christmas beetle; Cockchafer =may bug =maybug =doodlebug; Camel cricket; Crazy ant; Crab spider; Cellar spider; Conenose bug
+  Cardinal beetle; Checkered beetle; Cat flea; Crab louse; Cabbage white; Cecropia moth; Cinnabar moth; Common minke whale
+  Common killer whale; Cuvier's beaked whale; Common eastern bumble bee; Common whitetail; Common buckeye; Common carder bumble bee; Chinese mantis; Carolina mantis
+  Common green darner; Common darter; Common brimstone; Common blue damselfly; Carolina grasshopper; Celery leaftier moth; Common eastern firefly; Common field grasshopper
+  Common mormon swallowtail; Common wood-nymph; Common idia moth; Carolina sphinx; Common ringlet; Common checkered-skipper; Citrus flatid planthopper; Common carpet moth
+  Common European yellowjacket; Cotton bollworm moth; Common globetail; Convolvulus hawkmoth; Corn earworm moth; Canadian tiger swallowtail; Coppery leafhopper; Common froghopper
+  Clemens' grass tubeworm moth; Canadian melanolophia moth; Common eupithecia moth; Common cockchafer; Common bluetail; Common blue mud-dauber wasp; Curved-toothed geometer moth; Chickweed geometer moth
+  Confused eusarca moth; Common true katydid; Common eastern velvet ant; Common aerial yellowjacket; Clover looper moth; California gall wasp; Chestnut carpenter ant; Common palmfly
+  Common gluphisia moth; Common bluebottle; Common bagworm moth; Copper chafer; Cherry gall wasp; Common looper moth; Common tachinid; Canada goose
+  Common chaffinch; Common raven; Common wood-pigeon; Common buzzard; Cooper's hawk; Common merganser; Chipping sparrow; Cedar waxwing
+  Carrion crow; Common grackle; Carolina wren; Common goldeneye; Common chiffchaff; Common yellowthroat; California scrub-jay; Common gallinule
+  Common myna; Carolina chickadee; Common tern; Common loon; Crested caracara; Common sandpiper; Common kingfisher; California towhee
+  Common hoopoe; California quail; Coal tit; Caspian tern; Common redshank; Common pochard; Common crane; Common eider
+  California gull; Common redstart; Common greenshank; Common shelduck; Common swift; Cliff swallow; Curve-billed thrasher; Cassin's kingbird
+  Cinnamon teal; Common cuckoo; Crimson rosella; Common snipe; Common murre; Chestnut-backed chickadee; Common ringed plover; Clay-colored thrush
+  Crested pigeon; Canyon towhee; Chestnut-sided warbler; Corn bunting; Canada jay; Cactus wren; Chalk-browed mockingbird; Crested lark
+  Common nighthawk; Cape may warbler; Costa's hummingbird; Chimango caracara; Caspian gull; Crested tit; Cackling goose; Common nightingale
+  Common bulbul; Common ground dove; Clay-colored sparrow; Crested serpent-eagle; Common squirrel-cuckoo; Common ostrich; Cocoi heron; Chestnut teal
+  Common reed warbler; Citrine wagtail; Common firecrest; California thrasher; Cattle tyrant; Common rosefinch; Chimney swift; Common waxbill
+  Common tailorbird; Cirl bunting; Common bronzewing; Common black hawk; Clark's nutcracker; Cinereous vulture; Collared kingfisher; Cinnamon-rumped seedeater
+  Chinese pond-heron; Curlew sandpiper; Crested myna; Coppersmith barbet; Common pauraque; Cetti's warbler; Clark's grebe; Collared aracari
+  Chilean flamingo; Cassin's finch; Cape sparrow; Creamy-bellied thrush; Cape wagtail; Canada warbler; Chinese blackbird; Common tody-flycatcher
+  Canyon wren; Campo flicker; Cinnamon hummingbird; Crested goshawk; Cape weaver; Common iora; Carib grackle; Cape turtle dove
+  Cape robin-chat; California condor; Chiguanco thrush; Crested guan; Cinnamon-bellied saltator; Couch's kingbird; Cape white-eye; Crimson-backed tanager
+  Cape starling; Coscoroba swan; Clapper rail; Cape bulbul; Crested oropendola; Crowned lapwing; Common raccoon; California ground squirrel
+  Common muskrat; Common hedgehog; California sea lion; Common golden-mantled ground squirrel; Common brushtail possum; Collared peccary; Central American agouti; Common hippopotamus
+  Common warthog; Common wildebeest; Central American white-faced capuchin; Common dolphin; Chacma baboon; Central American spider monkey; Columbian ground squirrel; Common eland
+  Common shrew; Common pipistrelle; Cape porcupine; Crab-eating fox; Common marmoset; Common wallaroo; Cliff chipmunk; Crested porcupine
+  Central American squirrel monkey; Colombian red howler monkey; Crab-eating raccoon; Cascade golden-mantled ground squirrel; Chilla; California vole; Common dwarf mongoose; Canada lynx
+  Common noctule; Common vole; Common slender mongoose; Common woolly monkey; Cape grey mongoose; Cape four-striped grass mouse; Colorado chipmunk; Cape grysbok
+  Coast mole; Cotton-headed tamarin; Common vampire bat; Common squirrel monkey; Central Neotropical river otter; Collie's squirrel; Crabeater seal; Crab-eating mongoose
+  Cape hare; Canyon bat; Common brown lemur; Caucasian squirrel; Common treeshrew; Common snapping turtle; Common wall lizard; Common box turtle
+  Common watersnake; Common side-blotched lizard; Central ratsnake; Common five-lined skink; Common house gecko; Common slowworm; Common water monitor; Common spotted whiptail
+  Crested anole; Common sun skink; Carpet python; Common bluetongue; Common coachwhip; Common sagebrush lizard; Common wormsnake; Common basilisk
+  Common chuckwalla; Common dwarf gecko; Central American boa; Central American eyelash-viper; Cape dwarf chameleon; Chinese stripe-necked turtle; Chinese green tree viper; Clouded monitor
+  Catalonian wall lizard; Clark's spiny lizard; Common four-clawed gecko; Common chameleon; Clouded anole; Chequered keelback; Crevice spiny lizard; Common puerto Rican Ameiva
+  Common mock viper; Chihuahuan spotted whiptail; Chinese narrow-disked gecko; Common lancehead; Common leopard gecko; Common painted smooth-throated lizard; Common keelback; Cunningham's skink
+  Cape skink; Common green forest lizard; Coastal rosy boa; Common checkered whiptail; Chinese softshell turtle; Cape spiny-tailed iguana; Chihuahuan nightsnake; Caucasian agama
+  Chinese pond turtle; Cape terrapin; Chinese cobra; Cape girdled lizard; Common gliding lizard; Caspian whipsnake; Caspian bent-toed gecko; Copper-tailed ctenotus
+  California newt; Cope's gray tree frog; Cane toad; Cuban tree frog; California slender salamander; Canyon tree frog; Common southeast Asian tree frog; Couch's spadefoot
+  Common eastern froglet; California tree frog; Central American gulf coast toad; Cururu toad; Cape river frog; Common midwife toad; Common coqui; Cave salamander
+  California red-legged frog; Columbia spotted frog; Clicking stream frog; Common spadefoot; Chunam tree frog; California giant salamander; Cascades frog; Cachabi robber frog
+  Common river frog; Common skittering frog; Common parsley frog; Common paddy field frog; Canadian toad; Common Chinese tree frog; Central American water frog; Chilean four-eyed frog
+  Coastal tailed frog; Chaco tree frog; Crab-eating frog; Chihuahuan green toad; Cherokee blackbelly salamander; Cuvier's foam frog; Common mudpuppy; Creek chub
+  Channel catfish; Common two-banded seabream; Common lionfish; Chinook salmon; Caribbean bluehead wrasse; Coho salmon; Common rudd; Clark's anemonefish
+  Common roach; Common shiner; Central stoneroller; Convict surgeonfish; Checkerboard wrasse; Caribbean ocean surgeonfish; Common mola; Cortez rainbow wrasse
+  Common bream; Chain pickerel; Chum salmon; Coral grouper =Coralgrouper; Copper rockfish; Chevron butterflyfish; Crimsonband wrasse; Checkered puffer
+  Common seahorse; Central mudminnow; Crescent grunter; Common snook; Caribbean sharpnose puffer; Crescent-tail bigeye; Common logperch; Common dolphinfish
+  Coastal cutthroat trout; Clown triggerfish; California sheephead; Christmas wrasse; Common gudgeon; Cavedano chub; Copperband butterflyfish; Corkwing wrasse
+  Copse snail; California mussel; Common periwinkle; Common European ambersnail; Common Atlantic slippersnail; Chocolate-band snail; Changeable mantleslug; Common octopus
+  Chinese mystery snail; California seahare; Common whelk; Common European limpet; Carolina mantleslug; Carthusian nun snail; Cuban brown snail; California spiny chiton
+  California banana slug; Common cockle; Clown dorid; California aglaja; Common warrener; Channeled apple snail; Common sydney octopus; Chestnut slug
+  Chinese slug; Common pill woodlouse; Common rough woodlouse; Common shiny woodlouse; Common striped woodlouse; Caribbean land hermit crab; California spiny lobster; Caribbean spiny lobster
+  Common sea slater; Common hermit crab; Curly woodlouse; Common moon crab; Christmas tree hydroid; Cauliflower coral; Californian strawberry anemone; Caribbean sea mat
+  Common sea star; Carpet sea star; Chocolate chip sea star; Cape sea urchin; Cross orbweaver; Common house spider; Canestrini's harvestman; Cricket-bat orbweaver
+  Common candy-striped spider; Castor bean tick; Common stretch spider; Common hentz jumping spider; Common spitting spider; Cat-faced orbweaver; Conical trashline orbweaver; Christmas jewel spider
+  California flattened jumping spider; Common sheetweb spider; Cucumber green spider; Common stingaree; Clearnose skate; Common blacktip shark; Cownose ray; Caribbean reef shark
+  Common stingray; Caribbean whiptail stingray; Coral sea maskray; Common eagle ray; Crested hornshark; Coffin ray; Caribbean electric ray; Cobbler wobbegong
+  Common smooth-hound; Cape elephantfish; Common torpedo; California butterfly ray; Cowtail stingray; Common sawfish; Coral catshark; California skate
+  Cuckoo skate; Circular stingaree; Common guitarfish; Common desert centipede; Common pill millipede; Common flatwing; Cotton web spinner; Cotton tipworm moth
+  Crusader bug; Cape barren goose; Cape buffalo; Clouded leopard; Capuchin monkey; Colobus monkey; Cape fox; Cotton-top tamarin
+  Coconut crab; Crested gecko; Corn snake; Coral snake; Colossal squid; Carpenter ant; Carpenter bee; Camel spider
+  Cicada killer; Clydesdale; Corgi; Collie; Cocker spaniel; Chow chow; Chesapeake Bay retriever; Cape hunting dog
+  Corsac fox; Chinese giant salamander; Chinstrap penguin
+
+animalletterm
+  Mallard; Merganser; Malleefowl; Maleo; Megapode; Monal-partridge; Monal; Malaysian crested Argus
+  Mountain-pigeon; Mesite; Malkoha; Metaltail; Mountain-gem; Moorhen; Murrelet; Murre
+  Masked-owl; Morepork; Mousebird; Motmot; Monklet; Mountain-toucan; Merlin; Macaw
+  Miner; Manakin; Mourner; Manakin-tyrant; Monjita; Myza; Melidectes; Myzomela
+  Mao; Mouse-warbler; Minivet; Morningbird; Magpie; Manucode; Monarch; Magpie-lark
+  Melampitta; Magpie-jay; Millerbird; Malia; Madagascar yellowbrow; Martin; Myzornis; Minla
+  Mesia; Mountain-babbler; Myna; Mockingbird; Magpie-robin; Mistletoebird; Malimbe; Masked-weaver
+  Munia; Mannikin; Madanga; Mamo; Meadowlark; Marshbird; Mole; Mulgara
+  Monjon; Manatee; Monkey; Mangabey; Macaque; Mandrill; Muriqui; Marmoset
+  Mara; Mole-rat; Marmot; Mouse; Muskrat; Moonrat; Marten; Mink
+  Margay; Mainland clouded leopard; Mongoose; Meerkat; Markhor; Mouflon; Muskox =Musk ox; Musk-deer
+  Moose; Muntjac; Monitor; Milksnake =Milk snake; Massasauga; Mabuya; Monster; Mexican bull snake
+  Mole snake; Mexican parrot snake; Mudsnake; Mexican West coast boa constrictor; Mountain dragon; Military ground snake; Mamushi; Mexican brown snake
+  Mountain water snake; Mexican garter snake; Mulga snake; Mudpuppy; Mosquitofish; Mummichog; Minnow; Moray
+  Molly; Mola; Menhaden; Mudskipper; Morwong; Mojarra; Mudminnow; Mado
+  Moony; Moonlighter; Midshipman; Molly miller; Mackerel; Madtom; Muskellunge; Mountain mullet
+  Mudsucker; Mackerel shark; Mahi-mahi; Mahseer; Mail-cheeked fish; Mako shark; Mandarinfish; Manefish
+  Man-of-war fish; Marblefish; Marlin; Medaka; Medusafish; Megamouth shark; Midshipman fish; Milkfish
+  Modoc sucker; Monkfish; Mooneye; Moonfish; Mora; Mouthbrooder; Mrigal; Mudfish
+  Mullet; Mako; Maskray; Megalodon; Mussel; Moonsnail; Monodont; Macoma
+  Murex; Man-o-war; Mangrove upside-down jelly; Mushroom jelly; Medusa; Marbled jelly; Mottled star; Mediterranean feather star
+  Magnificent feather duster worm; Mantis; Meadow brown; Moth; Mourning cloak; Marmalade hover fly; Margined calligrapher; Meadowhawk
+  Marbled white; Margined leatherwing beetle; Marine blue; Mottled stink bug; Migrant hover fly; Milkweed assassin bug; Mosquito; Maize calligrapher
+  Mother of pearl; Mayfly; Mylitta crescent; Meadow Argus; Mottled umber; Masked Hunter; Marsh crane fly; Meadow plant bug
+  Master's dart; Mottled dingy-brown click beetle; Mallow skipper; Midge; Mazarine blue; Musk beetle; Milbert's tortoiseshell; Mottled beauty
+  Marbled white-spot; Mottled emigrant; Mealybug destroyer; Marsh snipe fly; Maroon-legged lion fly; Mirid; Mapwing; Mottled prominent
+  Mestra; Margined white; Metalmark; Mottled gray carpet; Morning-glory prominent; Micrathena; Mite; Meshweaver
+  Mediterranean recluse; Mediterranean false black widow; Metallic blue jumper; Millipede; Mukade; Map butterfly; Malachite butterfly; Mimic octopus
+  Moon snail =Moonsnail; Miller moth; Mormon cricket; Milkweed bug; Museum beetle; Morpho butterfly =blue morpho; Melon-headed whale; Mediterranean spotted chafer
+  Morning-glory plume moth; Milkweed tussock moth; Meadow spittlebug; Map; Mediterranean katydid; Meadow grasshopper; Metric paper wasp; Mossy rose gall wasp
+  Meal moth; Malachite; Mint moth; Mexican grass-carrying wasp; Migrant hawker; Mourning dove; Mute swan; Muscovy duck
+  Monk parakeet; Magnificent frigatebird; Meadow pipit; Masked lapwing; Magnolia warbler; Marbled godwit; Marsh tit; Mandarin duck
+  Mistle thrush; Mississippi kite; Mountain bluebird; Mountain chickadee; Malayan night heron; Mexican duck; Middle spotted woodpecker; Montagu's harrier
+  Mediterranean gull; Medium egret; Marsh sandpiper; Mottled duck; Masked water-tyrant; Mexican jay; Magellanic penguin; Marsh warbler
+  Masked tityra; Montezuma oropendola; Morelet's seedeater; Meadow bunting; Marabou stork; Mangrove yellow warbler; Melodious blackbird; MacGillivray's warbler
+  Musk lorikeet; Mangrove swallow; Mourning warbler; Melodious warbler; Malachite kingfisher; Masked gnatcatcher; Mexican motmot; Magpie goose
+  Mule deer; Mexican long-nosed armadillo; Mountain lion; Mantled howler monkey; Marsh rabbit; Mountain goat; Mountain cottontail; Maasai giraffe
+  Mountain hare; Mexican free-tailed bat; Merriam's chipmunk; Mountain viscacha; Mainland raccoon dog; Masked shrew; Masked palm civet; Mountain zebra
+  Mantled guereza; Marsh deer; Marsh mongoose; Merriam's kangaroo rat; Mexican hairy dwarf porcupine; Maned wolf; Molina's hog-nosed skunk; Mountain gazelle
+  Maritime striped squirrel; Mexican cottontail; Mainland leopard cat; Marañón white-fronted capuchin; Malabar sacred langur; Mexican fox squirrel; Mediterranean house gecko; Moorish gecko
+  Mourning gecko; Marine iguana; Morelet's crocodile; Mediterranean turtle; Middle American Ameiva; Mojave rattlesnake; Madeira lizard; Mesoamerican slider
+  Mojave desert tortoise; Mugger crocodile; Mexican mud turtle; Mountain horned lizard; Many-banded krait; Marbled leaf-toed gecko; Marginated tortoise; Many-scaled anole
+  Maned forest lizard; Mississippi mud turtle; Madagascar giant day gecko; Metallic coolskink; Madrean alligator lizard; Martinique's anole; Marsh frog; Marbled salamander
+  Moor frog; Mexican treefrog; Mediterranean tree frog; Marbled newt; Masked tree frog; Mountain tree frog; Moltrecht's green tree frog; Mexican spadefoot
+  Mink frog; Motorbike frog; Montevideo tree frog; Mediterranean painted frog; Milk frog; Mexican giant tree frog; Mukhlesur's narrow-mouthed frog; Miranda's white-lipped frog
+  Mountain rain frog; Mexican white-lipped frog; Mole salamander; Malayan copper-cheeked frog; Moorish idol; Mediterranean rainbow wrasse; Mediterranean damselfish; Moon wrasse
+  Mozambique tilapia; Mayan cichlid; Mediterranean moray; Manybar goatfish; Mediterranean cardinalfish; Mottled sculpin; Madeira scorpionfish; Mexican hogfish
+  Moroccan white seabream; Magpie perch; Montagu's blenny; Mangrove red snapper; Milky slug; Milk snail; Monterey dorid; Mossy chiton
+  Meadow slug; Marsh ramshorn; Mediterranean mussel; Marsh periwinkle; Mapleleaf; Marbled crab; Mottled lightfoot crab; Mangrove tree crab
+  Mud fiddler crab; Montagu's crab; Mottled shore crab; Mudflat fiddler crab; Mouthless crab; Milky fiddler crab; Mangrove root crab; Moonglow anemone
+  Mauve stinger; Mediterranean beadlet anemone; Magnificent sea anemone; Mustard hill coral; Mountainous star coral; Massive starlet coral; Mediterranean red sea star; Mediterranean spiny false wolf spider
+  Marbled orbweaver; Mabel orchard orbweaver; Marbled cellar spider; Magnolia green jumping spider; Mouse spider; Maple bladdergall mite; Mediterranean white-banded spider; Maple spindle gall mite
+  Marbled torpedo; Mediterranean starry skate; Munk's pygmy devil ray; Mangrove whipray; Masked stingaree; Milk shark; Melbourne skate; Malacca bluespotted maskray
+  Moluccan bluespotted maskray; Mahogany maskray; Mediterranean fanworm; Mediterranean banded centipede; Metallic shield bug; Mountain gorilla; Musk ox; Malayan tapir
+  Monitor lizard; Moray eel; Manta ray; Mantis shrimp; Monarch butterfly; Moon jellyfish; Marbled cat; Mouse lemur
+  Mexican wolf; Malamute; Maltese; Maine Coon; Mastiff; Marsupial mole; Mole cricket; Mud dauber
+  Murder hornet; Mealworm; Macaroni penguin; Milk snake; Mosasaurus
+
+animallettert
+  Tinamou; Teal; Tragopan; Turkey; Turtle-dove; Turaco; Treeswift; Thorntail
+  Trainbearer; Thornbill; Takahe; Trumpeter; Thick-knee; Tattler; Turnstone; Tern
+  Tropicbird; Tiger-heron; Trogon; Tody; Tinkerbird; Toucanet; Toucan; Tiger-parrot
+  Turca; Tapaculo; Treerunner; Tuftedcheek; Treehunter; Tit-spinetail; Thornbird; Thistletail
+  Tyrant-manakin; Tityra; Tyrant; Tyrannulet; Tody-tyrant; Tody-flycatcher; Twistwing; Tit-tyrant
+  Tachuri; Tufted-flycatcher; Treecreeper; Tui; Triller; Tchagra; Thicket-fantail; Torrent-lark
+  Treepie; Tomtit; Tit; Titmouse; Tailorbird; Thicketbird; Thamnornis; Tetraka
+  Tit-hylia; Tesia; Tit-warbler; Thrush-babbler; Tit-babbler; Thrasher; Trembler; Thrush
+  Tit-flycatcher; Twinspot; Twite; Thrush-tanager; Towhee; Tanager; Troupial; Tree-finch
+  Tasmanian devil; Thylacine; Tamandua; Tenrec; Treeshrew; Tamarin; Titi; Tarsier
+  Tapeti; Tuco-tuco; Tree-rat; Tateril; Thallomys; Tayra; Tiger; Tapir
+  Tucuxi; Tamanend's bottlenose dolphin; Tsessebe; Tahr; Takin; Tur; Tamaraw; Turtle
+  Tortoise; Terrapin; Tegu; Tessellated water snake; Terciopelo; Tiger snake; Texas blind snake; Two-striped garter snake
+  Tuatara; Texas patch-nosed snake; Thickhead ground snake; Taiwan kukri snake; Trinket snake; Threadsnake =Thread snake; Terrestrial snail sucker; Toad
+  Treefrog =Tree frog; Toadlet; Trout; Tang; Tilapia; Trumpetfish; Trevally; Tarpon
+  Triggerfish; Toby; Toadfish; Trunkfish; Topminnow; Triplefin; Thicklip grey mullet; Tench
+  Tomtate; Tarwhine; Thumbprint emperor; Taiwan horse mouth; Talma; Tetra; Threefin; Tuna
+  Twister; Tautog; Tripletail; Tubesnout; Twospot bristletooth; Trevalla; Tunny; Tilefish
+  Tadpole fish; Tailor; Taimen; Tapetail; Telescopefish; Tenpounder; Tenuis; Thornfish
+  Threadfin; Thread-tail; Thresher shark; Tigerfish; Tigerperch; Tiger shark; Tonguefish; Tope
+  Torpedo; Torrent fish; Trahira; Treefish; Triplespine; Tripod fish; Trout-perch; Tubeblenny
+  Tube-eye; Tube-snout =Tubesnout; Tubeshoulder; Turbot; Turkeyfish; Tegula; Topshell; Topsnail
+  Transverse ark; Tagelus; Tritonid; Turkey wing; True tulip; Turret shell; Tubeworm =Tube worm; Twelve-scaled worm
+  Trumpet worm; Tailed-blue; Thick-legged flower beetle; Thick-legged hover fly; Two-spotted lady beetle; Tapered drone fly; Tawny coster; Tawny emperor
+  Tiger bee fly; Transverse-banded flower fly; Tulip-tree beauty; Tortrix; Tachinid; Twice-stabbed stink bug; Tailed jay; Tawny-edged skipper
+  Twenty-spotted lady beetle; Texan crescent; Tiny grass blue; Texas gray; Termite; Tussock; Topiary grass-veneer; Titan stag beetle
+  Ten-lined june beetle; Treehopper; Two-lined burrowing bug; Three spotted nettle bug; Two-spotted grass bug; Three-spotted grass yellow; Tau emerald; Trivittate marsh fly
+  Treble lines; Tree-lichen beauty; Tortoise bug; Thistle tortoise beetle; Two-tailed pasha; Two-lined leatherwing; Texas bow-legged bug; Twice-stabbed lady beetle
+  Thistle stem gall fly; Tree cattle; Toothed brown carpet; Tick; Tarantula; Telamonia; Tropical orb weaver; Two-tubercled orb-web
+  Tylorida; Toothed weaver; Thorelliola; Top shell =Topshell; Turban snail; Triton; Tunicate; Trilobite
+  Tent caterpillar; Titan beetle; Toe-biter; Trapdoor spider; Toad bug; Tussock moth; Tiger moth; True's beaked whale
+  Two-spotted bumble bee; Two-striped grasshopper; Tricolored bumble bee; Twelve-spotted skimmer; Tree bumble bee; Two-lined spittlebug; Two-tailed swallowtail; Two-spotted longhorn bee
+  Turnip moth; Tersa sphinx; Tropical checkered-skipper; Tropical house cricket; Transcaucasian giant mantis; Turkey vulture; Tufted titmouse; Tree swallow
+  Tufted duck; Tropical kingbird; Tricolored heron; Trumpeter swan; Tūī; Tree pipit; Tawny frogmouth; Tennessee warbler
+  Townsend's warbler; Tawny owl; Tropical mockingbird; Tundra swan; Townsend's solitaire; Thrush nightingale; Turquoise-browed motmot; Toco toucan
+  Thick-billed euphonia; Temminck's stint; Tawny eagle; Taiwan barbet; Terek sandpiper; Tropical parula; Torresian crow; Tundra bean goose
+  Thekla's lark; Tropical screech-owl; Tibetan sand-plover; Tawny pipit; Thirteen-lined ground squirrel; Three-striped palm squirrel; Townsend's chipmunk; Tri-coloured bat
+  Toque macaque; Thomson's gazelle; Tufted gray langur; Thinhorn sheep; Townsend's big-eared bat; Taiwan serow; Tantalus monkey; Texas spiny lizard
+  Tropical house gecko; Three-toed box turtle; Tokay gecko; Timber rattlesnake; Taiwan japalure; Texas horned lizard; Texas cooter; Tenerife lizard
+  Texas tortoise; Texas coralsnake; Thai garden lizard; Tyrrhenian wall lizard; Transvolcanic alligator lizard; Thick-tailed barking gecko; Tropical tree lizard; Taiwan common toad
+  Temple tree frog; Texas toad; Túngara frog; Taiwan whipping frog; Three-lined salamander; Tink frog; Taurus frog; Threespine stickleback
+  Tidepool sculpin; Threadfin butterflyfish; Three-spot dascyllus; Titan triggerfish; Tompot blenny; Topmouth gudgeon; Two-spot red snapper; Threespot wrasse
+  Topsmelt silverside; Teardrop butterflyfish; Tripletail Maori wrasse; Turkish snail; Tropical leatherleaf slug; Tree slug; Three-ridge mussel; Turbinate monodont
+  Thin-shelled rock crab; Tawny hermit crab; Thatched barnacle; Thinstripe hermit crab; Trumpet anemone; Tan jumping spider; Triangulate combfoot; Twin-flagged jumping spider
+  Texas brown tarantula; Tropical orbweaver =Tropical orb weaver; Tiger spider; Tropical tent-web spider; Triangle crab spider; Tailed cellar spider; Two-striped telamonia; Tuft-legged orbweaver
+  Tube-dwelling spider; Thornback skate; Thornback guitarfish; Tawny nurse shark; Tasselled wobbegong; Tortonese's stingray; Thorny skate; Twineye skate
+  Tumbes round stingray; Tasmanian tiger; Tree kangaroo; Tree frog; Tiger salamander; Tiger beetle; Timber wolf; Thorny devil
+  Tomato frog; Thoroughbred; Terrier; Triceratops; Tyrannosaurus rex; Tufted deer; Tufted puffin; Tibetan antelope
+  Tibetan mastiff; Tibetan fox; Toy poodle; Tube worm; Tsetse fly; Titanoboa
+
+animallettere
+  Emu; Eider; Eared-pheasant; Eared-nightjar; Empress brilliant; Emerald; Egret; Eagle
+  Eagle-owl; Emerald-toucanet; Eclectus; Earthcreeper; Elaenia; Emuwren =Emu wren; Erpornis; Elepaio
+  Eremomela; Emutail; Elachura; Euphonia; Echidna; Elephant; Ermine; Eurasian lynx
+  Eastern Pacific long-beaked common dolphin; Eland; Earthsnake; Eastern hognose snake; Eastern bearded dragon; Eyelash-viper; Eastern brown snake; Emerald swift
+  Eastern small-eyed snake; Egg-eating snake; Eastern montpellier snake; Eastern bandy bandy; Ensatina; Eel; East-Australian stripey; Eel-goby
+  Eelpout; Elasmobranch; Elephant fish; Elephantnose fish; Elver; Emperor; Escolar; Eulachon
+  Elephantfish =Elephant fish; Eastern banded tulip; Eastern oyster drill; Eastern auger; European painted top shell; European sand hopper; Egg-yolk jelly; Eccentric sand dollar
+  Esmark's brittle star; Elegant feather star; Eastern pencil urchin; Emerald green paddle worm; Eighteen-scaled worm; European comma; European striped shield bug; Eastern boxelder bug
+  European stag beetle; Eastern calligrapher; Eggfly; Elegant grass-veneer; Essex skipper; Eastern comma; Earwig; Eurasian drone fly
+  Eggar; Eastern eyed click beetle; Eastern leaf-footed bug; European rhinoceros beetle; Echo azure; European crane fly; Eufala skipper; Eurasian bee beetle
+  Elm leaf beetle; Eastern Hercules beetle; Eurasian white admiral; Eastern bath white; Eastern lion fly; End band net-winged beetle; Emerald ash borer; European gazelle beetle
+  Empress leilia; Elbow-striped grass-veneer; Elf shoe stink bug; Eastern bordered plant bug; Eastern striped albatross; Eyed ladybird beetle; Elkhorn coral; Earthworm
+  Emperor moth; Elephant beetle; Eden's whale; East Asian finless porpoise; Eastern tiger swallowtail; Eastern pondhawk; Eastern carpenter bee; European peacock butterfly
+  European mantis; European firebug; European paper wasp; European hornet; Ebony jewelwing; Eastern tailed-blue; European rose chafer; Eastern tent caterpillar moth
+  Eastern forktail; Eastern black carpenter ant; Eastern amberwing; Eurasian hummingbird hawkmoth; Eastern yellowjacket; Eastern giant swallowtail; Egyptian bird grasshopper; Eastern lubber grasshopper
+  European earwig; Early bumble bee; Eastern cicada-killer wasp; Elephant hawkmoth; European woolcarder bee; European field cricket; Eastern dobsonfly; Eight-spotted forester moth
+  Evergreen bagworm moth; European glow-worm; European orchard bee; European starling; Eurasian blackbird; European robin; Eurasian coot; Eurasian magpie
+  Eurasian collared-dove; Eurasian blue tit; Eurasian tree sparrow; Eastern bluebird; Eurasian kestrel; Eurasian moorhen; European goldfinch; Eastern phoebe
+  Eurasian jay; Eurasian jackdaw; European greenfinch; Eurasian nuthatch; Egyptian goose; European herring gull; Eurasian bullfinch; Eurasian blackcap
+  Eastern kingbird; European stonechat; Eurasian wren; Eurasian linnet; Eurasian sparrowhawk; Eurasian wigeon; Eurasian oystercatcher; Eastern towhee
+  Eared dove; Eurasian siskin; Eared grebe; European serin; Eastern wood-pewee; Eurasian green woodpecker; Eurasian griffon; Eurasian skylark
+  European bee-eater; Eastern cattle-egret; European pied flycatcher; Eurasian curlew; Eurasian treecreeper; Eastern spot-billed duck; Eastern screech-owl; Eurasian spoonbill
+  Eurasian whimbrel; Eastern meadowlark; Eastern rosella; European honey-buzzard; Eastern yellow robin; Eurasian hobby; European shag; Evening grosbeak
+  Eurasian goshawk; Eurasian golden oriole; Eastern warbling vireo; European turtle-dove; European roller; Eurasian wryneck; Eurasian crag-martin; Eastern spinebill
+  Elegant tern; European golden-plover; Eastern red-rumped swallow; Eastern yellow wagtail; Eurasian penduline-tit; Eastern buzzard; Eurasian eagle-owl; Eurasian woodcock
+  Egyptian vulture; Eurasian scops-owl; Eastern marsh wren; Eastern imperial eagle; European red-rumped swallow; Eurasian nightjar; Eastern gray squirrel; Eastern cottontail
+  Eastern fox squirrel; Eastern chipmunk; Eurasian red squirrel; European rabbit; Eastern grey kangaroo; Eurasian beaver; European badger; European mole
+  European fallow deer; Eastern ring-tailed possum; Eurasian otter; European wood mouse; Eastern meadow vole; Eurasian pine marten; Eastern roe deer; Eastern mole
+  Eastern red bat; Eurasian stoat; Eastern deer mouse; European fat dormouse; Ecuadorian squirrel monkey; European water vole; European ground squirrel; European polecat
+  Egyptian mongoose; Eurasian serotine; Eurasian pygmy shrew; European wildcat; Eurasian hamster; European garden dormouse; Eurasian harvest mouse; East Asian porcupine
+  Evening bat; Eastern gorilla; Eastern wolf; Eurasian water shrew; Eastern woodrat; Eastern fence lizard; Eastern copperhead; Eastern milksnake
+  Eastern musk turtle; Eastern ratsnake; European pond turtle; Eastern water skink; Eastern collared lizard; Eastern short-necked turtle; Eastern slowworm; Eastern snake-necked turtle
+  Eastern mud turtle; Eastern foxsnake; Eastern glass lizard; Eastern massasauga; Elegant snake-eyed skink; Eastern spiny lizard; Eastern diamondback rattlesnake; Eastern kingsnake
+  European glass lizard; Eastern saw-shelled turtle; Egyptian rock agama; Eastern black-tailed rattlesnake; Erhard's wall lizard; Elegant earless lizard; Eastern turtle-headed sea snake; European toad
+  Eastern red-backed salamander; European common frog; Eastern newt; Eastern narrow-mouthed toad; European tree frog; Eastern dwarf tree frog; Eastern spadefoot; East Asian ornate chorus frog
+  Eastern banjo frog; Edible frog; Eastern Japanese tree frog; Eastern stony-creek frog; European fire-bellied toad; Eastern tiger salamander; East Asian bullfrog; Eastern tree frog
+  Emerald glass frog; East China music frog; Eiffinger's tree frog; European carp; Eastern mosquitofish; European perch; European chub; East Atlantic peacock wrasse
+  European parrotfish; Eastern blacknose dace; Eastern blue groper; Emperor angelfish; European seabass; European eel; Eastern red scorpionfish; European conger
+  Eastern triangle butterflyfish; Eyetail bowfin; Estuary cobbler; Eastern oyster; Eastern whitelip; European common cuttlefish; Eastern elliptio; Eastern heath snail
+  Eastern mudsnail; European flat oyster; East Pacific red octopus; European green crab; Ecuadorian hermit crab; Eastern crayfish; Edible crab; East Atlantic sally lightfoot crab
+  Eleven-armed sea star; European nursery web spider; European harvestman; Eastern parson spider; Eastern black-legged tick; Eurasian running crab spider; Eastern bush orbweaver; Eurasian green crab spider
+  Eurasian armoured long-jawed spider; Elm finger gall mite; Elongate stilt spider; Eastern shovelnose stingaree; Epaulette shark; Estuary stingray; Eastern shovelnose ray; Eastern red centipede
+  Eastern whipbird; Enamelled spider; Electric ray; Elephant seal; Elephant shrew; Emperor penguin; Emperor tamarin; Egyptian cobra
+  Eagle ray; Eagle owl; Elf owl; Emerald tree boa; Emperor scorpion; Ethiopian wolf; Eyelash viper; English bulldog
+  English setter; Egyptian Mau; Elephant bird
+
+animalletterh
+  Hardhead; Houbara; Hawk-cuckoo; Hermit; Hummingbird; Hispaniolan mango; Hillstar; Hoatzin
+  Heron; Hamerkop; Harrier-hawk; Honey-buzzard; Hawk-eagle; Hawk; Harrier; Hoopoe
+  Hornbill; Honeybird; Honeyguide; Hobby; Hanging-parrot; Huet-huet; Hornero; Hookbill
+  Honeyeater; Heathwren; Helmetshrike; Huia; Hyliota; Hoopoe-lark; House-martin; Hylia
+  Heleia; Hwamei; Hawaii oo; Hylocitrea; Hypocolius; Hawfinch; Honeycreeper; Hemispingus
+  Hyrax; Howler; Hare; Hutia; Hamster; Hocicudo; Hadromys; Hedgehog
+  Hyena; Hippopotamus; Hourglass dolphin; Heaviside's dolphin; Hector's dolphin; Hartebeest; Hirola; Huemul
+  Hog; Horseshoe whip snake; Hellbender; Hawkfish; Houndfish; Hogfish; Herring; Hoppfish
+  Hulafish; Hairtail; Halibut; Herring cale; Hawaiian sergeant major; Houndshark; Hatchetfish; Haddock
+  Hagfish; Hake; Halfbeak; Halfmoon; Halosaur; Hamlet; Hammerhead shark; Hammerjaw
+  Handfish; Harelip sucker; Herring smelt; Hog sucker; Hoki; Horn shark; Horsefish; Huchen
+  Humuhumunukunukuapua'a; Herrings; Horn shell; Hornmouth; Hammerhead Doto; Hypselodoris; Hiatella; Hydroid
+  Haeckel's jelly; Hydromedusa; Henricia; Honeycomb worm; Hairstreak; Huron skipper; Hornet; Hackberry emperor
+  Holly blue; Hawkmoth =Hawk moth; Halloween pennant; Heart and dart; Horned Passalus beetle; Hawker; Heliconian; Hornet mimic hover fly
+  Hammertail; Hobomok skipper; Harlequin bug; Hawthorn shield bug; Hawthorn fly; Hebrew character; Hoary footman; Hyaline grass bug
+  Hoary comma; Hemlock woolly adelgid; Horntail; Hook-tip; Helmeted squash bug; Hadda beetle; Hibiscus harlequin bug; Hardwood stump borer
+  Household casebearer; Hoverfly; Harpalus; Harvestman; Heavy-bodied jumper; Huntsman; Heavy jumper; Heart urchin
+  Humboldt squid; Hornworm =tomato hornworm; Hissing cockroach =madagascar hissing cockroach; Honeypot ant; Huntsman spider; Hobo spider; Hummingbird hawk-moth; Humpback whale
+  Harbor porpoise; Hubbs's beaked whale; Hector's beaked whale; Hickory tussock moth; Hawaiian beet webworm moth; Horace's duskywing; Hummingbird clearwing; Hunt's bumble bee
+  Heath fritillary; Horse-fly carpenter bee; Hackberry nipplegall psyllid; Herald moth; Half-black bumble bee; House sparrow; House finch; Hooded crow
+  Hooded merganser; Hairy woodpecker; Hermit thrush; Hooded oriole; Hudsonian whimbrel; Horned grebe; Horned lark; Helmeted guineafowl
+  Heermann's gull; Harris's hawk; House crow; Hen harrier; Harlequin duck; Hadeda ibis; Hooded warbler; Hepatic tanager
+  Hutton's vireo; Harris's sparrow; Hooded siskin; Hammond's flycatcher; Hawaiian goose; Hoary-headed grebe; Harbor seal; House mouse
+  Harbour porpoise; Hoffmann's two-toed sloth; Hoary marmot; Hispid cotton rat; Hawaiian monk seal; Harris' antelope squirrel; Himalayan striped squirrel; Hooded skunk
+  Hairy-tailed mole; Hazel dormouse; Honey badger; Hooded capuchin; Hermann's tortoise; Hawksbill sea turtle; Hilaire's side-necked turtle; Helmeted iguana
+  Heath monitor; Hokou gecko; Humble anole; Harlequin treefrog; Hong Kong rice-paddy frog; Hong Kong warty newt; Hardhead catfish; Hawaiian convict surgeonfish
+  Honeycomb grouper; Humpnose bigeye bream; Harlequin sweetlips; Humbug dascyllus; High cockscomb; Highfin chub; Hawaiian spotted toby; Horned nudibranch
+  Hopkins' rose nudibranch; Hairy snail; Hilton's aeolid; Hairy porcelain crab; Halloween crab; Helmet crab; Haddon's anemone; Half-edged wall jumping spider
+  Heather crab spider; House jumping spider; Hawaiian garden spider; Humpbacked orbweaver; Humped trashline orbweaver; Haller's round ray; Halavi's guitarfish; Horse leech
+  House centipede; Heliotrope moth; Harlequin red bug; Honeybrown beetle; Harp seal; Howler monkey; Hooded seal; Hermit crab
+  Horseshoe crab; Harpy eagle; House cat; House fly =Housefly; Horned lizard; Highland cow; Hercules beetle; Horsefly
+  Honey bee =Honeybee; Hognose snake; Humboldt penguin; Havanese; Husky; Hound; Hamadryas baboon; Hawksbill turtle
+  Horned viper; Hissing cockroach; Himalayan

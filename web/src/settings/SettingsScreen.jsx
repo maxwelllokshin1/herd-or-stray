@@ -207,6 +207,13 @@ export default function SettingsScreen({ onBack, onFeedback, onPrivacy }) {
           </a>{' '}
           (<a className="privacy__inline-link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>, simplified).
         </p>
+        <p className="daily-card__small">
+          Many of the town and city answers come from{' '}
+          <a className="privacy__inline-link" href="https://www.geonames.org/" target="_blank" rel="noreferrer">
+            GeoNames
+          </a>{' '}
+          (<a className="privacy__inline-link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>, shortened).
+        </p>
       </section>
     </main>
   )

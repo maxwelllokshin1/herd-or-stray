@@ -124,6 +124,13 @@ def merge(p, new, words, blocked, log):
                 if ks and ks not in seen and singular(ks) not in seen and ks not in broad and not rude(s):
                     target.setdefault('aliases', []).append(s)
                     seen[ks] = seen[singular(ks)] = owner
+            for s in a['typos']:
+                ks = normalize(s)
+                known = target.get('typos', [])
+                if ks and ks not in seen and ks not in broad and not rude(s) and len(known) < MAX_TYPOS \
+                        and not all(w in words for w in ks.split()):
+                    target['typos'] = [*known, s]
+                    seen[ks] = owner
             continue
         entry = {'name': name, 'count': a['count'] or 1}
         seen[k] = seen[singular(k)] = name

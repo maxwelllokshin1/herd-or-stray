@@ -11,9 +11,24 @@
 // the Stray side (so is anything past #25), and "anything else" on the Herd side.
 export const MAX_POINTS = 120
 
+// Every listed answer starts with a vote of 1, so a question with a thousand rare
+// answers would make its favourites look unpopular. Only this many of those count.
+const MAX_LONE = 50
+
+/** How many votes a prompt's answers got between them: what a share is a share of. */
+export function crowdOf(counts) {
+  let voted = 0
+  let lone = 0
+  for (const n of counts) {
+    if (n > 1) voted += n
+    else lone += n
+  }
+  return voted + Math.min(lone, MAX_LONE)
+}
+
 /** `counts`: the counts of every answer to the prompt. */
 export function judge(label, count, counts) {
-  const total = counts.reduce((s, n) => s + n, 0)
+  const total = crowdOf(counts)
   const rank = 1 + counts.filter((n) => n > count).length
   const tail = rank > 3 && count <= Math.min(...counts)
   let points

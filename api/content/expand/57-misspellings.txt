@@ -1,0 +1,26 @@
+# Common misspellings that the longer lists made ambiguous, so they're spelled out here.
+
+landmark
+  Louvre ~lourve; Colosseum ~coloseum ~colloseum
+stadium
+  Colosseum ~coloseum ~colloseum
+chinacity
+  Guangzhou ~guanzhou
+asiacity
+  Guangzhou ~guanzhou
+japan
+  Nagoya ~nagoy; Saitama ~saiama; Morioka ~moroka
+sausage
+  Salami ~salmi
+dessert
+  Trifle ~triffle
+candy2
+  Sweethearts ~sweetearts
+sea
+  Baltic Sea ~balti sea
+water
+  Baltic Sea ~balti sea
+mythcreature
+  Mermaid ~mermai
+themepark
+  Wonderland ~wonderlan

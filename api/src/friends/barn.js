@@ -40,7 +40,7 @@
 // routes.js), so a restart or a deploy doesn't end a game. Clients keep up by
 // long polling: a request waits until something in the barn changes.
 import { GOLDEN, STEP, scoreRound, awardsFor } from './scoring.js'
-import { judge as judgePoints } from '../daily/scoring.js'
+import { crowdOf, judge as judgePoints } from '../daily/scoring.js'
 import { cleanDog } from './dog.js'
 import { PACKS, PACK_IDS } from './packs.js'
 
@@ -249,7 +249,7 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
    */
   async function worldBest(world) {
     const counts = Object.entries(world).map(([id, n]) => [id, Number(n)]).filter(([, n]) => n > 0)
-    const total = counts.reduce((a, [, n]) => a + n, 0)
+    const total = crowdOf(counts.map(([, n]) => n))
     if (!total) return null
     const most = counts.reduce((a, b) => (b[1] > a[1] ? b : a))
     const least = Math.min(...counts.map(([, n]) => n))

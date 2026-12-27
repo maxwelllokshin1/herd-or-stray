@@ -4907,7 +4907,7 @@ mountain
   Popocatepetl
   Pico de Orizaba
   Stone Mountain
-  Mount Olympus =washington
+  Mount Olympus
   Mount Marcy
   Clingmans Dome
   Mount Saint Elias

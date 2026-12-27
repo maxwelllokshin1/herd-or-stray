@@ -2,6 +2,7 @@
 // questions come from. How a theme looks (name, landscape) is in
 // web/src/daily/themes.js, by the same ids.
 import { packOf } from '../friends/packs.js'
+import { crowdOf } from './scoring.js'
 
 // Sunday first, like Date.getUTCDay()
 const WEEK = [
@@ -30,7 +31,7 @@ const LEANS =
 export function worksBothWays(prompt) {
   if (LEANS.test(prompt.text) || packOf(prompt.text) === 'words') return false
   const counts = prompt.answers.map((a) => a.count)
-  const total = counts.reduce((s, n) => s + n, 0)
+  const total = crowdOf(counts)
   const rare = counts.filter((n) => n / total < 0.01).length
   return counts.length >= 30 && Math.max(...counts) / total >= 0.05 && rare >= 8
 }

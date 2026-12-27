@@ -186,7 +186,7 @@ usmountain
   Denali =mount mckinley; Mount Rainier; Mount Whitney; Pikes Peak; Mount St. Helens; Mount Hood; Mount Shasta; Mount Washington; Mount Mitchell
   Mount Elbert; Longs Peak; Grand Teton; Mount Logan; Mount Saint Elias; Mount Foraker; Mount Hubbard; Mount Bona; Mount Blackburn; Mount Sanford
   Mount Baker; Mount Adams; Glacier Peak; Mount Jefferson; Three Sisters; Mount Lassen =lassen peak; Mount Tamalpais; Half Dome; El Capitan
-  Mount Olympus =washington; Mount Marcy; Mount Katahdin; Clingmans Dome; Mount Rogers; Spruce Knob; Stone Mountain; Mount Mansfield
+  Mount Olympus; Mount Marcy; Mount Katahdin; Clingmans Dome; Mount Rogers; Spruce Knob; Stone Mountain; Mount Mansfield
   Mount Greylock; Black Elk Peak =harney peak; Kings Peak; Wheeler Peak; Boundary Peak; Humphreys Peak; Mount Charleston; Mount Borah =borah peak
   Gannett Peak; Granite Peak; Mount Evans =mount blue sky; Maroon Bells; Mount Sneffels; Mauna Kea; Mauna Loa; Haleakala; Pico de Orizaba
   Popocatepetl; Iztaccihuatl; Mount Robson; Mount Assiniboine; Mount Columbia; Mount Waddington; Mount Rushmore; Camelback Mountain; Mount Diablo

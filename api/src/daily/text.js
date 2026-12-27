@@ -107,7 +107,12 @@ export function makeMatcher(spellings, broad = [], { kinds = false, extras = [] 
     //    (where that's always true, it's locked in: see kinds.js)
     const b = bare(one)
     const kind = kindOf(one, plural) ?? (kinds && b !== one ? kindOf(b, plural) : null)
-    if (kind != null) return { result: 'match', answerId: kind, via: kinds ? 'kind' : 'general', text }
+    if (kind != null) {
+      // ("praire dog" is a misspelled prairie dog before it's a kind of dog)
+      const whole = closest(one, plural)
+      if (whole != null && whole !== kind) return { result: 'match', answerId: whole, via: 'fuzzy', text }
+      return { result: 'match', answerId: kind, via: kinds ? 'kind' : 'general', text }
+    }
     if (kinds) {
       // "manager at CVS", "teacher for kids"
       const head = singular(text.split(/ (?:at|for|in|with|from|who|that) /)[0])
@@ -131,7 +136,7 @@ const NOT_A_KIND = new Set(
   |sea star|star fish|jelly fish|cat fish|lady bug|butter fly|dragon fly|fire fly|fruit fly|pine apple|egg plant|root beer
   |ginger ale|cotton candy|egg roll|spring roll|hot pocket|french toast|water bear|koala bear|moon pie|sweet bread|ice berg
   |horse radish|honey dew|water melon|grape fruit|star fruit|passion fruit|dragon fruit|bread fruit|jack fruit
-  |kiwi fruit|monkey bread|chicken nugget|chicken finger|buffalo wing|flying fox|musk rat|bear cat|sea spider|sea pig|sea snail|horse fish|cat bird|prickly pear|love apple|rose wood|sea weed|sea shell|sea monkey|polar express|toy story`
+  |kiwi fruit|monkey bread|chicken nugget|chicken finger|buffalo wing|flying fox|musk rat|bear cat|sea spider|sea pig|sea snail|horse fish|cat bird|prickly pear|love apple|rose wood|sea weed|sea shell|sea monkey|polar express|toy story|taylor swift`
     .split('|')
     .map((t) => t.trim()),
 )
