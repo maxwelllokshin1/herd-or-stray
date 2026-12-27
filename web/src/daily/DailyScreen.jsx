@@ -8,6 +8,7 @@ import { nightStats, sceneFor, walkFor } from './progress'
 import { LANDSCAPE_EVERY, biomeAt } from '../scene/biomes'
 import { fadeOutMusic, resumeMusic } from '../audio/music'
 import * as sfx from '../audio/sfx'
+import { myDog } from '../scene/dogStore'
 import { MAX_POINTS, badgeFor, flipName, maxOf, nightName, rankFor, shareText, titleFor, whyFor } from './titles'
 import { dayAfter, themeOf, themeOn, untilNext } from './themes'
 import ScoreMeter from './ScoreMeter'
@@ -248,7 +249,7 @@ function StreakLine({ streak, day }) {
       {current > 0 && (
         <span className="final__streak-days">
           <PixelIcon name="turf" /> Turf fire lit {current} day{current === 1 ? '' : 's'}
-          {streak.minded ? <small> (Shep minded it yesterday)</small> : streak.best > current && <small> (best {streak.best})</small>}
+          {streak.minded ? <small> ({myDog().name} minded it yesterday)</small> : streak.best > current && <small> (best {streak.best})</small>}
         </span>
       )}
       <span className="final__next">

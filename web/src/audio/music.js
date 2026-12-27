@@ -4,8 +4,8 @@
 //   daily.mp3         the daily and Unlimited
 //   party-games.mp3   flock mode (playing with friends)
 //
-// One track plays at a time, looping without a gap (any silence at either end
-// of the file is skipped). Switching fades the old one out completely before
+// One track plays at a time, looping exactly on the beat (see loopOf) and
+// polished on its way out (mix.js; the files are left as they are). Switching fades the old one out completely before
 // the new one comes in: they never overlap. Come back to a track within a
 // couple of minutes and it carries on where it was instead of starting over.
 //
@@ -14,6 +14,7 @@ import mainUrl from '../assets/sounds/music/main-game.mp3'
 import dailyUrl from '../assets/sounds/music/daily.mp3'
 import partyUrl from '../assets/sounds/music/party-games.mp3'
 import { audio, glide, loadSound, musicAudible, musicBus, setInGame, subscribeLevels } from './engine'
+import { mixFor } from './mix'
 
 const TRACKS = { main: mainUrl, daily: dailyUrl, party: partyUrl }
 const VOLUME = 0.35 // the music at full volume (every slider at 100%, on the title screen)
@@ -30,22 +31,42 @@ let freeAt = 0 // (context time) when the last track will have faded out
 let turn = 0 // each sync() bumps this: an older one still loading gives up
 const left = {} // track -> { offset, at }: where it was when it last stopped
 
-// the part of a track that loops: from its first sound to its last
+// How long each tune really is (all three go at 150 beats a minute). The files
+// are up to 0.7 s longer, for the last notes to ring out: looping the whole
+// file made every repeat come in late.
+const BEAT_S = 60 / 150
+const BEATS = { main: 64, daily: 40, party: 32 }
+
+// A track ready to loop, { buf, start, end } (seconds): the tune once, then
+// again with the end of the last time still ringing over its first notes. The
+// second one is what loops, so there's no seam to hear.
 const loops = new WeakMap()
-function loopOf(buf) {
-  if (!loops.has(buf)) {
-    const quietBelow = 0.001 // -60 dB
-    const chans = Array.from({ length: buf.numberOfChannels }, (_, i) => buf.getChannelData(i))
-    const loud = (i) => chans.some((d) => Math.abs(d[i]) > quietBelow)
+function loopOf(name, file) {
+  if (!loops.has(file)) {
+    const rate = file.sampleRate
+    const chans = Array.from({ length: file.numberOfChannels }, (_, i) => file.getChannelData(i))
+    const loud = (i) => chans.some((d) => Math.abs(d[i]) > 0.001) // over -60 dB
     let a = 0
-    let b = buf.length - 1
-    while (a < b && !loud(a)) a++
-    while (b > a && !loud(b)) b--
-    const start = a / buf.sampleRate
-    const end = (b + 1) / buf.sampleRate
-    loops.set(buf, end - start > 1 ? { start, end } : { start: 0, end: buf.duration })
+    let b = file.length
+    while (a < b - 1 && !loud(a)) a++
+    while (b > a + 1 && !loud(b - 1)) b--
+    a = Math.max(0, a - Math.round(rate * 0.003))
+    const long = Math.round(BEATS[name] * BEAT_S * rate)
+    const extra = b - a - long
+    // (a new file that isn't that long: loop all of it, until BEATS is updated)
+    if (extra < 0 || extra > rate * 1.5) loops.set(file, { buf: file, start: a / rate, end: b / rate })
+    else {
+      const buf = audio().createBuffer(chans.length, long * 2, rate)
+      chans.forEach((d, ch) => {
+        const out = buf.getChannelData(ch)
+        out.set(d.subarray(a, a + long), 0)
+        out.set(d.subarray(a, a + long), long)
+        for (let i = 0; i < extra; i++) out[long + i] += d[a + long + i]
+      })
+      loops.set(file, { buf, start: long / rate, end: (long * 2) / rate })
+    }
   }
-  return loops.get(buf)
+  return loops.get(file)
 }
 
 // where in its buffer a playing track is now (seconds)
@@ -83,18 +104,19 @@ async function sync() {
   const buf = await loadSound(TRACKS[want])
   if (mine !== turn) return // something changed while it loaded: that sync carries on
 
-  const loop = loopOf(buf)
+  const loop = loopOf(want, buf)
   const was = left[want]
   const carryOn = was && performance.now() - was.at < RESUME_WITHIN_MS
-  const offset = carryOn ? was.offset : loop.start
+  const offset = carryOn ? was.offset : loop.buf === buf ? loop.start : 0
   const source = c.createBufferSource()
-  source.buffer = buf
+  source.buffer = loop.buf
   source.loop = true
   source.loopStart = loop.start
   source.loopEnd = loop.end
   const gain = c.createGain()
   gain.gain.value = 0
-  source.connect(gain).connect(musicBus())
+  source.connect(mixFor(c, want, gain))
+  gain.connect(musicBus())
   const startAt = Math.max(c.currentTime + 0.02, freeAt + GAP_S)
   source.start(startAt, offset)
   glide(gain.gain, VOLUME, carryOn ? IN_S : IN_FRESH_S, startAt)

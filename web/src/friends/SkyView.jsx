@@ -17,6 +17,8 @@
 //                   the wolf gets, it runs in from the nearer side, eats the
 //                   sheep in its way one by one (getting fatter), then drags
 //                   the player off. Next round they all come back, in a poof.
+//                   A dog sent to guard someone sits by them; if the wolf comes
+//                   for them, it chases him off instead.
 //   Herd / Stray    the meadow flips between day (Herd) and night (Stray)
 //   leaderboard     the crown flies down to whoever's in the lead
 //
@@ -24,6 +26,7 @@
 // top say the same things in words).
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { paintField } from './fieldArt'
+import DogPicture from '../components/DogPicture'
 import Puff from './Puff'
 import { useFriendsArt } from './art'
 import { sheetStyle, useSprites } from './sprites'
@@ -41,6 +44,8 @@ const WOLF_RUN_PX_S = 260 // the wolf, running in
 const EAT_MS = 520 // ...gulping down a sheep on its way
 const GRAB_MS = 350 // ...getting hold of the player
 const FATE_MS = 8000 // how long the wolf has (TIMES.fate in api/src/friends/barn.js)
+const FLEE_MS = 1700 // running from a sheepdog
+const DOG_SCALE = 'var(--sprite-scale) * 0.85px' // (a dog's a bit smaller than a sheep)
 const MAX_EATS = 3 // the most sheep it eats on its way to one player
 
 const narrowOf = (size) => size.w < 640
@@ -90,7 +95,7 @@ function layout(barn, movers, world, gone) {
         // what they're typing, live; what they locked in; then how it went
         const said = r?.answer ?? sv.said?.[p.seat]
         const draft = sv.drafts?.[p.seat]
-        if (said) marks[p.seat] = { name: said, verdict: r ? { good: r.safe, text: r.safe ? 'Safe!' : 'Caught!' } : null, locked: true }
+        if (said) marks[p.seat] = { name: said, verdict: r ? { good: r.safe || r.savedBy?.length > 0, text: r.safe ? 'Safe!' : r.savedBy?.length ? 'Saved!' : 'Caught!' } : null, locked: true }
         else if (draft) marks[p.seat] = { name: draft, typing: true }
       }
     }
@@ -327,11 +332,11 @@ function planRun(seat, k, pos, n, size, taken) {
 }
 
 /** One of the wolf's runs (planRun), played out: it tells SkyView each sheep it eats and the player it grabs. */
-function WolfRun({ run, player, you, onEat, onGrab }) {
+function WolfRun({ run, player, you, dogs, onEat, onGrab, onChase }) {
   const wolf = useSprites()?.wolf
   const [st, setSt] = useState({ x: run.from.x, y: run.from.y, ms: 0, face: run.side === 'left' ? 1 : -1, mode: 'run', fat: 0 })
-  const cb = useRef({ onEat, onGrab })
-  cb.current = { onEat, onGrab }
+  const cb = useRef({ onEat, onGrab, onChase })
+  cb.current = { onEat, onGrab, onChase }
   useEffect(() => {
     const timers = []
     const at = (ms, fn) => timers.push(setTimeout(fn, ms))
@@ -354,21 +359,32 @@ function WolfRun({ run, player, you, onEat, onGrab }) {
       pos = w
     }
     at(t, () => {
-      cb.current.onGrab(run.seat)
+      if (!run.saved) cb.current.onGrab(run.seat)
       setSt((s) => ({ ...s, mode: 'grab' }))
     })
     t += GRAB_MS
-    at(t, () => setSt((s) => ({ ...s, x: run.exit.x, y: run.exit.y, ms: run.dragMs, face: run.side === 'left' ? -1 : 1, mode: 'drag' })))
+    // (a dog on guard: he drops everything and runs for it)
+    at(t, () => {
+      if (run.saved) cb.current.onChase(run.seat)
+      setSt((s) => ({ ...s, x: run.exit.x, y: run.exit.y, ms: run.saved ? FLEE_MS : run.dragMs, face: run.side === 'left' ? -1 : 1, mode: run.saved ? 'flee' : 'drag' }))
+    })
     return () => timers.forEach(clearTimeout)
   }, [run])
   const standing = (st.mode === 'eat' || st.mode === 'grab') && wolf?.fat?.length
   const sheet = standing ? wolf.fat[Math.min(st.fat, wolf.fat.length - 1)] : wolf?.running
-  const holding = st.mode === 'grab' || st.mode === 'drag'
+  const holding = !run.saved && (st.mode === 'grab' || st.mode === 'drag')
   return (
     <div
       className={`sky__wolfrun is-${st.mode}`}
       style={{ left: `${st.x}px`, top: `${st.y}px`, transitionDuration: `${st.ms}ms`, transitionTimingFunction: stepsFor(st.ms) }}
     >
+      {st.mode === 'flee' && (
+        <span className="sky__chase" style={st.face < 0 ? { left: '92%' } : { right: '92%' }}>
+          {dogs.slice(0, 3).map((dog, i) => (
+            <DogPicture key={i} look={dog} pose="run" facing={st.face} scale={DOG_SCALE} />
+          ))}
+        </span>
+      )}
       {holding && player && (
         <span className="sky__wolfrun-prey" style={st.face < 0 ? { left: '62%' } : { right: '62%' }}>
           <Puff color={player.color} facing={-st.face} />
@@ -614,6 +630,7 @@ export default function SkyView({ barn }) {
   // the wolf: who it ate and who it took (gone till next round, when they poof back)
   const [eaten, setEaten] = useState(() => new Set())
   const [gone, setGone] = useState(() => new Set())
+  const [chasing, setChasing] = useState(new Set()) // players whose guard dogs are off after the wolf
   const back = useRef({ eaten: new Set(), gone: new Set() }) // (the same, for when they come back)
   const [pops, setPops] = useState({})
   const [runs, setRuns] = useState([])
@@ -627,11 +644,13 @@ export default function SkyView({ barn }) {
       }
       const taken = new Set()
       const caught = sv.result.filter((r) => !r.safe).map((r) => r.seat)
-      setRuns(caught.map((seat, k) => planRun(seat, k, pos, n, { w: window.innerWidth, h: window.innerHeight }, taken)).filter(Boolean))
+      const saved = new Set(sv.result.filter((r) => r.savedBy?.length).map((r) => r.seat))
+      setRuns(caught.map((seat, k) => planRun(seat, k, pos, n, { w: window.innerWidth, h: window.innerHeight }, taken)).filter(Boolean).map((run) => ({ ...run, saved: saved.has(run.seat) })))
       return
     }
     // it's over: the ones it ate and took come back, in a poof
     setRuns([])
+    setChasing(new Set())
     const { eaten: ate, gone: took } = back.current
     if (!ate.size && !took.size) return
     back.current = { eaten: new Set(), gone: new Set() }
@@ -713,6 +732,8 @@ export default function SkyView({ barn }) {
 
   const npcs = Array.from({ length: n }, (_, i) => movers[`npc-${i}`])
   const playerOf = Object.fromEntries(barn.players.map((p) => [p.seat, p]))
+  const guards = barn.survival?.guards ?? {}
+  const guardsOf = (seat) => (wolfVisit ? Object.keys(guards).filter((g) => guards[g] === seat && playerOf[g]) : [])
   return (
     <div className={`sky${night ? ' sky--night' : ''}${barn.phase === 'reveal' ? ' sky--reveal' : ''}${wolfVisit ? ' sky--wolf' : ''}`} aria-hidden="true">
       {art.meadow ? (
@@ -752,6 +773,13 @@ export default function SkyView({ barn }) {
           <div key={p.seat} className={sheepClass(p, s, barn)} style={moveStyle(s)}>
             <Puff color={p.color} action={s.mood ?? 'idle'} facing={s.facing} />
             <span className="sky__name">{p.seat === barn.you ? 'You' : p.name}</span>
+            {!chasing.has(p.seat) && guardsOf(p.seat).length > 0 && (
+              <span className="sky__guards">
+                {guardsOf(p.seat).slice(0, 3).map((g) => (
+                  <DogPicture key={g} look={playerOf[g]?.dog} pose="sit" facing={-1} scale={DOG_SCALE} />
+                ))}
+              </span>
+            )}
             {s.pop && <Poof key={s.popKey} />}
           </div>
         )
@@ -805,6 +833,8 @@ export default function SkyView({ barn }) {
           run={r}
           player={playerOf[r.seat]}
           you={barn.you}
+          dogs={guardsOf(r.seat).map((g) => playerOf[g]?.dog)}
+          onChase={(seat) => setChasing((c) => new Set(c).add(seat))}
           onEat={(i) => {
             back.current.eaten.add(i)
             setEaten((e) => new Set(e).add(i))

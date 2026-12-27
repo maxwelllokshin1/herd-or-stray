@@ -80,3 +80,37 @@ export function loopNoise(period, rand, waves) {
   }
   return out
 }
+
+/** Like paint(), with '#rrggbb' colours (or null for nothing). */
+export function draw(w, h, colourAt) {
+  const seen = new Map()
+  return paint(w, h, (x, y) => {
+    const hex = colourAt(x, y)
+    if (!hex) return 0
+    if (!seen.has(hex)) seen.set(hex, px(hex))
+    return seen.get(hex)
+  })
+}
+
+/** A picture with a one-pixel outline round whatever is drawn in it (it needs a pixel to spare on each side). */
+export function outlined(src, colour = '#000000') {
+  const g = src.getContext('2d', { willReadFrequently: true })
+  const { width: w, height: h } = src
+  const a = g.getImageData(0, 0, w, h).data
+  const on = (x, y) => x >= 0 && y >= 0 && x < w && y < h && a[(y * w + x) * 4 + 3] > 0
+  g.fillStyle = colour
+  for (let y = 0; y < h; y++)
+    for (let x = 0; x < w; x++) if (!on(x, y) && (on(x - 1, y) || on(x + 1, y) || on(x, y - 1) || on(x, y + 1))) g.fillRect(x, y, 1, 1)
+  return src
+}
+
+/** Smooth random blotches, 0..1, about `size` pixels across. */
+export function blotch(x, y, size, seed) {
+  const gx = Math.floor(x / size)
+  const gy = Math.floor(y / size)
+  const ease = (t) => t * t * (3 - 2 * t)
+  const tx = ease(x / size - gx)
+  const ty = ease(y / size - gy)
+  const at = (i, j) => hash(gx + i, gy + j, seed)
+  return (at(0, 0) * (1 - tx) + at(1, 0) * tx) * (1 - ty) + (at(0, 1) * (1 - tx) + at(1, 1) * tx) * ty
+}

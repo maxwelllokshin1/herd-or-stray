@@ -8,11 +8,15 @@ import BestDaily from './daily/BestDaily'
 import Week from './daily/Week'
 import { myFarm, myFlock } from './daily/collection'
 import { gameToday, themeOn, dayAfter, todaysTheme, untilNext } from './daily/themes'
+import { myDog } from './scene/dogStore'
 import { setFarm } from './scene/farmStore'
 import Tutorial, { TutorialButton } from './tutorial/Tutorial'
 import PrivacyNotice, { PrivacyLink } from './privacy/Privacy'
 import Feedback from './feedback/Feedback'
 import Pasture from './scene/Pasture'
+import VisitFarm from './scene/VisitFarm'
+import Stampede from './scene/Stampede'
+import { isStill } from './daily/moves'
 import SettingsScreen from './settings/SettingsScreen'
 import FriendsScreen from './friends/FriendsScreen'
 import { barnApi, cleanCode, rememberBarn, savedBarn } from './friends/barnApi'
@@ -103,32 +107,6 @@ function JoinGame({ name, ready, onJoined }) {
   )
 }
 
-/** The meadow with the panels put away: your farm, and everyone on it. */
-function VisitFarm({ rank, onBack }) {
-  useEffect(() => {
-    setFarm({ visiting: true })
-    const onKey = (e) => e.key === 'Escape' && onBack()
-    window.addEventListener('keydown', onKey)
-    return () => {
-      setFarm({ visiting: false })
-      window.removeEventListener('keydown', onKey)
-    }
-  }, [onBack])
-  return (
-    <main className="screen screen--title visit">
-      <section className="visit__sign">
-        <h1>
-          <PixelIcon name={rank.icon} /> {rank.name}
-        </h1>
-        <p>{rank.next ? `Next: ${rank.next.gift}. ` : ''}Tap your sheep to pet them!</p>
-        <button type="button" onClick={onBack} autoFocus>
-          Back
-        </button>
-      </section>
-    </main>
-  )
-}
-
 /** For someone who's been before: hello, how the streak is doing, and this week. */
 function Greeting({ name, farm, onRename }) {
   const { current, minded } = farm.streak
@@ -137,7 +115,7 @@ function Greeting({ name, farm, onRename }) {
   const news = farm.today
     ? `${farm.today.total}/${farm.today.max} today. ${themeOn(dayAfter(today)).name} in ${untilNext()}.`
     : minded
-      ? `Shep minded your fire yesterday. Play today to keep it lit!`
+      ? `${myDog().name} minded your fire yesterday. Play today to keep it lit!`
       : current > 0
         ? "Play today's daily to keep your fire lit."
         : 'Three new cards are waiting for you.'
@@ -164,10 +142,15 @@ function TitleScreen({ name, onNameChange, onSelect }) {
   const [farm] = useState(myFarm)
   const [known, setKnown] = useState(() => !!name.trim()) // been here before: no need to ask
   const [visiting, setVisiting] = useState(false)
-  const leave = useCallback(() => setVisiting(false), [])
+  const [colors] = useState(() => myFlock().sheep.filter((s) => s.owned).map((s) => s.color))
+  // to the farm and back, behind a stampede (or straight there, if you'd rather
+  // things didn't move)
+  const [trip, setTrip] = useState(null) // where it's going: 'farm' or 'title'
+  const travel = useCallback((to) => (isStill() ? setVisiting(to === 'farm') : setTrip((now) => now ?? to)), [])
+  const leave = useCallback(() => travel('title'), [travel])
   useEffect(() => {
-    setFarm({ sheep: myFlock().sheep.filter((s) => s.owned).map((s) => s.color), level: farm.rank.level })
-  }, [farm])
+    setFarm({ sheep: colors, level: farm.rank.level })
+  }, [farm, colors])
   const [needName, setNeedName] = useState(0) // counts tries without a name, so the message pops each time
   const inputRef = useRef(null)
   const theme = todaysTheme()
@@ -183,8 +166,17 @@ function TitleScreen({ name, onNameChange, onSelect }) {
     return false
   }
   const play = (screen) => ready() && onSelect(screen)
-  if (visiting) return <VisitFarm rank={farm.rank} onBack={leave} />
+  const herd = trip && <Stampede key={trip} dir={trip === 'farm' ? 1 : -1} colors={colors} onCover={() => setVisiting(trip === 'farm')} onEnd={() => setTrip(null)} />
+  if (visiting)
+    return (
+      <>
+        {herd}
+        <VisitFarm rank={farm.rank} sheep={colors} onBack={leave} />
+      </>
+    )
   return (
+    <>
+    {herd}
     <main className="screen screen--title">
       <GearButton onClick={() => onSelect('settings')} />
       <PixelTitle text="Herd or Stray" />
@@ -250,8 +242,9 @@ function TitleScreen({ name, onNameChange, onSelect }) {
           </button>
         </div>
       </section>
-      <BestDaily farm={farm} onVisit={() => setVisiting(true)} />
+      <BestDaily farm={farm} onVisit={() => travel('farm')} />
     </main>
+    </>
   )
 }
 

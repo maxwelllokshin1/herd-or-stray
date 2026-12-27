@@ -1,0 +1,110 @@
+/* the kennel: your sheepdog's looks (Kennel.jsx) */
+.flock-book .kennel {
+  gap: 10px;
+}
+
+.flock-book .kennel h2 {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.kennel canvas {
+  display: block;
+  image-rendering: pixelated;
+}
+
+.screen .daily-card button.kennel__show {
+  width: min(380px, 100%);
+  padding: 0;
+  overflow: hidden;
+  border: 3px solid #2a1d3a;
+  background: #5aaef0;
+}
+
+.kennel__show canvas {
+  width: 100%;
+  height: auto;
+}
+
+.kennel__name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.kennel__name input {
+  width: 170px;
+  box-sizing: border-box;
+  padding: 6px 10px;
+  border: 3px solid #2a1d3a;
+  border-radius: 0;
+  background: #fffbe8;
+  color: #2a1d3a;
+  font: inherit;
+  text-align: center;
+}
+
+.kennel__pick {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.kennel__pick legend {
+  margin: 0 auto 4px;
+  padding: 0;
+}
+
+.kennel__pick > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.screen .kennel .kennel__pick--coats button {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  padding: 3px;
+  background: #fffbe8;
+}
+
+.screen .kennel .kennel__pick--colours button {
+  width: 44px;
+  height: 44px;
+  padding: 6px;
+  background: #fffbe8;
+}
+
+.kennel__pick--colours button span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  border: 3px solid #2a1d3a;
+}
+
+.kennel__end {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* what's picked (last, so it wins over the plain ones above) */
+.screen .kennel .kennel__pick button[aria-pressed='true'] {
+  background: #7fe05a;
+  box-shadow: inset 0 -5px 0 #3fa52e;
+}
+
+.kennel__pick--coats > div {
+  max-width: 340px;
+  margin: 0 auto;
+}

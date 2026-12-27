@@ -701,3 +701,24 @@ body.sky-high .pasture {
     transition: none;
   }
 }
+
+/* ---- sheepdogs: sat by the sheep they're guarding, or at the wolf's heels ---- */
+.sky__guards {
+  position: absolute;
+  bottom: 0;
+  left: 88%;
+  display: flex;
+  filter: drop-shadow(3px 4px 0 rgba(0, 0, 0, 0.35));
+}
+
+.sky__guards .dog-picture + .dog-picture,
+.sky__chase .dog-picture + .dog-picture {
+  margin-left: calc(var(--sprite-scale) * -8px);
+}
+
+.sky__chase {
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  filter: drop-shadow(3px 4px 0 rgba(0, 0, 0, 0.35));
+}

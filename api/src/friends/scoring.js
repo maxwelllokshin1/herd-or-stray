@@ -58,9 +58,10 @@ export function scoreRound({ label, answers, world, times = 1 }) {
  *   Lone Wolf of the Night  most answers nobody else in the room gave
  *   Wool Twins              the two who gave the same answer most often
  *   Flip of the Night       most points from the two sides of one card
+ *   Top Dog                 most friends their dog saved from the wolf (`rescues`: { seat: how many })
  * Ties go to the higher score. An award nobody earned is left out.
  */
-export function awardsFor(results, scores) {
+export function awardsFor(results, scores, rescues = {}) {
   const better = (a, b) => (scores[b] ?? 0) - (scores[a] ?? 0)
   const best = (tally) => {
     const top = Math.max(0, ...Object.values(tally))
@@ -109,5 +110,7 @@ export function awardsFor(results, scores) {
     const seat = Object.keys(flips).filter((k) => flips[k] === topFlip).map((k) => k.split('+')[1]).sort(better)[0]
     awards.push({ id: 'flip', name: 'Flip of the Night', about: `${topFlip} of ${2 * MAX_POINTS} on one card`, seats: [seat], count: topFlip })
   }
+  const dog = best(rescues)
+  if (dog) awards.push({ id: 'dog', name: 'Top Dog', about: `Saved ${dog.count === 1 ? 'a friend' : `${dog.count} friends`} from the wolf`, ...dog })
   return awards
 }

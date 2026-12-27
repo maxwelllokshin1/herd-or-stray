@@ -17,6 +17,10 @@ const FAR_SHEEP = {
   step: ['.www..', 'wwwwff', 'swwws.', '..kk..'],
 }
 
+let hillSheep = null
+/** One of the hills' little sheep, as a picture for the page. */
+export const hillSheepUrl = () => (hillSheep ??= sprite(NEAR_SHEEP.look, { ...WOOL, f: FACES[1] }).toDataURL())
+
 function sheepSet(shapes) {
   return FACES.map((face) => {
     const right = Object.fromEntries(

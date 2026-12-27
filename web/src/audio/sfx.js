@@ -1,234 +1,182 @@
-// Little sounds for the interface, made on the spot (no files): a soft pop
-// when you press a button, a brighter two-note blip when you pick an option,
-// and a tick for the volume sliders. They play on the Sound effects channel,
-// so its slider (and Master, and the Sound switch) controls them.
-//
-// The game's own sounds are further down: the countdown, the card flipping, the
-// clock running low, a guess landing or not, points climbing, and the end.
-import { audio, duck, fxBus } from './engine'
+// Every sound effect in the game. The tunes are played by a little Irish band
+// (band.js), made on the spot; the animals are real recordings (voices.js). They
+// play on the Sound effects channel, so its slider (and Master, and the Sound
+// switch) controls them.
+import { air, bell, drum, harp, knock, step, tune, whistle } from './band'
+import { audio, duck } from './engine'
+import { myDog } from '../scene/dogStore'
+import { dogSays, sheepSays, shepherdWhistles, wolfSays } from './voices'
 
-// one short note: a sine (with a little triangle for body) that slides from
-// `from` to `to` Hz, rising in `attack` and dying away over `decay` seconds
-function note(c, at, { from, to = from, attack = 0.004, decay = 0.09, level = 0.22 }) {
-  const out = c.createGain()
-  out.gain.setValueAtTime(0, at)
-  out.gain.linearRampToValueAtTime(level, at + attack)
-  out.gain.setTargetAtTime(0, at + attack, decay / 4)
-  out.connect(fxBus())
-  for (const [type, mix] of [
-    ['sine', 1],
-    ['triangle', 0.25],
-  ]) {
-    const osc = c.createOscillator()
-    osc.type = type
-    osc.frequency.setValueAtTime(from, at)
-    osc.frequency.exponentialRampToValueAtTime(to, at + attack + decay * 0.6)
-    const g = c.createGain()
-    g.gain.value = mix
-    osc.connect(g).connect(out)
-    osc.start(at)
-    osc.stop(at + attack + decay * 1.5)
+// does nothing until the browser lets sound play (after the first tap)
+const sound =
+  (play) =>
+  (...args) => {
+    if (audio()?.state === 'running') play(...args)
   }
-}
+const wobble = () => 1 + (Math.random() - 0.5) * 0.1 // no two quite the same
 
-const ready = () => {
-  const c = audio()
-  return c && c.state === 'running' ? c : null
-}
-const wobble = () => 1 + (Math.random() - 0.5) * 0.06 // no two presses sound quite the same
+// ---- buttons ----
 
-/** A soft pop: pressing a button. */
-export function tap() {
-  const c = ready()
-  if (c) note(c, c.currentTime, { from: 520 * wobble(), to: 360, decay: 0.08, level: 0.2 })
-}
+/** Pressing a button: a soft knock on wood. */
+export const tap = sound(() => knock(0, { hz: 400 * wobble(), level: 0.26 }))
 
-/** Two quick rising notes: picking an option. */
-export function pick() {
-  const c = ready()
-  if (!c) return
-  const t = c.currentTime
-  note(c, t, { from: 660, decay: 0.06, level: 0.16 })
-  note(c, t + 0.06, { from: 990, decay: 0.12, level: 0.16 })
-}
+/** Picking an option: two harp strings, rising. */
+export const pick = sound(() => {
+  harp('D5', 0, { level: 0.17, ring: 0.3 })
+  harp('G5', 0.06, { level: 0.17, ring: 0.45 })
+})
 
-/** A tick whose pitch follows `amount` (0-1): moving a slider. */
-export function tick(amount) {
-  const c = ready()
-  if (c) note(c, c.currentTime, { from: 380 + amount * 520, decay: 0.05, level: 0.14 })
-}
+/** Moving a slider: the string follows `amount` (0-1). */
+export const tick = sound((amount) => harp(step(amount), 0, { level: 0.15, ring: 0.2 }))
 
 // ---- the game ----
 
-// notes by name, so the tunes below can be read
-const HZ = { C4: 262, Eb4: 311, E4: 330, G4: 392, A4: 440, C5: 523, Eb5: 622, E5: 659, G5: 784, A5: 880, C6: 1047, E6: 1319, G6: 1568 }
-
-// a little tune: [note, when (seconds)] pairs
-function tune(notes, { decay = 0.16, level = 0.16 } = {}) {
-  const c = ready()
-  if (!c) return
-  for (const [name, at] of notes) note(c, c.currentTime + at, { from: HZ[name], decay, level })
-}
-
-// a breath of air: noise through a filter that sweeps from one pitch to another
-let hiss = null
-function whoosh(c, at, { from, to, seconds, level = 0.3 }) {
-  if (hiss?.sampleRate !== c.sampleRate) {
-    hiss = c.createBuffer(1, c.sampleRate, c.sampleRate)
-    const data = hiss.getChannelData(0)
-    for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1
+/** 3, 2, 1 on the drum, then the whole band for Go! */
+export const countdown = sound((n) => {
+  if (n) {
+    drum(0, { level: 0.42 })
+    harp('D5', 0, { level: 0.2, ring: 0.4 })
+    return
   }
-  const src = c.createBufferSource()
-  src.buffer = hiss
-  const band = c.createBiquadFilter()
-  band.type = 'bandpass'
-  band.Q.value = 1.4
-  band.frequency.setValueAtTime(from, at)
-  band.frequency.exponentialRampToValueAtTime(to, at + seconds)
-  const g = c.createGain()
-  g.gain.setValueAtTime(0, at)
-  g.gain.linearRampToValueAtTime(level, at + seconds * 0.4)
-  g.gain.linearRampToValueAtTime(0, at + seconds)
-  src.connect(band).connect(g).connect(fxBus())
-  src.start(at)
-  src.stop(at + seconds)
-}
+  drum(0, { level: 0.5, hz: 98 })
+  drum(0.13, { level: 0.35, hz: 98 })
+  tune([['G4', 0], ['D5', 0.03], ['G5', 0.06], ['B5', 0.09]], { level: 0.15, ring: 0.8 })
+  whistle('D6', 0.09, { from: 'G5', long: 0.28, level: 0.07 })
+})
 
-/** 3, 2, 1 (the same beep), then a higher one for Go! */
-export const countdown = (n) => tune(n ? [['A4', 0]] : [['A5', 0], ['E6', 0.07]], { decay: n ? 0.12 : 0.25 })
+/** The card turning over: air going up, a thump, then something mysterious. */
+export const flip = sound(() => {
+  duck(0.9)
+  air(0, { from: 350, to: 2600, seconds: 0.5, level: 0.34 })
+  tune([['E4', 0.08], ['G4', 0.16], ['B4', 0.24], ['E5', 0.32]], { level: 0.09, ring: 0.3 })
+  drum(0.5, { level: 0.5, hz: 70 })
+  tune([['E5', 0.56], ['B5', 0.64], ['G5', 0.72]], { level: 0.15, ring: 0.8 })
+})
 
-/** The card turning over: air going up, then a mysterious little landing. */
-export function flip() {
-  const c = ready()
-  if (!c) return
-  duck(0.8)
-  whoosh(c, c.currentTime, { from: 350, to: 2600, seconds: 0.5 })
-  note(c, c.currentTime + 0.5, { from: 190, to: 90, decay: 0.14, level: 0.3 })
-  for (const [i, name] of ['C5', 'Eb5', 'G5'].entries()) note(c, c.currentTime + 0.56 + i * 0.07, { from: HZ[name], decay: 0.2, level: 0.12 })
-}
+/** A new card dealt: swish, pat. */
+export const deal = sound(() => {
+  air(0, { from: 1900, to: 550, seconds: 0.19, level: 0.26 })
+  drum(0.16, { level: 0.3, hz: 105 })
+  harp('G4', 0.17, { level: 0.1, ring: 0.3 })
+})
 
-/** A new card dealt. */
-export function deal() {
-  const c = ready()
-  if (!c) return
-  whoosh(c, c.currentTime, { from: 1800, to: 500, seconds: 0.2, level: 0.22 })
-  note(c, c.currentTime + 0.16, { from: 240, to: 120, decay: 0.1, level: 0.24 })
-}
+/** The last 5 seconds: tick, tock, higher as it runs out. */
+export const clock = sound((left) => {
+  const hz = 1000 - left * 70
+  knock(0, { hz, level: 0.3 })
+  if (left <= 3) knock(0.13, { hz: hz * 0.78, level: 0.16 })
+  if (left <= 2) drum(0, { level: 0.26 })
+})
 
-/** The last 5 seconds: a tick each, higher as it runs out. */
-export function clock(left) {
-  const c = ready()
-  if (c) note(c, c.currentTime, { from: 980 - left * 90, to: 700 - left * 60, attack: 0.002, decay: 0.05, level: 0.2 })
-}
+/** Your answer counts: a sheep's bell and a happy pair of strings. */
+export const lockIn = sound(() => {
+  bell(0, { level: 0.1 })
+  tune([['D5', 0], ['G5', 0.07], ['B5', 0.14]], { level: 0.18, ring: 0.6 })
+})
 
-/** Your answer counts. */
-export const lockIn = () => tune([['G5', 0], ['C6', 0.08]], { decay: 0.2, level: 0.18 })
+/** It doesn't: two dull bumps down, no hard feelings. */
+export const wrong = sound(() => {
+  knock(0, { hz: 260, level: 0.22 })
+  harp('E4', 0, { level: 0.12, ring: 0.14 })
+  knock(0.12, { hz: 195, level: 0.22 })
+  harp('B3', 0.12, { level: 0.14, ring: 0.18 })
+})
 
-/** It doesn't: try again. */
-export function wrong() {
-  const c = ready()
-  if (!c) return
-  note(c, c.currentTime, { from: 210, to: 170, decay: 0.1, level: 0.24 })
-  note(c, c.currentTime + 0.11, { from: 165, to: 120, decay: 0.16, level: 0.24 })
-}
+/** Did you mean...? A little question on the whistle. */
+export const maybe = sound(() => {
+  whistle('A5', 0, { long: 0.09, level: 0.07 })
+  whistle('D6', 0.11, { from: 'B5', long: 0.2, level: 0.07 })
+})
 
-/** Did you mean...? */
-export const maybe = () => tune([['E5', 0], ['A5', 0.1]], { decay: 0.14 })
+/** Out of time: the harp steps down and a sheep is sorry for you. */
+export const timeUp = sound(() => {
+  duck(1.4)
+  tune([['E5', 0], ['D5', 0.15], ['B4', 0.3], ['G4', 0.45]], { level: 0.18, ring: 0.45 })
+  sheepSays({ kind: 'sad', wait: 0.55, level: 0.32 })
+})
 
-/** Out of time: a sad slide down. */
-export function timeUp() {
-  const c = ready()
-  if (!c) return
-  duck(1)
-  for (const [i, hz] of [392, 370, 349].entries()) note(c, c.currentTime + i * 0.17, { from: hz, to: hz * 0.94, decay: 0.2, level: 0.18 })
-  note(c, c.currentTime + 0.51, { from: 330, to: 160, decay: 0.6, level: 0.2 })
-}
-
-/** The score climbing: `amount` (0-1) of the way to the most it could be. */
-export function climb(amount) {
-  const c = ready()
-  if (c) note(c, c.currentTime, { from: 420 + amount * 700, decay: 0.04, level: 0.09 })
-}
+/** The score climbing: up the harp, `amount` (0-1) of the way. */
+export const climb = sound((amount) => harp(step(amount), 0, { level: 0.12, ring: 0.25 }))
 
 /** The score has landed: the more points, the bigger the tune. */
-export function landed(points) {
+export const landed = sound((points) => {
   if (!points) return
-  if (points >= 90) duck(points >= 120 ? 1.2 : 0.7)
-  if (points >= 120) tune([['C5', 0], ['E5', 0.08], ['G5', 0.16], ['C6', 0.24], ['E6', 0.32], ['G6', 0.44], ['C6', 0.44]], { decay: 0.32, level: 0.15 })
-  else if (points >= 90) tune([['C5', 0], ['E5', 0.09], ['G5', 0.18], ['C6', 0.27]], { decay: 0.24 })
-  else if (points >= 60) tune([['C5', 0], ['G5', 0.1]], { decay: 0.2 })
-  else tune([['E4', 0]], { decay: 0.18 })
-}
+  if (points >= 90) duck(points >= 120 ? 1.5 : 0.8)
+  if (points >= 120) {
+    drum(0, { level: 0.45 })
+    tune([['G4', 0], ['B4', 0.05], ['D5', 0.1], ['G5', 0.15], ['B5', 0.2], ['D6', 0.25], ['G6', 0.3]], { level: 0.15, ring: 1 })
+    drum(0.4, { level: 0.45, hz: 98 })
+    for (const [note, at, long] of [['D6', 0.4, 0.08], ['E6', 0.5, 0.08], ['G6', 0.6, 0.42]]) whistle(note, at, { long, level: 0.06 })
+    for (const at of [0.6, 0.74, 0.88]) bell(at, { level: 0.06, hz: 1175 })
+  } else if (points >= 90) {
+    drum(0, { level: 0.4 })
+    tune([['G4', 0], ['B4', 0.07], ['D5', 0.14], ['G5', 0.21], ['B5', 0.28]], { level: 0.17, ring: 0.8 })
+    bell(0.28, { level: 0.08 })
+  } else if (points >= 60) tune([['G4', 0], ['D5', 0.09], ['G5', 0.18]], { level: 0.18, ring: 0.6 })
+  else tune([['G4', 0], ['A4', 0.09]], { level: 0.18, ring: 0.4 })
+})
 
-/** The end of the night, by how much (0-1) of the most points you got. */
-export function finale(amount) {
-  duck(2)
-  const start = [['C5', 0], ['C5', 0.14], ['C5', 0.21], ['E5', 0.3], ['G5', 0.46]]
-  const end = amount >= 0.7 ? [['E5', 0.6], ['G5', 0.72], ['C6', 0.86], ['E6', 0.86], ['G6', 0.86]] : amount >= 0.5 ? [['C6', 0.62], ['E5', 0.62]] : []
-  tune([...start, ...end], { decay: 0.36, level: 0.15 })
-}
-
-/** A new sheep in your flock: two bleats and a sparkle. */
-export function joined() {
-  const c = ready()
-  if (!c) return
-  duck(1.2)
-  for (const at of [0, 0.2]) for (let i = 0; i < 4; i++) note(c, c.currentTime + at + i * 0.035, { from: 520 - i * 14, to: 480 - i * 14, decay: 0.05, level: 0.16 })
-  tune([['G5', 0.45], ['C6', 0.53], ['E6', 0.61], ['G6', 0.69]], { decay: 0.3, level: 0.13 })
-}
-
-/** A sheep says hello: a wobbly bleat through the nose, higher or lower each time. */
-export function baa() {
-  const c = ready()
-  if (!c) return
-  const at = c.currentTime
-  const hz = 300 + Math.random() * 130
-  const osc = c.createOscillator()
-  osc.type = 'sawtooth'
-  osc.frequency.setValueAtTime(hz * 1.08, at)
-  osc.frequency.linearRampToValueAtTime(hz * 0.88, at + 0.55)
-  const shake = c.createOscillator()
-  shake.frequency.value = 9
-  const depth = c.createGain()
-  depth.gain.value = 0.09
-  const nose = c.createBiquadFilter()
-  nose.type = 'bandpass'
-  nose.frequency.value = 1100
-  nose.Q.value = 1.1
-  const g = c.createGain()
-  g.gain.setValueAtTime(0, at)
-  g.gain.linearRampToValueAtTime(0.16, at + 0.05)
-  g.gain.setValueAtTime(0.16, at + 0.35)
-  g.gain.linearRampToValueAtTime(0, at + 0.55)
-  shake.connect(depth).connect(g.gain)
-  osc.connect(nose).connect(g).connect(fxBus())
-  for (const o of [osc, shake]) {
-    o.start(at)
-    o.stop(at + 0.55)
+/** The end of the night: a bar of a jig, finished by how much (0-1) you got. */
+export const finale = sound((amount) => {
+  duck(2.6)
+  // (a jig goes ONE-two-three FOUR-five-six)
+  const beat = 0.115
+  const jig = ['G5', 'B4', 'D5', 'G5', 'A5', 'B5', 'A5', 'G5', 'E5', 'D5', 'E5', 'G5']
+  jig.forEach((note, i) => harp(note, i * beat, { level: i % 3 ? 0.13 : 0.18, ring: 0.4 }))
+  for (let i = 0; i < 12; i += 3) {
+    drum(i * beat, { level: 0.4, hz: i % 6 ? 98 : 74 })
+    drum((i + 2) * beat, { level: 0.18, hz: 110 })
   }
-}
+  const end = 12 * beat
+  drum(end, { level: 0.45 })
+  if (amount < 0.5) return tune([['D5', end], ['G4', end + 0.12]], { level: 0.17, ring: 0.8 })
+  tune([['G3', end], ['D4', end], ['G4', end + 0.03], ['B4', end + 0.06], ['D5', end + 0.09], ['G5', end + 0.12]], { level: 0.13, ring: 1 })
+  if (amount < 0.7) return
+  for (const [note, at] of [['B5', 6], ['A5', 7], ['G5', 8], ['A5', 9], ['B5', 10], ['D6', 11]]) whistle(note, at * beat, { long: 0.09, level: 0.05 })
+  whistle('G6', end, { long: 0.6, level: 0.055 })
+  sheepSays({ kind: 'lamb', wait: end + 0.35, pan: -0.5, level: 0.24 })
+  sheepSays({ kind: 'ewe', wait: end + 0.6, pan: 0.5, level: 0.24 })
+})
 
-/** The sheepdog: two short barks. */
-export function woof() {
-  const c = ready()
-  if (!c) return
-  for (const at of [0, 0.17]) {
-    note(c, c.currentTime + at, { from: 420, to: 170, attack: 0.008, decay: 0.1, level: 0.24 })
-    whoosh(c, c.currentTime + at, { from: 1300, to: 500, seconds: 0.09, level: 0.16 })
-  }
-}
+// ---- the animals ----
 
-/** The wolf is coming. */
-export function howl() {
-  const c = ready()
-  if (!c) return
-  duck(2)
-  note(c, c.currentTime, { from: 240, to: 520, attack: 0.25, decay: 0.5, level: 0.2 })
-  note(c, c.currentTime + 0.6, { from: 520, to: 300, attack: 0.05, decay: 1, level: 0.2 })
-}
+/** A new sheep in your flock: a lamb calls, its mother answers, and a sparkle. */
+export const joined = sound(() => {
+  duck(1.8)
+  sheepSays({ kind: 'lamb', pan: -0.35, level: 0.36 })
+  sheepSays({ kind: 'ewe', pan: 0.35, wait: 0.6, level: 0.34 })
+  tune([['G5', 0.55], ['B5', 0.63], ['D6', 0.71], ['G6', 0.79]], { level: 0.13, ring: 0.9 })
+  bell(0.95, { level: 0.07, hz: 1175 })
+})
 
-// every button in the game: a pop as it's pressed (an option: the two-note
-// blip). Mark a button data-sound="none" to keep it quiet.
+/** A sheep says hello. See voices.js: `who` has its own voice, `kind`, `pan`, `level`. */
+export const baa = sound((sheep) => sheepSays(sheep))
+
+/** Your sheepdog: two barks, in its own voice (dogStore.js). */
+export const woof = sound((where) => {
+  const size = myDog().bark
+  dogSays({ size, ...where })
+  dogSays({ size, ...where, wait: (where?.wait ?? 0) + 0.27 })
+})
+
+/** Seeing off the wolf: a growl, then a big bark. */
+export const growl = sound((where) => {
+  duck(1.4)
+  dogSays({ size: myDog().bark, growl: true, ...where })
+})
+
+/** The shepherd whistles to the dog. `what`: comeby (come here), stay, or away (off you go). */
+export const callShep = sound((what) => shepherdWhistles(what))
+
+/** The wolf is coming: one howls, another answers far off. */
+export const howl = sound(() => {
+  duck(4)
+  wolfSays()
+  wolfSays({ tune: 1.17, wait: 1.6, level: 0.22, pan: -0.6 })
+})
+
+// every button in the game: a knock as it's pressed (an option: two strings).
+// Mark a button data-sound="none" to keep it quiet.
 let installed = false
 export function installButtonSounds() {
   if (installed || typeof document === 'undefined') return

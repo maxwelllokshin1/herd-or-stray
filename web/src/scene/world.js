@@ -159,6 +159,9 @@ function meadow(H, groundY) {
   return { canvas, period, speed: 1 }
 }
 
+/** The sky at each time of day for the farm by the sea (foldArt.js), `h` pixels down to its horizon. */
+export const skiesFor = (W, h) => SKIES.map((colours) => paint(W, h, (x, y) => ramp(colours, (y / h) ** 0.85)))
+
 // `custom` holds your own art for any layer (see scenery.js); the rest are
 // painted here.
 export function buildWorld(W, H, custom = {}) {

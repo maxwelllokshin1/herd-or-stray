@@ -1,21 +1,25 @@
 // The title screen's side card: your farm. Your rank and the way to the next
 // one, the day's job, your best daily, and the sheep you've collected.
-import { useState } from 'react'
+import { useCallback, useState } from 'react'
 import Puff from '../friends/Puff'
+import Kennel, { DogFace } from './Kennel'
 import MyFlock from './MyFlock'
 import { JobLine, RankBar } from './FarmProgress'
 import { myFlock } from './collection'
 import { bestDaily } from './best'
+import { useDog } from '../scene/dogStore'
 import Sticker from './Sticker'
 import './BestDaily.css'
 
 const dateOf = (day) => new Date(`${day}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
 
-/** `farm`: myFarm(). `onVisit`: put the panels away and look round the meadow. */
+/** `farm`: myFarm(). `onVisit`: go out and herd them (scene/VisitFarm.jsx). */
 export default function BestDaily({ farm, onVisit }) {
   const [best] = useState(bestDaily)
   const [flock] = useState(myFlock)
-  const [open, setOpen] = useState(false)
+  const [open, setOpen] = useState(null) // 'flock' or 'kennel'
+  const dog = useDog()
+  const close = useCallback(() => setOpen(null), [])
   const mine = flock.sheep.filter((s) => s.owned)
   return (
     <>
@@ -30,17 +34,22 @@ export default function BestDaily({ farm, onVisit }) {
           </span>
         </p>
         <div className="best-daily__buttons">
-          <button type="button" onClick={() => setOpen(true)}>
+          <button type="button" onClick={() => setOpen('flock')}>
             <Puff color={mine.at(-1)?.color ?? 'white'} action={mine.length ? 'walking' : 'idle'} className={mine.length ? '' : 'is-hidden'} />
             Flock {flock.count}/{flock.of}
           </button>
-          <button type="button" onClick={onVisit}>
+          <button type="button" aria-label={`${dog.name}: change how your sheepdog looks`} onClick={() => setOpen('kennel')}>
+            <DogFace />
+            {dog.name}
+          </button>
+          <button type="button" className="best-daily__visit" onClick={onVisit}>
             Visit farm
           </button>
         </div>
       </aside>
       {/* (outside the card: it's moved into place, which would trap the pop-up) */}
-      {open && <MyFlock flock={flock} onClose={() => setOpen(false)} />}
+      {open === 'flock' && <MyFlock flock={flock} onClose={close} />}
+      {open === 'kennel' && <Kennel level={farm.rank.level} onClose={close} />}
     </>
   )
 }

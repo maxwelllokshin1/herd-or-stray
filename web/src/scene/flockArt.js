@@ -23,8 +23,17 @@ export const FEET = 28 // rows from the top of a frame to below the hooves
 
 const files = import.meta.glob('../assets/sprites/{sheep,ram}/*/*.png', { eager: true, query: '?url', import: 'default' })
 
-/** { sheep: { 1: { idle: [frames], ... }, -1: {...} }, ram: {...} } */
-export async function loadFlockArt() {
+let cached = null
+/** { sheep: { 1: { idle: [frames], ... }, -1: {...} }, ram: {...} } (read once) */
+export function loadFlockArt() {
+  cached ??= readFlockArt().catch((err) => {
+    cached = null // try again next time
+    throw err
+  })
+  return cached
+}
+
+async function readFlockArt() {
   const art = {}
   for (const breed of BREEDS) {
     const right = {}

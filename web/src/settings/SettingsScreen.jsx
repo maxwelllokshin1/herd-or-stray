@@ -175,6 +175,32 @@ export default function SettingsScreen({ onBack, onFeedback, onPrivacy }) {
         </p>
         <DeleteData />
       </section>
+
+      <section className="daily-card settings__card">
+        <h2>Credits</h2>
+        <p className="daily-card__small">
+          The sheep are real! Their baas are by{' '}
+          <a className="privacy__inline-link" href="https://www.youtube.com/watch?v=zZ1PmndDZMM" target="_blank" rel="noreferrer">
+            Friendly Free Sounds
+          </a>
+          . The sheepdog&apos;s barks are by{' '}
+          <a className="privacy__inline-link" href="https://www.youtube.com/watch?v=YbkqGelPJHM" target="_blank" rel="noreferrer">
+            Sound Diary
+          </a>{' '}
+          and the growl by{' '}
+          <a className="privacy__inline-link" href="https://www.youtube.com/watch?v=gfGjNl7hAyc" target="_blank" rel="noreferrer">
+            Sound Effects Arround us!!
+          </a>
+          . The wolf&apos;s howl is by{' '}
+          <a className="privacy__inline-link" href="https://www.youtube.com/watch?v=1GAskjxb-hs" target="_blank" rel="noreferrer">
+            its Rajat Srivastava
+          </a>{' '}
+          (Creative Commons Attribution, shortened) and the shepherd&apos;s whistles are by{' '}
+          <a className="privacy__inline-link" href="https://www.youtube.com/watch?v=AxP_AFB-Tw4" target="_blank" rel="noreferrer">
+            BoostSound
+          </a>
+        </p>
+      </section>
     </main>
   )
 }

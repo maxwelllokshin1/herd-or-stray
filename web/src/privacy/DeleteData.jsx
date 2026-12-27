@@ -5,7 +5,7 @@ import { useState } from 'react'
 import './Privacy.css'
 
 // everything this browser keeps for the game
-const LOCAL_KEYS = ['playerId', 'playerName', 'unlimitedGame', 'unlimitedRound', 'herdSettings', 'dailyScores', 'unlimitedBest', 'myFlock', 'myStats', 'barnCode']
+const LOCAL_KEYS = ['playerId', 'playerName', 'unlimitedGame', 'unlimitedRound', 'herdSettings', 'dailyScores', 'unlimitedBest', 'myFlock', 'myStats', 'herdBest', 'myDog', 'barnCode']
 
 export default function DeleteData() {
   const [state, setState] = useState('idle') // idle | confirm | busy | done | failed

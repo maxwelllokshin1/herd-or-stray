@@ -303,7 +303,7 @@ export default function Pasture() {
     })
 
     const unwatchFarm = watchFarm((next) => {
-      const same = next.visiting === mine.visiting && next.sheep.join() === mine.sheep.join()
+      const same = next.sheep.join() === mine.sheep.join()
       mine = next
       if (world && !same) fillMeadow()
     })
@@ -311,11 +311,11 @@ export default function Pasture() {
     // a tap on the meadow itself (not on a panel or a button) pets whoever's there
     let nameTimer
     const onTap = (e) => {
-      if (daily || game.active || !world || e.button !== 0 || !(e.target instanceof Element) || !e.target.matches('html, body, #root, .screen--title')) return
+      if (daily || game.active || mine.visiting || !world || e.button !== 0 || !(e.target instanceof Element) || !e.target.matches('html, body, #root, .screen--title')) return
       const pet = farm.petAt(meadowSheep, mine.level, e.clientX / scale, e.clientY / scale)
       if (!pet) return
       if (pet.dog) sfx.woof()
-      else sfx.baa()
+      else sfx.baa({ who: pet.name === 'A stray sheep' ? undefined : pet.name, kind: / ram$/.test(pet.name) ? 'ram' : undefined, pan: ((pet.x * scale) / window.innerWidth - 0.5) * 1.4 })
       const tag = nameRef.current
       tag.textContent = pet.name
       tag.hidden = false
@@ -455,7 +455,7 @@ export default function Pasture() {
     }
 
     const update = () => {
-      if (!world) return
+      if (!world || mine.visiting) return // (visiting: the farm is in front of it)
       time++
       updateHerd()
       updateLine()
@@ -672,10 +672,11 @@ export default function Pasture() {
     }
 
     const draw = () => {
-      if (!world) return true
+      if (!world || mine.visiting) return true
       const { W, H, groundY } = world
       ctx.clearRect(0, 0, W, H)
       drawToned(world.skies, 0, 0)
+      if (!daily) farm.drawSky(ctx, mine.level) // (the rainbow: behind the sun and the clouds)
       if (sky < 6) drawSun(W, H)
       if (night > 0) drawNight(W, H)
 
@@ -687,7 +688,6 @@ export default function Pasture() {
         }
       }
 
-      if (!daily) farm.drawSky(ctx, mine.level)
       drawShaded('farMountains')
       for (const m of wisps) drawToned(m.sprite, Math.round(m.x), m.y)
       drawShaded('nearMountains')
@@ -733,13 +733,18 @@ export default function Pasture() {
       } else if (flockArt) {
         for (const item of farm.items(mine.level)) items.push({ y: item.y, draw: () => item.draw(ctx) })
         for (const s of meadowSheep) {
+          const x = Math.round(s.x)
           items.push({
-            y: s.line + 0.5, // in front of a fence on the same line
+            y: 0, // shadows lie under everyone
             draw: () => {
-              const x = Math.round(s.x)
               const shadow = Math.max(6, 18 - Math.round(s.y / 3))
               ctx.fillStyle = '#3f8a2a'
               ctx.fillRect(x + 16 - Math.floor(shadow / 2), s.line, shadow, 1)
+            },
+          })
+          items.push({
+            y: s.line + 0.5, // in front of a fence on the same line
+            draw: () => {
               // in the air: mid-stride; just landed: standing
               const mood = s.air ? 'walking' : s.landed ? 'idle' : s.mood
               const frame = frameOf(farm.artFor(flockArt, s), s.breed, s.dir, mood, s.air ? 0 : time)
@@ -751,7 +756,7 @@ export default function Pasture() {
       items.sort((a, b) => a.y - b.y).forEach((item) => item.draw())
       if (!daily) {
         for (const s of meadowSheep) farm.drawHeart(ctx, s, s.x + 16, s.line - FEET)
-        farm.drawHeart(ctx, farm.dog, farm.dog.x + 12, farm.dog.line - 16)
+        farm.drawHeart(ctx, farm.dog, farm.dog.x + 17, farm.dog.line - 25)
       }
 
       return true

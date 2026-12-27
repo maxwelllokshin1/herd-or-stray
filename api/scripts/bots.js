@@ -4,8 +4,8 @@
 //   docker compose exec api npm run bots -- ABCD      3 friends
 //   docker compose exec api npm run bots -- ABCD 5    up to 8
 //
-// They pick colours, answer both sides of every card, like answers and face the
-// wolf, and now and then one runs out of time. Ctrl-C (or leaving the room)
+// They pick colours, answer both sides of every card, like answers, face the
+// wolf (and send their dogs to guard whoever he's after), and now and then one runs out of time. Ctrl-C (or leaving the room)
 // sends them home. They only ever talk to this machine: their answers add to
 // the counts, which the real game doesn't need.
 import { readBank } from '../src/daily/content.js'
@@ -13,6 +13,17 @@ import { readBank } from '../src/daily/content.js'
 const API = `http://127.0.0.1:${process.env.PORT || 3001}/api/barn`
 const NAMES = ['Dolly', 'Shaun', 'Bo Peep', 'Woolma', 'Lambert', 'Baabara', 'Clover', 'Ramsey']
 const COLORS = ['pink', 'sky', 'mint', 'butter', 'lilac', 'peach', 'cocoa', 'berry']
+
+const DOGS = [
+  { name: 'Bran', coat: 'merle', ears: 'floppy', eyes: 'blue', neck: 'bandana', colour: 'blue' },
+  { name: 'Biscuit', coat: 'sable', ears: 'tipped', eyes: 'brown', neck: 'collar', colour: 'green' },
+  { name: 'Moss', coat: 'tricolour', ears: 'pricked', eyes: 'amber', neck: 'bandana', colour: 'purple' },
+  { name: 'Rua', coat: 'red', ears: 'floppy', eyes: 'amber', neck: 'collar', colour: 'orange' },
+  { name: 'Fia', coat: 'cream', ears: 'tipped', eyes: 'brown', neck: 'bandana', colour: 'pink' },
+  { name: 'Finn', coat: 'grey', ears: 'pricked', eyes: 'blue', neck: 'collar', colour: 'red' },
+  { name: 'Pepper', coat: 'heeler', ears: 'pricked', eyes: 'brown', neck: 'none' },
+  { name: 'Maeve', coat: 'redmerle', ears: 'tipped', eyes: 'blue', neck: 'bandana', colour: 'green' },
+]
 
 const code = String(process.argv[2] ?? '').toUpperCase()
 const count = Math.min(NAMES.length, Math.max(1, Number(process.argv[3]) || 3))
@@ -44,7 +55,7 @@ async function call(id, path, body) {
   return data
 }
 
-const bots = NAMES.slice(0, count).map((name, i) => ({ name, id: `party-bot-${i + 1}`, color: COLORS[i] }))
+const bots = NAMES.slice(0, count).map((name, i) => ({ name, id: `party-bot-${i + 1}`, color: COLORS[i], dog: DOGS[i] }))
 let home = false
 async function goHome(why) {
   if (home) return
@@ -83,8 +94,13 @@ async function likeSomething(bot, view) {
   if (others.length && Math.random() < 0.6) await quietly(call(bot.id, '/react', { key: pick(others).key, emoji: 'sheep' }))
 }
 
+async function sendDog(bot, view) {
+  await sleep(between(800, 6000))
+  if (Math.random() < 0.8) await quietly(call(bot.id, '/guard', { seat: pick(view.survival.seats) }))
+}
+
 async function play(bot, seats) {
-  let view = await call(bot.id, '/join', { name: bot.name })
+  let view = await call(bot.id, '/join', { name: bot.name, dog: bot.dog })
   view = await call(bot.id, '')
   seats.add(view.you)
   await quietly(call(bot.id, '/color', { color: bot.color }))
@@ -95,6 +111,7 @@ async function play(bot, seats) {
       moment = now
       if (view.phase === 'answer') answerSoon(bot, view, view.round.prompt, view.round.label)
       if (view.phase === 'survive' && view.survival.picked) answerSoon(bot, view, view.survival.prompt, 'stray')
+      if (view.phase === 'danger' && !view.survival.picked) sendDog(bot, view)
       if (view.phase === 'reveal') likeSomething(bot, view)
       if (bot === bots[0]) console.log(view.round ? `card ${view.round.card} of ${view.round.cards}, ${view.round.label}: ${view.phase}` : view.phase)
     }

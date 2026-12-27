@@ -50,7 +50,7 @@ export default function PrivacyNotice({ onClose, onFeedback }) {
           </li>
           <li>
             <strong>Friends mode (playing with friends in a room):</strong> the room's code, the nickname and sheep colour
-            you pick, your answers, likes and score in that room, and whether you were caught by the wolf. This is kept
+            you pick, your sheepdog's name and looks, your answers, likes and score in that room, and whether you were caught by the wolf. This is kept
             only while the room is open, so a game survives the server restarting. The room and everything in it are
             deleted when its players leave, or once nobody has used it for 3 hours. Your answers in a room are also checked like the
             daily's: a guess that doesn't count is kept so we can improve the answer lists, but without your player ID or
@@ -72,7 +72,7 @@ export default function PrivacyNotice({ onClose, onFeedback }) {
             your message, saved with your player ID so you can delete it and so one player can't flood the form.
           </li>
           <li>
-            <strong>Settings</strong> such as sound and timer length, your best scores, the sheep and badges you've collected, and the code of the
+            <strong>Settings</strong> such as sound and timer length, your best scores, the sheep and badges you've collected, your sheepdog's name and looks, and the code of the
             Friends room you're in (so a refresh puts you back), kept only on your device.
           </li>
         </ul>
@@ -104,7 +104,7 @@ export default function PrivacyNotice({ onClose, onFeedback }) {
         </p>
         <ul>
           <li>
-            <strong>The other players in your Friends room,</strong> who see your nickname, sheep colour, answers, likes
+            <strong>The other players in your Friends room,</strong> who see your nickname, sheep colour, sheepdog (its name and looks), answers, likes
             and score while you play together. In a survival round they also see what you type as you type it. Players in other rooms never see them.
           </li>
           <li>

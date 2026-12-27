@@ -1,8 +1,11 @@
 // The game's sound, all through one Web Audio context:
 //
 //   music tracks --> music --> duck --\
-//                                       +--> master --> speakers
+//                                       +--> master --> limiter --> speakers
 //   sound effects --> fx --------------/
+//        \--> room (a little echo) --/
+//
+// The limiter only steps in when a lot happens at once, so it never crackles.
 //
 // Each of the three is a volume knob (a GainNode) set from Settings: the
 // Master, Music and Sound effects sliders and the Sound switch. While you're
@@ -23,7 +26,7 @@ const GLIDE_S = 0.06 // how quickly a knob follows its slider
 const AC = typeof window !== 'undefined' ? window.AudioContext || window.webkitAudioContext : null
 
 let ctx = null
-let master, music, ducker, fx
+let master, music, ducker, fx, echo
 let inGame = false
 let stopWatching = null
 let away = false // the tab is hidden: everything is paused
@@ -38,7 +41,15 @@ export function audio() {
     ducker = ctx.createGain()
     music.connect(ducker).connect(master)
     fx.connect(master)
-    master.connect(ctx.destination)
+    const limiter = ctx.createDynamicsCompressor()
+    limiter.threshold.value = -4
+    limiter.knee.value = 3
+    limiter.ratio.value = 20
+    limiter.attack.value = 0.002
+    limiter.release.value = 0.12
+    const level = ctx.createGain()
+    level.gain.value = 0.78 // (browsers turn a compressor up by themselves: back down)
+    master.connect(limiter).connect(level).connect(ctx.destination)
     // start at the right levels, no glide
     const [m, mu, f] = levels()
     master.gain.value = m
@@ -57,6 +68,37 @@ export function audio() {
 export const musicBus = () => (audio(), music)
 /** Where sound effects plug in. */
 export const fxBus = () => (audio(), fx)
+
+const echoes = new Map()
+/** The echo of a place, `seconds` long: noise dying away, duller as it goes. */
+export function echoOf(c, seconds) {
+  const key = `${seconds} ${c.sampleRate}`
+  if (!echoes.has(key)) {
+    const n = Math.round(c.sampleRate * seconds)
+    const buf = c.createBuffer(2, n, c.sampleRate)
+    for (let ch = 0; ch < 2; ch++) {
+      const data = buf.getChannelData(ch)
+      let soft = 0
+      for (let i = Math.round(c.sampleRate * 0.012); i < n; i++) {
+        const t = i / n
+        soft += (Math.random() * 2 - 1 - soft) * (0.6 - 0.5 * t)
+        data[i] = soft * (1 - t) ** 3.2
+      }
+    }
+    echoes.set(key, buf)
+  }
+  return echoes.get(key)
+}
+
+/** Send some of a sound effect here for a little space round it. */
+export function room() {
+  if (!echo) {
+    echo = audio().createConvolver()
+    echo.buffer = echoOf(ctx, 1.1)
+    echo.connect(fx)
+  }
+  return echo
+}
 
 // the three knobs, from Settings: [master, music, fx]
 function levels() {

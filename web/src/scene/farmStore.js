@@ -1,5 +1,5 @@
 // What the title screen's meadow shows of yours (see farm.js):
-//   { sheep: [colours you've won], level: your rank (1-7), visiting: looking round it }
+//   { sheep: [colours you've won], level: your rank (1-7), visiting: out on it (VisitFarm.jsx), so the meadow rests }
 let farm = { sheep: [], level: 1, visiting: false }
 const listeners = new Set()
 

@@ -66,6 +66,14 @@
   font-size: 0.8rem;
 }
 
+.screen .best-daily__buttons .best-daily__visit {
+  grid-column: 1 / -1;
+}
+
+.best-daily__buttons canvas {
+  image-rendering: pixelated;
+}
+
 .best-daily__buttons .puff {
   width: 28px;
 }

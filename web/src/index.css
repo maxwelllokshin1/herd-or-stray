@@ -83,3 +83,10 @@ select {
   user-select: none;
   -webkit-user-select: none;
 }
+
+/* a sheepdog (components/DogPicture.jsx) */
+.dog-picture {
+  display: block;
+  flex: none;
+  image-rendering: pixelated;
+}

@@ -19,11 +19,14 @@
 //   board   the leaderboard
 //   survival  between cards, the wolf comes: the host's chance (10% down to
 //             2%) after each card but the last, and always at least once:
-//     danger    a few players are picked at random
+//     danger    a few players are picked at random. Everyone else can send
+//               their sheepdog to guard one of them (now, or while they answer)
 //     survive   they get a Stray question. An answer worth 90 or more and
 //               they're safe, and get nothing
 //     fate      the rest are dragged off by the wolf and lose 30% of their
 //               points (to the nearest 30). They're back for the next card.
+//               One with a dog guarding them is saved: they lose half that, and
+//               whoever sent the dog wins 30.
 //   end     awards, and "play again" with the same room
 //   closed  once a game has started, everyone but one left: the room ends
 //           ("not enough players"), and the code stops working a bit later
@@ -38,6 +41,7 @@
 // long polling: a request waits until something in the barn changes.
 import { GOLDEN, STEP, scoreRound, awardsFor } from './scoring.js'
 import { judge as judgePoints } from '../daily/scoring.js'
+import { cleanDog } from './dog.js'
 import { PACKS, PACK_IDS } from './packs.js'
 
 export const CODE_LETTERS = 'ABCDEFGHJKMNPQRSTUVWXYZ' // no O, I or L: they look like 0, 1 and each other
@@ -51,6 +55,8 @@ export const COLORS = ['white', 'cream', 'grey', 'charcoal', 'pink', 'sky', 'min
 export const REACTIONS = ['sheep'] // a like
 export const SURVIVE_AT = 90 // the Stray points that keeps you safe from the wolf
 export const WOLF_TAKES = 0.3 // of your points, if it gets you
+export const DOG_SAVES = 0.5 // of that, if a dog was guarding you
+export const GUARD_WINS = STEP // for whoever sent the dog
 // the chance (in %) the wolf comes after each round in the middle of a game,
 // the host's pick (and the wolf comes at least once whatever it is)
 export const WOLF_CHOICES = [10, 8, 6, 4, 2]
@@ -276,11 +282,15 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
         .map((p) => p.seat),
       answers: {},
       drafts: {},
+      guards: {}, // who sent their dog -> who it's guarding
       openedAt: null,
       result: null,
     }
     setPhase(barn, 'danger', TIMES.danger)
   }
+
+  // the players (still here) whose dogs are guarding `seat`
+  const guardsOf = (barn, seat) => seated(barn).map((p) => p.seat).filter((s) => barn.survival.guards?.[s] === seat)
 
   async function judgeSurvival(barn) {
     const sv = barn.survival
@@ -303,17 +313,25 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
       }
       const safe = points != null && points >= SURVIVE_AT
       // (in whole steps, so scores stay easy to add up)
-      const lost = safe || !p?.score ? 0 : Math.max(STEP, Math.round((p.score * WOLF_TAKES) / STEP) * STEP)
+      let lost = safe || !p?.score ? 0 : Math.max(STEP, Math.round((p.score * WOLF_TAKES) / STEP) * STEP)
+      const savedBy = safe ? [] : guardsOf(barn, seat)
+      if (savedBy.length) lost = Math.floor((lost * DOG_SAVES) / STEP) * STEP
       if (p) p.score -= lost
-      return { seat, answer: a?.name ?? null, points, safe, lost }
+      return { seat, answer: a?.name ?? null, points, safe, lost, savedBy }
     })
-    barn.taken = sv.result.filter((r) => !r.safe).map((r) => r.seat)
+    // (after everyone's losses, which go by the scores from before the wolf)
+    barn.rescues ??= {}
+    for (const seat of sv.result.flatMap((r) => r.savedBy)) {
+      barn.players.find((p) => p.seat === seat).score += GUARD_WINS
+      barn.rescues[seat] = (barn.rescues[seat] ?? 0) + 1
+    }
+    barn.taken = sv.result.filter((r) => !r.safe && !r.savedBy.length).map((r) => r.seat)
     setPhase(barn, 'fate', TIMES.fate)
   }
 
   function finish(barn) {
     const scores = Object.fromEntries(barn.players.map((p) => [p.seat, p.score]))
-    barn.awards = awardsFor(barn.results.filter(Boolean), scores)
+    barn.awards = awardsFor(barn.results.filter(Boolean), scores, barn.rescues)
     setPhase(barn, 'end', null)
   }
 
@@ -390,6 +408,8 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
             result: barn.phase === 'fate' ? sv.result : null,
             surviveAt: SURVIVE_AT,
             wolfTakes: WOLF_TAKES,
+            guards: Object.fromEntries(sv.seats.flatMap((s) => guardsOf(barn, s).map((g) => [g, s]))),
+            guardWins: GUARD_WINS,
           }
         : null
     return {
@@ -405,6 +425,7 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
         seat: p.seat,
         name: p.name,
         color: p.color,
+        dog: p.dog ?? cleanDog(),
         score: p.score,
         away: isAway(p),
         answered: (barn.phase === 'answer' && !!barn.answers[p.seat]) || (barn.phase === 'survive' && !!sv?.answers[p.seat]),
@@ -455,15 +476,17 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
 
   // ---- actions ----
 
-  function join(barn, playerId, rawName) {
+  function join(barn, playerId, rawName, rawDog) {
     const name = cleanNickname(rawName)
     if (!name) throw new BarnError(400, 'Pick a nickname first')
+    const dog = cleanDog(rawDog)
     const back = barn.players.find((p) => p.playerId === playerId)
     if (seated(barn).some((p) => p.playerId !== playerId && p.name.toLowerCase() === name.toLowerCase())) {
       throw new BarnError(409, `Someone here is already called ${name}. Try another nickname!`)
     }
     if (back && !back.left) {
       back.name = name
+      back.dog = dog
       back.seenAt = now()
       return back
     }
@@ -472,10 +495,10 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
     const color = back && !taken.has(back.color) ? back.color : (COLORS.find((c) => !taken.has(c)) ?? COLORS[0])
     if (back) {
       // left and came back: same seat, score kept
-      Object.assign(back, { left: false, name, color, seenAt: now() })
+      Object.assign(back, { left: false, name, color, dog, seenAt: now() })
       return back
     }
-    const p = { seat: seatId(), playerId, name, color, score: 0, joinedAt: now(), seenAt: now(), left: false }
+    const p = { seat: seatId(), playerId, name, color, dog, score: 0, joinedAt: now(), seenAt: now(), left: false }
     barn.players.push(p)
     return p
   }
@@ -500,7 +523,7 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
   }
 
   const api = {
-    create({ playerId, name }) {
+    create({ playerId, name, dog }) {
       const code = newCode()
       const barn = {
         code,
@@ -520,16 +543,16 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
         createdAt: now(),
         touchedAt: now(),
       }
-      const host = join(barn, playerId, name)
+      const host = join(barn, playerId, name, dog)
       barn.host = host.seat
       barns.set(code, barn)
       changed(barn)
       return view(barn, playerId)
     },
 
-    join({ code, playerId, name }) {
+    join({ code, playerId, name, dog }) {
       const barn = find(code)
-      join(barn, playerId, name)
+      join(barn, playerId, name, dog)
       checkHost(barn)
       changed(barn)
       return view(barn, playerId)
@@ -570,6 +593,14 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
       if (!COLORS.includes(color)) throw new BarnError(400, 'Pick one of the colours')
       if (seated(barn).some((x) => x !== p && x.color === color)) throw new BarnError(409, 'Someone already has that colour')
       p.color = color
+      changed(barn)
+      return view(barn, playerId)
+    },
+
+    /** Your dog has a new look (or name). */
+    dog({ code, playerId, dog }) {
+      const barn = find(code)
+      me(barn, playerId).dog = cleanDog(dog)
       changed(barn)
       return view(barn, playerId)
     },
@@ -632,6 +663,7 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
         barn.wolfAt = wolfQuestions.length >= wolfAt.length ? wolfAt : [sure, ...shuffled(wolfAt.filter((i) => i !== sure))].slice(0, wolfQuestions.length).sort((a, b) => a - b)
         barn.survival = null
         barn.taken = []
+        barn.rescues = {}
         barn.questions = questions
         barn.used = [...barn.used, ...picked.map((q) => q.promptId), ...wolfQuestions.map((q) => q.promptId)].slice(-200)
         barn.results = []
@@ -678,6 +710,21 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
         changed(barn)
       }
       return { ok: true }
+    },
+
+    /** Send your dog to guard `seat`, one of the players in danger (or change your mind). */
+    guard({ code, playerId, seat }) {
+      const barn = find(code)
+      const p = me(barn, playerId)
+      const sv = barn.survival
+      if (!['danger', 'survive'].includes(barn.phase) || !sv) throw new BarnError(409, 'The wolf has been and gone')
+      if (sv.seats.includes(p.seat)) throw new BarnError(409, "You're in danger yourself!")
+      if (!sv.seats.includes(seat)) throw new BarnError(400, "They're not in danger")
+      if ((sv.guards ??= {})[p.seat] !== seat) {
+        sv.guards[p.seat] = seat
+        changed(barn)
+      }
+      return view(barn, playerId)
     },
 
     /** The host skips the rest of the reveal, the leaderboard or the wolf's visit. */

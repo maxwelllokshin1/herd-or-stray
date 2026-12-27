@@ -1,23 +1,25 @@
 // Your farm, on the title screen's meadow: the sheep you've won (in their own
 // colours, wandering with a ram), and what each rank brings (daily/ranks.js):
-// Shep, a cottage, shamrocks, a high cross, a rainbow, a golden ram. The
+// your sheepdog, a cottage, shamrocks, a high cross, a rainbow, a golden ram. The
 // meadow's sheep themselves are moved and drawn by Pasture.jsx; this chooses
 // them and looks after the rest. Tap one to pet it.
 import { SHEEP_COLORS } from '../friends/puffs'
 import { tinted } from '../friends/art'
+import { dogArt, myDog } from './dogStore'
 import { farmArt, rainbow } from './farmArt'
+import { homeArt, smoke } from './homeArt'
 import { sprite } from './pixels'
 import { FEET, MOODS } from './flockArt'
 
-const DOG = { w: 24, h: 16, walk: 0.55 }
+const DOG = { w: 33, h: 25, walk: 0.55 }
 const HEART = sprite(['.kk.kk.', 'krrkrrk', 'krrrrrk', '.krrrk.', '..krk..', '...k...'], { k: '#2a1d3a', r: '#e84a2e' })
 const PET_STEPS = 50 // how long a petted one hops and the heart floats up
 const GOLD = '#ffcf3a'
 
 /** Which sheep wander the meadow: [{ breed, color, gold }], as many as fit. */
-export function residents({ sheep, level, visiting }, W, rand) {
+export function residents({ sheep, level }, W, rand) {
   if (!sheep.length && level < 7) return null // nobody's yet: the usual two
-  const room = Math.max(2, Math.min(visiting ? 12 : 7, Math.floor(W / (visiting ? 22 : 40))))
+  const room = Math.max(2, Math.min(7, Math.floor(W / 40)))
   const mine = [...sheep].sort(() => rand() - 0.5).slice(0, room - 1)
   return [...mine.map((color) => ({ breed: 'sheep', color })), { breed: 'ram', gold: level >= 7 }]
 }
@@ -30,6 +32,7 @@ export const petLift = (s) => (s.pet > 0 ? Math.round(Math.abs(Math.sin(((PET_ST
 
 export function createFarm({ rand }) {
   const art = farmArt()
+  const home = homeArt()
   const wool = new Map() // colour -> its recoloured frames, made the first time
   let arc = null
   let time = 0
@@ -64,7 +67,7 @@ export function createFarm({ rand }) {
       time++
       if (dog.pet > 0) dog.pet--
       if (--dog.timer <= 0) {
-        dog.mood = dog.mood === 'walk' ? (rand() < 0.6 ? 'sit' : 'stand') : 'walk'
+        dog.mood = dog.mood === 'walk' ? ['sit', 'sit', 'lie', 'stand'][Math.floor(rand() * 4)] : 'walk'
         dog.timer = Math.floor(dog.mood === 'walk' ? 120 + rand() * 260 : 90 + rand() * 260)
         if (dog.mood === 'walk' && rand() < 0.5) dog.dir *= -1
       }
@@ -89,34 +92,35 @@ export function createFarm({ rand }) {
       const { W, groundY } = place
       const out = []
       if (level >= 2) {
-        const pic = dog.mood === 'walk' ? art.dog.walk[Math.floor(time / 8) % 4] : dog.mood === 'sit' ? art.dog.sit : art.dog.stand
+        const looks = dogArt()
+        const wag = dog.pet > 0 ? looks[Math.floor(time / 6) % 2 ? 'wag' : 'stand'] : null
+        const pic = wag ?? (dog.mood === 'walk' ? looks.walk[Math.floor(time / 12) % 2] : looks[dog.mood])
+        out.push({
+          y: 0, // shadows lie under everyone
+          draw: (ctx) => {
+            ctx.fillStyle = '#3f8a2a'
+            ctx.fillRect(Math.round(dog.x) + 4, dog.line, DOG.w - 8, 1)
+          },
+        })
         out.push({
           y: dog.line,
           draw: (ctx) => {
             const img = pic[dog.dir]
             const x = Math.round(dog.x + (DOG.w - img.width) / 2)
-            ctx.fillStyle = '#3f8a2a'
-            ctx.fillRect(x + 2, dog.line, img.width - 4, 1)
             ctx.drawImage(img, x, dog.line - img.height - petLift(dog))
           },
         })
       }
       if (level >= 3) {
-        const x = W - art.cottage.width - Math.max(3, Math.round(W * 0.03))
+        const { day } = home.house
+        // (on a phone, half off the side, so it leaves room for the fence)
+        const x = W < 200 ? W - 46 : W - day.width - Math.max(3, Math.round(W * 0.03))
         const y = groundY + 3
         out.push({
-          y: groundY + 0.2,
+          y, // where its walls stand, so what's further back goes behind it
           draw: (ctx) => {
-            // turf smoke from the chimney
-            for (let i = 0; i < 4; i++) {
-              const t = ((time + i * 45) % 180) / 180
-              ctx.globalAlpha = 0.75 * (1 - t)
-              ctx.fillStyle = '#f0ecf6'
-              const size = 2 + Math.floor(t * 3)
-              ctx.fillRect(x + 35 + Math.round(Math.sin((time + i * 60) / 30) * 2 + t * 5), y - art.cottage.height - 3 - Math.round(t * 18), size, size)
-            }
-            ctx.globalAlpha = 1
-            ctx.drawImage(art.cottage, x, y - art.cottage.height)
+            smoke(ctx, x + home.smoke.x, y - day.height, time)
+            ctx.drawImage(day, x, y - day.height)
           },
         })
       }
@@ -136,7 +140,7 @@ export function createFarm({ rand }) {
     petAt(sheep, level, x, y) {
       const near = [
         ...sheep.map((s) => ({ s, line: s.line, cx: s.x + 16, half: 16, tall: FEET, name: nameOf(s) })),
-        ...(level >= 2 ? [{ s: dog, line: dog.line, cx: dog.x + DOG.w / 2, half: 13, tall: DOG.h, name: 'Shep', dog: true }] : []),
+        ...(level >= 2 ? [{ s: dog, line: dog.line, cx: dog.x + DOG.w / 2, half: 15, tall: DOG.h, name: myDog().name, dog: true }] : []),
       ]
         .filter((n) => Math.abs(x - n.cx) <= n.half && y <= n.line + 2 && y >= n.line - n.tall - 3)
         .sort((a, b) => b.line - a.line)[0]

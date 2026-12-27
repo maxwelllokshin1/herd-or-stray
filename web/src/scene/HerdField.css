@@ -1,0 +1,234 @@
+/* the farm you visit: over the title's meadow, under its sign */
+.herd-field {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: #64b6f8;
+}
+
+.herd-field canvas {
+  display: block;
+  touch-action: none; /* a finger moves the crook, not the page */
+  image-rendering: crisp-edges; /* older Firefox */
+  image-rendering: pixelated;
+  transition: filter 2.5s ease;
+}
+
+.herd-field .pasture__tint,
+.herd-field .pasture__land-glow,
+.herd-field span {
+  pointer-events: none;
+}
+
+/* (over the field: the sky, the sea and the cliffs change in the canvas) */
+.herd-field .pasture__tint,
+.herd-field .pasture__land-glow {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 34%, #000 39%);
+  mask-image: linear-gradient(to bottom, transparent 34%, #000 39%);
+}
+
+/* what just happened: "3 together!" */
+.herd-field__shout {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  font-size: clamp(1.2rem, 4vw, 1.7rem);
+  white-space: nowrap;
+  animation: herd-shout 1.4s steps(12) both;
+}
+
+@keyframes herd-shout {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -60%) scale(0.6);
+  }
+  14% {
+    opacity: 1;
+    transform: translate(-50%, -110%) scale(1.15);
+  }
+  26%,
+  75% {
+    opacity: 1;
+    transform: translate(-50%, -100%);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -150%);
+  }
+}
+
+/* the mouse is your crook, over the buttons too */
+:root.is-herding,
+:root.is-herding .screen button:not(.gear-button) {
+  cursor: var(--crook);
+}
+
+:root.is-herding {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* the sign: out of the way of the field, and only its buttons catch the mouse */
+.screen.visit {
+  pointer-events: none;
+  gap: 12px;
+  height: 100dvh;
+  min-height: 0;
+  padding: max(10px, env(safe-area-inset-top)) 10px max(14px, env(safe-area-inset-bottom));
+}
+
+.visit button {
+  pointer-events: auto;
+}
+
+.visit__bar {
+  width: min(520px, 100%);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px 12px 12px;
+  border: 4px solid #2a1d3a;
+  background: #fff6d8;
+  box-shadow: inset 0 -6px 0 #e8d9a8, 0 6px 0 #2a1d3a;
+}
+
+.visit__bar h1 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: normal;
+  white-space: nowrap;
+}
+
+.screen .visit__bar button {
+  padding: 4px 10px 8px;
+  font-size: 0.85rem;
+}
+
+/* one little sheep for each of them, in colour once it's home */
+.visit__flock {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  gap: clamp(1px, 0.6vw, 5px);
+}
+
+.visit__flock img {
+  flex: 0 1 22px; /* a big flock on a phone: smaller, but still one line */
+  min-width: 0;
+  height: 12px;
+  object-fit: contain;
+  image-rendering: pixelated;
+  filter: brightness(0) opacity(0.22);
+}
+
+.visit__flock img.is-in {
+  filter: drop-shadow(0 2px 0 #4cbc2c);
+  animation: visit-hop 0.4s steps(5);
+}
+
+@keyframes visit-hop {
+  40% {
+    transform: translateY(-9px);
+  }
+}
+
+.visit__hint {
+  max-width: 34em;
+  margin: auto 0 0;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+/* all home */
+.visit__end {
+  margin: auto 0 4vh;
+  width: min(330px, 100%);
+  box-sizing: border-box;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 12px 14px 18px;
+  border: 4px solid #2a1d3a;
+  background: #fff6d8;
+  box-shadow: inset 0 -6px 0 #e8d9a8, 0 6px 0 #2a1d3a;
+  text-align: center;
+  animation: visit-up 0.35s steps(6);
+}
+
+@keyframes visit-up {
+  from {
+    transform: translateY(60px);
+    opacity: 0;
+  }
+}
+
+.visit__end h2,
+.visit__end p {
+  margin: 0;
+  font-weight: normal;
+}
+
+.visit__end h2 {
+  font-size: 1.4rem;
+}
+
+.visit__end p {
+  font-family: var(--font-text);
+  font-size: 0.8rem;
+}
+
+.visit__shamrocks {
+  display: flex;
+  gap: 8px;
+}
+
+.visit__shamrocks .pixel-icon {
+  display: block;
+  width: 48px;
+  height: 48px;
+}
+
+.visit__shamrocks span:not(.is-won) {
+  filter: grayscale(1);
+  opacity: 0.35;
+}
+
+.visit__shamrocks .is-won {
+  animation: visit-pop 0.4s steps(6) calc(var(--n) * 0.22s) both;
+}
+
+@keyframes visit-pop {
+  from {
+    transform: scale(0);
+  }
+  60% {
+    transform: scale(1.35);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .herd-field canvas {
+    transition: none;
+  }
+
+  .herd-field__shout,
+  .visit__flock img.is-in,
+  .visit__end,
+  .visit__shamrocks .is-won {
+    animation: none;
+  }
+
+  .herd-field__shout {
+    transform: translate(-50%, -100%);
+  }
+}
+
+/* (nothing else over the field while you're out in it) */
+:root:has(.visit) .tutorial-button,
+.visit ~ .privacy-line,
+.visit ~ .version-tag {
+  display: none;
+}

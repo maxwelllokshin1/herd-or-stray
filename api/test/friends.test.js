@@ -1,5 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { cleanDog } from '../src/friends/dog.js'
 import { scoreRound, awardsFor } from '../src/friends/scoring.js'
 import { packOf, PACK_IDS } from '../src/friends/packs.js'
 import { CODE_RE, MAX_PLAYERS, TIMES, cleanNickname, createBarns } from '../src/friends/barn.js'
@@ -398,4 +399,64 @@ test('a room saved by the version before cards carries on after a restart', asyn
   v = barns.wait({ code: 'ABCD', playerId: 'host-0001' }).now
   assert.equal(v.phase, 'end')
   assert.equal(v.players[0].score, 65 + 120)
+})
+
+test('dogs: only looks the game can draw and a clean name get through', () => {
+  assert.deepEqual(cleanDog({ name: '  Bran <b>9 the very Bold', coat: 'merle', ears: 'floppy', eyes: 'x', neck: ['none'], colour: '__proto__', extra: 1 }), {
+    name: 'Bran b the v', coat: 'merle', ears: 'floppy', eyes: 'amber', neck: 'collar', colour: 'red',
+  })
+  for (const junk of [undefined, null, 5, 'dog', [], { name: {} }]) assert.equal(cleanDog(junk).name, 'Shep')
+})
+
+test("the wolf: a dog on guard halves what he takes and wins its owner 30, but only if it's needed", async () => {
+  const { barns, run, setCode } = setup({ prompts: [{ promptId: 'p3', text: 'Name a kitchen tool.' }, { promptId: 'wolfq', text: 'Name a snack.', wolf: true }] })
+  const ids = ['host-0001', 'friend-001', 'friend-002', 'friend-003', 'friend-004', 'friend-005']
+  const { code } = barns.create({ playerId: ids[0], name: 'Max', dog: { name: 'Bran', coat: 'merle' } })
+  setCode(code)
+  ids.slice(1).forEach((id, i) => barns.join({ code, playerId: id, name: `P${'abcde'[i]}` }))
+  const see = (id) => barns.wait({ code, playerId: id }).now
+  assert.deepEqual(see(ids[1]).players.map((p) => p.dog.name), ['Bran', 'Shep', 'Shep', 'Shep', 'Shep', 'Shep'])
+  assert.equal(barns.dog({ code, playerId: ids[1], dog: { name: 'Moss' } }).players[1].dog.name, 'Moss')
+  assert.throws(() => barns.guard({ code, playerId: ids[0], seat: see(ids[1]).you }), /been and gone/)
+  await barns.start({ code, playerId: ids[0] })
+  for (let r = 0; r < 8 && see(ids[0]).phase !== 'danger'; r++) {
+    await run(TIMES.slam(), ids)
+    for (const id of ids) await barns.answer({ code, playerId: id, text: 'butter' })
+    await run(TIMES.allIn + 250, ids)
+    await run(TIMES.reveal(1) + 250, ids)
+    if (see(ids[0]).phase === 'board') await run(TIMES.board, ids)
+  }
+  let v = see(ids[0])
+  assert.equal(v.phase, 'danger')
+  const seats = v.survival.seats
+  const [rare, caught] = seats.map((s) => ids.find((id) => see(id).you === s))
+  const safe = ids.filter((id) => !seats.includes(see(id).you))
+  const [a, b, c] = safe.map((id) => see(id).you)
+  assert.throws(() => barns.guard({ code, playerId: rare, seat: seats[1] }), /danger yourself/)
+  assert.throws(() => barns.guard({ code, playerId: safe[0], seat: b }), /not in danger/)
+  barns.guard({ code, playerId: safe[0], seat: seats[0] })
+  barns.guard({ code, playerId: safe[2], seat: seats[0] })
+  await run(TIMES.danger, ids)
+  barns.guard({ code, playerId: safe[0], seat: seats[1] }) // changed their mind
+  barns.guard({ code, playerId: safe[1], seat: seats[1] })
+  v = see(caught)
+  assert.deepEqual(v.survival.guards, { [a]: seats[1], [b]: seats[1], [c]: seats[0] })
+  const before = Object.fromEntries(v.players.map((p) => [p.seat, p.score]))
+  await barns.answer({ code, playerId: rare, text: 'kiwi' })
+  await barns.answer({ code, playerId: caught, text: 'butter' })
+  await run(TIMES.allIn + 250, ids)
+  v = see(caught)
+  assert.equal(v.phase, 'fate')
+  const [r1, r2] = v.survival.result
+  assert.deepEqual([r1.safe, r1.lost, r1.savedBy], [true, 0, []])
+  const full = Math.max(30, Math.round((before[seats[1]] * 0.3) / 30) * 30)
+  assert.deepEqual([r2.safe, r2.lost, r2.savedBy.sort()], [false, Math.floor(full / 2 / 30) * 30, [a, b].sort()])
+  assert.deepEqual(v.taken, []) // saved: not dragged off
+  const won = Object.fromEntries(v.players.map((p) => [p.seat, p.score - before[p.seat]]))
+  assert.deepEqual([won[a], won[b], won[c], won[seats[1]]], [30, 30, 0, -r2.lost])
+  assert.throws(() => barns.guard({ code, playerId: safe[2], seat: seats[1] }), /been and gone/)
+})
+
+test('Top Dog: the most friends saved', () => {
+  assert.deepEqual(awardsFor([], { a: 1, b: 2 }, { a: 2, b: 1 }).map((x) => [x.id, x.seats, x.about]), [['dog', ['a'], 'Saved 2 friends from the wolf']])
 })

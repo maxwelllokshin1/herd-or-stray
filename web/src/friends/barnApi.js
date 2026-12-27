@@ -2,6 +2,7 @@
 // the daily, so a refresh (or closing the tab and coming back) puts you back
 // in your seat. The barn you're in is remembered here for that.
 import { playerId } from '../daily/api'
+import { myDog } from '../scene/dogStore'
 
 const KEY = 'barnCode'
 export const CODE_LETTERS = 'ABCDEFGHJKMNPQRSTUVWXYZ' // no O, I or L
@@ -33,12 +34,16 @@ async function call(path, body, signal) {
 }
 
 export const barnApi = {
-  create: (name) => call('', { name }),
+  create: (name) => call('', { name, dog: myDog() }),
   /** The barn, once it has changed from `version` (waits up to 20s). */
   get: (code, version, signal) => call(`/${code}${version == null ? '' : `?v=${version}`}`, undefined, signal),
-  join: (code, name) => call(`/${code}/join`, { name }),
+  join: (code, name) => call(`/${code}/join`, { name, dog: myDog() }),
   leave: (code) => call(`/${code}/leave`, {}),
   color: (code, color) => call(`/${code}/color`, { color }),
+  /** Your dog as it is now, for everyone else's phone. */
+  dog: (code) => call(`/${code}/dog`, { dog: myDog() }),
+  /** Send your dog to guard a player the wolf is after. */
+  guard: (code, seat) => call(`/${code}/guard`, { seat }),
   options: (code, options) => call(`/${code}/options`, options),
   start: (code) => call(`/${code}/start`, {}),
   answer: (code, text) => call(`/${code}/answer`, { text }),

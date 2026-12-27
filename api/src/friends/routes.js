@@ -146,7 +146,7 @@ const handle = (fn) => async (req, res) => {
 
 export const barnRoutes = Router()
 
-barnRoutes.post('/', handle(({ playerId, name }) => barns.create({ playerId, name })))
+barnRoutes.post('/', handle(({ playerId, name, dog }) => barns.create({ playerId, name, dog })))
 
 // long poll: ?v=<the version you have>. Answers straight away if the barn has
 // changed since, otherwise as soon as it does (or after a while anyway).
@@ -176,6 +176,6 @@ barnRoutes.get('/:code', async (req, res) => {
   }
 })
 
-for (const action of ['join', 'leave', 'color', 'options', 'start', 'answer', 'typing', 'next', 'react', 'again']) {
+for (const action of ['join', 'leave', 'color', 'dog', 'options', 'start', 'answer', 'typing', 'guard', 'next', 'react', 'again']) {
   barnRoutes.post(`/:code/${action}`, handle((a) => barns[action](a)))
 }

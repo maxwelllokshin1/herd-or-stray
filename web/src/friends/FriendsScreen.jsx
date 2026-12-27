@@ -11,16 +11,19 @@
 //                  double points
 //   the wolf       between cards (by chance, and at least once a game): a few
 //                  players get a Stray question; a common answer and the wolf
-//                  drags them off
+//                  drags them off. The others can each send their sheepdog to
+//                  guard one: it halves what the wolf takes, and wins them 30
 //   the end        awards, then the standings from last place up to the
 //                  winner, one at a time; and play again with the same room
 import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import * as sfx from '../audio/sfx'
+import DogPicture from '../components/DogPicture'
 import { Deck, FlipCard } from '../daily/Cards'
+import Kennel from '../daily/Kennel'
 import { LabelBadge, Question, SideBanner } from '../daily/QuestionCard'
 import { NewSheep } from '../daily/MyFlock'
 import ScoreMeter from '../daily/ScoreMeter'
-import { collect } from '../daily/collection'
+import { collect, myFarm } from '../daily/collection'
 import { FLIP_MS, celebrate } from '../daily/moves'
 import { MAX_POINTS, flipName } from '../daily/titles'
 import Sticker from '../daily/Sticker'
@@ -107,6 +110,7 @@ function useSecondsLeft(barn) {
 }
 
 const nameOf = (barn, seat) => (seat === barn.you ? 'You' : (barn.players.find((p) => p.seat === seat)?.name ?? 'Someone'))
+const dogOf = (barn, seat) => barn.players.find((p) => p.seat === seat)?.dog
 const colorOf = (barn, seat) => barn.players.find((p) => p.seat === seat)?.color ?? 'white'
 // your sheep and a friend's, for the rule sticker
 const pairOf = (barn) => [colorOf(barn, barn.you), barn.players.find((p) => p.seat !== barn.you)?.color ?? 'cream']
@@ -361,11 +365,17 @@ function Customize({ barn, act, onClose }) {
   const host = barn.players.find((p) => p.seat === barn.host)
   const taken = new Set(barn.players.filter((p) => p.seat !== barn.you).map((p) => p.color))
   const { cards, timeSeconds, wolfChance = 10 } = barn.options
+  const [kennel, setKennel] = useState(false)
+  const leaveKennel = useCallback(() => {
+    setKennel(false)
+    act(() => barnApi.dog(barn.code)) // so everyone sees it
+  }, [act, barn.code])
   useEffect(() => {
+    if (kennel) return // (Escape is the kennel's while it's open)
     const onKey = (e) => e.key === 'Escape' && onClose()
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [onClose])
+  }, [onClose, kennel])
   return (
     <div className="barn-modal" onClick={onClose}>
       <section className="daily-card barn-modal__card" role="dialog" aria-modal="true" aria-label="Customize" onClick={(e) => e.stopPropagation()}>
@@ -398,6 +408,21 @@ function Customize({ barn, act, onClose }) {
             ))}
           </div>
         </fieldset>
+        <fieldset className="choice">
+          <legend>Your sheepdog</legend>
+          <div className="barn-preview barn-preview--dog">
+            <span className="barn-preview__pen">
+              <DogPicture look={me?.dog} pose="wag" />
+            </span>
+            <span className="barn-preview__name">
+              <strong>{me?.dog?.name}</strong>
+              <button type="button" onClick={() => setKennel(true)}>
+                Change
+              </button>
+            </span>
+          </div>
+        </fieldset>
+        {kennel && <Kennel level={myFarm().rank.level} onClose={leaveKennel} />}
         {isHost ? (
           <>
             <div className="barn-pickers">
@@ -460,6 +485,7 @@ function Lobby({ barn, act }) {
         {barn.players.map((p) => (
           <li key={p.seat} className={p.away ? 'is-away' : ''}>
             <Puff color={p.color} />
+            <DogPicture look={p.dog} scale={1} title={`${p.name}'s dog, ${p.dog.name}`} />
             <span className="barn-players__name">{p.name}</span>
             {p.seat === barn.host && <span className="barn-tag">host</span>}
             {p.seat === barn.you && <span className="barn-tag barn-tag--you">you</span>}
@@ -562,7 +588,63 @@ const nameList = (barn, seats) => {
   return names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : (names[0] ?? '')
 }
 
-function Danger({ barn }) {
+/**
+ * The wolf's about and you're safe: send your dog to guard one of the players
+ * in danger. Tap another to change your mind.
+ */
+function SendDog({ barn, act }) {
+  const sv = barn.survival
+  const dog = dogOf(barn, barn.you)
+  const [asked, setAsked] = useState(null) // (straight away, before the server answers)
+  const sent = asked ?? sv.guards?.[barn.you]
+  const send = (seat) => {
+    if (seat === sent) return
+    setAsked(seat)
+    sfx.callShep('away')
+    sfx.woof({ wait: 0.75 })
+    act(() => barnApi.guard(barn.code, seat).finally(() => setAsked(null)))
+  }
+  return (
+    <div className="send-dog">
+      <p className="send-dog__title">
+        <DogPicture look={dog} pose={sent ? 'run' : 'wag'} />
+        <span>
+          <strong>{sent ? `${dog.name} is guarding ${nameOf(barn, sent)}!` : `Send ${dog.name} to guard someone!`}</strong>
+          <small>If the wolf gets them, they lose half as much and you win {sv.guardWins}.</small>
+        </span>
+      </p>
+      <div className="send-dog__who">
+        {sv.seats.map((s) => (
+          <button key={s} type="button" data-sound="none" aria-pressed={s === sent} onClick={() => send(s)}>
+            <Puff color={colorOf(barn, s)} />
+            {nameOf(barn, s)}
+          </button>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+/** The dogs guarding a player in danger, if any. */
+function Guards({ barn, seat }) {
+  const guards = Object.keys(barn.survival.guards ?? {}).filter((g) => barn.survival.guards[g] === seat)
+  return guards.map((g) => <DogPicture key={g} look={dogOf(barn, g)} scale={1} title={`${dogOf(barn, g)?.name}, on guard`} />)
+}
+
+/** For a player in danger: whose dogs have come. */
+function GuardedBy({ barn }) {
+  const guards = Object.keys(barn.survival.guards ?? {}).filter((g) => barn.survival.guards[g] === barn.you)
+  if (!guards.length) return null
+  const names = guards.map((g) => dogOf(barn, g)?.name)
+  return (
+    <span className="guarded-by">
+      <DogPicture look={dogOf(barn, guards[0])} scale={1} />
+      {names.length > 2 ? `${names.length} dogs are` : `${names.join(' and ')} ${names.length > 1 ? 'are' : 'is'}`} guarding you!
+    </span>
+  )
+}
+
+function Danger({ barn, act }) {
   const sv = barn.survival
   useSound(sfx.howl)
   return (
@@ -575,6 +657,7 @@ function Danger({ barn }) {
           <li key={s} className={s === barn.you ? 'is-you' : ''}>
             <Puff color={colorOf(barn, s)} />
             {nameOf(barn, s)}
+            <Guards barn={barn} seat={s} />
           </li>
         ))}
       </ul>
@@ -582,6 +665,7 @@ function Danger({ barn }) {
         {sv.picked ? 'You’re in danger! ' : `${nameList(barn, sv.seats)} ${sv.seats.length > 1 ? 'are' : 'is'} in danger. `}
         {sv.picked ? 'Say' : 'They must say'} something worth {sv.surviveAt} or lose {Math.round(sv.wolfTakes * 100)}% of {sv.picked ? 'your' : 'their'} points.
       </p>
+      {sv.picked ? <GuardedBy barn={barn} /> : <SendDog barn={barn} act={act} />}
     </section>
   )
 }
@@ -608,7 +692,7 @@ function useLiveTyping(code) {
   )
 }
 
-function Survive({ barn }) {
+function Survive({ barn, act }) {
   const sv = barn.survival
   const [asking] = useState(() => sv.picked && !sv.yours)
   const [done, setDone] = useState(false)
@@ -624,9 +708,12 @@ function Survive({ barn }) {
         onText={onText}
         onLocked={() => setDone(true)}
         meta={
-          <p className="daily-card__meta barn-danger__meta">
-            <Sticker name="wolf" /> Say something rare! <LabelBadge label="stray" />
-          </p>
+          <>
+            <p className="daily-card__meta barn-danger__meta">
+              <Sticker name="wolf" /> Say something rare! <LabelBadge label="stray" />
+            </p>
+            <GuardedBy barn={barn} />
+          </>
         }
       />
     )
@@ -640,7 +727,7 @@ function Survive({ barn }) {
       {sv.picked ? (
         <p className="barn-locked">{sv.yours ? <>Locked in: <strong>{sv.yours}</strong></> : "Time's up!"}</p>
       ) : (
-        <p className="barn-locked">You&apos;re safe. Watch!</p>
+        <SendDog barn={barn} act={act} />
       )}
       {/* what each of them is typing, live */}
       <ul className="barn-live">
@@ -651,6 +738,7 @@ function Survive({ barn }) {
             <li key={s} className={said ? 'is-in' : ''}>
               <Puff color={colorOf(barn, s)} />
               <span className="barn-live__who">{nameOf(barn, s)}</span>
+              <Guards barn={barn} seat={s} />
               <span className={`barn-live__text${said ? '' : ' is-typing'}`}>
                 {said ? <>✓ {said}</> : draft || '...'}
               </span>
@@ -665,7 +753,10 @@ function Survive({ barn }) {
 function Fate({ barn, act }) {
   const sv = barn.survival
   const mine = sv.result?.find((r) => r.seat === barn.you)
-  useSound(mine && (mine.safe ? () => sfx.landed(MAX_POINTS) : sfx.timeUp), 500)
+  const saved = (sv.result ?? []).filter((r) => r.savedBy?.length)
+  const myDogSaved = saved.find((r) => r.savedBy.includes(barn.you))
+  useSound(mine && (mine.safe ? () => sfx.landed(MAX_POINTS) : saved.includes(mine) ? () => sfx.growl() : sfx.timeUp), 500)
+  useSound(myDogSaved && (() => sfx.growl()), 900)
   return (
     <section className="daily-card daily-card--compact daily-card--enter barn-danger">
       <p className="daily-card__meta barn-danger__meta">
@@ -674,16 +765,25 @@ function Fate({ barn, act }) {
       <h2 className="daily-card__prompt">{sv.prompt}</h2>
       <ul className="barn-fate">
         {(sv.result ?? []).map((r, i) => (
-          <li key={r.seat} className={`barn-pop ${r.safe ? 'is-safe' : 'is-taken'}`} style={pop(i)}>
+          <li key={r.seat} className={`barn-pop ${r.safe ? 'is-safe' : r.savedBy?.length ? 'is-saved' : 'is-taken'}`} style={pop(i)}>
             <Puff color={colorOf(barn, r.seat)} />
             <span className="barn-fate__who">
               <strong>{nameOf(barn, r.seat)}</strong>
               <small>{r.answer ? `${r.answer} · worth ${r.points}` : 'No answer'}</small>
             </span>
-            <span className="barn-fate__end">{r.safe ? 'Safe!' : `Taken! −${r.lost}`}</span>
+            {r.savedBy?.length > 0 && <DogPicture look={dogOf(barn, r.savedBy[0])} pose="wag" scale={1} />}
+            <span className="barn-fate__end">
+              {r.safe ? 'Safe!' : r.savedBy?.length ? `Saved by ${r.savedBy.length > 1 ? `${r.savedBy.length} dogs` : (dogOf(barn, r.savedBy[0])?.name ?? 'a dog')}!${r.lost ? ` −${r.lost}` : ''}` : `Taken! −${r.lost}`}
+            </span>
           </li>
         ))}
       </ul>
+      {myDogSaved && (
+        <p className="barn-gooddog barn-pop" style={pop(sv.result.length)}>
+          <DogPicture look={dogOf(barn, barn.you)} pose="wag" />
+          Good dog, {dogOf(barn, barn.you)?.name}! +{sv.guardWins}
+        </p>
+      )}
       <NextBar barn={barn} act={act} label="Next card" />
     </section>
   )
@@ -818,7 +918,7 @@ function Board({ barn, act }) {
   )
 }
 
-const AWARD_STICKER = { shepherd: 'crown', wolf: 'wolf', twins: 'sheep', flip: 'crown' }
+const AWARD_STICKER = { shepherd: 'crown', wolf: 'wolf', twins: 'sheep', flip: 'crown' } // (Top Dog shows the dog itself)
 
 // the end comes in one at a time: the awards, then the standings from last
 // place up, then the winner
@@ -851,7 +951,7 @@ function End({ barn, act, onLeave }) {
         <ul className="barn-awards">
           {awards.map((a, i) => (
             <li key={a.id} className="barn-pop" style={pop(i)}>
-              <Sticker name={AWARD_STICKER[a.id]} />
+              {a.id === 'dog' ? <DogPicture look={dogOf(barn, a.seats[0])} scale={1.5} /> : <Sticker name={AWARD_STICKER[a.id]} />}
               <span>
                 <strong>{a.name}</strong>
                 <span className="barn-awards__who">{a.seats.map((s) => nameOf(barn, s)).join(' & ')}</span>
@@ -865,14 +965,15 @@ function End({ barn, act, onLeave }) {
         {ranked.map((p, i) => (
           <li key={p.seat} className={`barn-pop${p.seat === barn.you ? ' is-you' : ''}`} style={pop(awards.length + ranked.length - 1 - i)}>
             <span className="barn-standings__rank">{1 + ranked.filter((x) => x.score > p.score).length}</span>
-            <Puff color={p.color} /> {p.seat === barn.you ? 'You' : p.name} <strong>{p.score}</strong>
+            <Puff color={p.color} />
+            <DogPicture look={p.dog} scale={1} /> {p.seat === barn.you ? 'You' : p.name} <strong>{p.score}</strong>
           </li>
         ))}
       </ol>
       {winners.length > 0 && (
         <p className="barn-winner barn-pop barn-pop--big" style={pop(last)}>
           <Sticker name="crown" />
-          {winners.length > 1 ? `${nameList(barn, winners.map((p) => p.seat))} tie!` : youWon ? 'You win!' : `${winners[0].name} wins!`} <small>{top} points</small>
+          {winners.length > 2 ? `A ${winners.length}-way tie!` : winners.length > 1 ? `${nameList(barn, winners.map((p) => p.seat))} tie!` : youWon ? 'You win!' : `${winners[0].name} wins!`} <small>{top} points</small>
         </p>
       )}
       <NewSheep result={won} />
@@ -969,15 +1070,18 @@ export default function FriendsScreen({ mode, name, initialCode, onBack }) {
     if (error?.gone || ended) rememberBarn(null)
   }, [error, ended])
 
-  const act = async (fn) => {
-    try {
-      setNotice('')
-      const v = await fn()
-      accept(v)
-    } catch (err) {
-      setNotice(err.message)
-    }
-  }
+  const act = useCallback(
+    async (fn) => {
+      try {
+        setNotice('')
+        const v = await fn()
+        accept(v)
+      } catch (err) {
+        setNotice(err.message)
+      }
+    },
+    [accept],
+  )
 
   const leave = async () => {
     if (code) await barnApi.leave(code).catch(() => {})
@@ -1010,8 +1114,8 @@ export default function FriendsScreen({ mode, name, initialCode, onBack }) {
   else if (barn.phase === 'lobby') body = <Lobby barn={barn} act={act} />
   else if (barn.phase === 'slam') body = <Slam barn={barn} />
   else if (barn.phase === 'answer') body = <Answering key={`${barn.game}-${barn.round.number}`} barn={barn} />
-  else if (barn.phase === 'danger') body = <Danger barn={barn} />
-  else if (barn.phase === 'survive') body = <Survive key={`wolf-${barn.game}-${barn.round.number}`} barn={barn} />
+  else if (barn.phase === 'danger') body = <Danger barn={barn} act={act} />
+  else if (barn.phase === 'survive') body = <Survive key={`wolf-${barn.game}-${barn.round.number}`} barn={barn} act={act} />
   else if (barn.phase === 'fate') body = <Fate barn={barn} act={act} />
   else if (barn.phase === 'reveal') body = <Reveal key={`${barn.game}-${barn.round.number}`} barn={barn} act={act} />
   else if (barn.phase === 'board') body = <Board key={`${barn.game}-${barn.round.number}`} barn={barn} act={act} />
