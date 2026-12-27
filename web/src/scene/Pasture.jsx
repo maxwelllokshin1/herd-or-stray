@@ -4,6 +4,9 @@ import { loadBirdFrames } from './bird'
 import { createDailyHerd } from './dailyHerd'
 import { createEndlessWalk } from './endlessWalk'
 import { biomeAt, recolored } from './biomes'
+import { createFarm, petLift, residents } from './farm'
+import { watchFarm } from './farmStore'
+import * as sfx from '../audio/sfx'
 import { lightFor } from './daylight'
 import { watchPastureGame } from './gameStore'
 import { seeded } from './pixels'
@@ -36,12 +39,14 @@ const LINE_TAKE_OFF = (LINE_HOP_SPEED * LINE_HOP_STEPS) / 2
  * The animated Irish countryside behind the menus. The view stands still;
  * sheep wander the hills and the meadow (jumping the fence when they walk into
  * it), a line of sheep hops a fence on the far hill, clouds and low mist drift,
- * birds fly past and the plants sway. Purely decorative: it never takes input.
+ * birds fly past and the plants sway. On the title screen the meadow is your
+ * farm (farm.js), and its animals like being petted; otherwise it's only a view.
  */
 export default function Pasture() {
   const ref = useRef(null)
   const tintRef = useRef(null)
   const landRef = useRef(null)
+  const nameRef = useRef(null)
 
   useEffect(() => {
     const cnv = ref.current
@@ -58,6 +63,9 @@ export default function Pasture() {
     let time = 0
 
     let meadowSheep = []
+    const farm = createFarm({ rand })
+    let mine = { sheep: [], level: 1, visiting: false } // your farm (farmStore)
+    let scale = 2
     let fenceX = 0
     let plants = []
     let clouds = []
@@ -83,10 +91,31 @@ export default function Pasture() {
     let looks = new Map() // landscape -> its recoloured layers (made the first time it's needed)
     let stars = []
 
+    // the meadow's sheep: one on the fence line, the rest further forward (far
+    // enough apart that they read as near and far, not stacked)
+    const fillMeadow = () => {
+      const { W, H, groundY } = world
+      const who = residents(mine, W, rand) ?? [0, 1].map(() => ({ breed: rand() < 0.5 ? 'sheep' : 'ram' }))
+      meadowSheep = who.map((s, i) => ({
+        ...s,
+        x: i === 0 ? Math.round(W * 0.15) : ((i * 0.38 + between(0, 0.2)) % 1) * (W - 32),
+        line: Math.round(groundY + (i / (who.length - 1)) * (H - groundY) * 0.85),
+        hasFence: i === 0,
+        dir: rand() < 0.5 ? 1 : -1,
+        mood: 'idle',
+        timer: Math.floor(between(30, 200)),
+        air: false,
+        y: 0,
+        vy: 0,
+        landed: 0,
+        pet: 0,
+      }))
+    }
+
     // ---------- layout (runs again on resize) ----------
 
     const layout = () => {
-      const scale = Math.max(2, Math.round(window.innerHeight / ART_HEIGHT))
+      scale = Math.max(2, Math.round(window.innerHeight / ART_HEIGHT))
       const W = Math.ceil(window.innerWidth / scale)
       const H = Math.ceil(window.innerHeight / scale)
       cnv.width = W
@@ -100,22 +129,8 @@ export default function Pasture() {
 
       fenceX = Math.round(W * 0.62)
 
-      // meadow sheep: one on the fence line, one further forward (far enough
-      // apart that they read as near and far, not stacked)
-      const lines = [groundY, groundY + (H - groundY) * 0.85]
-      meadowSheep = lines.map((y, i) => ({
-        x: i === 0 ? Math.round(W * 0.15) : between(0, W - 32),
-        line: Math.round(y),
-        hasFence: i === 0,
-        dir: rand() < 0.5 ? 1 : -1,
-        breed: rand() < 0.5 ? 'sheep' : 'ram',
-        mood: 'idle',
-        timer: Math.floor(between(30, 200)),
-        air: false,
-        y: 0,
-        vy: 0,
-        landed: 0,
-      }))
+      fillMeadow()
+      farm.layout(world)
 
       // your flowers (assets/scenery/flowers) take the place of the gorse and heather
       const flowers = scenery.flowers.length ? scenery.flowers : null
@@ -274,7 +289,7 @@ export default function Pasture() {
       night = light ? light.night : 0
       skyTarget = game.active ? Math.min(6, game.phase ?? 0) : 2
       skyStep = Math.max(1 / 150, Math.abs(skyTarget - sky) / 150)
-      const next = game.active && game.mode === 'endless' ? (game.biome ?? 0) : 0
+      const next = game.active ? (game.biome ?? 0) : 0
       if (next !== biome) {
         biomeFrom = biome
         biome = next
@@ -286,6 +301,30 @@ export default function Pasture() {
       syncDaily()
       applyLight()
     })
+
+    const unwatchFarm = watchFarm((next) => {
+      const same = next.visiting === mine.visiting && next.sheep.join() === mine.sheep.join()
+      mine = next
+      if (world && !same) fillMeadow()
+    })
+
+    // a tap on the meadow itself (not on a panel or a button) pets whoever's there
+    let nameTimer
+    const onTap = (e) => {
+      if (daily || game.active || !world || e.button !== 0 || !(e.target instanceof Element) || !e.target.matches('html, body, #root, .screen--title')) return
+      const pet = farm.petAt(meadowSheep, mine.level, e.clientX / scale, e.clientY / scale)
+      if (!pet) return
+      if (pet.dog) sfx.woof()
+      else sfx.baa()
+      const tag = nameRef.current
+      tag.textContent = pet.name
+      tag.hidden = false
+      tag.style.left = `${Math.max(60, Math.min(window.innerWidth - 60, pet.x * scale))}px`
+      tag.style.top = `${(pet.y - 18) * scale}px`
+      clearTimeout(nameTimer)
+      nameTimer = setTimeout(() => (tag.hidden = true), 1300)
+    }
+    window.addEventListener('pointerdown', onTap)
 
     // ---------- scrolling (Unlimited's walk) ----------
 
@@ -314,6 +353,7 @@ export default function Pasture() {
           continue
         }
         if (s.landed > 0) s.landed--
+        if (s.pet > 0) s.pet--
 
         // idle -> walking or sniff, sniff -> eating, then back to idle
         if (--s.timer <= 0) {
@@ -420,7 +460,10 @@ export default function Pasture() {
       updateHerd()
       updateLine()
       if (daily) daily.update()
-      else if (flockArt) updateMeadowSheep()
+      else if (flockArt) {
+        updateMeadowSheep()
+        farm.update()
+      }
 
       for (const m of wisps) {
         m.x -= m.speed
@@ -644,6 +687,7 @@ export default function Pasture() {
         }
       }
 
+      if (!daily) farm.drawSky(ctx, mine.level)
       drawShaded('farMountains')
       for (const m of wisps) drawToned(m.sprite, Math.round(m.x), m.y)
       drawShaded('nearMountains')
@@ -687,6 +731,7 @@ export default function Pasture() {
       if (daily) {
         for (const item of daily.items()) items.push({ y: item.y, draw: () => item.draw(ctx) })
       } else if (flockArt) {
+        for (const item of farm.items(mine.level)) items.push({ y: item.y, draw: () => item.draw(ctx) })
         for (const s of meadowSheep) {
           items.push({
             y: s.line + 0.5, // in front of a fence on the same line
@@ -697,13 +742,17 @@ export default function Pasture() {
               ctx.fillRect(x + 16 - Math.floor(shadow / 2), s.line, shadow, 1)
               // in the air: mid-stride; just landed: standing
               const mood = s.air ? 'walking' : s.landed ? 'idle' : s.mood
-              const frame = frameOf(flockArt, s.breed, s.dir, mood, s.air ? 0 : time)
-              ctx.drawImage(frame, x, s.line - FEET - Math.round(s.y))
+              const frame = frameOf(farm.artFor(flockArt, s), s.breed, s.dir, mood, s.air ? 0 : time)
+              ctx.drawImage(frame, x, s.line - FEET - Math.round(s.y) - petLift(s))
             },
           })
         }
       }
       items.sort((a, b) => a.y - b.y).forEach((item) => item.draw())
+      if (!daily) {
+        for (const s of meadowSheep) farm.drawHeart(ctx, s, s.x + 16, s.line - FEET)
+        farm.drawHeart(ctx, farm.dog, farm.dog.x + 12, farm.dog.line - 16)
+      }
 
       return true
     }
@@ -713,6 +762,9 @@ export default function Pasture() {
     return () => {
       cancelled = true
       unwatch()
+      unwatchFarm()
+      window.removeEventListener('pointerdown', onTap)
+      clearTimeout(nameTimer)
       stop()
       clearTimeout(resizeTimer)
       window.removeEventListener('resize', onResize)
@@ -724,6 +776,7 @@ export default function Pasture() {
       <canvas ref={ref} />
       <div ref={tintRef} className="pasture__tint" />
       <div ref={landRef} className="pasture__land-glow" />
+      <span ref={nameRef} className="pasture__name" hidden />
     </div>
   )
 }

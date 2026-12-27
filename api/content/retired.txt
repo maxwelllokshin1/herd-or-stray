@@ -1,0 +1,629 @@
+# Questions that are no longer asked: the ones where almost anything could be an
+# answer ("something people do when they're bored") or that ask for an opinion.
+# The game only asks factual ones: you could look an answer up and get a clear
+# yes or no. Their answers stay in prompts.json. To bring one back, delete its
+# line and restart the API.
+toast                # Name something you put on toast.
+beach                # Name something you take to the beach.
+rainy                # Name something you do on a rainy day.
+lose                 # Name something you lose often.
+cold                 # Name something cold.
+superpower           # Name a superpower.
+headwear             # Name something you wear on your head.
+classroom            # Name something in a classroom.
+flies                # Name something that flies.
+bedtime              # Name something you do before bed.
+round                # Name something round.
+backpack             # Name something in a backpack.
+moviesnack           # Name a movie snack.
+yellow               # Name something that's yellow.
+birthdaygift         # Name a birthday gift.
+bathroom             # Name something in a bathroom.
+late                 # Name a reason you'd be late.
+park                 # Name something you see at a park.
+noise                # Name something that makes noise.
+space                # Name something in space.
+wheels               # Name something with wheels.
+plugin               # Name something you plug in.
+stripes              # Name something with stripes.
+sticky               # Name something sticky.
+melts                # Name something that melts.
+shell                # Name something that has a shell.
+ireland              # Name something you think of with Ireland.
+vacationforget       # Name something people forget to pack for a trip.
+teethnotanimal       # Name something with teeth that isn't an animal.
+keys                 # Name something that has keys.
+buttons              # Name something with lots of buttons.
+hardopen             # Name something that's hard to open.
+smell                # Name a smell people love.
+dreamjob             # Name a job kids dream of having.
+lie                  # Name something people lie about.
+cry                  # Name a reason someone might cry.
+undercouch           # Name something you find under a couch.
+junkdrawer           # Name something in a junk drawer.
+afraid               # Name something people are afraid of.
+cantsleep            # Name something people do when they can't sleep.
+notsweet             # Name a fruit that isn't sweet.
+tailnotanimal        # Name something with a tail that isn't an animal.
+catch                # Name something you can catch besides a ball.
+oceanbottom          # Name something you'd find at the bottom of the ocean.
+skynotbird           # Name something in the sky that isn't a bird.
+purple               # Name something that's purple.
+uniform              # Name a job where you wear a uniform.
+spoon                # Name a food you eat with a spoon.
+misspelled           # Name a word people often misspell.
+longword             # Name a really long word.
+longneck             # Name an animal with a long neck.
+colorfulbird         # Name a colorful bird.
+labequipment         # Name something in a science lab.
+forecast             # Name something a weather forecaster talks about.
+firefightergear      # Name something a firefighter uses.
+policegear           # Name something a police officer carries.
+hospitaltool         # Name something a nurse uses.
+musiccity            # Name a city famous for music.
+cityfood             # Name a city famous for a food.
+citysky              # Name a city with a famous skyline.
+mapthing             # Name something you'd find on a map.
+geographyword        # Name a word you'd learn in geography class.
+fortune              # Name something a fortune teller might use.
+hiccups              # Name a cure people try for hiccups.
+headache             # Name something that gives people a headache.
+bossy                # Name something a boss might say.
+police               # Name something a police officer says.
+teachersays          # Name something a teacher always says.
+replace              # Name something that people say needs replacing every few years.
+alien                # Name something you'd expect an alien to look like.
+dream                # Name something people dream about.
+rollercoaster        # Name something people do on a roller coaster.
+sportssnack          # Name a snack people eat while watching sports.
+saysorry             # Name something people apologize for.
+sigh                 # Name a reason someone might sigh.
+breakfastmenu        # Name something people put in a smoothie.
+pizzanight           # Name something people order with pizza.
+onvacation           # Name something people collect on vacation.
+saladbar             # Name something you'd find at a salad bar.
+parade               # Name something you'd see at a parade.
+redwhiteblue         # Name something that's red, white and blue.
+orangeblack          # Name something that's orange and black.
+blackwhitething      # Name something that's black and white that isn't an animal.
+shiny                # Name something that's sparkly.
+bumpy                # Name something that's bumpy.
+loud                 # Name a place that's really loud.
+crowded              # Name a place that's always crowded.
+dark                 # Name a place that's always dark.
+sunburnfix           # Name something you'd put on a sunburn.
+hotchocolate         # Name something people dip in coffee.
+wrapgift             # Name something you need to wrap a present.
+bigmeal              # Name something people eat on New Year's Eve.
+hotel                # Name something people complain about at a hotel.
+dinnerdate           # Name a food you shouldn't eat on a date.
+fightover            # Name something people fight over.
+leftover             # Name a food that's better as leftovers.
+grossjob             # Name a dirty job.
+woods                # Name something people do in the woods.
+whisperwhen          # Name a time when you should whisper.
+kitchenhurt          # Name something people hurt themselves on in the kitchen.
+fridgeold            # Name something that goes bad in the fridge.
+annoyingdriver       # Name something bad drivers do.
+firstbirthday        # Name something people bring to a baby's first birthday.
+smallspace           # Name something people do in an elevator.
+wakebaby             # Name something that wakes up a baby.
+bookworm             # Name a place people read.
+jogging              # Name something people listen to while running.
+everything           # Name something you'd buy for someone who has everything.
+brag                 # Name something people show off on social media.
+hikinggear           # Name something you'd bring on a hike.
+cityvsfarm           # Name something you'd find in the country but not in the city.
+subway               # Name something you'd see on a subway.
+waterpark            # Name something at a water park.
+vetvisit             # Name a reason a pet might go to the vet.
+blackfriday          # Name something people buy on Black Friday.
+theater              # Name something that happens at a play.
+pastimes             # Name a hobby older people enjoy.
+skilodge             # Name something you'd do at a ski lodge.
+magazine             # Name something people read in a magazine.
+worstgift            # Name a gift nobody wants.
+buyonline            # Name something people buy online.
+bagel                # Name something you put on a bagel.
+pickyeater           # Name a food picky eaters like.
+sleepawaycamp        # Name something you'd find at a sleepaway camp.
+sockdrawer           # Name something you'd find in a sock drawer besides socks.
+nightstand           # Name something you'd find on a nightstand.
+backseat             # Name something kids do in the back seat of a car.
+coffeenotcoffee      # Name something you'd order at a coffee shop besides coffee.
+firstcar             # Name something people put in their car to make it nicer.
+bakesale             # Name something you'd find at a bake sale.
+adultsleepover       # Name something you'd do at a sleepover with adults.
+vacationhome         # Name something you'd find in a beach house.
+lunchtreat           # Name something parents put in their kid's lunchbox as a treat.
+slang                # Name something people say when they're surprised.
+carnivalnotride      # Name something you'd find at a carnival besides rides.
+summerfood           # Name a food you'd eat in the summer.
+teacherdesk          # Name something you'd find in a teacher's desk.
+teaadd               # Name something you put in a cup of tea.
+dogbuy               # Name something you'd buy for a new dog.
+catbuy               # Name something you'd buy for a new cat.
+fishtank             # Name something you'd find in a fish tank.
+nursery              # Name something you'd find in a nursery.
+hotelbuffet          # Name a breakfast food you'd find at a hotel buffet.
+salonthing           # Name something you'd find in a hair salon.
+gymbag               # Name something you'd find in a gym bag.
+junkaisle            # Name something you'd find in a junk food aisle.
+doghome              # Name something a dog does when you come home.
+newyearseve          # Name something people do on New Year's Eve.
+valentine            # Name something people give on Valentine's Day.
+easter               # Name something you associate with Easter.
+fourthjuly           # Name something people do on the Fourth of July.
+mothersday           # Name something people do on Mother's Day.
+newhousebuy          # Name something people buy for a new house.
+rv                   # Name something you'd find in an RV.
+camera               # Name something you'd take a picture of.
+mailbox              # Name something you'd find in your mailbox.
+keyring              # Name something you'd find on a key ring besides keys.
+restaurantorder      # Name a drink you'd order at a restaurant.
+hairtool             # Name something people use to style their hair.
+leftoverbread        # Name something you'd do with leftover bread.
+vibrates             # Name something that vibrates.
+showersong           # Name something people sing in the shower.
+fruitexotic          # Name a tropical or unusual fruit.
+vegexotic            # Name a vegetable people don't eat very often.
+wrist                # Name something people wear on their wrist.
+roommates            # Name a reason roommates fight.
+animalsound2         # Name an animal that makes a funny noise.
+islandfood           # Name something you'd find on a deserted island.
+survival             # Name something you'd bring to a deserted island.
+kidsquestion         # Name a question kids ask all the time.
+dadjoke              # Name something dads are known for.
+grandpa              # Name something grandpas are known for.
+teenager             # Name something teenagers are known for.
+nightmarejob         # Name something people hate about their job.
+carsticker           # Name something people put on the back of their car.
+sleephabit           # Name something people do in their sleep.
+familyboardgame      # Name a board game families play together.
+minivan              # Name something you'd find in a minivan.
+morningrush          # Name a reason people get up early.
+hearthome            # Name something that makes a house a home.
+rainyweekend         # Name something people do on a rainy weekend.
+onhold               # Name something people do while on hold.
+meetingdistract      # Name something people do in a meeting instead of listening.
+trickortreat         # Name a candy you'd get trick-or-treating.
+treetopper           # Name something people put on top of a Christmas tree.
+underbed             # Name something you'd find under a bed.
+kitchenfail          # Name something that can go wrong at Thanksgiving.
+farmsound            # Name something you'd hear on a farm.
+phonecall            # Name a reason someone might call 911.
+ramp                 # Name something that has a ramp.
+partyfavor           # Name something in a goody bag.
+kindergarten         # Name something you'd find in a kindergarten classroom.
+hardtodo             # Name something that's hard to do with your eyes closed.
+drivingeat           # Name something people eat while driving.
+partyfood            # Name something people serve at a Super Bowl party.
+foodtruck            # Name a food you'd buy from a food truck.
+statefair            # Name something that gets fried at a fair.
+grandmahouse         # Name something you'd find at grandma's house.
+doctorvisit          # Name something a doctor checks at a checkup.
+roofcar              # Name something people tie to the roof of their car.
+spotsstripes         # Name something that has spots or stripes.
+sour                 # Name something that tastes sour.
+classroomrule        # Name a rule in most classrooms.
+morningtrouble       # Name something people do when they're running late.
+pizzaplace           # Name an occasion you'd order pizza for.
+plant                # Name something a plant needs to grow.
+fireplace            # Name something that's warm and cozy.
+morningsound         # Name something that wakes you up.
+babything            # Name something a baby needs.
+newhouse             # Name something you need when you move into a new house.
+mom                  # Name something moms always say.
+morningtv            # Name something people do while watching TV.
+handyman             # Name something you'd fix with duct tape.
+nervous              # Name something people do when they're nervous.
+firstdate            # Name something people do on a first date.
+redlight             # Name something people do while stopped at a red light.
+ageswell             # Name something that gets better with age.
+nightwake            # Name a reason you'd wake up in the middle of the night.
+complain             # Name something people complain about.
+procrastinate        # Name something people put off doing.
+resolution           # Name a common New Year's resolution.
+payfor               # Name something people hate paying for.
+roadtrip             # Name something you need for a road trip.
+lazy                 # Name something lazy people do.
+mistake              # Name something people forget to do before leaving home.
+texting              # Name something people do on their phone.
+hotday               # Name something people do to cool down on a hot day.
+snore                # Name something that keeps people awake at night.
+compliment           # Name a compliment people love to hear.
+grandma              # Name something grandmas are known for.
+alarmsnooze          # Name an excuse for being late to work.
+cleanup              # Name something people clean every week.
+bigpurchase          # Name something people save up to buy.
+talkabout            # Name something people talk about on a first date.
+pretend              # Name something kids pretend to be.
+rich                 # Name something you'd buy if you won the lottery.
+garagesale           # Name something you'd find at a yard sale.
+waitroom             # Name something you'd do in a waiting room.
+fear                 # Name something kids are scared of.
+gonedoes             # Name something people do when the power goes out.
+honeymoon            # Name a popular honeymoon destination.
+dreamvacation        # Name something people do on vacation.
+marriage             # Name something couples argue about.
+saying               # Name something you say when you stub your toe.
+nomoney              # Name something people do to save money.
+sunscreen            # Name something you'd find in a medicine cabinet.
+gifts                # Name a gift people give their teachers.
+bucketlist           # Name something on many people's bucket lists.
+datenight            # Name something you'd find in a movie theater.
+morningpaper         # Name something you might read in the morning.
+birthdaywish         # Name something people wish for when they blow out candles.
+lostfound            # Name something you'd find in a school lost and found.
+stormprep            # Name something people buy before a big storm.
+annoying             # Name something annoying people do at the movies.
+fridgemagnet         # Name something people stick on their fridge.
+lookfor              # Name something people lose in their car.
+bedtimekids          # Name something kids say to stay up later.
+kitchenjunk          # Name something people keep but never use.
+overslept            # Name a reason someone might call in sick.
+nightout             # Name something people do on a Friday night.
+coffeeshop           # Name something people do at a coffee shop.
+cliche               # Name something you'd find in a haunted house.
+carpacked            # Name something people forget at a hotel.
+outofhand            # Name something people do to stay awake.
+footballgame         # Name something people do at a football game.
+hurtwords            # Name something you'd find in a doctor's office.
+cookout              # Name a side dish at a cookout.
+breakfastdinner      # Name a breakfast food people eat for dinner.
+mint                 # Name something that's minty.
+bigcity              # Name something you see in a big city.
+luggage              # Name something you'd find in a suitcase.
+cheapdate            # Name something you can do for free.
+monday               # Name something people hate about Mondays.
+doctorsays           # Name something a doctor tells you to do.
+grown                # Name something adults do that kids think is boring.
+anniversary          # Name a gift for an anniversary.
+phonecase            # Name something people do when they're bored.
+fixhome              # Name something that breaks in a house.
+stress               # Name something that stresses people out.
+newcar               # Name something people check before buying a car.
+parentrule           # Name a rule parents give teenagers.
+carsmell             # Name something that makes a car smell bad.
+hotelroom            # Name something you'd find in a hotel room.
+backyard             # Name something you'd find in a backyard.
+gymreason            # Name a reason people go to the gym.
+mathclass            # Name something you'd find in a math classroom.
+carnoise             # Name something in a car that beeps.
+parentslove          # Name something parents brag about.
+morningsmell         # Name something that smells good in the morning.
+pizzatopping         # Name a topping people hate on pizza.
+weirdfood            # Name a food some people think is gross.
+mostloud             # Name something that's really loud.
+shortcut             # Name something people do while waiting in line.
+hatework             # Name a job people think is boring.
+bigday               # Name something you'd do on your birthday.
+sickbed              # Name something you eat when you're sick.
+halloweencostume     # Name a popular Halloween costume.
+parttime             # Name a summer job for a teenager.
+grocerystore         # Name something you'd find at the checkout of a grocery store.
+nojob                # Name something you need for a job interview.
+moveout              # Name a reason people move.
+datelie              # Name something people lie about on a first date.
+scaryanimal          # Name an animal people are scared of.
+slippery             # Name something that's slippery.
+blanket              # Name something people do under a blanket.
+pockets              # Name something people check before leaving the house.
+lunchspot            # Name something you'd find on a desk at work.
+reunion              # Name something people do at a family reunion.
+bad                  # Name something people do when they're angry.
+bake2                # Name something you need to bake a cake.
+hug                  # Name someone you'd hug.
+roundfood            # Name something with a lot of seeds.
+cheesy               # Name a food that's cheesy.
+loudhouse            # Name something in a house that makes noise.
+lefthand             # Name something people do with their hands.
+feet                 # Name something you do with your feet.
+mouth                # Name something you do with your mouth.
+eyes                 # Name something you do with your eyes.
+made                 # Name something made of wood.
+glass                # Name something made of glass.
+paper                # Name something made of paper.
+metal                # Name something made of metal.
+plastic              # Name something made of plastic.
+rubber               # Name something made of rubber.
+sweet                # Name something that's sweet.
+bridge               # Name something that has a lid.
+bridgeplay           # Name something that comes in pairs.
+ladder               # Name something you climb.
+crunch               # Name a food that's crunchy.
+greeting             # Name a way to say hello.
+goodbye              # Name a way to say goodbye.
+boxin                # Name something that comes in a box.
+bag                  # Name something that comes in a bag.
+can                  # Name something that comes in a can, besides food.
+jar                  # Name something that comes in a jar.
+tube                 # Name something that comes in a tube.
+roll                 # Name something that comes in a roll.
+stack                # Name something you'd stack.
+hang                 # Name something you hang on a wall.
+fold                 # Name something you fold.
+pour                 # Name something you pour.
+squeeze              # Name something you squeeze.
+peel                 # Name something you peel.
+spin                 # Name something that spins.
+shine                # Name something that shines.
+flat                 # Name something that's flat.
+burn                 # Name something you can burn.
+open                 # Name something you open every day.
+lock                 # Name something you lock.
+pop                  # Name something that pops.
+drip                 # Name something that drips.
+crack                # Name something that cracks.
+ring                 # Name something that rings.
+gold                 # Name something that's gold.
+silver               # Name something that's silver.
+clear                # Name something that's see-through.
+squishy              # Name something that's squishy.
+prickly              # Name something that's prickly.
+smooth               # Name something that's smooth.
+wet                  # Name something that's always wet.
+housefire            # Name the first thing you'd grab if your house was on fire.
+sneakmovie           # Name something people sneak into a movie theater.
+soupfind             # Name something you'd hate to find in your food at a restaurant.
+leaveparty           # Name a reason you'd leave a party early.
+airplaneannoy        # Name the most annoying thing on an airplane.
+morningfirst         # Name the first thing you do when you get home from work.
+lazysick             # Name something people do when they can't find their phone.
+carsing              # Name a song people sing in the car.
+worstword            # Name a word people hate hearing at the dentist.
+hotelbest            # Name the best part of staying in a hotel.
+breakfastfave        # Name the best thing to eat for breakfast on a weekend.
+firstmorning         # Name the first thing people check on their phone in the morning.
+foodcomfort          # Name a comfort food.
+bestsmell            # Name the best smell in the world.
+grossfood            # Name a food that kids think is gross but adults love.
+bucketitem           # Name something people do to celebrate a big win.
+sundayplan           # Name something people do on a lazy Sunday.
+bodyache             # Name a body part that hurts after a long day.
+firstapartment       # Name something people forget to buy for their first apartment.
+hospitalwait         # Name something people do in a hospital waiting room.
+cantlivewithout      # Name something people say they can't live without.
+liar                 # Name something kids lie about.
+tooold               # Name something you're never too old for.
+warnlabel            # Name something people ignore.
+firstdatewear        # Name something people do to get ready for a first date.
+worstpacked          # Name the worst thing to forget on a camping trip.
+scarysound           # Name a sound that scares people at night.
+carfirst             # Name the first thing people do when they get in a car.
+vacationback         # Name the first thing you do when you get back from vacation.
+teenroom             # Name something a teenager says to their parents.
+gymexcuse            # Name an excuse for skipping the gym.
+partyhost            # Name something people do right before guests arrive.
+wishyouknew          # Name something people wish they had learned in school.
+bigdaynerves         # Name something that can go wrong at a wedding.
+roomclean            # Name something people clean only when guests are coming.
+bigpurchase2         # Name a reason someone would buy a new phone.
+trafficstop          # Name a reason a police officer might pull someone over.
+stayhome             # Name a reason someone might cancel plans.
+worstweather         # Name the worst weather for a wedding.
+grocerysample        # Name a free sample you'd get at a warehouse store.
+thermostat           # Name something couples fight about in the car.
+thanksgivingtalk     # Name a topic families argue about at dinner.
+moviefall            # Name something that always happens in a horror movie.
+breakup2             # Name something people do after a breakup.
+firstpay             # Name something people splurge on.
+offlimits            # Name something you'd never lend to a friend.
+morningwake          # Name the worst way to wake up.
+gardentool           # Name something you'd use in a garden.
+fridgedoor           # Name something people keep in the fridge door.
+drawerkitchen        # Name something people keep in a kitchen drawer besides silverware.
+nolonger             # Name something people did before smartphones.
+grownupsay           # Name something adults say they'll do "tomorrow."
+hidefrom             # Name something people hide from guests.
+checkprice           # Name something people buy that's always too expensive.
+eatalone             # Name something people do when they're home alone.
+offended             # Name something you shouldn't ask a woman.
+ratecar              # Name something you'd check on a used car.
+callback             # Name a reason someone might not answer their phone.
+bigbox               # Name something you'd buy at a warehouse store in bulk.
+dogname              # Name a popular dog name.
+catname              # Name a popular cat name.
+hardtocut            # Name something that's hard to cut.
+mostannoying         # Name a sound that's annoying.
+worstpart            # Name the worst part about going to the dentist.
+dayoff               # Name something you'd do with a surprise day off.
+flew                 # Name something that's hard to do on an airplane.
+misplace             # Name something people always say they'll return but don't.
+overstay             # Name something you'd find in a teenager's bedroom.
+wink                 # Name something people do to flirt.
+hairysituation       # Name something people do to look younger.
+doorbell             # Name someone who rings your doorbell.
+coins                # Name something you might find in a couch cushion.
+steal                # Name something people take from hotels.
+marry                # Name a reason people get married.
+breakup              # Name a reason couples break up.
+lunchbreak           # Name something people do on their lunch break.
+grocerybuy           # Name something people buy at the last minute.
+reasonlate           # Name something people do in a traffic jam.
+tvshow               # Name something you'd see on the news.
+ruin                 # Name something that can ruin a vacation.
+phonecheck           # Name something people check every morning.
+paint                # Name a room people repaint most often.
+paycash              # Name something you'd still pay for with cash.
+reunionworry         # Name something people worry about before a high school reunion.
+animalsmart          # Name the smartest animal.
+ugly                 # Name an animal people think is ugly.
+cuteanimal           # Name an animal people think is cute.
+slowanimal           # Name a slow animal.
+fastanimal           # Name a fast animal.
+nightanimal          # Name an animal that's awake at night.
+loudanimal           # Name a loud animal.
+sleepanimal          # Name an animal that sleeps a lot.
+wise                 # Name an animal known for being wise.
+cartrip              # Name something kids ask on a long car ride.
+newbaby              # Name something new parents lose.
+putice               # Name something you put ice on.
+playgroundget        # Name something people get from the playground.
+sizzle               # Name a food that sizzles.
+coldfood             # Name a food that's served cold.
+handfood             # Name a food you eat with your hands.
+chopsticks           # Name a food people eat with chopsticks.
+breakfastside        # Name something you'd order with eggs.
+sprinkles            # Name something you sprinkle.
+whip                 # Name something you'd whip.
+dip                  # Name something you dip chips in.
+dessertafter         # Name a dessert you'd order at a restaurant.
+fruitbasket          # Name a fruit that's hard to eat.
+smellfood            # Name a food that smells strong.
+messyfood            # Name a food that's messy to eat.
+orderlast            # Name something people order at a drive-thru.
+kitchenmess          # Name something people burn while cooking.
+knockon              # Name something people knock on.
+lineat               # Name a place where people wait in long lines.
+slowmo               # Name something that takes forever.
+sweat                # Name something that makes people sweat.
+tickle               # Name a place on the body that's ticklish.
+sunburn              # Name a part of the body that gets sunburned.
+itch                 # Name something that makes you itch.
+cantstand            # Name something people can't stand the smell of.
+shakeup              # Name something you shake.
+beep                 # Name something that beeps.
+forgetbirthday       # Name something people forget.
+interviewprep        # Name something people do before a job interview.
+worstchore           # Name the worst household chore.
+favchore             # Name a chore kids are given.
+sewingkit            # Name something you'd find in a sewing kit.
+beforesleep          # Name something people check before going to sleep.
+pregame              # Name something athletes do before a big game.
+concert              # Name something people do at a concert.
+bdaycake             # Name something written on a birthday cake.
+knowfirst            # Name something you notice first about a person.
+sleepwear            # Name something people sleep with.
+hatewait             # Name something people hate waiting for.
+lotto                # Name something people do to try to get lucky.
+whereparty           # Name something people bring to a potluck.
+summercamp           # Name something you do at summer camp.
+shoplift             # Name something that gets stolen a lot.
+shower               # Name something people do in the shower.
+cartroubles          # Name something that goes wrong with a car.
+phonebreak           # Name a way people break their phone.
+rewards              # Name something kids get for good grades.
+reasons              # Name a reason a kid might get sent to the principal's office.
+nervousspeech        # Name something people do when giving a speech.
+mostpopularpet       # Name a pet that's easy to take care of.
+bigpet               # Name an unusual pet.
+uniformjob           # Name a job that requires working nights.
+jobhands             # Name a job where you work with your hands.
+jobtravel            # Name a job that involves a lot of travel.
+joboutside           # Name a job where you work outside.
+jobdanger            # Name a dangerous job.
+jobstress            # Name a job that's stressful.
+jobpaid              # Name a job that pays a lot.
+jobcar               # Name a job where you drive all day.
+jobfun               # Name a job that sounds fun.
+morningperson        # Name something early birds do.
+waste                # Name something people waste.
+collect              # Name something people collect.
+garagekeep           # Name something people keep in the garage instead of the car.
+reception            # Name something that happens at a wedding reception.
+noisy                # Name a sound you hear at night.
+seriesstreaming      # Name something people binge.
+whispers             # Name something people whisper.
+sing                 # Name a place people sing.
+nap                  # Name a place people take naps.
+sadmovie             # Name a movie that makes people cry.
+lostitem             # Name something you're always looking for.
+anniversaryday       # Name something people do on their wedding anniversary.
+laundromat           # Name something people do at the laundromat.
+sickcall             # Name something that's contagious.
+birthdayget          # Name something people get for their birthday besides presents.
+relaxing             # Name something people do to relax.
+saturdaymorning      # Name a cartoon people watched as kids on Saturday mornings.
+amusement            # Name something you'd win at a carnival.
+ballgame             # Name something you'd eat at a baseball game.
+toolboxother         # Name something you'd find in a toolbox other than tools.
+kitchentrash         # Name something people throw away too soon.
+morningbad           # Name something that can ruin your morning.
+teacherhate          # Name something teachers hate.
+kidshate             # Name a food kids hate.
+grownuplove          # Name something adults love that kids hate.
+beforetrip           # Name something you do before a long trip.
+teethstuck           # Name something people have stuck in their teeth.
+hairsalon            # Name something people do at a hair salon.
+clown                # Name something a clown has.
+pirate               # Name something a pirate has.
+wizard               # Name something a wizard has.
+witch                # Name something a witch has.
+astronaut            # Name something an astronaut needs.
+chef                 # Name something a chef uses.
+doctor               # Name something a doctor carries.
+cowboy               # Name something a cowboy has.
+heroitems            # Name something superheroes have.
+sciencefair          # Name something you'd see at a science fair.
+morningcoffee        # Name a reason people drink coffee.
+wingsnotbird         # Name something with wings that isn't a bird.
+legsnotanimal        # Name something with legs that isn't alive.
+eyesnotanimal        # Name something with an eye that can't see.
+facenotperson        # Name something with a face that isn't a person.
+handsnotperson       # Name something with hands that isn't a person.
+headnotanimal        # Name something with a head that isn't alive.
+mouthnotperson       # Name something with a mouth that can't talk.
+tonguenotanimal      # Name something with a tongue that isn't alive.
+necknotperson        # Name something with a neck that isn't a person.
+spineno              # Name something with a spine that isn't an animal.
+nosenotface          # Name something with a nose that isn't a person.
+armsnotperson        # Name something with arms that isn't a person.
+sweetnotdessert      # Name a vegetable that's sweet.
+sleepnot             # Name something that's "asleep" but isn't a person.
+runsnotlegs          # Name something that runs but has no legs.
+wavenotwater         # Name something that waves.
+bestmovie            # Name a movie everyone has seen.
+bestsong             # Name a song everyone knows the words to.
+partygame            # Name a game people play at a party.
+carride              # Name a game played in the car.
+hawaii               # Name something associated with Hawaii.
+italything           # Name something you think of with Italy.
+francething          # Name something you think of with France.
+japanthing           # Name something you think of with Japan.
+mexicothing          # Name something you think of with Mexico.
+egypt                # Name something you think of with Egypt.
+australiathing       # Name something you think of with Australia.
+chinathing           # Name something you think of with China.
+england              # Name something you think of with England.
+newyork              # Name something you think of with New York City.
+paris                # Name something you'd see in Paris.
+vegas                # Name something you'd see in Las Vegas.
+arctic               # Name something you'd see on a trip to the Arctic.
+desertthing          # Name something you'd see in a desert.
+jungle               # Name something you'd see in a jungle.
+underwater           # Name something you'd see while scuba diving.
+mountaintop          # Name something you'd see at the top of a mountain.
+farmersmarket        # Name something you'd buy at a farmers market.
+dollarstore          # Name something you'd buy at a dollar store.
+pharmacy             # Name something you'd buy at a pharmacy.
+hardware             # Name something you'd buy at a hardware store.
+gasstation           # Name something you'd buy at a gas station.
+airportbuy           # Name something you'd buy at an airport.
+museum               # Name something you'd see in a museum.
+church               # Name something you'd see in a church.
+castlething          # Name something you'd see in a castle.
+spaceship            # Name something you'd see on a spaceship.
+classtrip            # Name a place schools go on field trips.
+datespot             # Name a place people go on a date.
+kidsparty            # Name a place kids have birthday parties.
+wherekeys            # Name a place people hide a spare key.
+hideout              # Name a place kids hide during hide and seek.
+vacationspot         # Name a place people go on spring break.
+sweatyplace          # Name a place where it's always hot.
+coldplace            # Name a place where it's always cold.
+quietplace           # Name a place where you have to be quiet.
+dirtyplace           # Name a place that's always dirty.
+presidentface        # Name something that has a president's face on it.
+ateendream           # Name something teenagers can't wait to do.
+firstjob             # Name something people spend their first paycheck on.
+oldcar               # Name something people do when their car breaks down.
+firstaid             # Name something you'd find in a first aid kit.
+broken               # Name something people break by accident.
+tobring              # Name something you'd bring to a baby shower.
+firstdayschool       # Name something a student brings to their first day of school.
+winterstorm          # Name something you'd do during a snowstorm.
+thanksgivingside     # Name a food you'd find at a Thanksgiving dinner besides turkey.
+restroom             # Name something you find in a public restroom.
+africasights         # Name something found in Africa besides animals.
+southamericasights   # Name something found in South America.

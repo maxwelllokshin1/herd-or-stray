@@ -21,15 +21,14 @@ export const headers = helmet({
   contentSecurityPolicy: { directives: { defaultSrc: ["'none'"], frameAncestors: ["'none'"] } },
 })
 
-const limit = (windowMs, limit, message, skip) =>
-  rateLimit({
-    windowMs,
-    limit,
-    skip,
-    standardHeaders: 'draft-8',
-    legacyHeaders: false,
-    message: { error: message },
-  })
+const common = (windowMs, limit, message) => ({
+  windowMs,
+  limit,
+  standardHeaders: 'draft-8',
+  legacyHeaders: false,
+  message: { error: message },
+})
+const limit = (windowMs, limit, message, skip) => rateLimit({ ...common(windowMs, limit, message), skip })
 
 // Per address. Generous for a person playing, tight for a script.
 export const limits = {
@@ -46,8 +45,9 @@ export const limits = {
   rounds: limit(60 * 60_000, 120, "That's a lot of rounds! Take a breather and try again soon."),
   // feedback form (each player is also capped at 5 a day)
   feedback: limit(60 * 60_000, 10, 'Thanks! Please wait a bit before sending more.'),
-  // the stats dashboard (it refreshes every 30 s; a wrong password costs a try)
-  stats: limit(15 * 60_000, 120, 'Too many tries. Please wait a few minutes.'),
+  // the stats dashboard: only failed requests count, so guessing the password
+  // is slow but going through a long list of refused guesses isn't
+  stats: rateLimit({ ...common(15 * 60_000, 60, 'Too many tries. Please wait a few minutes.'), skipSuccessfulRequests: true }),
   // deleting data
   delete: limit(15 * 60_000, 5, 'Too many tries. Please wait a few minutes.'),
 }

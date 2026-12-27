@@ -1,6 +1,6 @@
 // Question packs for friends mode. The bank has no categories of its own, so
 // each prompt is sorted into one pack by the words in it (first match wins,
-// in this order). Anything that fits none of them is Everyday life.
+// in this order). Anything that fits none of them is General knowledge.
 
 export const PACKS = [
   {
@@ -28,7 +28,7 @@ export const PACKS = [
     name: 'Movies, music & fame',
     match: /\b(movie|movies|film|films|song|songs|singer|band|bands|album|music|musical|tv|show|shows|cartoon|character|characters|superhero|superheroes|villain|famous|celebrity|actor|actress|star|stars|book|books|author|fictional|disney|video game|game show|instrument|dance|festival|brand|brands|logo|wrestler|athlete|sport|sports|team|olympic|game|games|toy|toys|hobby|hobbies|martial art|gymnastics|skateboard|snowboard)\b/i,
   },
-  { id: 'everyday', name: 'Everyday life', match: null },
+  { id: 'everyday', name: 'General knowledge', match: null },
 ]
 
 export const PACK_IDS = PACKS.map((p) => p.id)

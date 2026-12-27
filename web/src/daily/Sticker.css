@@ -16,23 +16,31 @@
   user-select: none;
 }
 
-/* two frames taking turns (the sheep) */
-.sticker--flip img:last-child {
+/* two frames taking turns (the sheep): each one shows for half of the time, and
+   never both, or the one behind sticks out from under the other */
+.sticker--flip img {
   animation: sticker-flip 0.8s steps(1) infinite;
+}
+
+.sticker--flip img:first-child {
+  animation-delay: -0.4s;
 }
 
 @keyframes sticker-flip {
   0% {
     opacity: 0;
   }
-  50% {
+  50%,
+  100% {
     opacity: 1;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .sticker--flip img:last-child {
+  .sticker--flip img {
     animation: none;
+  }
+  .sticker--flip img:last-child {
     opacity: 0;
   }
 }

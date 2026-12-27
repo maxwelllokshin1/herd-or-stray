@@ -7,9 +7,11 @@
     "dev": "node --watch src/index.js",
     "start": "node src/index.js",
     "test": "node --test test/*.test.js",
-    "daily": "node scripts/daily.js"
+    "daily": "node scripts/daily.js",
+    "bots": "node scripts/bots.js"
   },
   "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.6",
     "helmet": "^9.0.0",

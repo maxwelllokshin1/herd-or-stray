@@ -43,7 +43,15 @@ select {
 .tutorial, /* instructions */
 .daily-card__prompt, /* questions */
 .daily-card__message, /* "Did you mean...?", what you got, wrong answers */
-.daily-card__answer, /* "Kiwi: 40% of people said it" */
+.daily-card__answer, /* what you said */
+.daily-card__outcome, /* why it scored that */
+.daily-card__small,
+.side-banner__goal, /* the one thing to do on this side */
+.rules__note,
+.card-side__answer,
+.card-side small,
+.card-peek, /* what others said */
+.stray-line__ends,
 .summary__prompt,
 .summary__answer,
 .privacy, /* privacy and feedback pages */

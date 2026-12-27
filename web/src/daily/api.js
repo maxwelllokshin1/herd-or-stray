@@ -35,7 +35,14 @@ async function call(path, body) {
   const res = await fetch(`/api/daily${path}${qs}`, request(body && { ...body, day }))
   const data = await res.json().catch(() => ({}))
   if (!res.ok) throw new Error(data.error || 'Could not reach the server')
-  return data
+  return withCards(data)
+}
+
+// a question always knows its card (an API from before the cards doesn't say:
+// then each question is a card of its own)
+const withCards = (d) => {
+  if (Array.isArray(d.questions)) d.questions = d.questions.map((q, i, all) => ({ card: i + 1, cards: all.length, sides: 1, ...q }))
+  return d
 }
 
 export const getDaily = () => call('')
@@ -61,7 +68,7 @@ async function callUnlimited(path, body) {
   }
   if (!res.ok) throw new Error(data.error || 'Could not reach the server')
   if (data.round) currentRound = data.round
-  return data
+  return withCards(data)
 }
 
 export const unlimitedApi = {

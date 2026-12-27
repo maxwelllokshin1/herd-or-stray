@@ -24,20 +24,20 @@ export async function dayClosedFacts(day) {
   const q = (sql) => pool.query(sql, [day]).then((r) => r.rows)
   const [{ players }] = await q('SELECT count(*)::int AS players FROM plays WHERE day = $1 AND NOT preview')
   const picks = await q(
-    `SELECT dp.position, p.text, a.name, count(pa.answer_id)::int AS times
+    `SELECT dp.position, dp.label, p.text, a.name, count(pa.answer_id)::int AS times
      FROM daily_prompts dp
      JOIN prompts p ON p.id = dp.prompt_id
      LEFT JOIN plays pl ON pl.day = dp.day AND NOT pl.preview
      LEFT JOIN play_answers pa ON pa.play_id = pl.id AND pa.position = dp.position AND pa.answer_id IS NOT NULL
      LEFT JOIN answers a ON a.id = pa.answer_id
      WHERE dp.day = $1
-     GROUP BY dp.position, p.text, a.name
+     GROUP BY dp.position, dp.label, p.text, a.name
      ORDER BY dp.position, times DESC`,
   )
   const questions = []
   for (const r of picks) {
     let x = questions.find((y) => y.position === r.position)
-    if (!x) questions.push((x = { position: r.position, text: r.text, answers: 0, top: null, topTimes: 0 }))
+    if (!x) questions.push((x = { position: r.position, label: r.label, text: r.text, answers: 0, top: null, topTimes: 0 }))
     if (!r.name) continue
     x.answers += r.times
     if (r.times > x.topTimes) Object.assign(x, { top: r.name, topTimes: r.times })
@@ -54,7 +54,7 @@ export async function dayClosedFacts(day) {
 }
 
 export function formatDayClosed({ day, players, questions, unlimited }) {
-  const answers = questions.reduce((t, x) => t + x.answers, 0)
+  const answers = questions.reduce((t, x) => t + (x.label === 'stray' ? 0 : x.answers), 0) // only Herd answers count
   const out = [`📊 **Data updated: ${dayLabel(day)}'s daily is in**`]
   if (!players) out.push('- Nobody played the daily, so its counts stay the same')
   else out.push(`- ${plural(players, 'player')} · ${plural(answers, 'answer')} added to the popularity counts`)
@@ -62,7 +62,7 @@ export function formatDayClosed({ day, players, questions, unlimited }) {
   if (players) {
     for (const x of questions) {
       const top = x.top ? `top: ${plain(x.top)} (${n(x.topTimes)} of ${n(x.answers)})` : 'no answers'
-      out.push(`${x.position}. ${plain(x.text)} | ${top}`)
+      out.push(`${x.position}. ${x.label === 'stray' ? '🐺' : '🐑'} ${plain(x.text)} | ${top}`)
     }
   }
   return out.join('\n')
@@ -88,7 +88,9 @@ export async function announceLearned(since) {
     const { rows } = await pool.query(
       `SELECT a.prompt_id, p.text, a.name, a.learned_players AS players
        FROM answers a JOIN prompts p ON p.id = a.prompt_id
-       WHERE a.source = 'learned' AND a.learned_at >= $1 ORDER BY a.learned_at`,
+       WHERE a.source = 'learned' AND a.learned_at >= $1
+         AND a.learned_players IS NOT NULL -- (null: you added it on the stats page)
+       ORDER BY a.learned_at`,
       [since],
     )
     if (rows.length) await send(formatLearned(rows))

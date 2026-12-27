@@ -114,11 +114,14 @@ export async function readLearnBlocked() {
 // a guess that could be an answer: a few real words, nothing rude
 export function usable(key, blocked) {
   if (key.length < 2 || key.length > 40 || !/[a-z]/.test(key)) return false
-  if (key.split(' ').length > LEARN.maxWords) return false
+  return key.split(' ').length <= LEARN.maxWords && !rude(key, blocked)
+}
+
+/** Has a blocked word in it (see readLearnBlocked). */
+export function rude(key, blocked) {
   const words = ` ${key} `
-  if (blocked.words.some((b) => words.includes(` ${b} `))) return false
   const squashed = key.replace(/ /g, '')
-  return !blocked.roots.some((r) => squashed.includes(r))
+  return blocked.words.some((b) => words.includes(` ${b} `)) || blocked.roots.some((r) => squashed.includes(r))
 }
 
 // players who have come back on another day, or answered plenty of questions

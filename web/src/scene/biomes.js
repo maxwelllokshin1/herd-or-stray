@@ -1,10 +1,11 @@
-// The landscapes Unlimited's walk passes through: a new one every
+// The landscapes. The daily's comes from its theme (daily/themes.js);
+// Unlimited's walk passes through them all: a new one every
 // LANDSCAPE_EVERY questions, round and round. Each is the same painted
 // countryside (world.js, or your own art) recoloured: the greens and the
 // fields change, the sky, stone and snowy peaks stay as they are.
 import { canvas } from './pixels'
 
-export const LANDSCAPE_EVERY = 10
+export const LANDSCAPE_EVERY = 12 // two nights
 
 const clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v))
 const green = (h) => h >= 60 && h <= 175

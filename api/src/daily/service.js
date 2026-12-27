@@ -1,8 +1,11 @@
 import { pool, withTx } from '../db.js'
 import { addDays, gameDay } from './clock.js'
 import { planDays, readBank } from './content.js'
-import { score, outcome, MAX_TOTAL } from './scoring.js'
+import { judge, outcome } from './scoring.js'
+import { cardsOf, maxTotalOf, peek } from './cards.js'
+import { themeFor } from './themes.js'
 import { resolveGuess } from './guess.js'
+import { streakOf } from './streak.js'
 import { SUGGEST_VIA } from './text.js'
 import { LEARN } from './learn.js'
 import { alert } from '../ops/discord.js'
@@ -16,8 +19,10 @@ const GRACE_MS = 1500 // network slack on top of the visible timer
 
 /**
  * Runs every minute (and at start-up). At the reset:
- *  - yesterday's daily closes: its accepted answers are added to the counts
- *    for next time (past scores don't change, they were stored as played)
+ *  - yesterday's daily closes: its accepted Herd answers are added to the
+ *    counts for next time (past scores don't change, they were stored as
+ *    played). Stray answers were picked for being rare, so they'd only blur
+ *    what most people say.
  *  - today's daily is published and its counts frozen for the day
  */
 export async function tick(now = new Date()) {
@@ -42,6 +47,7 @@ export async function tick(now = new Date()) {
         `UPDATE answers a SET count = a.count + x.n
          FROM (SELECT pa.answer_id, count(*)::int AS n
                FROM play_answers pa JOIN plays p ON p.id = pa.play_id
+               JOIN daily_prompts dp ON dp.day = p.day AND dp.position = pa.position AND dp.label = 'herd'
                WHERE p.day = $1 AND NOT p.preview AND pa.answer_id IS NOT NULL
                GROUP BY pa.answer_id) x
          WHERE a.id = x.answer_id`,
@@ -219,6 +225,21 @@ function resultOf(q, row) {
   }
 }
 
+const BEAT_FROM = 5 // other finished plays before it means anything
+
+/** The share of the day's other finished plays this total beats (null while too few have played). */
+async function beatOf(c, day, playId, total, questions) {
+  const { rows } = await c.query(
+    `SELECT count(*)::int AS players, (count(*) FILTER (WHERE x.total < $3))::int AS lower
+     FROM (SELECT sum(pa.points) AS total FROM plays p JOIN play_answers pa ON pa.play_id = p.id
+           WHERE p.day = $1 AND p.id <> $2 AND NOT p.preview AND pa.locked_at IS NOT NULL
+           GROUP BY p.id HAVING count(*) = $4) x`,
+    [day, playId, total, questions],
+  )
+  const { players, lower } = rows[0]
+  return players < BEAT_FROM ? null : Math.round((100 * lower) / players)
+}
+
 /** Everything the client needs to draw the daily for a player. */
 export async function state({ day: requested, playerId }) {
   return withTx(async (c) => {
@@ -236,11 +257,9 @@ export async function state({ day: requested, playerId }) {
       progress = rows
     }
     const byPos = new Map(progress.map((r) => [r.position, r]))
-    const order = orderOf(play, questions)
-    const out = order.map((pos, i) => {
-      const q = questions.find((x) => x.position === pos)
-      return { ...view(q, byPos.get(pos)), number: i + 1 }
-    })
+    const ordered = orderOf(play, questions).map((pos) => questions.find((x) => x.position === pos))
+    const cards = cardsOf(ordered)
+    const out = ordered.map((q, i) => ({ ...view(q, byPos.get(q.position)), number: i + 1, ...cards.get(q.position) }))
     function view(q, row) {
       if (!row) return { position: q.position, label: q.label, state: 'new' }
       if (!row.locked_at) {
@@ -250,14 +269,37 @@ export async function state({ day: requested, playerId }) {
       return { ...resultOf(q, row), state: 'locked' }
     }
     const done = out.every((q) => q.state === 'locked')
+    // a card with every side answered can show what others said
+    const peeks = {}
+    for (const q of ordered) {
+      const { card } = cards.get(q.position)
+      if (peeks[card] || !out.every((x) => x.card !== card || x.state === 'locked')) continue
+      const { rows: answers } = await c.query(
+        `SELECT a.name, a.source, coalesce(dc.count, a.count) AS count FROM answers a
+         LEFT JOIN daily_counts dc ON dc.answer_id = a.id AND dc.day = $2 WHERE a.prompt_id = $1`,
+        [q.prompt_id, day],
+      )
+      peeks[card] = peek(answers, day)
+    }
+    // days in a row this player has played (not for previews)
+    let streak = null
+    if (playerId && !preview) {
+      const { rows: played } = await c.query('SELECT day FROM plays WHERE player_id = $1 AND NOT preview', [playerId])
+      streak = streakOf(played.map((r) => r.day), day)
+    }
+    const total = out.reduce((s, q) => s + (q.points ?? 0), 0)
     return {
       day,
       preview,
       timeLimitMs: TIME_LIMIT_MS,
-      maxTotal: MAX_TOTAL,
+      maxTotal: maxTotalOf(ordered),
+      theme: ordered.some((q) => cards.get(q.position).sides > 1) ? themeFor(day).id : null,
+      peeks,
       started: !!play,
       done,
-      total: out.reduce((s, q) => s + (q.points ?? 0), 0),
+      total,
+      beat: done && play ? await beatOf(c, day, play.id, total, out.length) : null,
+      streak,
       questions: out,
     }
   })
@@ -362,13 +404,12 @@ export async function answer({ day: requested, playerId, position, text }) {
     }
 
     const counts = await countsFor(c, day, q.prompt_id)
-    const total = counts.reduce((s, r) => s + r.count, 0)
-    const top = Math.max(0, ...counts.map((r) => r.count))
     // an answer added after the day's counts were frozen counts with its own count
     const frozen = counts.find((r) => r.answer_id === m.answerId)
     const { rows: names } = await c.query('SELECT name, count FROM answers WHERE id = $1', [m.answerId])
     const count = frozen?.count ?? names[0].count
-    const { share, points } = score(q.label, count, total + (frozen ? 0 : count), Math.max(top, count))
+    const all = counts.map((r) => r.count)
+    const { share, points } = judge(q.label, count, frozen ? all : [...all, count])
     await c.query(
       `UPDATE play_answers SET locked_at = now(), answer_id = $3, input = $4, share = $5, points = $6
        WHERE play_id = $1 AND position = $2`,

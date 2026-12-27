@@ -58,7 +58,7 @@ const base = {
   repeats: [],
   stats: { players: 212, answers: 980, rounds: 64 },
   learned: [{ prompt_id: 'fruit', text: 'Name a fruit.', name: 'Kiwi', players: 5 }],
-  unused: { herd: 551, stray: 551 },
+  unused: 1102,
   server: { backupAt: Date.parse('2026-12-19T09:15:00Z'), backupSize: '3.1MB', disk: 41, memFree: 63, known: true },
   errors: [],
   now: Date.parse('2026-12-19T14:00:00Z'),
@@ -79,7 +79,7 @@ test('report: a good day', () => {
       '',
       '💾 Backup 4:15am, 3.1MB · disk 41% used · memory OK',
       '',
-      '✅ Questions never used: 1,102 (~220 days left)',
+      '✅ Questions never used: 1,102 (~367 days left)',
     ].join('\n'),
   )
 })
@@ -92,7 +92,7 @@ test('report: problems show up', () => {
     planned: 5,
     repeats: [{ day: '2026-12-23', text: 'Name a *bird*.', last: '2026-03-02' }],
     learned: [],
-    unused: { herd: 20, stray: 300 },
+    unused: 24,
     server: { ...base.server, backupAt: Date.parse('2026-12-17T09:15:00Z'), disk: 93, memFree: 4 },
     errors: [{ kind: 'Request failed', place: 'POST /api/daily/answer', hint: 'docker compose logs api', times: 12 }],
   })
@@ -102,7 +102,7 @@ test('report: problems show up', () => {
   assert.match(text, /⚠️ REPEATING QUESTION INCOMING \| Dec 23 \| Name a \\\*bird\\\*\. \(last ran Mar 2\)/)
   assert.match(text, /🧠 No new answers learned/)
   assert.match(text, /💾 🔴 last backup Dec 17 4:15am, 3\.1MB · 🔴 disk 93% used · ⚠️ memory low \(4% free\)/)
-  assert.match(text, /🔴 Questions never used: 320 \(~8 days left\)/)
+  assert.match(text, /🔴 Questions never used: 24 \(~8 days left\)/)
   assert.match(text, /⚠️ Errors in the last 24h: 12\n- Request failed ×12 \| POST \/api\/daily\/answer \| `docker compose logs api`$/)
 })
 
@@ -115,7 +115,7 @@ test('report: says when the next report comes', () => {
 
 test('report: no errors means no errors section', () => {
   assert.ok(!formatReport(base).includes('Errors'))
-  assert.match(formatReport({ ...base, unused: { herd: 100, stray: 100 } }), /⚠️ Questions never used: 200 \(~40 days left\)/)
+  assert.match(formatReport({ ...base, unused: 120 }), /⚠️ Questions never used: 120 \(~40 days left\)/)
 })
 
 // ---- 📊 🧠 📚 data updated -------------------------------------------------------
@@ -126,8 +126,8 @@ test('updates: a closed day', () => {
     players: 212,
     unlimited: { rounds: 64, answers: 310 },
     questions: [
-      { position: 1, text: 'Name a fruit.', answers: 200, top: 'Apple', topTimes: 45 },
-      { position: 2, text: 'Name a *bird*.', answers: 0, top: null, topTimes: 0 },
+      { position: 1, label: 'herd', text: 'Name a fruit.', answers: 200, top: 'Apple', topTimes: 45 },
+      { position: 2, label: 'stray', text: 'Name a *bird*.', answers: 0, top: null, topTimes: 0 },
     ],
   })
   assert.equal(
@@ -136,8 +136,8 @@ test('updates: a closed day', () => {
       "📊 **Data updated: Dec 18's daily is in**",
       '- 212 players · 200 answers added to the popularity counts',
       '- Unlimited that day: 64 rounds · 310 answers counted',
-      '1. Name a fruit. | top: Apple (45 of 200)',
-      '2. Name a \\*bird\\*. | no answers',
+      '1. 🐑 Name a fruit. | top: Apple (45 of 200)',
+      '2. 🐺 Name a \\*bird\\*. | no answers',
     ].join('\n'),
   )
   assert.match(formatDayClosed({ day: '2026-12-18', players: 0, unlimited: { rounds: 1, answers: 5 }, questions: [] }), /Nobody played the daily[\s\S]*1 round · 5 answers counted$/)

@@ -1,24 +1,29 @@
 // Friends mode: a "barn" is a room of 2 to 12 players on their own phones.
 //
 //   lobby   the host has a 4-letter code; friends join with it and a
-//           nickname, then pick a sheep colour. The host picks the rounds
-//           (5, 8 or 12), the seconds per question, the packs and how often
+//           nickname, then pick a sheep colour. The host picks the cards
+//           (3, 4 or 6), the seconds per side, the packs and how often
 //           the wolf comes (WOLF_CHOICES).
-//   slam    the round's label (Herd or Stray) slams on screen
+//
+// Every card is one question asked both ways, like the daily: a Herd round,
+// then the card turns over for a Stray one. Each side goes slam, answer,
+// reveal; the leaderboard comes once both are done. The last card is golden
+// (double points).
+//
+//   slam    the side (Herd or Stray) slams on screen
 //   answer  everyone types an answer before the timer runs out (it ends early
 //           once everyone has answered)
 //   reveal  the answers, grouped: flocks for matching ones, a lone wolf for
 //           each answer nobody else gave. Players can like an answer (a
 //           sheep), which also counts toward it worldwide.
 //   board   the leaderboard
-//   survival  between rounds, the wolf comes: the host's chance (10% down to
-//             2%) after each round in the middle of the game, and always at
-//             least once:
+//   survival  between cards, the wolf comes: the host's chance (10% down to
+//             2%) after each card but the last, and always at least once:
 //     danger    a few players are picked at random
-//     survive   they get a Stray question. A Stray score of 60 or more (the
-//               daily's scale) and they're safe, and get nothing
+//     survive   they get a Stray question. An answer worth 90 or more and
+//               they're safe, and get nothing
 //     fate      the rest are dragged off by the wolf and lose 30% of their
-//               points. They're back for the next round.
+//               points (to the nearest 30). They're back for the next card.
 //   end     awards, and "play again" with the same room
 //   closed  once a game has started, everyone but one left: the room ends
 //           ("not enough players"), and the code stops working a bit later
@@ -31,19 +36,20 @@
 // Barns live in memory and are copied to the database (see store in
 // routes.js), so a restart or a deploy doesn't end a game. Clients keep up by
 // long polling: a request waits until something in the barn changes.
-import { scoreRound, awardsFor } from './scoring.js'
-import { score } from '../daily/scoring.js'
+import { GOLDEN, STEP, scoreRound, awardsFor } from './scoring.js'
+import { judge as judgePoints } from '../daily/scoring.js'
 import { PACKS, PACK_IDS } from './packs.js'
 
 export const CODE_LETTERS = 'ABCDEFGHJKMNPQRSTUVWXYZ' // no O, I or L: they look like 0, 1 and each other
 export const CODE_RE = /^[ABCDEFGHJKMNPQRSTUVWXYZ]{4}$/
 export const MIN_PLAYERS = 2
 export const MAX_PLAYERS = 12
-export const ROUND_CHOICES = [5, 8, 12]
+export const CARD_CHOICES = [3, 4, 6]
+export const CARDS_DEFAULT = 4
 export const TIME_CHOICES_S = [10, 15, 20, 30, 45, 60]
 export const COLORS = ['white', 'cream', 'grey', 'charcoal', 'pink', 'sky', 'mint', 'lilac', 'butter', 'peach', 'cocoa', 'berry']
 export const REACTIONS = ['sheep'] // a like
-export const SURVIVE_AT = 60 // the Stray score that keeps you safe from the wolf
+export const SURVIVE_AT = 90 // the Stray points that keeps you safe from the wolf
 export const WOLF_TAKES = 0.3 // of your points, if it gets you
 // the chance (in %) the wolf comes after each round in the middle of a game,
 // the host's pick (and the wolf comes at least once whatever it is)
@@ -51,7 +57,9 @@ export const WOLF_CHOICES = [10, 8, 6, 4, 2]
 export const WOLF_DEFAULT = 10
 
 export const TIMES = {
-  slam: 4200, // long enough for the rule sticker to play out (RuleSticker.css)
+  // the first card's sides stay long enough for the rule sticker to play out
+  // (RuleSticker.css); after that everyone knows
+  slam: (card = 1) => (card === 1 ? 4200 : 2600),
   cooldown: 1000, // the answer box is grayed out this long, so the round is that much longer
   grace: 1500, // slack for a slow phone
   allIn: 900, // once everyone has answered, the reveal comes this soon
@@ -85,7 +93,9 @@ export const cleanNickname = (value) =>
 /**
  * The barns. Everything outside the game itself is passed in, so tests can
  * run it without a database:
- *   pickQuestions({ rounds, packs, used })  -> [{ promptId, text, label }]
+ *   pickQuestions({ count, packs, used, label })
+ *                                           -> [{ promptId, text }]: prompts to ask both
+ *                                              ways (or, with label 'stray', the wolf's)
  *   judge(promptId, text)                   -> { status: 'match', answerId, name } | { status: 'suggest', suggestion }
  *                                              | { status: 'retry', reason, why }
  *   worldCounts(promptId)                   -> { answerId: count }
@@ -189,8 +199,11 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
     barn.reactions = {}
     barn.survival = null
     barn.taken = [] // the wolf's sheep come back
-    setPhase(barn, 'slam', TIMES.slam)
+    setPhase(barn, 'slam', TIMES.slam(barn.questions[index].card))
   }
+
+  // the other side of this card is still to come
+  const flips = (barn) => barn.questions[barn.round + 1]?.card != null && barn.questions[barn.round + 1].card === barn.questions[barn.round]?.card
 
   function answerMs(barn) {
     return barn.options.timeSeconds * 1000 + TIMES.cooldown
@@ -208,7 +221,8 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
     if (barn.phase !== 'answer' || barn.round !== round) return // moved on while waiting
     const answers = {}
     for (const p of seated(barn)) answers[p.seat] = barn.answers[p.seat] ?? null
-    const result = scoreRound({ label: q.label, answers, world })
+    const result = scoreRound({ label: q.label, answers, world, times: q.golden ? GOLDEN : 1 })
+    result.card = q.card
     result.world = await worldBest(world)
     if (barn.phase !== 'answer' || barn.round !== round) return
     // seats that didn't answer this round: asleep, 0 points
@@ -217,7 +231,8 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
       .map((p) => p.seat)
     for (const p of seated(barn)) p.score += result.points[p.seat]?.total ?? 0
     barn.results[round] = result
-    addToWorld(seated(barn).filter((p) => barn.answers[p.seat]).map((p) => ({ playerId: p.playerId, promptId: q.promptId, answerId: barn.answers[p.seat].answerId, kind: 'answer' })))
+    // (Stray answers were picked for being rare: they'd blur what most people say)
+    if (q.label === 'herd') addToWorld(seated(barn).filter((p) => barn.answers[p.seat]).map((p) => ({ playerId: p.playerId, promptId: q.promptId, answerId: barn.answers[p.seat].answerId, kind: 'answer' })))
     barn.reactions = {}
     setPhase(barn, 'reveal', TIMES.reveal(result.groups.length))
   }
@@ -277,28 +292,22 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
     }
     if (barn.phase !== 'survive' || barn.survival !== sv) return
     const counts = Object.values(world).map(Number)
-    const total = counts.reduce((a, b) => a + b, 0)
-    const top = Math.max(0, ...counts)
     sv.result = sv.seats.map((seat) => {
       const a = sv.answers[seat]
       const p = barn.players.find((x) => x.seat === seat)
       let points = null
       if (a) {
         const n = Number(world[a.answerId] ?? 0)
-        points = score('stray', n, total + (world[a.answerId] == null ? n : 0), Math.max(top, n)).points
+        // (no worldwide counts to go by: the benefit of the doubt)
+        points = counts.some((x) => x > 0) ? judgePoints('stray', n, world[a.answerId] == null ? [...counts, n] : counts).points : SURVIVE_AT
       }
       const safe = points != null && points >= SURVIVE_AT
-      const lost = safe || !p ? 0 : Math.round(p.score * WOLF_TAKES)
+      // (in whole steps, so scores stay easy to add up)
+      const lost = safe || !p?.score ? 0 : Math.max(STEP, Math.round((p.score * WOLF_TAKES) / STEP) * STEP)
       if (p) p.score -= lost
       return { seat, answer: a?.name ?? null, points, safe, lost }
     })
     barn.taken = sv.result.filter((r) => !r.safe).map((r) => r.seat)
-    addToWorld(
-      sv.seats
-        .filter((seat) => sv.answers[seat])
-        .map((seat) => ({ playerId: barn.players.find((x) => x.seat === seat)?.playerId, promptId: sv.question.promptId, answerId: sv.answers[seat].answerId, kind: 'answer' }))
-        .filter((t) => t.playerId),
-    )
     setPhase(barn, 'fate', TIMES.fate)
   }
 
@@ -317,7 +326,11 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
         barn.openedAt = now()
         setPhase(barn, 'answer', answerMs(barn) + TIMES.grace)
       } else if (barn.phase === 'answer') await reveal(barn)
-      else if (barn.phase === 'reveal') setPhase(barn, 'board', TIMES.board)
+      else if (barn.phase === 'reveal') {
+        // over to the other side; the scores come once the card is done
+        if (flips(barn)) await openRound(barn, barn.round + 1)
+        else setPhase(barn, 'board', TIMES.board)
+      }
       else if (barn.phase === 'board') {
         if (barn.round + 1 >= barn.questions.length) finish(barn)
         else if (wolfAfter(barn, barn.round) && !barn.survival) openSurvival(barn)
@@ -335,6 +348,16 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
   }
 
   // ---- what a phone sees ----
+
+  function cardSoFar(barn, card) {
+    const out = {}
+    barn.questions.forEach((q, i) => {
+      if (q.card !== card || !barn.results[i]) return
+      // (the round being revealed is in; one not reached yet isn't there)
+      for (const [seat, p] of Object.entries(barn.results[i].points)) (out[seat] ??= {})[q.label] = { base: p.base, total: p.total }
+    })
+    return out
+  }
 
   function view(barn, playerId) {
     const you = seatOf(barn, playerId)
@@ -390,8 +413,13 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
         ? {
             number: barn.round + 1,
             of: barn.questions.length,
+            card: q.card,
+            cards: barn.questions.at(-1).card,
+            golden: !!q.golden,
+            flips: flips(barn),
             label: q.label,
-            prompt: barn.phase === 'slam' ? null : q.text,
+            // (the other side of a card everyone has just seen is no secret)
+            prompt: barn.phase === 'slam' && q.card !== barn.questions[barn.round - 1]?.card ? null : q.text,
             ...(barn.phase === 'answer' && {
               limitMs: answerMs(barn),
               remainingMs: Math.max(0, barn.openedAt + answerMs(barn) - now()),
@@ -400,6 +428,8 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
           }
         : null,
       result: result ? { groups: result.groups, points: result.points, asleep: result.asleep ?? [], world: result.world ?? null, reactions } : null,
+      // what each side of the card has scored so far, by seat (the board adds them up)
+      card: inRound ? cardSoFar(barn, q.card) : null,
       awards: barn.phase === 'end' ? barn.awards : null,
       // every round's answers, to read back at the end
       history:
@@ -409,6 +439,8 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
                 ? {
                     prompt: barn.questions[i]?.text ?? '',
                     label: barn.questions[i]?.label,
+                    card: barn.questions[i]?.card,
+                    golden: !!barn.questions[i]?.golden,
                     answers: Object.fromEntries(r.groups.flatMap((g) => g.seats.map((s) => [s, g.name]))),
                   }
                 : null,
@@ -477,7 +509,7 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
         host: null,
         phase: 'lobby',
         endsAt: null,
-        options: { rounds: 8, timeSeconds: 20, wolfChance: WOLF_DEFAULT, packs: [...PACK_IDS] },
+        options: { cards: CARDS_DEFAULT, timeSeconds: 20, wolfChance: WOLF_DEFAULT, packs: [...PACK_IDS] },
         players: [],
         questions: [],
         round: 0,
@@ -542,14 +574,14 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
       return view(barn, playerId)
     },
 
-    options({ code, playerId, rounds, timeSeconds, packs, wolfChance }) {
+    options({ code, playerId, cards, timeSeconds, packs, wolfChance }) {
       const barn = find(code)
       hostOnly(barn, playerId)
       if (barn.phase !== 'lobby') throw new BarnError(409, 'The game has already started')
       const o = { ...barn.options }
-      if (rounds !== undefined) {
-        if (!ROUND_CHOICES.includes(Number(rounds))) throw new BarnError(400, 'Rounds can be 5, 8 or 12')
-        o.rounds = Number(rounds)
+      if (cards !== undefined) {
+        if (!CARD_CHOICES.includes(Number(cards))) throw new BarnError(400, 'Cards can be 3, 4 or 6')
+        o.cards = Number(cards)
       }
       if (timeSeconds !== undefined) {
         if (!TIME_CHOICES_S.includes(Number(timeSeconds))) throw new BarnError(400, 'Pick one of the timer lengths')
@@ -577,17 +609,21 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
       if (barn.busy) throw new BarnError(409, 'Starting...')
       barn.busy = true
       try {
-        const questions = await pickQuestions({ rounds: barn.options.rounds, packs: barn.options.packs, used: barn.used })
+        const picked = await pickQuestions({ count: barn.options.cards, packs: barn.options.packs, used: barn.used })
+        // each prompt both ways: its Herd side, then its Stray side
+        const questions = picked.flatMap((p, i) =>
+          ['herd', 'stray'].map((label) => ({ promptId: p.promptId, text: p.text, label, card: i + 1, golden: picked.length > 1 && i === picked.length - 1 })),
+        )
         if (!questions.length) throw new BarnError(503, 'No questions in those packs yet. Pick another pack!')
         if (barn.phase !== 'lobby') return view(barn, playerId)
-        // the wolf: after each round in the middle, the host's chance it comes,
-        // and at least once a game whatever the dice say
-        const slots = Array.from({ length: Math.max(0, questions.length - 2) }, (_, i) => i + 1)
+        // the wolf: after each card but the last, the host's chance it comes, and
+        // at least once a game whatever the dice say (slots: the cards' Stray rounds)
+        const slots = Array.from({ length: Math.max(0, picked.length - 1) }, (_, i) => 2 * i + 1)
         const sure = slots.length ? pick(slots) : null
         const wolfAt = slots.filter((i) => i === sure || random() * 100 < (barn.options.wolfChance ?? WOLF_DEFAULT))
         const wolfQuestions = wolfAt.length
-          ? (await pickQuestions({ rounds: wolfAt.length, packs: barn.options.packs, used: [...barn.used, ...questions.map((q) => q.promptId)], label: 'stray' }).catch(() => [])).filter(
-              (q) => !questions.some((x) => x.promptId === q.promptId),
+          ? (await pickQuestions({ count: wolfAt.length, packs: barn.options.packs, used: [...barn.used, ...picked.map((q) => q.promptId)], label: 'stray' }).catch(() => [])).filter(
+              (q) => !picked.some((x) => x.promptId === q.promptId),
             )
           : []
         if (barn.phase !== 'lobby') return view(barn, playerId)
@@ -597,7 +633,7 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
         barn.survival = null
         barn.taken = []
         barn.questions = questions
-        barn.used = [...barn.used, ...questions.map((q) => q.promptId), ...wolfQuestions.map((q) => q.promptId)].slice(-200)
+        barn.used = [...barn.used, ...picked.map((q) => q.promptId), ...wolfQuestions.map((q) => q.promptId)].slice(-200)
         barn.results = []
         for (const p of seated(barn)) p.score = 0
         await openRound(barn, 0)
@@ -749,6 +785,10 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
         if (!CODE_RE.test(state.code) || barns.has(state.code)) continue
         // the phones are reconnecting: give a phase that was running a moment more
         const barn = { ...state, busy: false, awayKey: undefined }
+        // (a room from before cards: each of its rounds counts as a card of its own)
+        barn.options = { ...barn.options, cards: barn.options.cards ?? CARDS_DEFAULT }
+        barn.questions = barn.questions.map((q, i) => ({ ...q, card: q.card ?? i + 1 }))
+        for (const r of barn.results) for (const p of Object.values(r?.points ?? {})) p.base ??= Math.min(120, p.total)
         if (barn.endsAt != null) barn.endsAt = Math.max(barn.endsAt, now() + 3000)
         if (barn.phase === 'answer' && barn.openedAt) barn.openedAt = Math.max(barn.openedAt, now() - answerMs(barn) + 3000)
         for (const p of barn.players) p.seenAt = now()

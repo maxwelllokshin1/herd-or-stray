@@ -225,6 +225,10 @@ in the morning report. Paste its command to remove it for good:
 ./deploy/unlearn.sh fruit "kiwi"
 ```
 
+**Refused guesses.** The stats page (`/api/stats`) lists what players typed that
+wasn't on the list. Accept one, make it another name for an answer, or turn it
+down; it works in the game right away, without a deploy.
+
 ## 9. Shipping updates
 
 **Push to `main` and it ships by itself** (`.github/workflows/deploy.yml`):

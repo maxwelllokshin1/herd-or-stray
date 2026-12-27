@@ -1,12 +1,14 @@
-// Unlimited mode: rounds of 5 random prompts from the bank, back to back.
+// Unlimited mode: rounds of 3 random cards (each prompt asked both ways, see
+// cards.js), back to back.
 // Same matching and scoring as the daily, but scored against the current
-// counts, and each answer adds 1 to its count right away (misses are still
+// counts, and each Herd answer adds 1 to its count right away (misses are still
 // saved for review). The
 // player picks the time per question in Settings.
 import { withTx } from '../db.js'
 import { gameDay } from './clock.js'
-import { pickFor } from './content.js'
-import { MAX_TOTAL, score } from './scoring.js'
+import { bothWaysBank, pickFor } from './content.js'
+import { cardsOf, maxTotalOf, peek } from './cards.js'
+import { judge } from './scoring.js'
 import { GameError, TIME_LIMIT_MS } from './service.js'
 import { resolveGuess } from './guess.js'
 import { SUGGEST_VIA } from './text.js'
@@ -37,7 +39,7 @@ async function expireLate(c, roundId, limitMs) {
 
 /** Same shape as the daily's state, so the client draws both the same way. */
 export async function unlimitedState({ playerId, round }) {
-  if (!round) return { mode: 'unlimited', started: false, timeLimitMs: TIME_LIMIT_MS, maxTotal: MAX_TOTAL, questions: [] }
+  if (!round) return { mode: 'unlimited', started: false, timeLimitMs: TIME_LIMIT_MS, maxTotal: 0, peeks: {}, questions: [] }
   return withTx(async (c) => {
     const limit = limitOf(await findRound(c, playerId, round))
     await expireLate(c, round, limit)
@@ -47,8 +49,9 @@ export async function unlimitedState({ playerId, round }) {
        WHERE q.round_id = $1 ORDER BY q.position`,
       [round],
     )
+    const cards = cardsOf(rows)
     const questions = rows.map((r) => {
-      const base = { position: r.position, number: r.position, label: r.label }
+      const base = { position: r.position, number: r.position, label: r.label, ...cards.get(r.position) }
       if (!r.opened_at) return { ...base, state: 'new' }
       if (!r.locked_at) {
         const remainingMs = Math.max(0, limit - (Date.now() - new Date(r.opened_at).getTime()))
@@ -65,13 +68,22 @@ export async function unlimitedState({ playerId, round }) {
         timedOut: r.timed_out,
       }
     })
+    // a card with every side answered can show what others said
+    const peeks = {}
+    for (const r of rows) {
+      const { card } = cards.get(r.position)
+      if (peeks[card] || !questions.every((x) => x.card !== card || x.state === 'locked')) continue
+      const { rows: answers } = await c.query('SELECT name, source, count FROM answers WHERE prompt_id = $1', [r.prompt_id])
+      peeks[card] = peek(answers, String(round))
+    }
     return {
       mode: 'unlimited',
       round,
       started: true,
       done: questions.every((q) => q.state === 'locked'),
       timeLimitMs: limit,
-      maxTotal: MAX_TOTAL,
+      maxTotal: maxTotalOf(rows),
+      peeks,
       total: questions.reduce((s, q) => s + (q.points ?? 0), 0),
       questions,
     }
@@ -81,6 +93,7 @@ export async function unlimitedState({ playerId, round }) {
 /** A fresh round: prompts this player hasn't had lately, and not today's daily. */
 export async function newRound({ playerId, timeLimitMs }) {
   const limit = TIME_CHOICES_MS.includes(timeLimitMs) ? timeLimitMs : TIME_LIMIT_MS
+  const bothWays = await bothWaysBank()
   const round = await withTx(async (c) => {
     const { rows: recent } = await c.query(
       `SELECT count(*)::int AS n FROM unlimited_rounds WHERE player_id = $1 AND created_at > now() - interval '1 hour'`,
@@ -90,9 +103,8 @@ export async function newRound({ playerId, timeLimitMs }) {
 
     const today = gameDay()
     const { rows: prompts } = await c.query(
-      `SELECT id, label, level FROM prompts p
-       WHERE label IN ('herd', 'stray')
-         AND EXISTS (SELECT 1 FROM answer_spellings s WHERE s.prompt_id = p.id)
+      `SELECT id FROM prompts p
+       WHERE EXISTS (SELECT 1 FROM answer_spellings s WHERE s.prompt_id = p.id)
          AND id NOT IN (SELECT prompt_id FROM daily_prompts WHERE day = $1)`,
       [today],
     )
@@ -103,7 +115,7 @@ export async function newRound({ playerId, timeLimitMs }) {
       [playerId],
     )
     const runs = new Map(seen.map((s) => [s.prompt_id, [s.day]]))
-    const picked = pickFor(today, prompts, runs)
+    const picked = pickFor(today, prompts.flatMap((p) => bothWays.get(p.id) ?? []), runs)
     if (!picked) throw new GameError(503, 'Not enough prompts loaded for a round yet')
 
     const { rows } = await c.query('INSERT INTO unlimited_rounds (player_id, time_limit_ms) VALUES ($1, $2) RETURNING id', [
@@ -191,25 +203,24 @@ export async function unlimitedAnswer({ playerId, round, position, text }) {
       return { status: 'suggest', suggestion: rows[0].name, remainingMs, position }
     }
     const { rows: counts } = await c.query('SELECT id, name, count FROM answers WHERE prompt_id = $1', [q.prompt_id])
-    const total = counts.reduce((s, r) => s + r.count, 0)
     const hit = counts.find((r) => r.id === m.answerId)
-    const top = Math.max(0, ...counts.map((r) => r.count))
-    const { share, points } = score(q.label, hit.count, total, top)
+    const { share, points } = judge(q.label, hit.count, counts.map((r) => r.count))
     await c.query(
       `UPDATE unlimited_questions SET locked_at = now(), answer_id = $3, input = $4, share = $5, points = $6
        WHERE round_id = $1 AND position = $2`,
       [round, position, m.answerId, input, share, points],
     )
-    // every answer adds to the count, so the answer list keeps learning (a
+    // every Herd answer adds to the count (a Stray one was picked for being rare,
+    // so it says nothing about what most people say), so the answer list keeps learning (a
     // day's own scoring uses counts frozen when it went live, so this never
     // changes the daily mid-day). One vote per player per prompt, so nobody
     // can stuff an answer by replaying the same question over and over.
-    await c.query(
+    if (q.label === 'herd') await c.query(
       `UPDATE answers SET count = count + 1
        WHERE id = $1 AND NOT EXISTS (
          SELECT 1 FROM unlimited_questions uq JOIN unlimited_rounds ur ON ur.id = uq.round_id
          WHERE ur.player_id = (SELECT player_id FROM unlimited_rounds WHERE id = $2)
-           AND uq.prompt_id = $3 AND uq.answer_id IS NOT NULL
+           AND uq.prompt_id = $3 AND uq.label = 'herd' AND uq.answer_id IS NOT NULL
            AND NOT (uq.round_id = $2 AND uq.position = $4))`,
       [m.answerId, round, q.prompt_id, position],
     )

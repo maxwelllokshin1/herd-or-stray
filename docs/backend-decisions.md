@@ -66,7 +66,7 @@ tick(now)
 │        ├─ runDays(client)                              when each prompt ran / will run
 │        └─ for today … today+7:
 │             ├─ skip if live/closed, or already fine
-│             ├─ pickFor(day, usable, runs)              5 prompts, easy→hard, 2–3 herd
+│             ├─ pickFor(day, usable, runs)              3 prompts from the day's theme, each Herd + Stray
 │             └─ scheduleDay(client, daily)              INSERT dailies + daily_prompts
 ├─ CLOSE   for each live day before today:
 │   └─ withTx
@@ -112,7 +112,7 @@ The other routes follow the same shape:
 GET  /api/daily            → state()        dayFor → questionsOf → findPlay → expireLate → build view
 POST /api/daily/start      → start()        dayFor → INSERT plays (shuffled order) → state()
 POST /api/daily/open       → open()         findPlay FOR UPDATE → earlier ones locked? → INSERT play_answers(opened_at) → state()
-POST /api/unlimited/new    → newRound()     60/hour check → candidate prompts → pickFor → INSERT round + 5 questions → unlimitedState()
+POST /api/unlimited/new    → newRound()     60/hour check → candidate prompts → pickFor → INSERT round + 6 questions → unlimitedState()
 POST /api/unlimited/open   → unlimitedOpen()
 POST /api/unlimited/answer → unlimitedAnswer()   same as answer(), live counts, +1 vote (once per player per prompt)
 POST /api/player/delete    → deletePlayer() DELETE plays, DELETE unlimited_rounds (cascades)

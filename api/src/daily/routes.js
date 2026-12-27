@@ -5,6 +5,7 @@ import { deletePlayer } from './privacy.js'
 import { submitFeedback } from '../feedback/feedback.js'
 import { newRound, unlimitedAnswer, unlimitedOpen, unlimitedState } from './unlimited.js'
 import { requestFailed } from '../ops/errors.js'
+import { recordArrival } from '../ops/arrivals.js'
 
 const PLAYER_ID = /^[A-Za-z0-9_-]{8,64}$/
 
@@ -17,7 +18,7 @@ function input(req) {
   const day = src.day || undefined
   if (day !== undefined && !isDay(day)) throw new GameError(400, 'Bad day')
   const position = src.position === undefined ? undefined : Number(src.position)
-  if (position !== undefined && !(Number.isInteger(position) && position >= 1 && position <= 5)) {
+  if (position !== undefined && !(Number.isInteger(position) && position >= 1 && position <= 6)) {
     throw new GameError(400, 'Bad question number')
   }
   // a name as people write them: letters in any language, spaces, ' - .
@@ -59,6 +60,8 @@ unlimitedRoutes.post('/answer', handle(unlimitedAnswer))
 
 export const playerRoutes = Router()
 playerRoutes.post('/delete', handle(deletePlayer))
+// a new device's first visit: where it came from (ops/arrivals.js)
+playerRoutes.post('/hello', handle(({ playerId }, req) => recordArrival({ playerId, source: req.body?.source, referrer: req.body?.referrer })))
 
 // Feedback form: the player id (for the daily limit and "delete my data"), plus
 // what they wrote. The spam checks are in feedback/spam.js.

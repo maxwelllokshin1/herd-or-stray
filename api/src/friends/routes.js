@@ -6,7 +6,7 @@
 import { Router } from 'express'
 import { pool } from '../db.js'
 import { gameDay } from '../daily/clock.js'
-import { readBlocked } from '../daily/content.js'
+import { bothWaysBank, readBlocked, readRetired } from '../daily/content.js'
 import { resolveGuess } from '../daily/guess.js'
 import { SUGGEST_VIA } from '../daily/text.js'
 import { requestFailed } from '../ops/errors.js'
@@ -26,31 +26,23 @@ function shuffle(list) {
 }
 
 /**
- * `rounds` prompts from the packs, Herd and Stray taking turns where the packs
- * allow (or only `label` ones, for the wolf's questions). Not today's daily.
+ * `count` prompts from the packs that can be asked both ways (or, with label
+ * 'stray', ones for the wolf: Stray prompts too). Not today's daily, and ones
+ * this room hasn't had first.
  */
-async function pickQuestions({ rounds, packs, used, label }) {
+async function pickQuestions({ count, packs, used, label }) {
   const { rows } = await pool.query(
     `SELECT id, text, label FROM prompts p
-     WHERE label IN ('herd', 'stray')
-       AND EXISTS (SELECT 1 FROM answer_spellings s WHERE s.prompt_id = p.id)
+     WHERE EXISTS (SELECT 1 FROM answer_spellings s WHERE s.prompt_id = p.id)
        AND id NOT IN (SELECT prompt_id FROM daily_prompts WHERE day = $1)`,
     [gameDay()],
   )
-  const inPacks = rows.filter((r) => packs.includes(packOf(r.text)) && (!label || r.label === label))
-  const fresh = inPacks.filter((r) => !used.includes(r.id))
-  const pool_ = fresh.length >= rounds ? fresh : inPacks
-  const herd = shuffle(pool_.filter((r) => r.label === 'herd'))
-  const stray = shuffle(pool_.filter((r) => r.label === 'stray'))
-  const out = []
-  let turn = Math.random() < 0.5 ? 'herd' : 'stray'
-  while (out.length < rounds && (herd.length || stray.length)) {
-    const from = turn === 'herd' ? (herd.length ? herd : stray) : stray.length ? stray : herd
-    out.push(from.pop())
-    // mostly alternating, with the odd pair in a row so it isn't predictable
-    if (Math.random() < 0.75) turn = turn === 'herd' ? 'stray' : 'herd'
-  }
-  return out.map((r) => ({ promptId: r.id, text: r.text, label: r.label }))
+  const bank = await bothWaysBank()
+  const retired = await readRetired() // (still in the database, for the days they ran)
+  const inPacks = rows.filter((r) => !retired.has(r.id) && packs.includes(packOf(r.text)) && (bank.has(r.id) || (label && r.label === label)))
+  const fresh = shuffle(inPacks.filter((r) => !used.includes(r.id)))
+  const seen = shuffle(inPacks.filter((r) => used.includes(r.id)))
+  return [...fresh, ...seen].slice(0, count).map((r) => ({ promptId: r.id, text: r.text }))
 }
 
 async function judge(promptId, input) {

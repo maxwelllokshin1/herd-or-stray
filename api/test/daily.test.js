@@ -1,8 +1,12 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { readFile } from 'node:fs/promises'
 import { SUGGEST_VIA, distance, makeMatcher, normalize, singular } from '../src/daily/text.js'
-import { score, outcome } from '../src/daily/scoring.js'
-import { DAY_LEVELS, LEVELS, checkPrompt, pickFor, readBank, readBlocked, spellingsOf } from '../src/daily/content.js'
+import { judge, outcome } from '../src/daily/scoring.js'
+import { cardsOf, maxTotalOf, peek } from '../src/daily/cards.js'
+import { themeFor, worksBothWays } from '../src/daily/themes.js'
+import { packOf } from '../src/friends/packs.js'
+import { DAY_LEVELS, LEVELS, checkPrompt, pickFor, readBank, readBlocked, readRetired, spellingsOf } from '../src/daily/content.js'
 import { addDays } from '../src/daily/clock.js'
 import { clusterGuesses, displayName } from '../src/daily/learn.js'
 
@@ -45,26 +49,43 @@ test('matcher order: exact, other names, plurals, typos, then broad / not listed
   assert.equal(m('  ').result, 'empty')
 })
 
-test('scoring: 1-100 against the most popular answer', () => {
-  // the toast example: butter 40 of 100 is the top answer
-  assert.deepEqual(score('herd', 40, 100, 40), { share: 0.4, points: 100 })
-  assert.equal(score('stray', 40, 100, 40).points, 1) // the most popular: as bad as Stray gets
-  assert.equal(score('herd', 20, 100, 40).points, 50) // half as many people
-  assert.equal(score('herd', 39, 100, 40).points, 98)
-  assert.equal(score('stray', 1, 100, 40).points, 98)
-  assert.equal(score('stray', 21, 100, 40).points, 48)
-  assert.equal(score('herd', 0, 100, 40).points, 1) // nobody yet
-  assert.equal(score('stray', 0, 100, 40).points, 100)
+test('points: 30, 60, 90 or 120 by where the answer ranks', () => {
+  // 40 answers: 100, 99, ... 71, then ten that one person gave
+  const counts = [...Array.from({ length: 30 }, (_, i) => 100 - i), ...Array(10).fill(1)]
+  const at = (label, rank) => judge(label, counts[rank - 1], counts).points
+  assert.deepEqual([1, 2, 3, 4, 10, 11, 40].map((r) => at('herd', r)), [120, 90, 90, 60, 60, 30, 30])
+  assert.deepEqual([1, 3, 4, 6, 7, 25, 26, 40].map((r) => at('stray', r)), [30, 30, 60, 60, 90, 90, 120, 120])
+  // a few ranked answers, then a long tail (which shares rank #9): the tail is
+  // the rarest for Stray, and not a top 10 answer for Herd
+  const short = [46, 29, 18, 12, 7, 5, 3, 2, ...Array(50).fill(1)]
+  assert.equal(judge('stray', 2, short).points, 90)
+  assert.equal(judge('stray', 1, short).points, 120)
+  assert.equal(judge('herd', 2, short).points, 60)
+  assert.equal(judge('herd', 1, short).points, 30)
+  assert.equal(judge('stray', 1, [1, 1, 1]).points, 30)
+  assert.equal(judge('herd', 25, [25, 25, 50]).share, 0.25)
+})
+
+test('cards: two sides of the same prompt, and old one-way dailies', () => {
+  const q = (position, prompt_id) => ({ position, prompt_id })
+  const cards = cardsOf([q(1, 'a'), q(2, 'a'), q(3, 'b'), q(4, 'b'), q(5, 'c'), q(6, 'c')])
+  assert.deepEqual(cards.get(4), { card: 2, cards: 3, sides: 2 })
+  assert.deepEqual(cardsOf([q(1, 'a'), q(2, 'b')]).get(2), { card: 2, cards: 2, sides: 1 })
+  assert.equal(maxTotalOf(Array(6)), 720)
+  const answers = Array.from({ length: 40 }, (_, i) => ({ name: `a${i}`, count: 100 - i, source: i === 39 ? 'learned' : 'bank' }))
+  const { top, rare } = peek(answers, 'x')
+  assert.deepEqual(top, ['a0', 'a1', 'a2'])
+  assert.equal(rare.length, 3)
+  assert.ok(rare.every((n) => Number(n.slice(1)) >= 25 && n !== 'a39'))
 })
 
 test('outcomes', () => {
-  assert.equal(outcome('herd', 100), 'flock')
+  assert.equal(outcome('herd', 120), 'flock')
   assert.equal(outcome('herd', 60), 'few')
-  assert.equal(outcome('herd', 30), 'few')
-  assert.equal(outcome('herd', 10), 'alone')
+  assert.equal(outcome('herd', 30), 'alone')
   assert.equal(outcome('stray', 95), 'wolf')
-  assert.equal(outcome('stray', 30), 'edge')
-  assert.equal(outcome('stray', 10), 'pile')
+  assert.equal(outcome('stray', 60), 'edge')
+  assert.equal(outcome('stray', 30), 'pile')
   assert.equal(outcome('stray', 0, true), 'timeout')
 })
 
@@ -100,25 +121,35 @@ test('the real prompt bank passes its checks', async () => {
   assert.ok(bank.filter((p) => p.label === 'stray').length >= 2)
 })
 
-test('pickFor: 5 prompts, 2-3 herd, easy to hard, prefers prompts that ran longest ago', async () => {
-  const bank = await readBank()
-  const rank = (id) => LEVELS.indexOf(bank.find((b) => b.id === id).level)
+test('pickFor: 3 prompts asked both ways, easy to hard, from the theme, rested ones first', async () => {
+  const bank = (await readBank()).filter(worksBothWays)
+  const find = (id) => bank.find((b) => b.id === id)
   for (let i = 0; i < 20; i++) {
-    const { prompts } = pickFor('2027-01-10', bank, new Map())
-    assert.equal(prompts.length, 5)
-    assert.equal(new Set(prompts.map((p) => p.id)).size, 5)
-    const herd = prompts.filter((p) => p.label === 'herd').length
-    assert.ok(herd === 2 || herd === 3)
-    for (const p of prompts) assert.equal(bank.find((b) => b.id === p.id).label, p.label)
-    assert.deepEqual(prompts.map((p) => LEVELS[rank(p.id)]), DAY_LEVELS)
+    const { prompts } = pickFor('2027-01-09', bank, new Map())
+    assert.deepEqual(prompts.map((p) => p.label), ['herd', 'stray', 'herd', 'stray', 'herd', 'stray'])
+    const ids = prompts.filter((p) => p.label === 'herd').map((p) => p.id)
+    assert.deepEqual(prompts.filter((p) => p.label === 'stray').map((p) => p.id), ids)
+    assert.equal(new Set(ids).size, 3)
+    assert.equal(new Set(ids.map((id) => packOf(find(id).text))).size, 3) // no theme: three different packs
+    assert.deepEqual(ids.map((id) => find(id).level), DAY_LEVELS)
   }
-  // everything ran yesterday except one prompt of each label and level: those get picked
-  const fresh = new Set()
-  for (const label of ['herd', 'stray'])
-    for (const level of LEVELS) bank.filter((p) => p.label === label && p.level === level).slice(0, 3).forEach((p) => fresh.add(p.id))
+  // everything ran yesterday except a few of each level: those get picked
+  const fresh = new Set(LEVELS.flatMap((level) => bank.filter((p) => p.level === level && packOf(p.text) === 'food').slice(0, 3).map((p) => p.id)))
   const runs = new Map(bank.filter((p) => !fresh.has(p.id)).map((p) => [p.id, ['2027-01-09']]))
-  const { prompts } = pickFor('2027-01-10', bank, runs)
-  for (const p of prompts) assert.ok(fresh.has(p.id), p.id)
+  for (const p of pickFor('2027-01-10', bank, runs, ['food']).prompts) assert.ok(fresh.has(p.id), p.id)
+})
+
+test('themes: every day of the week has at least 12 weeks of questions', async () => {
+  const bank = (await readBank()).filter(worksBothWays)
+  for (let i = 0; i < 7; i++) {
+    const day = addDays('2027-01-03', i) // a Sunday
+    const { packs } = themeFor(day)
+    if (i === 0) assert.equal(themeFor(day).id, 'sunday')
+    if (!packs) continue
+    const pool = bank.filter((p) => packs.includes(packOf(p.text)))
+    assert.ok(pool.length >= 36, `${day}: ${pool.length}`)
+    for (const { id } of pickFor(day, bank, new Map(), packs).prompts) assert.ok(packs.includes(packOf(bank.find((b) => b.id === id).text)))
+  }
 })
 
 test('a kind of a listed answer counts as that answer', () => {
@@ -202,4 +233,28 @@ test('learn: learned spellings match, learned typos are suggested', () => {
   assert.equal(match('Penguins').via, 'plural')
   assert.equal(match('penguin').via, 'alias')
   assert.ok(SUGGEST_VIA.has(match('pengiun').via))
+})
+
+test('a guess spelled the way it sounds asks "Did you mean ...?"', () => {
+  const names = ['Zeus', 'Hades', 'Aphrodite', 'Beethoven', 'Mykonos', 'Van Gogh', 'Dumbledore', 'Boba Fett', 'Wall-E', 'Venice', 'Rihanna', 'Squirrel', 'Boat', 'Pasta', 'Jeans']
+  const match = makeMatcher(names.map((n) => ({ spelling: normalize(n), answerId: n, kind: 'name' })))
+  const heard = { zues: 'Zeus', hadies: 'Hades', afrodiete: 'Aphrodite', bhetovan: 'Beethoven', mykanus: 'Mykonos', vango: 'Van Gogh', dumbeldor: 'Dumbledore', bobafet: 'Boba Fett', walle: 'Wall-E', venis: 'Venice', riana: 'Rihanna', squeral: 'Squirrel' }
+  for (const [typed, name] of Object.entries(heard)) {
+    const m = match(typed)
+    assert.deepEqual([typed, m.answerId], [typed, name])
+    assert.ok(SUGGEST_VIA.has(m.via)) // asked, never locked in
+  }
+  for (const other of ['bats', 'beans', 'poster', 'venus fly', 'krillion', 'gandolf', 'idk']) assert.equal(match(other).result, 'not_listed', other)
+})
+
+test('bank: retired questions are gone, and what is left is factual', async () => {
+  const retired = await readRetired()
+  const bank = await readBank()
+  const all = new Set(JSON.parse(await readFile(new URL('../content/prompts.json', import.meta.url), 'utf8')).prompts.map((p) => p.id))
+  assert.ok(retired.size > 600 && bank.length > 500)
+  for (const id of retired) assert.ok(all.has(id), `retired.txt: no question "${id}"`)
+  assert.ok(!bank.some((p) => retired.has(p.id)))
+  // wording that asks for an opinion, or for anything at all
+  const open = /\b(something you'd|something people|something with|a reason|best|worst|favou?rite|you think of|people (love|hate|think))\b/i
+  assert.deepEqual(bank.filter((p) => open.test(p.text)).map((p) => p.text), [])
 })

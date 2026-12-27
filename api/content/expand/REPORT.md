@@ -3,8 +3,8 @@
 Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 
 - Questions: 1177
-- Answers before: 29019; after: 94015 (+64996)
-- Smallest question: 8 answers; median 71; largest 600
+- Answers before: 94015; after: 99296 (+5281)
+- Smallest question: 8 answers; median 72; largest 618
 - Questions under 50 answers: 44
 
 ## Under 50 answers
@@ -62,10 +62,13 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `toast`: "Cream cheese" / "Cheese"
 - `toast`: "Cinnamon sugar" / "Sugar"
 - `breakfast`: "French toast" / "Toast"
+- `pet`: "Ball python" / "Python"
+- `pet`: "Pet rock" / "Rock"
 - `headwear`: "Ski mask" / "Mask"
 - `icecream`: "Mint chocolate chip" / "Chocolate chip"
 - `drink`: "Orange juice" / "Juice"
 - `drink`: "Root beer" / "Beer"
+- `drink`: "Agua fresca" / "Fresca"
 - `moviesnack`: "Cotton candy" / "Candy"
 - `birthdaygift`: "Gift card" / "Card"
 - `chore`: "Weed the garden" / "Garden"
@@ -73,17 +76,429 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `oceananimal`: "Humpback whale" / "Whale"
 - `oceananimal`: "Sperm whale" / "Whale"
 - `oceananimal`: "Hermit crab" / "Crab"
+- `oceananimal`: "Tiger shark" / "Shark"
+- `oceananimal`: "Whale shark" / "Shark"
+- `oceananimal`: "Bull shark" / "Shark"
+- `oceananimal`: "Nurse shark" / "Shark"
+- `oceananimal`: "Blue shark" / "Shark"
+- `oceananimal`: "Lemon shark" / "Shark"
+- `oceananimal`: "Basking shark" / "Shark"
+- `oceananimal`: "Goblin shark" / "Shark"
+- `oceananimal`: "Reef shark" / "Shark"
+- `oceananimal`: "Greenland shark" / "Shark"
+- `oceananimal`: "Leopard shark" / "Shark"
+- `oceananimal`: "Angel shark" / "Shark"
+- `oceananimal`: "Cookiecutter shark" / "Shark"
+- `oceananimal`: "Frilled shark" / "Shark"
+- `oceananimal`: "Bamboo shark" / "Shark"
+- `oceananimal`: "Horn shark" / "Shark"
+- `oceananimal`: "Saw shark" / "Shark"
+- `oceananimal`: "Longfin mako" / "Mako"
+- `oceananimal`: "Blacktip reef shark" / "Reef shark"
+- `oceananimal`: "Whitetip reef shark" / "Reef shark"
+- `oceananimal`: "Thresher shark" / "Shark"
+- `oceananimal`: "Megamouth shark" / "Shark"
+- `oceananimal`: "Zebra shark" / "Shark"
+- `oceananimal`: "Epaulette shark" / "Shark"
+- `oceananimal`: "Port Jackson shark" / "Shark"
+- `oceananimal`: "Sand tiger shark" / "Tiger shark"
+- `oceananimal`: "Silky shark" / "Shark"
+- `oceananimal`: "Dusky shark" / "Shark"
+- `oceananimal`: "Sandbar shark" / "Shark"
+- `oceananimal`: "Spinner shark" / "Shark"
+- `oceananimal`: "Blacktip shark" / "Shark"
+- `oceananimal`: "Galapagos shark" / "Shark"
+- `oceananimal`: "Caribbean reef shark" / "Reef shark"
+- `oceananimal`: "Grey reef shark" / "Reef shark"
+- `oceananimal`: "Great hammerhead" / "Hammerhead"
+- `oceananimal`: "Scalloped hammerhead" / "Hammerhead"
+- `oceananimal`: "Smooth hammerhead" / "Hammerhead"
+- `oceananimal`: "Winghead shark" / "Shark"
+- `oceananimal`: "Sixgill shark" / "Shark"
+- `oceananimal`: "Sevengill shark" / "Shark"
+- `oceananimal`: "Swell shark" / "Shark"
+- `oceananimal`: "Lantern shark" / "Shark"
+- `oceananimal`: "Pygmy shark" / "Shark"
+- `oceananimal`: "Salmon shark" / "Shark"
+- `oceananimal`: "Sleeper shark" / "Shark"
+- `oceananimal`: "Bramble shark" / "Shark"
+- `oceananimal`: "Gulper shark" / "Shark"
+- `oceananimal`: "Tawny nurse shark" / "Nurse shark"
+- `oceananimal`: "Carpet shark" / "Shark"
+- `oceananimal`: "Crocodile shark" / "Shark"
+- `oceananimal`: "Pocket shark" / "Shark"
+- `oceananimal`: "Speartooth shark" / "Shark"
+- `oceananimal`: "River shark" / "Shark"
+- `oceananimal`: "Ganges shark" / "Shark"
+- `oceananimal`: "Bala shark" / "Shark"
+- `oceananimal`: "Red-tail shark" / "Shark"
+- `oceananimal`: "Iridescent shark" / "Shark"
+- `oceananimal`: "Brownbanded bamboo shark" / "Bamboo shark"
+- `oceananimal`: "Gray whale" / "Whale"
+- `oceananimal`: "Bottlenose dolphin" / "Dolphin"
+- `oceananimal`: "Fin whale" / "Whale"
+- `oceananimal`: "Right whale" / "Whale"
+- `oceananimal`: "Pilot whale" / "Whale"
+- `oceananimal`: "Sei whale" / "Whale"
+- `oceananimal`: "Spinner dolphin" / "Dolphin"
+- `oceananimal`: "Pink river dolphin" / "Dolphin"
+- `oceananimal`: "Risso's dolphin" / "Dolphin"
+- `oceananimal`: "Beaked whale" / "Whale"
+- `oceananimal`: "Bryde's whale" / "Whale"
+- `oceananimal`: "Dusky dolphin" / "Dolphin"
+- `oceananimal`: "Hector's dolphin" / "Dolphin"
+- `oceananimal`: "Common dolphin" / "Dolphin"
+- `oceananimal`: "Spotted dolphin" / "Dolphin"
+- `oceananimal`: "Irrawaddy dolphin" / "Dolphin"
+- `oceananimal`: "Pygmy sperm whale" / "Sperm whale"
+- `oceananimal`: "Melon-headed whale" / "Whale"
+- `oceananimal`: "False killer whale" / "Whale"
+- `oceananimal`: "Minke whale" / "Whale"
+- `oceananimal`: "Omura's whale" / "Whale"
+- `oceananimal`: "Pygmy killer whale" / "Whale"
+- `oceananimal`: "Dwarf sperm whale" / "Sperm whale"
+- `oceananimal`: "Cuvier's beaked whale" / "Beaked whale"
+- `oceananimal`: "Blainville's beaked whale" / "Beaked whale"
+- `oceananimal`: "Baird's beaked whale" / "Beaked whale"
+- `oceananimal`: "Northern bottlenose whale" / "Whale"
+- `oceananimal`: "Sowerby's beaked whale" / "Beaked whale"
+- `oceananimal`: "Striped dolphin" / "Dolphin"
+- `oceananimal`: "Maui dolphin" / "Dolphin"
+- `oceananimal`: "Ganges river dolphin" / "Dolphin"
+- `oceananimal`: "Indus river dolphin" / "Dolphin"
+- `oceananimal`: "La Plata dolphin" / "Dolphin"
+- `oceananimal`: "Commerson's dolphin" / "Dolphin"
+- `oceananimal`: "Pacific white-sided dolphin" / "Dolphin"
+- `oceananimal`: "Atlantic white-sided dolphin" / "Dolphin"
+- `oceananimal`: "White-beaked dolphin" / "Dolphin"
+- `oceananimal`: "Rough-toothed dolphin" / "Dolphin"
+- `oceananimal`: "Fraser's dolphin" / "Dolphin"
+- `oceananimal`: "Clymene dolphin" / "Dolphin"
+- `oceananimal`: "Hourglass dolphin" / "Dolphin"
+- `oceananimal`: "Peale's dolphin" / "Dolphin"
+- `oceananimal`: "Heaviside's dolphin" / "Dolphin"
+- `oceananimal`: "Chilean dolphin" / "Dolphin"
+- `oceananimal`: "Humpback dolphin" / "Dolphin"
+- `oceananimal`: "Snubfin dolphin" / "Dolphin"
+- `oceananimal`: "Northern right whale dolphin" / "Dolphin"
+- `oceananimal`: "Southern right whale dolphin" / "Dolphin"
+- `oceananimal`: "Harbor porpoise" / "Porpoise"
+- `oceananimal`: "Dall's porpoise" / "Porpoise"
+- `oceananimal`: "Finless porpoise" / "Porpoise"
+- `oceananimal`: "Burmeister's porpoise" / "Porpoise"
+- `oceananimal`: "Spectacled porpoise" / "Porpoise"
+- `oceananimal`: "Pantropical spotted dolphin" / "Spotted dolphin"
+- `oceananimal`: "King crab" / "Crab"
+- `oceananimal`: "Horseshoe crab" / "Crab"
+- `oceananimal`: "Box jellyfish" / "Jellyfish"
+- `oceananimal`: "Mantis shrimp" / "Shrimp"
+- `oceananimal`: "Vampire squid" / "Squid"
+- `oceananimal`: "Dumbo octopus" / "Octopus"
+- `oceananimal`: "Blue-ringed octopus" / "Octopus"
+- `oceananimal`: "Giant squid" / "Squid"
+- `oceananimal`: "Colossal squid" / "Squid"
+- `oceananimal`: "Lion's mane jellyfish" / "Jellyfish"
+- `oceananimal`: "Yeti crab" / "Crab"
+- `oceananimal`: "Coconut crab" / "Crab"
+- `oceananimal`: "Spider crab" / "Crab"
+- `oceananimal`: "Leopard seal" / "Seal"
+- `oceananimal`: "Elephant seal" / "Seal"
+- `oceananimal`: "Pistol shrimp" / "Shrimp"
 - `africa`: "DR Congo" / "Congo"
 - `africa`: "Equatorial Guinea" / "Guinea"
 - `africa`: "South Sudan" / "Sudan"
 - `fruit`: "Blood orange" / "Orange"
+- `fruit`: "Red currant" / "Currant"
+- `fruit`: "White currant" / "Currant"
+- `fruit`: "Wild strawberry" / "Strawberry"
+- `fruit`: "Key lime" / "Lime"
+- `fruit`: "Meyer lemon" / "Lemon"
+- `fruit`: "Navel orange" / "Orange"
+- `fruit`: "Finger lime" / "Lime"
+- `fruit`: "Kaffir lime" / "Lime"
+- `fruit`: "Valencia orange" / "Orange"
+- `fruit`: "Seville orange" / "Orange"
+- `fruit`: "Sweet lime" / "Lime"
+- `fruit`: "Pink grapefruit" / "Grapefruit"
+- `fruit`: "Ruby red grapefruit" / "Grapefruit"
+- `fruit`: "Australian lime" / "Lime"
+- `fruit`: "Desert lime" / "Lime"
+- `fruit`: "Variegated pink lemon" / "Lemon"
+- `fruit`: "Ponderosa lemon" / "Lemon"
+- `fruit`: "Eureka lemon" / "Lemon"
+- `fruit`: "Lisbon lemon" / "Lemon"
+- `fruit`: "Persian lime" / "Lime"
+- `fruit`: "Mexican lime" / "Lime"
+- `fruit`: "Dancy tangerine" / "Tangerine"
+- `fruit`: "Honey tangerine" / "Tangerine"
+- `fruit`: "Temple orange" / "Orange"
+- `fruit`: "Horned melon" / "Melon"
+- `fruit`: "Prickly pear" / "Pear"
+- `fruit`: "Sugar apple" / "Apple"
+- `fruit`: "Custard apple" / "Apple"
+- `fruit`: "Wax apple" / "Apple"
+- `fruit`: "Rose apple" / "Apple"
+- `fruit`: "Kei apple" / "Apple"
+- `fruit`: "Wood apple" / "Apple"
+- `fruit`: "Ice apple" / "Apple"
 - `instrument`: "Double bass" / "Bass"
+- `instrument`: "Steel guitar" / "Guitar"
+- `instrument`: "Classical guitar" / "Guitar"
+- `instrument`: "Pedal steel guitar" / "Steel guitar"
+- `instrument`: "Lap steel guitar" / "Steel guitar"
+- `instrument`: "Slide guitar" / "Guitar"
+- `instrument`: "Resonator guitar" / "Guitar"
+- `instrument`: "Twelve-string guitar" / "Guitar"
+- `instrument`: "Electric bass" / "Bass"
+- `instrument`: "Hammered dulcimer" / "Dulcimer"
+- `instrument`: "Appalachian dulcimer" / "Dulcimer"
+- `instrument`: "Mountain dulcimer" / "Dulcimer"
+- `instrument`: "Ukulele bass" / "Bass"
+- `instrument`: "Bowed psaltery" / "Psaltery"
+- `instrument`: "Washtub bass" / "Bass"
+- `instrument`: "Cigar box guitar" / "Guitar"
+- `instrument`: "Aeolian harp" / "Harp"
+- `instrument`: "Celtic harp" / "Harp"
+- `instrument`: "Concert harp" / "Harp"
+- `instrument`: "Lyre harp" / "Harp"
+- `instrument`: "Bass viol" / "Viol"
+- `instrument`: "Tenor drums" / "Drums"
+- `instrument`: "Wind chimes" / "Chimes"
+- `instrument`: "Bar chimes" / "Chimes"
+- `instrument`: "Egg shaker" / "Shaker"
+- `instrument`: "Thumb piano" / "Piano"
+- `instrument`: "Finger cymbals" / "Cymbals"
+- `instrument`: "Electronic drums" / "Drums"
+- `instrument`: "Bata drums" / "Drums"
+- `instrument`: "Glass harmonica" / "Harmonica"
+- `instrument`: "Pan flute" / "Flute"
+- `instrument`: "Bass clarinet" / "Clarinet"
+- `instrument`: "Jaw harp" / "Harp"
+- `instrument`: "Pipe organ" / "Organ"
+- `instrument`: "Nose flute" / "Flute"
+- `bird`: "Harpy eagle" / "Eagle"
+- `bird`: "Sea eagle" / "Eagle"
+- `bird`: "Fish eagle" / "Eagle"
+- `bird`: "Philippine eagle" / "Eagle"
+- `bird`: "Steller's sea eagle" / "Sea eagle"
+- `bird`: "White-tailed eagle" / "Eagle"
+- `bird`: "Martial eagle" / "Eagle"
+- `bird`: "Crowned eagle" / "Eagle"
+- `bird`: "Cooper's hawk" / "Hawk"
+- `bird`: "Sharp-shinned hawk" / "Hawk"
+- `bird`: "Harris's hawk" / "Hawk"
+- `bird`: "Saker falcon" / "Falcon"
+- `bird`: "Lanner falcon" / "Falcon"
+- `bird`: "Prairie falcon" / "Falcon"
+- `bird`: "Red kite" / "Kite"
+- `bird`: "Black kite" / "Kite"
+- `bird`: "Swallow-tailed kite" / "Kite"
+- `bird`: "Rough-legged buzzard" / "Buzzard"
+- `bird`: "Northern harrier" / "Harrier"
+- `bird`: "Marsh harrier" / "Harrier"
+- `bird`: "Turkey vulture" / "Vulture"
+- `bird`: "Black vulture" / "Vulture"
+- `bird`: "Griffon vulture" / "Vulture"
+- `bird`: "Egyptian vulture" / "Vulture"
+- `bird`: "Andean condor" / "Condor"
+- `bird`: "California condor" / "Condor"
+- `bird`: "Crested caracara" / "Caracara"
+- `bird`: "Snake eagle" / "Eagle"
+- `bird`: "Serpent eagle" / "Eagle"
+- `bird`: "Hawk-eagle" / "Eagle"
+- `bird`: "Booted eagle" / "Eagle"
+- `bird`: "Tawny eagle" / "Eagle"
+- `bird`: "Wedge-tailed eagle" / "Eagle"
+- `bird`: "Arctic tern" / "Tern"
+- `bird`: "Storm petrel" / "Petrel"
+- `bird`: "Wood duck" / "Duck"
+- `bird`: "Steamer duck" / "Duck"
+- `bird`: "Flightless cormorant" / "Cormorant"
+- `bird`: "Inaccessible Island rail" / "Rail"
+- `bird`: "Emperor penguin" / "Penguin"
+- `bird`: "King penguin" / "Penguin"
+- `bird`: "Adelie penguin" / "Penguin"
+- `bird`: "Gentoo penguin" / "Penguin"
+- `bird`: "Little penguin" / "Penguin"
+- `bird`: "Rockhopper penguin" / "Penguin"
+- `bird`: "Macaroni penguin" / "Penguin"
+- `bird`: "Chinstrap penguin" / "Penguin"
+- `bird`: "Humboldt penguin" / "Penguin"
+- `bird`: "African penguin" / "Penguin"
+- `bird`: "Magellanic penguin" / "Penguin"
+- `bird`: "Galapagos penguin" / "Penguin"
+- `bird`: "Yellow-eyed penguin" / "Penguin"
+- `bird`: "Snares penguin" / "Penguin"
+- `bird`: "Fiordland penguin" / "Penguin"
+- `bird`: "Royal penguin" / "Penguin"
+- `bird`: "Little spotted kiwi" / "Kiwi"
+- `bird`: "Great spotted kiwi" / "Kiwi"
+- `bird`: "Brown kiwi" / "Kiwi"
+- `bird`: "Lesser rhea" / "Rhea"
+- `bird`: "Darwin's rhea" / "Rhea"
+- `bird`: "Southern cassowary" / "Cassowary"
+- `bird`: "Dwarf cassowary" / "Cassowary"
+- `bird`: "Somali ostrich" / "Ostrich"
+- `bird`: "Guam rail" / "Rail"
+- `bird`: "Okinawa rail" / "Rail"
+- `bird`: "Silkie chicken" / "Chicken"
+- `bird`: "Kakapo parrot" / "Parrot"
+- `bird`: "Owl parrot" / "Parrot"
+- `bird`: "Mandarin duck" / "Duck"
+- `bird`: "Golden pheasant" / "Pheasant"
+- `bird`: "Lilac-breasted roller" / "Roller"
+- `bird`: "Rainbow lorikeet" / "Lorikeet"
+- `bird`: "Gouldian finch" / "Finch"
+- `bird`: "Scarlet ibis" / "Ibis"
+- `bird`: "Scarlet tanager" / "Tanager"
+- `bird`: "Lady Amherst's pheasant" / "Pheasant"
+- `bird`: "Eclectus parrot" / "Parrot"
+- `bird`: "Sun conure" / "Conure"
+- `bird`: "Resplendent quetzal" / "Quetzal"
+- `bird`: "Paradise tanager" / "Tanager"
+- `bird`: "Superb starling" / "Starling"
+- `bird`: "Purple gallinule" / "Gallinule"
+- `bird`: "Roseate spoonbill" / "Spoonbill"
+- `bird`: "Victoria crowned pigeon" / "Pigeon"
+- `bird`: "Nicobar pigeon" / "Pigeon"
+- `bird`: "Wilson's bird-of-paradise" / "Bird of paradise"
+- `bird`: "Western tanager" / "Tanager"
+- `bird`: "Bee hummingbird" / "Hummingbird"
 - `kitchentool`: "Rubber spatula" / "Spatula"
 - `kitchentool`: "Slotted spoon" / "Spoon"
 - `flower`: "Water lily" / "Lily"
+- `flower`: "Calla lily" / "Lily"
+- `flower`: "Tiger lily" / "Lily"
+- `flower`: "Stargazer lily" / "Lily"
+- `flower`: "Easter lily" / "Lily"
+- `flower`: "African violet" / "Violet"
+- `flower`: "Peace lily" / "Lily"
+- `flower`: "Oxeye daisy" / "Daisy"
+- `flower`: "Shasta daisy" / "Daisy"
+- `flower`: "Black dahlia" / "Dahlia"
+- `flower`: "Moss rose" / "Rose"
+- `flower`: "Desert rose" / "Rose"
+- `flower`: "Black rose" / "Rose"
 - `job`: "Truck driver" / "Driver"
 - `job`: "Bus driver" / "Driver"
 - `job`: "Taxi driver" / "Driver"
+- `job`: "Family doctor" / "Doctor"
+- `job`: "Plastic surgeon" / "Surgeon"
+- `job`: "Emergency doctor" / "Doctor"
+- `job`: "Cardiac surgeon" / "Surgeon"
+- `job`: "Oral surgeon" / "Surgeon"
+- `job`: "Sports medicine doctor" / "Doctor"
+- `job`: "Palliative care doctor" / "Doctor"
+- `job`: "Sleep doctor" / "Doctor"
+- `job`: "Witch doctor" / "Doctor"
+- `job`: "Spin doctor" / "Doctor"
+- `job`: "Tree doctor" / "Doctor"
+- `job`: "Underwater welders" / "Welders"
+- `job`: "Ice road truckers" / "Truckers"
+- `job`: "Secret agents" / "Agents"
+- `job`: "Wildlife photographer" / "Photographer"
+- `job`: "Video game tester" / "Game tester"
+- `job`: "Professional athlete" / "Athlete"
+- `job`: "Video game designer" / "Game designer"
+- `job`: "Travel writer" / "Writer"
+- `job`: "Toy designer" / "Designer"
+- `job`: "Theme park designer" / "Designer"
+- `job`: "Comic book artist" / "Artist"
+- `job`: "Fashion designer" / "Designer"
+- `job`: "Interior designer" / "Designer"
+- `job`: "Massage therapist" / "Therapist"
+- `job`: "Sign language interpreters" / "Interpreters"
+- `job`: "Children's librarian" / "Librarian"
+- `job`: "School nurse" / "Nurse"
+- `job`: "Child psychologist" / "Psychologist"
+- `job`: "Pediatric nurse" / "Nurse"
+- `job`: "School counselors" / "Counselors"
+- `job`: "Speech therapist" / "Therapist"
+- `job`: "Occupational therapist" / "Therapist"
+- `job`: "Face painter" / "Painter"
+- `job`: "Pediatric dentist" / "Dentist"
+- `job`: "NICU nurse" / "Nurse"
+- `job`: "Pediatric surgeon" / "Surgeon"
+- `job`: "Child psychiatrist" / "Psychiatrist"
+- `job`: "Uber driver" / "Driver"
+- `job`: "Ambulance driver" / "Driver"
+- `job`: "Tow truck driver" / "Truck driver"
+- `job`: "Semi driver" / "Driver"
+- `job`: "Cab driver" / "Driver"
+- `job`: "UPS driver" / "Driver"
+- `job`: "FedEx driver" / "Driver"
+- `job`: "Amazon driver" / "Driver"
+- `job`: "DoorDash driver" / "Driver"
+- `job`: "Lyft driver" / "Driver"
+- `job`: "Rideshare driver" / "Driver"
+- `job`: "Limo driver" / "Driver"
+- `job`: "NASCAR driver" / "Driver"
+- `job`: "Real estate agents" / "Agents"
+- `job`: "Car salesmen" / "Salesmen"
+- `job`: "AI researchers" / "Researchers"
+- `job`: "Sports agents" / "Agents"
+- `job`: "Civil engineer" / "Engineer"
+- `job`: "Mechanical engineer" / "Engineer"
+- `job`: "Electrical engineer" / "Engineer"
+- `job`: "Chemical engineer" / "Engineer"
+- `job`: "Aerospace engineer" / "Engineer"
+- `job`: "Sound engineer" / "Engineer"
+- `job`: "Project manager" / "Manager"
+- `job`: "Office manager" / "Manager"
+- `job`: "General manager" / "Manager"
+- `job`: "Store manager" / "Manager"
+- `job`: "Marketing manager" / "Manager"
+- `job`: "Sales manager" / "Manager"
+- `job`: "Account manager" / "Manager"
+- `job`: "Operations manager" / "Manager"
+- `job`: "HR manager" / "Manager"
+- `job`: "Restaurant manager" / "Manager"
+- `job`: "Stage manager" / "Manager"
+- `job`: "Social media manager" / "Manager"
+- `job`: "Hotel manager" / "Manager"
+- `job`: "Property manager" / "Manager"
+- `job`: "Bank manager" / "Manager"
+- `job`: "Biomedical engineer" / "Engineer"
+- `job`: "Network engineer" / "Engineer"
+- `job`: "Data engineer" / "Engineer"
+- `job`: "Nuclear engineer" / "Engineer"
+- `job`: "Structural engineer" / "Engineer"
+- `job`: "Environmental engineer" / "Engineer"
+- `job`: "Industrial engineer" / "Engineer"
+- `job`: "Team manager" / "Manager"
+- `job`: "Talent manager" / "Manager"
+- `job`: "Brand manager" / "Manager"
+- `job`: "Event manager" / "Manager"
+- `job`: "Facilities manager" / "Manager"
+- `job`: "Branch manager" / "Manager"
+- `job`: "Case manager" / "Manager"
+- `job`: "DevOps engineer" / "Engineer"
+- `job`: "Recording engineer" / "Engineer"
+- `job`: "Flight engineer" / "Engineer"
+- `job`: "Sales engineer" / "Engineer"
+- `job`: "Finance manager" / "Manager"
+- `job`: "IT manager" / "Manager"
+- `job`: "Program manager" / "Manager"
+- `job`: "Community manager" / "Manager"
+- `job`: "Plant manager" / "Manager"
+- `job`: "Warehouse manager" / "Manager"
+- `job`: "Band manager" / "Manager"
+- `job`: "Content manager" / "Manager"
+- `job`: "Engineering manager" / "Manager"
+- `job`: "Construction manager" / "Manager"
+- `job`: "Quality engineer" / "Engineer"
+- `job`: "Robotics engineer" / "Engineer"
+- `job`: "Machine learning engineer" / "Engineer"
+- `job`: "Security engineer" / "Engineer"
+- `job`: "Geotechnical engineer" / "Engineer"
+- `job`: "Mining engineer" / "Engineer"
+- `job`: "Foley artist" / "Artist"
+- `job`: "Voice actor" / "Actor"
+- `job`: "Game designer" / "Designer"
+- `job`: "Crab fisherman" / "Fisherman"
+- `job`: "Elevator mechanic" / "Mechanic"
+- `job`: "Life coach" / "Coach"
+- `job`: "Fortune cookie writer" / "Writer"
 - `vegetable`: "Sweet potato" / "Potato"
 - `vegetable`: "Butternut squash" / "Squash"
 - `vegetable`: "Snow peas" / "Peas"
@@ -96,10 +511,186 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `vegetable`: "Napa cabbage" / "Cabbage"
 - `vegetable`: "Red cabbage" / "Cabbage"
 - `vegetable`: "Savoy cabbage" / "Cabbage"
+- `vegetable`: "Green cabbage" / "Cabbage"
+- `vegetable`: "Butter lettuce" / "Lettuce"
+- `vegetable`: "Water spinach" / "Spinach"
+- `vegetable`: "Green tomato" / "Tomato"
+- `vegetable`: "Green zucchini" / "Zucchini"
+- `vegetable`: "Sea kale" / "Kale"
+- `vegetable`: "Malabar spinach" / "Spinach"
+- `vegetable`: "Hamburg parsley" / "Parsley"
+- `vegetable`: "Romanesco broccoli" / "Broccoli"
+- `vegetable`: "Jerusalem artichoke" / "Artichoke"
 - `sport`: "Table tennis" / "Tennis"
 - `sport`: "Water polo" / "Polo"
 - `sport`: "Field hockey" / "Hockey"
 - `sport`: "Gaelic football" / "Football"
+- `sport`: "Modern pentathlon" / "Pentathlon"
+- `sport`: "Beach volleyball" / "Volleyball"
+- `sport`: "Synchronized swimming" / "Swimming"
+- `sport`: "Artistic gymnastics" / "Gymnastics"
+- `sport`: "Rhythmic gymnastics" / "Gymnastics"
+- `sport`: "Track cycling" / "Cycling"
+- `sport`: "Road cycling" / "Cycling"
+- `sport`: "Trap shooting" / "Shooting"
+- `sport`: "Marathon swimming" / "Swimming"
+- `sport`: "Flag football" / "Football"
+- `sport`: "3x3 basketball" / "Basketball"
+- `sport`: "Greco-Roman wrestling" / "Wrestling"
+- `sport`: "Freestyle wrestling" / "Wrestling"
+- `sport`: "Water skiing" / "Skiing"
+- `sport`: "Scuba diving" / "Diving"
+- `sport`: "Jet skiing" / "Skiing"
+- `sport`: "Cliff diving" / "Diving"
+- `sport`: "Free diving" / "Diving"
+- `sport`: "Underwater hockey" / "Hockey"
+- `sport`: "Open water swimming" / "Swimming"
+- `sport`: "Platform diving" / "Diving"
+- `sport`: "Springboard diving" / "Diving"
+- `sport`: "High diving" / "Diving"
+- `sport`: "Underwater rugby" / "Rugby"
+- `sport`: "Cave diving" / "Diving"
+- `sport`: "Wreck diving" / "Diving"
+- `sport`: "Foil surfing" / "Surfing"
+- `sport`: "Barefoot skiing" / "Skiing"
+- `sport`: "Towed tubing" / "Tubing"
+- `sport`: "River rafting" / "Rafting"
+- `sport`: "Outrigger canoeing" / "Canoeing"
+- `sport`: "Stand-up paddleboarding" / "Paddleboarding"
+- `sport`: "Catamaran sailing" / "Sailing"
+- `sport`: "Dinghy sailing" / "Sailing"
+- `sport`: "Canoe polo" / "Polo"
+- `sport`: "Water volleyball" / "Volleyball"
+- `sport`: "Water basketball" / "Basketball"
+- `sport`: "Fly fishing" / "Fishing"
+- `sport`: "Deep sea fishing" / "Fishing"
+- `sport`: "Bass fishing" / "Fishing"
+- `sport`: "River tubing" / "Tubing"
+- `sport`: "Surf lifesaving" / "Lifesaving"
+- `sport`: "Ice swimming" / "Swimming"
+- `sport`: "Cable wakeboarding" / "Wakeboarding"
+- `sport`: "Body rafting" / "Rafting"
+- `sport`: "Sea swimming" / "Swimming"
+- `sport`: "Australian rules football" / "Football"
+- `sport`: "Beach soccer" / "Soccer"
+- `sport`: "Sitting volleyball" / "Volleyball"
+- `sport`: "Roller hockey" / "Hockey"
+- `sport`: "Inline hockey" / "Hockey"
+- `sport`: "Street hockey" / "Hockey"
+- `sport`: "Touch rugby" / "Rugby"
+- `sport`: "Tag rugby" / "Rugby"
+- `sport`: "Canadian football" / "Football"
+- `sport`: "Arena football" / "Football"
+- `sport`: "Touch football" / "Football"
+- `sport`: "Eight-man football" / "Football"
+- `sport`: "Wheelchair basketball" / "Basketball"
+- `sport`: "Wheelchair rugby" / "Rugby"
+- `sport`: "Sledge hockey" / "Hockey"
+- `sport`: "Beep baseball" / "Baseball"
+- `sport`: "Slow-pitch softball" / "Softball"
+- `sport`: "Fast-pitch softball" / "Softball"
+- `sport`: "Gaelic handball" / "Handball"
+- `sport`: "Ladies Gaelic football" / "Gaelic football"
+- `sport`: "Kayak polo" / "Polo"
+- `sport`: "Relay swimming" / "Swimming"
+- `sport`: "Team handball" / "Handball"
+- `sport`: "Beach handball" / "Handball"
+- `sport`: "Bubble soccer" / "Soccer"
+- `sport`: "Segway polo" / "Polo"
+- `sport`: "Elephant polo" / "Polo"
+- `sport`: "Bike polo" / "Polo"
+- `sport`: "Camel polo" / "Polo"
+- `sport`: "Chilean rodeo" / "Rodeo"
+- `sport`: "Team gymnastics" / "Gymnastics"
+- `sport`: "Synchronized diving" / "Diving"
+- `sport`: "Doubles tennis" / "Tennis"
+- `sport`: "Doubles badminton" / "Badminton"
+- `sport`: "Fourball golf" / "Golf"
+- `sport`: "Team chess" / "Chess"
+- `sport`: "Underwater football" / "Football"
+- `sport`: "Inner tube water polo" / "Water polo"
+- `sport`: "Frisbee golf" / "Golf"
+- `sport`: "Shotokan karate" / "Karate"
+- `sport`: "American Kenpo" / "Kenpo"
+- `sport`: "Shaolin kung fu" / "Kung fu"
+- `sport`: "Praying Mantis kung fu" / "Kung fu"
+- `sport`: "Drunken boxing" / "Boxing"
+- `sport`: "Pencak silat" / "Silat"
+- `sport`: "Combat sambo" / "Sambo"
+- `sport`: "Catch wrestling" / "Wrestling"
+- `sport`: "Folkstyle wrestling" / "Wrestling"
+- `sport`: "Mongolian wrestling" / "Wrestling"
+- `sport`: "Oil wrestling" / "Wrestling"
+- `sport`: "Dutch kickboxing" / "Kickboxing"
+- `sport`: "Shoot boxing" / "Boxing"
+- `sport`: "Bare-knuckle boxing" / "Boxing"
+- `sport`: "Okinawan karate" / "Karate"
+- `sport`: "Ice fishing" / "Fishing"
+- `sport`: "Ice yachting" / "Yachting"
+- `sport`: "Ice sailing" / "Sailing"
+- `sport`: "Ice golf" / "Golf"
+- `sport`: "Ice polo" / "Polo"
+- `sport`: "Ice canoeing" / "Canoeing"
+- `sport`: "Pond hockey" / "Hockey"
+- `sport`: "Ice bowling" / "Bowling"
+- `sport`: "Ice motocross" / "Motocross"
+- `sport`: "Ice surfing" / "Surfing"
+- `sport`: "Ice diving" / "Diving"
+- `sport`: "Short track speed skating" / "Speed skating"
+- `sport`: "Dog sledding" / "Sledding"
+- `sport`: "Real tennis" / "Tennis"
+- `sport`: "Cross-country skiing" / "Skiing"
+- `sport`: "Chess boxing" / "Boxing"
+- `sport`: "Toe wrestling" / "Wrestling"
+- `sport`: "Bog snorkeling" / "Snorkeling"
+- `sport`: "Arm wrestling" / "Wrestling"
+- `sport`: "Skeet shooting" / "Shooting"
+- `tree`: "Bald cypress" / "Cypress"
+- `tree`: "Horse chestnut" / "Chestnut"
+- `tree`: "Dawn redwood" / "Redwood"
+- `tree`: "Honey locust" / "Locust"
+- `tree`: "Black locust" / "Locust"
+- `tree`: "Silver maple" / "Maple"
+- `tree`: "Sugar maple" / "Maple"
+- `tree`: "Red maple" / "Maple"
+- `tree`: "Japanese maple" / "Maple"
+- `tree`: "Paper birch" / "Birch"
+- `tree`: "River birch" / "Birch"
+- `tree`: "Quaking aspen" / "Aspen"
+- `tree`: "Blue spruce" / "Spruce"
+- `tree`: "Bristlecone pine" / "Pine"
+- `tree`: "Norway spruce" / "Spruce"
+- `tree`: "Scots pine" / "Pine"
+- `tree`: "Leyland cypress" / "Cypress"
+- `tree`: "Bay laurel" / "Laurel"
+- `tree`: "Norfolk Island pine" / "Pine"
+- `tree`: "White pine" / "Pine"
+- `tree`: "Ponderosa pine" / "Pine"
+- `tree`: "Lodgepole pine" / "Pine"
+- `tree`: "Longleaf pine" / "Pine"
+- `tree`: "Loblolly pine" / "Pine"
+- `tree`: "Pinyon pine" / "Pine"
+- `tree`: "Sugar pine" / "Pine"
+- `tree`: "Stone pine" / "Pine"
+- `tree`: "Western red cedar" / "Cedar"
+- `tree`: "Deodar cedar" / "Cedar"
+- `tree`: "Atlas cedar" / "Cedar"
+- `tree`: "Incense cedar" / "Cedar"
+- `tree`: "Eastern hemlock" / "Hemlock"
+- `tree`: "Western hemlock" / "Hemlock"
+- `tree`: "Coast redwood" / "Redwood"
+- `tree`: "Italian cypress" / "Cypress"
+- `tree`: "Monterey cypress" / "Cypress"
+- `tree`: "Mountain laurel" / "Laurel"
+- `tree`: "Wollemi pine" / "Pine"
+- `tree`: "Black walnut" / "Walnut"
+- `tree`: "Pussy willow" / "Willow"
+- `tree`: "Rainbow eucalyptus" / "Eucalyptus"
+- `tree`: "Date palm" / "Palm"
+- `tree`: "Fan palm" / "Palm"
+- `tree`: "Sago palm" / "Palm"
+- `tree`: "Whomping Willow" / "Willow"
+- `tree`: "Whispering pine" / "Pine"
 - `water`: "Pacific Ocean" / "Ocean"
 - `water`: "Atlantic Ocean" / "Ocean"
 - `water`: "Indian Ocean" / "Ocean"
@@ -111,13 +702,112 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `water`: "Colorado River" / "River"
 - `water`: "Panama Canal" / "Canal"
 - `water`: "Suez Canal" / "Canal"
+- `water`: "Great Salt Lake" / "Lake"
+- `water`: "Crater Lake" / "Lake"
+- `water`: "Great Bear Lake" / "Lake"
+- `water`: "Great Slave Lake" / "Lake"
+- `water`: "Moraine Lake" / "Lake"
+- `water`: "Dal Lake" / "Lake"
+- `water`: "Inle Lake" / "Lake"
+- `water`: "Yellow River" / "River"
+- `water`: "Red River" / "River"
+- `water`: "Uruguay River" / "River"
+- `water`: "Orange River" / "River"
+- `water`: "James River" / "River"
+- `water`: "Canadian River" / "River"
+- `water`: "Kansas River" / "River"
+- `water`: "Wisconsin River" / "River"
+- `water`: "Minnesota River" / "River"
+- `water`: "Des Moines River" / "River"
+- `water`: "Kentucky River" / "River"
+- `water`: "Green River" / "River"
+- `water`: "Detroit River" / "River"
+- `water`: "Chicago River" / "River"
 - `bug`: "Dung beetle" / "Beetle"
+- `bug`: "Monarch butterfly" / "Butterfly"
+- `bug`: "Luna moth" / "Moth"
+- `bug`: "Atlas moth" / "Moth"
+- `bug`: "Hawk moth" / "Moth"
+- `bug`: "Hummingbird moth" / "Moth"
+- `bug`: "Sphinx moth" / "Moth"
+- `bug`: "Silk moth" / "Moth"
+- `bug`: "Paper wasp" / "Wasp"
+- `bug`: "Stag beetle" / "Beetle"
+- `bug`: "Scarab beetle" / "Beetle"
+- `bug`: "Japanese beetle" / "Beetle"
+- `bug`: "Hercules beetle" / "Beetle"
+- `bug`: "Click beetle" / "Beetle"
+- `bug`: "Longhorn beetle" / "Beetle"
+- `bug`: "Tiger beetle" / "Beetle"
+- `bug`: "Murder hornet" / "Hornet"
+- `bug`: "Rhinoceros beetle" / "Beetle"
+- `bug`: "Goliath beetle" / "Beetle"
+- `bug`: "Bombardier beetle" / "Beetle"
+- `bug`: "Potato beetle" / "Beetle"
+- `bug`: "Bark beetle" / "Beetle"
+- `bug`: "Boll weevil" / "Weevil"
+- `bug`: "Clothes moth" / "Moth"
+- `bug`: "Wolf spider" / "Spider"
+- `bug`: "Jumping spider" / "Spider"
+- `bug`: "Camel spider" / "Spider"
+- `bug`: "Whip scorpion" / "Scorpion"
+- `bug`: "House centipede" / "Centipede"
+- `bug`: "Mole cricket" / "Cricket"
+- `bug`: "Jerusalem cricket" / "Cricket"
+- `bug`: "Cave cricket" / "Cricket"
+- `bug`: "Blue beetle" / "Beetle"
 - `dessert`: "Sticky toffee pudding" / "Pudding"
 - `dessert`: "Carrot cake" / "Cake"
 - `dessert`: "Rice pudding" / "Pudding"
 - `dessert`: "Bread pudding" / "Pudding"
 - `dessert`: "Cotton candy" / "Candy"
 - `dessert`: "Lava cake" / "Cake"
+- `dessert`: "Black Forest cake" / "Cake"
+- `dessert`: "Tres leches cake" / "Cake"
+- `dessert`: "Egg tart" / "Tart"
+- `dessert`: "Leche flan" / "Flan"
+- `dessert`: "Pandan cake" / "Cake"
+- `dessert`: "Bread and butter pudding" / "Pudding"
+- `dessert`: "Princess cake" / "Cake"
+- `dessert`: "Malva pudding" / "Pudding"
+- `dessert`: "Spongebob popsicle" / "Popsicle"
+- `dessert`: "Mochi ice cream" / "Ice cream"
+- `dessert`: "Root beer float" / "Float"
+- `dessert`: "Pound cake" / "Cake"
+- `dessert`: "Ice cream cake" / "Cake"
+- `dessert`: "Upside-down cake" / "Cake"
+- `dessert`: "Coffee cake" / "Cake"
+- `dessert`: "Sponge cake" / "Cake"
+- `dessert`: "Bundt cake" / "Cake"
+- `dessert`: "Opera cake" / "Cake"
+- `dessert`: "Spice cake" / "Cake"
+- `dessert`: "Mud cake" / "Cake"
+- `dessert`: "Birthday cake" / "Cake"
+- `dessert`: "Pineapple upside-down cake" / "Upside-down cake"
+- `dessert`: "Yellow cake" / "Cake"
+- `dessert`: "White cake" / "Cake"
+- `dessert`: "Butter cake" / "Cake"
+- `dessert`: "Chiffon cake" / "Cake"
+- `dessert`: "Hummingbird cake" / "Cake"
+- `dessert`: "Italian cream cake" / "Cake"
+- `dessert`: "Smith Island cake" / "Cake"
+- `dessert`: "Doberge cake" / "Cake"
+- `dessert`: "Kentucky butter cake" / "Butter cake"
+- `dessert`: "Gooey butter cake" / "Butter cake"
+- `dessert`: "Mississippi mud cake" / "Mud cake"
+- `dessert`: "Texas sheet cake" / "Cake"
+- `dessert`: "Hot milk cake" / "Cake"
+- `dessert`: "Poke cake" / "Cake"
+- `dessert`: "Dump cake" / "Cake"
+- `dessert`: "Rum cake" / "Cake"
+- `dessert`: "Wedding cake" / "Cake"
+- `dessert`: "Mug cake" / "Cake"
+- `dessert`: "Pop-Tart" / "Tart"
+- `dessert`: "Dirt cake" / "Cake"
+- `dessert`: "Fried ice cream" / "Ice cream"
+- `dessert`: "Funnel cake" / "Cake"
+- `dessert`: "Treacle tart" / "Tart"
+- `dessert`: "Dubai chocolate" / "Chocolate"
 - `shape`: "Square pyramid" / "Pyramid"
 - `shape`: "Equilateral triangle" / "Triangle"
 - `shape`: "Isosceles triangle" / "Triangle"
@@ -127,11 +817,37 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `space`: "Dwarf planet" / "Planet"
 - `space`: "Neutron star" / "Star"
 - `space`: "James Webb telescope" / "Telescope"
+- `space`: "North Star" / "Star"
+- `space`: "Halley's Comet" / "Comet"
+- `space`: "Death Star" / "Star"
 - `dogbreed`: "French bulldog" / "Bulldog"
 - `dogbreed`: "Border collie" / "Collie"
 - `dogbreed`: "Boston terrier" / "Terrier"
 - `dogbreed`: "Bull terrier" / "Terrier"
+- `dogbreed`: "Bedlington Terrier" / "Terrier"
+- `dogbreed`: "Cairn Terrier" / "Terrier"
+- `dogbreed`: "Fox Terrier" / "Terrier"
+- `dogbreed`: "German Shorthaired Pointer" / "Pointer"
+- `dogbreed`: "Italian Greyhound" / "Greyhound"
+- `dogbreed`: "Neapolitan Mastiff" / "Mastiff"
+- `dogbreed`: "Norfolk Terrier" / "Terrier"
+- `dogbreed`: "Rat Terrier" / "Terrier"
+- `dogbreed`: "Scottish Terrier" / "Terrier"
+- `dogbreed`: "Silky Terrier" / "Terrier"
+- `dogbreed`: "Skye Terrier" / "Terrier"
+- `dogbreed`: "Staffordshire Terrier" / "Terrier"
+- `dogbreed`: "Tibetan Mastiff" / "Mastiff"
+- `dogbreed`: "Welsh Terrier" / "Terrier"
+- `dogbreed`: "West Highland Terrier" / "Terrier"
+- `dogbreed`: "Wheaten Terrier" / "Terrier"
 - `europe`: "Northern Ireland" / "Ireland"
+- `dance`: "Viennese waltz" / "Waltz"
+- `dance`: "East Coast swing" / "Swing"
+- `dance`: "West Coast swing" / "Swing"
+- `dance`: "Argentine tango" / "Tango"
+- `dance`: "Country swing" / "Swing"
+- `dance`: "Kizomba fusion" / "Fusion"
+- `dance`: "Cupid Shuffle" / "Shuffle"
 - `gem`: "Smoky quartz" / "Quartz"
 - `gem`: "Paraiba tourmaline" / "Tourmaline"
 - `gem`: "Black opal" / "Opal"
@@ -139,6 +855,7 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `gem`: "Star sapphire" / "Sapphire"
 - `gem`: "Red beryl" / "Beryl"
 - `gem`: "Demantoid garnet" / "Garnet"
+- `cheese`: "Smoked gouda" / "Gouda"
 - `reptile`: "Monitor lizard" / "Lizard"
 - `reptile`: "Sea turtle" / "Turtle"
 - `reptile`: "Garter snake" / "Snake"
@@ -170,6 +887,41 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `reptile`: "Alligator snapping turtle" / "Snapping turtle"
 - `reptile`: "Spiny lizard" / "Lizard"
 - `reptile`: "Fence lizard" / "Lizard"
+- `reptile`: "King snake" / "Snake"
+- `reptile`: "Rat snake" / "Snake"
+- `reptile`: "Gopher snake" / "Snake"
+- `reptile`: "Tree snake" / "Snake"
+- `reptile`: "Grass snake" / "Snake"
+- `reptile`: "Reticulated python" / "Python"
+- `reptile`: "Burmese python" / "Python"
+- `reptile`: "Green tree python" / "Python"
+- `reptile`: "Inland taipan" / "Taipan"
+- `reptile`: "Eastern brown snake" / "Snake"
+- `reptile`: "Tiger snake" / "Snake"
+- `reptile`: "Death adder" / "Adder"
+- `reptile`: "Puff adder" / "Adder"
+- `reptile`: "Gaboon viper" / "Viper"
+- `reptile`: "Twig snake" / "Snake"
+- `reptile`: "Vine snake" / "Snake"
+- `reptile`: "Hognose snake" / "Snake"
+- `reptile`: "Whip snake" / "Snake"
+- `reptile`: "Bull snake" / "Snake"
+- `reptile`: "Indigo snake" / "Snake"
+- `reptile`: "Ribbon snake" / "Snake"
+- `reptile`: "Water snake" / "Snake"
+- `reptile`: "Rough green snake" / "Snake"
+- `reptile`: "Ringneck snake" / "Snake"
+- `reptile`: "Blind snake" / "Snake"
+- `reptile`: "Thread snake" / "Snake"
+- `reptile`: "Wolf snake" / "Snake"
+- `reptile`: "Cat snake" / "Snake"
+- `reptile`: "Flying snake" / "Snake"
+- `reptile`: "Horned viper" / "Viper"
+- `reptile`: "Saw-scaled viper" / "Viper"
+- `reptile`: "Russell's viper" / "Viper"
+- `reptile`: "Pit viper" / "Viper"
+- `reptile`: "Mojave rattlesnake" / "Rattlesnake"
+- `reptile`: "Timber rattlesnake" / "Rattlesnake"
 - `boardgame`: "Chinese checkers" / "Checkers"
 - `hat`: "Pith helmet" / "Helmet"
 - `spice`: "Chinese five spice" / "Five spice"
@@ -177,6 +929,21 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `spice`: "Long pepper" / "Pepper"
 - `spice`: "Smoked paprika" / "Paprika"
 - `spice`: "Aleppo pepper" / "Pepper"
+- `spice`: "Thai basil" / "Basil"
+- `spice`: "Garlic chives" / "Chives"
+- `spice`: "Vietnamese mint" / "Mint"
+- `spice`: "Mexican oregano" / "Oregano"
+- `spice`: "Holy basil" / "Basil"
+- `spice`: "Lemon basil" / "Basil"
+- `spice`: "Purple basil" / "Basil"
+- `spice`: "Genovese basil" / "Basil"
+- `spice`: "Apple mint" / "Mint"
+- `spice`: "Chocolate mint" / "Mint"
+- `spice`: "Pineapple sage" / "Sage"
+- `spice`: "Summer savory" / "Savory"
+- `spice`: "Winter savory" / "Savory"
+- `spice`: "Lemon thyme" / "Thyme"
+- `spice`: "Lemon myrtle" / "Myrtle"
 - `bstart`: "Black bear" / "Bear"
 - `bstart`: "Brown bear" / "Bear"
 - `plugin`: "Hair dryer" / "Dryer"
@@ -621,6 +1388,11 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `labequipment`: "Volumetric flask" / "Flask"
 - `labequipment`: "Round-bottom flask" / "Flask"
 - `labequipment`: "Microscope slides" / "Slides"
+- `mathterm`: "Greatest common factor" / "Factor"
+- `mathterm`: "Pythagorean theorem" / "Theorem"
+- `mathterm`: "Right angle" / "Angle"
+- `mathterm`: "Golden ratio" / "Ratio"
+- `mathterm`: "Long division" / "Division"
 - `phobia`: "Deep water" / "Water"
 - `phobia`: "Spiders and snakes" / "Snakes"
 - `poisonous`: "Water hemlock" / "Hemlock"
@@ -820,6 +1592,7 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `sodabrand`: "Crystal Pepsi" / "Pepsi"
 - `fastfoodmenu`: "Spicy chicken sandwich" / "Chicken sandwich"
 - `fastfoodmenu`: "Hot 'n Spicy McChicken" / "McChicken"
+- `fastfoodmenu`: "Butter burger" / "Burger"
 - `fastfoodmenu`: "Honey butter chicken biscuit" / "Biscuit"
 - `fastfoodmenu`: "Popeyes chicken sandwich" / "Chicken sandwich"
 - `fastfoodmenu`: "Boneless wings" / "Wings"
@@ -861,7 +1634,12 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `vegletter`: "Chinese chives" / "Chives"
 - `vegletter`: "Chinese water chestnut" / "Chestnut"
 - `vegletter`: "Chantenay carrot" / "Carrot"
+- `animalletterc`: "California condor" / "Condor"
+- `animalletterc`: "Crested caracara" / "Caracara"
+- `animalletterc`: "Crowned crane" / "Crane"
+- `animalletterm`: "Marsh mongoose" / "Mongoose"
 - `animallettert`: "Tasmanian tiger" / "Tiger"
+- `animalletterh`: "Harris's hawk" / "Hawk"
 - `countryenda`: "Equatorial Guinea" / "Guinea"
 - `countryenda`: "North Korea" / "Korea"
 - `countryenda`: "Papua New Guinea" / "Guinea"
@@ -1288,6 +2066,7 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `garagesale`: "Picture frames" / "Frames"
 - `garagesale`: "Baby clothes" / "Clothes"
 - `garagesale`: "Board games" / "Games"
+- `fear`: "First day of school" / "School"
 - `gonedoes`: "Play board games" / "Board games"
 - `saying`: "Oh my lord" / "Lord"
 - `gifts`: "Gift card" / "Card"
@@ -2309,6 +3088,17 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `morningwake`: "Dog throwing up" / "Throwing up"
 - `morningwake`: "Cat throwing up" / "Throwing up"
 - `usstate`: "West Virginia" / "Virginia"
+- `island`: "New Zealand" / "Zealand"
+- `island`: "Cayman Brac" / "Brac"
+- `island`: "Little Tobago" / "Tobago"
+- `island`: "Klein Curacao" / "Curacao"
+- `island`: "American Samoa" / "Samoa"
+- `landmark`: "Hanging Gardens of Babylon" / "Babylon"
+- `landmark`: "Great Sphinx" / "Sphinx"
+- `landmark`: "Mount Kilimanjaro" / "Kilimanjaro"
+- `landmark`: "Chesapeake Bay Bridge" / "Bay Bridge"
+- `landmark`: "Seattle Space Needle" / "Space Needle"
+- `landmark`: "Chateau de Chambord" / "Chambord"
 - `spain`: "Santa Cruz de Tenerife" / "Tenerife"
 - `islandcountry`: "Northern Cyprus" / "Cyprus"
 - `scountry`: "South Sudan" / "Sudan"
@@ -2636,6 +3426,18 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `bodypart`: "Ring finger" / "Finger"
 - `bodypart`: "Middle finger" / "Finger"
 - `bodypart`: "Ball of the foot" / "Foot"
+- `bodypart`: "Finger bone" / "Bone"
+- `bodypart`: "Frontal bone" / "Bone"
+- `bodypart`: "Parietal bone" / "Bone"
+- `bodypart`: "Temporal bone" / "Bone"
+- `bodypart`: "Occipital bone" / "Bone"
+- `bodypart`: "Nasal bone" / "Bone"
+- `bodypart`: "Lacrimal bone" / "Bone"
+- `bodypart`: "Palatine bone" / "Bone"
+- `bodypart`: "Sesamoid bone" / "Bone"
+- `bodypart`: "Big toe bone" / "Bone"
+- `bodypart`: "Pinky finger bone" / "Finger bone"
+- `bodypart`: "Kegel muscle" / "Muscle"
 - `weather`: "Freezing rain" / "Rain"
 - `weather`: "Partly cloudy" / "Cloudy"
 - `weather`: "Bomb cyclone" / "Cyclone"
@@ -2729,6 +3531,12 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `vehicle`: "Cruise ship" / "Ship"
 - `vehicle`: "Paddy wagon" / "Wagon"
 - `vehicle`: "Monster truck" / "Truck"
+- `vehicle`: "Pirate ship" / "Ship"
+- `vehicle`: "Fishing boat" / "Boat"
+- `vehicle`: "Viking ship" / "Ship"
+- `vehicle`: "Container ship" / "Ship"
+- `vehicle`: "Dragon boat" / "Boat"
+- `vehicle`: "Bass boat" / "Boat"
 - `toy`: "Magic 8 Ball" / "Ball"
 - `toy`: "Paddle ball" / "Ball"
 - `toy`: "Wiffle ball" / "Ball"
@@ -3115,6 +3923,7 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 - `fastanimal`: "Mountain lion" / "Lion"
 - `fastanimal`: "Mule deer" / "Deer"
 - `fastanimal`: "Sea lion" / "Lion"
+- `nightanimal`: "Slow loris" / "Loris"
 - `sleepanimal`: "Guinea pigs" / "Pigs"
 - `trick`: "Catch a frisbee" / "Frisbee"
 - `newbaby`: "Their keys" / "Keys"
@@ -3281,3050 +4090,177 @@ Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.
 
 ## Clean-up log
 
-- `alarmsnooze`: alarmsnooze: "Bad traffic" folded into "Traffic" (a kind of it; herd question)
-- `alarmsnooze`: alarmsnooze: "Car accident" folded into "Accident" (a kind of it; herd question)
-- `alarmsnooze`: alarmsnooze: "Sick kid" folded into "Kids" (a kind of it; herd question)
-- `alarmsnooze`: alarmsnooze: "Cat threw up" folded into "Threw up" (a kind of it; herd question)
-- `alarmsnooze`: alarmsnooze: "Feeling sick" folded into "Sick" (a kind of it; herd question)
-- `alien`: alien: "Marvin the Martian" folded into "Martian" (a kind of it; herd question)
-- `ateendream`: ateendream: "Go on dates" folded into "Date" (a kind of it; herd question)
-- `ateendream`: ateendream: "Go to parties" folded into "Party" (a kind of it; herd question)
-- `cantstand`: cantstand: "Cigarette smoke" folded into "Smoke" (a kind of it; herd question)
-- `cantstand`: cantstand: "Smelly feet" folded into "Feet" (a kind of it; herd question)
-- `cantstand`: cantstand: "Stinky feet" folded into "Feet" (a kind of it; herd question)
-- `cantstand`: cantstand: "Natural gas" folded into "Gas" (a kind of it; herd question)
-- `cantstand`: cantstand: "Microwaved fish" folded into "Fish" (a kind of it; herd question)
-- `cantstand`: cantstand: "Strong perfume" folded into "Perfume" (a kind of it; herd question)
-- `cantstand`: cantstand: "Cheap perfume" folded into "Perfume" (a kind of it; herd question)
-- `cantstand`: cantstand: "Pig farm" folded into "Farm" (a kind of it; herd question)
-- `cantstand`: cantstand: "Rotting fish" folded into "Fish" (a kind of it; herd question)
-- `cantstand`: cantstand: "Hot garbage" folded into "Garbage" (a kind of it; herd question)
-- `cantstand`: cantstand: "Dirty diaper" folded into "Diapers" (a kind of it; herd question)
-- `cantstand`: cantstand: "Baby vomit" folded into "Vomit" (a kind of it; herd question)
-- `carride`: carride: "Road trip trivia" folded into "Trivia" (a kind of it; herd question)
-- `chipflavor`: chipflavor: "Sea salt and vinegar" folded into "Salt and vinegar" (a kind of it; herd question)
-- `chipflavor`: chipflavor: "White cheddar" folded into "Cheddar" (a kind of it; herd question)
-- `chipflavor`: chipflavor: "Cool Ranch" folded into "Ranch" (a kind of it; herd question)
-- `chipflavor`: chipflavor: "Spicy nacho" folded into "Nacho" (a kind of it; herd question)
-- `chipflavor`: chipflavor: "Jalapeno cheddar" folded into "Cheddar" (a kind of it; herd question)
-- `chipflavor`: chipflavor: "Sweet and spicy" folded into "Spicy" (a kind of it; herd question)
-- `chipflavor`: chipflavor: "Thai sweet chili" folded into "Sweet chili" (a kind of it; herd question)
-- `chipflavor`: chipflavor: "Black truffle" folded into "Truffle" (a kind of it; herd question)
-- `chipflavor`: chipflavor: "Roast chicken" folded into "Chicken" (a kind of it; herd question)
-- `chipflavor`: chipflavor: "Spicy pickle" folded into "Pickle" (a kind of it; herd question)
-- `chipflavor`: chipflavor: "Garden salsa" folded into "Salsa" (a kind of it; herd question)
-- `classroom`: classroom: "Colored pencils" folded into "Pencil" (a kind of it; herd question)
-- `classroom`: classroom: "Construction paper" folded into "Paper" (a kind of it; herd question)
-- `classroom`: classroom: "Dry erase markers" folded into "Markers" (a kind of it; herd question)
-- `classroom`: classroom: "Pledge flag" folded into "Flag" (a kind of it; herd question)
-- `classroom`: classroom: "Teacher's desk" folded into "Desk" (a kind of it; herd question)
-- `classroom`: classroom: "Grade book" folded into "Book" (a kind of it; herd question)
-- `cleaningsupply`: cleaningsupply: "Formula 409" folded into "409" (a kind of it; herd question)
-- `cleaningsupply`: cleaningsupply: "Murphy Oil Soap" folded into "Soap" (a kind of it; herd question)
-- `cleaningsupply`: cleaningsupply: "Mr. Clean Magic Eraser" folded into "Magic Eraser" (a kind of it; herd question)
-- `cleaningsupply`: cleaningsupply: "Lysol toilet bowl cleaner" folded into "Toilet bowl cleaner" (a kind of it; herd question)
-- `cleaningsupply`: cleaningsupply: "Castile soap" folded into "Soap" (a kind of it; herd question)
-- `datenight`: datenight: "Movie screen" folded into "Screen" (a kind of it; herd question)
-- `datenight`: datenight: "Big screen" folded into "Screen" (a kind of it; herd question)
-- `datenight`: datenight: "Theater seats" folded into "Seats" (a kind of it; herd question)
-- `datenight`: datenight: "Reclining seats" folded into "Seats" (a kind of it; herd question)
-- `datenight`: datenight: "Fountain soda" folded into "Soda" (a kind of it; herd question)
-- `datenight`: datenight: "Phone lights" folded into "Lights" (a kind of it; herd question)
-- `datenight`: datenight: "Spilled popcorn" folded into "Popcorn" (a kind of it; herd question)
-- `dream`: dream: "High school" folded into "School" (a kind of it; herd question)
-- `dream`: dream: "Being chased by a monster" folded into "Monsters" (a kind of it; herd question)
-- `everything`: everything: "Fuzzy socks" folded into "Socks" (a kind of it; herd question)
-- `everything`: everything: "Scented candle" folded into "Candle" (a kind of it; herd question)
-- `everything`: everything: "Restaurant gift card" folded into "Gift card" (a kind of it; herd question)
-- `everything`: everything: "Box of chocolates" folded into "Chocolate" (a kind of it; herd question)
-- `everything`: everything: "Homemade cookies" folded into "Cookies" (a kind of it; herd question)
-- `everything`: everything: "Bottle of wine" folded into "Wine" (a kind of it; herd question)
-- `everything`: everything: "Fancy coffee" folded into "Coffee" (a kind of it; herd question)
-- `everything`: everything: "Coffee mug" folded into "Mug" (a kind of it; herd question)
-- `everything`: everything: "Love letter" folded into "Letter" (a kind of it; herd question)
-- `everything`: everything: "Your time" folded into "Time" (a kind of it; herd question)
-- `everything`: everything: "Quality time" folded into "Time" (a kind of it; herd question)
-- `everything`: everything: "Magazine subscription" folded into "Subscription" (a kind of it; herd question)
-- `everything`: everything: "Streaming subscription" folded into "Subscription" (a kind of it; herd question)
-- `everything`: everything: "Throw blanket" folded into "Blanket" (a kind of it; herd question)
-- `fireplace`: fireplace: "Electric blanket" folded into "Blanket" (a kind of it; herd question)
-- `fireplace`: fireplace: "Heated blanket" folded into "Blanket" (a kind of it; herd question)
-- `fireplace`: fireplace: "Weighted blanket" folded into "Blanket" (a kind of it; herd question)
-- `fireplace`: fireplace: "Throw blanket" folded into "Blanket" (a kind of it; herd question)
-- `fireplace`: fireplace: "Wool socks" folded into "Socks" (a kind of it; herd question)
-- `fireplace`: fireplace: "Bubble bath" folded into "Bath" (a kind of it; herd question)
-- `fireplace`: fireplace: "Apple cider" folded into "Cider" (a kind of it; herd question)
-- `fireplace`: fireplace: "Log cabin" folded into "Cabin" (a kind of it; herd question)
-- `fireplace`: fireplace: "Fuzzy slippers" folded into "Slippers" (a kind of it; herd question)
-- `fireplace`: fireplace: "Knit sweater" folded into "Sweater" (a kind of it; herd question)
-- `firstaid`: firstaid: "Medical tape" folded into "Tape" (a kind of it; herd question)
-- `firstaid`: firstaid: "Latex gloves" folded into "Gloves" (a kind of it; herd question)
-- `firstaid`: firstaid: "Antibiotic ointment" folded into "Ointment" (a kind of it; herd question)
-- `firstjob`: firstjob: "New clothes" folded into "Clothes" (a kind of it; herd question)
-- `firstjob`: firstjob: "Designer clothes" folded into "Clothes" (a kind of it; herd question)
-- `firstjob`: firstjob: "Phone bill" folded into "Bills" (a kind of it; herd question)
-- `firstjob`: firstjob: "Used car" folded into "Car" (a kind of it; herd question)
-- `firstjob`: firstjob: "Fast food" folded into "Food" (a kind of it; herd question)
-- `firstjob`: firstjob: "Gift for mom" folded into "Mom" (a kind of it; herd question)
-- `firstjob`: firstjob: "Credit card bill" folded into "Bills" (a kind of it; herd question)
-- `firstjob`: firstjob: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `firstjob`: firstjob: "Road trip" folded into "Trip" (a kind of it; herd question)
-- `firstjob`: firstjob: "Comic books" folded into "Books" (a kind of it; herd question)
 - `firstjob`: skipped "Something stupid" (empty or blocked word)
-- `grown`: grown: "Go to work" folded into "Work" (a kind of it; herd question)
-- `grown`: grown: "Folding laundry" folded into "Laundry" (a kind of it; herd question)
-- `grown`: grown: "Yard work" folded into "Work" (a kind of it; herd question)
-- `grown`: grown: "Car shopping" folded into "Shopping" (a kind of it; herd question)
-- `grown`: grown: "Furniture shopping" folded into "Shopping" (a kind of it; herd question)
-- `grown`: grown: "Watching golf" folded into "Golf" (a kind of it; herd question)
-- `hearthome`: hearthome: "Family photos" folded into "Photos" (a kind of it; herd question)
-- `hearthome`: hearthome: "Love and laughter" folded into "Laughter" (a kind of it; herd question)
-- `hearthome`: hearthome: "Warm bed" folded into "Bed" (a kind of it; herd question)
-- `hearthome`: hearthome: "Dinner table" folded into "Table" (a kind of it; herd question)
-- `hearthome`: hearthome: "Wall art" folded into "Art" (a kind of it; herd question)
-- `jobanimal`: jobanimal: "Dog breeders" folded into "Breeder" (a kind of it; herd question)
-- `keyring`: keyring: "Plush keychain" folded into "Keychain" (a kind of it; herd question)
-- `keyring`: keyring: "Car key fob" folded into "Key fob" (a kind of it; herd question)
-- `keyring`: keyring: "Gym tag" folded into "Tag" (a kind of it; herd question)
-- `keyring`: keyring: "Mini flashlight" folded into "Flashlight" (a kind of it; herd question)
-- `keyring`: keyring: "Lucky charm" folded into "Charm" (a kind of it; herd question)
-- `keyring`: keyring: "Rubik's cube keychain" folded into "Keychain" (a kind of it; herd question)
-- `keyring`: keyring: "Name tag" folded into "Tag" (a kind of it; herd question)
-- `keyring`: keyring: "Dog tag" folded into "Tag" (a kind of it; herd question)
-- `keyring`: keyring: "Medical tag" folded into "Tag" (a kind of it; herd question)
-- `liar`: liar: "Finished homework" folded into "Homework" (a kind of it; herd question)
-- `liar`: liar: "Taking money" folded into "Money" (a kind of it; herd question)
-- `liar`: liar: "Lost money" folded into "Money" (a kind of it; herd question)
-- `liar`: liar: "Imaginary friend" folded into "Friends" (a kind of it; herd question)
-- `liar`: liar: "Not being hungry" folded into "Being hungry" (a kind of it; herd question)
-- `lineat`: lineat: "Women's bathroom" folded into "Bathroom" (a kind of it; herd question)
-- `lineat`: lineat: "Popular restaurants" folded into "Restaurant" (a kind of it; herd question)
-- `lineat`: lineat: "Food bank" folded into "Bank" (a kind of it; herd question)
-- `lostfound`: lostfound: "Gym clothes" folded into "Clothes" (a kind of it; herd question)
-- `lostfound`: lostfound: "Gym shoes" folded into "Shoes" (a kind of it; herd question)
-- `lostfound`: lostfound: "Library books" folded into "Books" (a kind of it; herd question)
-- `lostfound`: lostfound: "Graphing calculator" folded into "Calculator" (a kind of it; herd question)
-- `mothersday`: mothersday: "Make brunch" folded into "Brunch" (a kind of it; herd question)
-- `mothersday`: mothersday: "Go to brunch" folded into "Brunch" (a kind of it; herd question)
-- `nightmarejob`: nightmarejob: "Bad boss" folded into "Boss" (a kind of it; herd question)
-- `nightmarejob`: nightmarejob: "Micromanaging boss" folded into "Boss" (a kind of it; herd question)
-- `nightmarejob`: nightmarejob: "Low pay" folded into "Pay" (a kind of it; herd question)
-- `nightmarejob`: nightmarejob: "Long hours" folded into "Hours" (a kind of it; herd question)
-- `nightmarejob`: nightmarejob: "Too many meetings" folded into "Meetings" (a kind of it; herd question)
-- `nightmarejob`: nightmarejob: "Pointless meetings" folded into "Meetings" (a kind of it; herd question)
-- `nightmarejob`: nightmarejob: "Rude customers" folded into "Customers" (a kind of it; herd question)
-- `nightmarejob`: nightmarejob: "Annoying coworkers" folded into "Coworkers" (a kind of it; herd question)
-- `nightmarejob`: nightmarejob: "Office drama" folded into "Drama" (a kind of it; herd question)
-- `nightmarejob`: nightmarejob: "Too many emails" folded into "Emails" (a kind of it; herd question)
-- `nightmarejob`: nightmarejob: "Open office" folded into "Office" (a kind of it; herd question)
-- `nightmarejob`: nightmarejob: "Cold office" folded into "Office" (a kind of it; herd question)
-- `nightmarejob`: nightmarejob: "Return to office" folded into "Office" (a kind of it; herd question)
-- `overstay`: overstay: "Unmade bed" folded into "Bed" (a kind of it; herd question)
-- `overstay`: overstay: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `overstay`: overstay: "Band posters" folded into "Posters" (a kind of it; herd question)
-- `overstay`: overstay: "Movie posters" folded into "Posters" (a kind of it; herd question)
-- `overstay`: overstay: "Axe body spray" folded into "Body spray" (a kind of it; herd question)
-- `overstay`: overstay: "Bluetooth speaker" folded into "Speakers" (a kind of it; herd question)
-- `plant`: plant: "Nutrients in the soil" folded into "Soil" (a kind of it; herd question)
-- `plant`: plant: "Root space" folded into "Space" (a kind of it; herd question)
-- `scarysound`: scarysound: "Heavy breathing" folded into "Breathing" (a kind of it; herd question)
-- `scarysound`: scarysound: "Creepy laughter" folded into "Laughter" (a kind of it; herd question)
-- `scarysound`: scarysound: "Screech owl" folded into "Owl" (a kind of it; herd question)
-- `scarysound`: scarysound: "Fox scream" folded into "Scream" (a kind of it; herd question)
-- `scarysound`: scarysound: "Dog growling" folded into "Growling" (a kind of it; herd question)
-- `scarysound`: scarysound: "Wind howling" folded into "Howling" (a kind of it; herd question)
-- `scarysound`: scarysound: "TV static" folded into "Static" (a kind of it; herd question)
-- `scarysound`: scarysound: "Radio static" folded into "Static" (a kind of it; herd question)
-- `scarysound`: scarysound: "Dead silence" folded into "Silence" (a kind of it; herd question)
-- `scarysound`: scarysound: "Car door slamming" folded into "Door slamming" (a kind of it; herd question)
-- `sing`: sing: "In the shower" folded into "Shower" (a kind of it; herd question)
-- `sing`: sing: "In the car" folded into "Car" (a kind of it; herd question)
-- `sing`: sing: "At home" folded into "Home" (a kind of it; herd question)
-- `sing`: sing: "Glee club" folded into "Clubs" (a kind of it; herd question)
-- `sing`: sing: "Nursing home" folded into "Home" (a kind of it; herd question)
-- `toolboxother`: toolboxother: "Duct tape" folded into "Tape" (a kind of it; herd question)
-- `toolboxother`: toolboxother: "Electrical tape" folded into "Tape" (a kind of it; herd question)
-- `toolboxother`: toolboxother: "Masking tape" folded into "Tape" (a kind of it; herd question)
-- `toolboxother`: toolboxother: "Super glue" folded into "Glue" (a kind of it; herd question)
-- `toolboxother`: toolboxother: "Wood glue" folded into "Glue" (a kind of it; herd question)
-- `toolboxother`: toolboxother: "Nuts and bolts" folded into "Bolts" (a kind of it; herd question)
-- `toolboxother`: toolboxother: "Measuring tape" folded into "Tape" (a kind of it; herd question)
-- `toolboxother`: toolboxother: "Carpenter's pencil" folded into "Pencil" (a kind of it; herd question)
-- `toolboxother`: toolboxother: "Work gloves" folded into "Gloves" (a kind of it; herd question)
-- `toolboxother`: toolboxother: "Wall anchors" folded into "Anchors" (a kind of it; herd question)
-- `ugly`: ugly: "Turkey vulture" folded into "Vulture" (a kind of it; herd question)
-- `vacationspot`: vacationspot: "Panama City Beach" folded into "Beach" (a kind of it; herd question)
-- `vacationspot`: vacationspot: "Daytona Beach" folded into "Beach" (a kind of it; herd question)
-- `vacationspot`: vacationspot: "Myrtle Beach" folded into "Beach" (a kind of it; herd question)
-- `wakebaby`: wakebaby: "Smoke alarm" folded into "Alarm" (a kind of it; herd question)
-- `wakebaby`: wakebaby: "Police siren" folded into "Siren" (a kind of it; herd question)
-- `wakebaby`: wakebaby: "Car alarm" folded into "Alarm" (a kind of it; herd question)
-- `wakebaby`: wakebaby: "Being hungry" folded into "Hungry" (a kind of it; herd question)
-- `wakebaby`: wakebaby: "Too cold" folded into "Cold" (a kind of it; herd question)
-- `wakebaby`: wakebaby: "Bright light" folded into "Light" (a kind of it; herd question)
-- `wakebaby`: wakebaby: "Turning on lights" folded into "Light" (a kind of it; herd question)
-- `whisperwhen`: whisperwhen: "Sharing a secret" folded into "Secret" (a kind of it; herd question)
-- `whisperwhen`: whisperwhen: "Late at night" folded into "At night" (a kind of it; herd question)
-- `whisperwhen`: whisperwhen: "Telling a joke in class" folded into "In class" (a kind of it; herd question)
-- `whisperwhen`: whisperwhen: "Cheating on a test" folded into "Test" (a kind of it; herd question)
-- `whisperwhen`: whisperwhen: "Train quiet car" folded into "Quiet car" (a kind of it; herd question)
-- `whisperwhen`: whisperwhen: "Airplane at night" folded into "At night" (a kind of it; herd question)
-- `wishyouknew`: wishyouknew: "Doing taxes" folded into "Taxes" (a kind of it; herd question)
-- `wishyouknew`: wishyouknew: "Saving money" folded into "Money" (a kind of it; herd question)
-- `wishyouknew`: wishyouknew: "Investing money" folded into "Money" (a kind of it; herd question)
-- `wishyouknew`: wishyouknew: "Health insurance" folded into "Insurance" (a kind of it; herd question)
-- `wishyouknew`: wishyouknew: "Basic cooking" folded into "Cooking" (a kind of it; herd question)
-- `wishyouknew`: wishyouknew: "Salary negotiation" folded into "Negotiation" (a kind of it; herd question)
-- `zoo`: zoo: "Snow leopard" folded into "Leopard" (a kind of it; herd question)
-- `zoo`: zoo: "Red panda" folded into "Panda" (a kind of it; herd question)
-- `zoo`: zoo: "Grizzly bear" folded into "Bear" (a kind of it; herd question)
-- `zoo`: zoo: "Fennec fox" folded into "Fox" (a kind of it; herd question)
-- `toast`: toast: "Apple butter" folded into "Butter" (a kind of it; herd question)
-- `toast`: toast: "Almond butter" folded into "Butter" (a kind of it; herd question)
-- `toast`: toast: "Cashew butter" folded into "Butter" (a kind of it; herd question)
-- `toast`: toast: "Sunflower butter" folded into "Butter" (a kind of it; herd question)
-- `toast`: toast: "Goat cheese" folded into "Cheese" (a kind of it; herd question)
-- `toast`: toast: "Garlic butter" folded into "Butter" (a kind of it; herd question)
-- `toast`: toast: "Cottage cheese" folded into "Cheese" (a kind of it; herd question)
-- `toast`: toast: "Fig jam" folded into "Jam" (a kind of it; herd question)
-- `pizza`: pizza: "Goat cheese" folded into "Cheese" (a kind of it; herd question)
-- `pizza`: pizza: "Sun-dried tomatoes" folded into "Tomatoes" (a kind of it; herd question)
-- `pizza`: pizza: "Canadian bacon" folded into "Bacon" (a kind of it; herd question)
-- `pizza`: pizza: "Buffalo chicken" folded into "Chicken" (a kind of it; herd question)
-- `pizza`: pizza: "Caramelized onions" folded into "Onions" (a kind of it; herd question)
-- `pizza`: pizza: "Banana peppers" folded into "Peppers" (a kind of it; herd question)
-- `pizza`: pizza: "Tandoori chicken" folded into "Chicken" (a kind of it; herd question)
-- `pizza`: pizza: "Kalamata olives" folded into "Olives" (a kind of it; herd question)
-- `pizza`: pizza: "Roasted red peppers" folded into "Peppers" (a kind of it; herd question)
-- `pizza`: pizza: "Cherry tomatoes" folded into "Tomatoes" (a kind of it; herd question)
-- `pizza`: pizza: "Blue cheese" folded into "Cheese" (a kind of it; herd question)
-- `pizza`: pizza: "Mac and cheese" folded into "Cheese" (a kind of it; herd question)
-- `beach`: beach: "Trash bag" folded into "Bag" (a kind of it; herd question)
-- `beach`: beach: "Ziploc bags" folded into "Bag" (a kind of it; herd question)
-- `beach`: beach: "Bluetooth speaker" folded into "Speaker" (a kind of it; herd question)
-- `breakfast`: breakfast: "English muffin" folded into "Muffin" (a kind of it; herd question)
-- `breakfast`: breakfast: "Avocado toast" folded into "Toast" (a kind of it; herd question)
-- `breakfast`: breakfast: "Poached eggs" folded into "Eggs" (a kind of it; herd question)
-- `breakfast`: breakfast: "Hard-boiled eggs" folded into "Eggs" (a kind of it; herd question)
-- `breakfast`: breakfast: "Steak and eggs" folded into "Eggs" (a kind of it; herd question)
-- `breakfast`: breakfast: "Chicken and waffles" folded into "Waffles" (a kind of it; herd question)
-- `breakfast`: breakfast: "Blueberry muffin" folded into "Muffin" (a kind of it; herd question)
-- `breakfast`: breakfast: "Beans on toast" folded into "Toast" (a kind of it; herd question)
-- `breakfast`: breakfast: "Eggo waffles" folded into "Waffles" (a kind of it; herd question)
-- `farm`: farm: "Water buffalo" folded into "Buffalo" (a kind of it; herd question)
-- `farm`: farm: "Billy goat" folded into "Goat" (a kind of it; herd question)
-- `farm`: farm: "Nanny goat" folded into "Goat" (a kind of it; herd question)
-- `farm`: farm: "Draft horse" folded into "Horse" (a kind of it; herd question)
-- `farm`: farm: "Jersey cow" folded into "Cow" (a kind of it; herd question)
-- `farm`: farm: "Highland cow" folded into "Cow" (a kind of it; herd question)
-- `pet`: pet: "Corn snake" folded into "Snake" (a kind of it; herd question)
-- `pet`: pet: "Tree frog" folded into "Frog" (a kind of it; herd question)
-- `cold`: cold: "Cold feet" folded into "Feet" (a kind of it; herd question)
-- `cold`: cold: "Desert at night" folded into "Night" (a kind of it; herd question)
-- `cold`: cold: "Dry ice" folded into "Ice" (a kind of it; herd question)
-- `headwear`: headwear: "Bucket hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Hard hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Flower crown" folded into "Crown" (a kind of it; herd question)
-- `headwear`: headwear: "Party hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Chef hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Santa hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Witch hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Bowler hat" folded into "Hat" (a kind of it; herd question)
-- `headwear`: headwear: "Sleep mask" folded into "Mask" (a kind of it; herd question)
-- `icecream`: icecream: "Honey lavender" folded into "Lavender" (a kind of it; herd question)
-- `icecream`: icecream: "French vanilla" folded into "Vanilla" (a kind of it; herd question)
-- `icecream`: icecream: "Double chocolate" folded into "Chocolate" (a kind of it; herd question)
-- `icecream`: icecream: "White chocolate" folded into "Chocolate" (a kind of it; herd question)
-- `icecream`: icecream: "Strawberry cheesecake" folded into "Cheesecake" (a kind of it; herd question)
-- `icecream`: icecream: "Coffee toffee" folded into "Toffee" (a kind of it; herd question)
-- `flies`: flies: "Hang glider" folded into "Glider" (a kind of it; herd question)
-- `flies`: flies: "Sugar glider" folded into "Glider" (a kind of it; herd question)
-- `flies`: flies: "Bald eagle" folded into "Eagle" (a kind of it; herd question)
-- `drink`: drink: "Chocolate milk" folded into "Milk" (a kind of it; herd question)
-- `drink`: drink: "Sparkling water" folded into "Water" (a kind of it; herd question)
-- `drink`: drink: "Bubble tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Sweet tea" folded into "Tea" (a kind of it; herd question)
-- `drink`: drink: "Hot cider" folded into "Cider" (a kind of it; herd question)
-- `drink`: drink: "Coconut water" folded into "Water" (a kind of it; herd question)
-- `drink`: drink: "Cranberry juice" folded into "Juice" (a kind of it; herd question)
-- `drink`: drink: "Grape juice" folded into "Juice" (a kind of it; herd question)
-- `drink`: drink: "Tomato juice" folded into "Juice" (a kind of it; herd question)
-- `drink`: drink: "Thai iced tea" folded into "Iced tea" (a kind of it; herd question)
-- `drink`: drink: "Vietnamese coffee" folded into "Coffee" (a kind of it; herd question)
-- `round`: round: "Jar lid" folded into "Lid" (a kind of it; herd question)
-- `round`: round: "Steering wheel" folded into "Wheel" (a kind of it; herd question)
-- `round`: round: "Soccer ball" folded into "Ball" (a kind of it; herd question)
-- `round`: round: "Tennis ball" folded into "Ball" (a kind of it; herd question)
-- `round`: round: "Golf ball" folded into "Ball" (a kind of it; herd question)
-- `round`: round: "Bowling ball" folded into "Ball" (a kind of it; herd question)
-- `round`: round: "Beach ball" folded into "Ball" (a kind of it; herd question)
-- `round`: round: "Wedding ring" folded into "Ring" (a kind of it; herd question)
-- `round`: round: "Snow globe" folded into "Globe" (a kind of it; herd question)
-- `round`: round: "Crystal ball" folded into "Ball" (a kind of it; herd question)
-- `round`: round: "Bubble wrap bubbles" folded into "Bubble" (a kind of it; herd question)
-- `backpack`: backpack: "Library book" folded into "Books" (a kind of it; herd question)
-- `moviesnack`: moviesnack: "Soft pretzel" folded into "Pretzel" (a kind of it; herd question)
-- `moviesnack`: moviesnack: "Dippin' Dots" folded into "Dots" (a kind of it; herd question)
-- `moviesnack`: moviesnack: "Caramel popcorn" folded into "Popcorn" (a kind of it; herd question)
-- `moviesnack`: moviesnack: "Cheese popcorn" folded into "Popcorn" (a kind of it; herd question)
-- `moviesnack`: moviesnack: "Butter popcorn" folded into "Popcorn" (a kind of it; herd question)
-- `late`: late: "Family emergency" folded into "Emergency" (a kind of it; herd question)
-- `late`: late: "Ran out of gas" folded into "Gas" (a kind of it; herd question)
-- `late`: late: "Bad weather" folded into "Weather" (a kind of it; herd question)
-- `sandwich`: sandwich: "American cheese" folded into "Cheese" (a kind of it; herd question)
-- `sandwich`: sandwich: "Fried chicken" folded into "Chicken" (a kind of it; herd question)
-- `sandwich`: sandwich: "Fried egg" folded into "Egg" (a kind of it; herd question)
-- `sandwich`: sandwich: "Roasted peppers" folded into "Peppers" (a kind of it; herd question)
-- `sandwich`: sandwich: "Bean sprouts" folded into "Sprouts" (a kind of it; herd question)
-- `park`: park: "Water fountain" folded into "Fountain" (a kind of it; herd question)
-- `chore`: chore: "Put away groceries" folded into "Groceries" (a kind of it; herd question)
-- `noise`: noise: "Car alarm" folded into "Alarm" (a kind of it; herd question)
-- `noise`: noise: "Fire truck" folded into "Truck" (a kind of it; herd question)
-- `noise`: noise: "Ice cream truck" folded into "Truck" (a kind of it; herd question)
-- `noise`: noise: "Garbage truck" folded into "Truck" (a kind of it; herd question)
-- `wheels`: wheels: "Fire truck" folded into "Truck" (a kind of it; herd question)
-- `wheels`: wheels: "Police car" folded into "Car" (a kind of it; herd question)
-- `wheels`: wheels: "Garbage truck" folded into "Truck" (a kind of it; herd question)
-- `wheels`: wheels: "Dump truck" folded into "Truck" (a kind of it; herd question)
-- `wheels`: wheels: "Dirt bike" folded into "Bike" (a kind of it; herd question)
-- `wheels`: wheels: "Covered wagon" folded into "Wagon" (a kind of it; herd question)
-- `wheels`: wheels: "Hand truck" folded into "Truck" (a kind of it; herd question)
-- `plugin`: plugin: "Curling iron" folded into "Iron" (a kind of it; herd question)
-- `plugin`: plugin: "Space heater" folded into "Heater" (a kind of it; herd question)
-- `plugin`: plugin: "Waffle iron" folded into "Iron" (a kind of it; herd question)
-- `plugin`: plugin: "Toaster oven" folded into "Oven" (a kind of it; herd question)
-- `stripes`: stripes: "Rugby shirt" folded into "Shirt" (a kind of it; herd question)
-- `stripes`: stripes: "Sailor shirt" folded into "Shirt" (a kind of it; herd question)
-- `sticky`: sticky: "Super glue" folded into "Glue" (a kind of it; herd question)
-- `sticky`: sticky: "Movie theater floor" folded into "Floor" (a kind of it; herd question)
-- `sticky`: sticky: "Sticky hand" folded into "Hands" (a kind of it; herd question)
-- `melts`: melts: "Shea butter" folded into "Butter" (a kind of it; herd question)
-- `melts`: melts: "Nacho cheese" folded into "Cheese" (a kind of it; herd question)
-- `shell`: shell: "Hermit crab" folded into "Crab" (a kind of it; herd question)
-- `shell`: shell: "Sea snail" folded into "Snail" (a kind of it; herd question)
-- `shell`: shell: "Sunflower seed" folded into "Seed" (a kind of it; herd question)
-- `shell`: shell: "Pumpkin seed" folded into "Seed" (a kind of it; herd question)
-- `shell`: shell: "Brazil nut" folded into "Nut" (a kind of it; herd question)
-- `shell`: shell: "Horseshoe crab" folded into "Crab" (a kind of it; herd question)
-- `vacationforget`: vacationforget: "Hearing aid batteries" folded into "Batteries" (a kind of it; herd question)
-- `teethnotanimal`: teethnotanimal: "Circular saw" folded into "Saw" (a kind of it; herd question)
-- `keys`: keys: "Gun safe" folded into "Safe" (a kind of it; herd question)
-- `keys`: keys: "Grandfather clock" folded into "Clock" (a kind of it; herd question)
-- `buttons`: buttons: "Polo shirt" folded into "Shirt" (a kind of it; herd question)
-- `hardopen`: hardopen: "Paint can" folded into "Can" (a kind of it; herd question)
-- `hardopen`: hardopen: "Car door" folded into "Door" (a kind of it; herd question)
-- `hardopen`: hardopen: "Soda bottle" folded into "Bottle" (a kind of it; herd question)
-- `hardopen`: hardopen: "Clam shell" folded into "Shell" (a kind of it; herd question)
-- `hardopen`: hardopen: "Glue bottle" folded into "Bottle" (a kind of it; herd question)
-- `dreamjob`: dreamjob: "Makeup artist" folded into "Artist" (a kind of it; herd question)
-- `undercouch`: undercouch: "Dog toy" folded into "Toys" (a kind of it; herd question)
-- `undercouch`: undercouch: "Tennis ball" folded into "Ball" (a kind of it; herd question)
-- `undercouch`: undercouch: "Cat toy" folded into "Toys" (a kind of it; herd question)
-- `undercouch`: undercouch: "Doll shoes" folded into "Shoes" (a kind of it; herd question)
-- `junkdrawer`: junkdrawer: "Super glue" folded into "Glue" (a kind of it; herd question)
-- `junkdrawer`: junkdrawer: "Measuring tape" folded into "Tape" (a kind of it; herd question)
-- `afraid`: afraid: "Deep water" folded into "Water" (a kind of it; herd question)
-- `cantsleep`: cantsleep: "Drink warm milk" folded into "Warm milk" (a kind of it; herd question)
-- `cantsleep`: cantsleep: "Get up and walk around" folded into "Walk around" (a kind of it; herd question)
-- `oceanbottom`: oceanbottom: "Whale bones" folded into "Bones" (a kind of it; herd question)
-- `oceanbottom`: oceanbottom: "Dumbo octopus" folded into "Octopus" (a kind of it; herd question)
-- `oceanbottom`: oceanbottom: "Gulper eel" folded into "Eel" (a kind of it; herd question)
-- `skynotbird`: skynotbird: "Shooting star" folded into "Stars" (a kind of it; herd question)
-- `canned`: canned: "Baby corn" folded into "Corn" (a kind of it; herd question)
-- `canned`: canned: "Kidney beans" folded into "Beans" (a kind of it; herd question)
-- `canned`: canned: "Refried beans" folded into "Beans" (a kind of it; herd question)
-- `canned`: canned: "Sweet potatoes" folded into "Potatoes" (a kind of it; herd question)
-- `canned`: canned: "Black-eyed peas" folded into "Peas" (a kind of it; herd question)
-- `purple`: purple: "Concord grapes" folded into "Grapes" (a kind of it; herd question)
-- `spoon`: spoon: "Chia pudding" folded into "Pudding" (a kind of it; herd question)
-- `spoon`: spoon: "Baked beans" folded into "Beans" (a kind of it; herd question)
-- `spoon`: spoon: "Fried rice" folded into "Rice" (a kind of it; herd question)
-- `spoon`: spoon: "Rice pudding" folded into "Pudding" (a kind of it; herd question)
-- `spoon`: spoon: "Frozen yogurt" folded into "Yogurt" (a kind of it; herd question)
-- `fortune`: fortune: "Scrying mirror" folded into "Mirror" (a kind of it; herd question)
-- `fortune`: fortune: "Black mirror" folded into "Mirror" (a kind of it; herd question)
-- `fortune`: fortune: "Cowrie shells" folded into "Shells" (a kind of it; herd question)
-- `fortune`: fortune: "Velvet tablecloth" folded into "Tablecloth" (a kind of it; herd question)
-- `hiccups`: hiccups: "Bite a lemon" folded into "Lemon" (a kind of it; herd question)
-- `hiccups`: hiccups: "Swallow peanut butter" folded into "Peanut butter" (a kind of it; herd question)
-- `hiccups`: hiccups: "Drink pickle juice" folded into "Pickle juice" (a kind of it; herd question)
-- `hiccups`: hiccups: "Drink vinegar" folded into "Vinegar" (a kind of it; herd question)
-- `headache`: headache: "Loud noise" folded into "Noise" (a kind of it; herd question)
-- `headache`: headache: "Computer screen" folded into "Screens" (a kind of it; herd question)
-- `headache`: headache: "Phone screen" folded into "Screens" (a kind of it; herd question)
-- `headache`: headache: "Red wine" folded into "Wine" (a kind of it; herd question)
-- `headache`: headache: "Mother-in-law" folded into "In-laws" (a kind of it; herd question)
-- `headache`: headache: "Kids screaming" folded into "Screaming" (a kind of it; herd question)
-- `bossy`: bossy: "Can I see you in my office" folded into "My office" (a kind of it; herd question)
-- `police`: police: "Requesting backup" folded into "Backup" (a kind of it; herd question)
-- `police`: police: "Police open up" folded into "Open up" (a kind of it; herd question)
-- `police`: police: "Freeze police" folded into "Police" (a kind of it; herd question)
-- `teachersays`: teachersays: "Use your inside voice" folded into "Inside voices" (a kind of it; herd question)
-- `teachersays`: teachersays: "Keep your hands to yourself" folded into "Hands to yourself" (a kind of it; herd question)
+- `zoo`: zoo: "Sable antelope" folded into "Antelope" (a kind of it; herd question)
+- `zoo`: zoo: "Roan antelope" folded into "Antelope" (a kind of it; herd question)
+- `zoo`: zoo: "Bat-eared fox" folded into "Fox" (a kind of it; herd question)
+- `zoo`: zoo: "Vervet monkey" folded into "Monkey" (a kind of it; herd question)
+- `zoo`: zoo: "Colobus monkey" folded into "Monkey" (a kind of it; herd question)
+- `zoo`: zoo: "Marabou stork" folded into "Stork" (a kind of it; herd question)
+- `zoo`: zoo: "Martial eagle" folded into "Eagle" (a kind of it; herd question)
+- `zoo`: zoo: "Fish eagle" folded into "Eagle" (a kind of it; herd question)
+- `zoo`: zoo: "Crowned crane" folded into "Crane" (a kind of it; herd question)
+- `zoo`: zoo: "Clouded leopard" folded into "Leopard" (a kind of it; herd question)
+- `zoo`: zoo: "Sunda clouded leopard" folded into "Leopard" (a kind of it; herd question)
+- `zoo`: zoo: "European wildcat" folded into "Wildcat" (a kind of it; herd question)
+- `zoo`: zoo: "African wildcat" folded into "Wildcat" (a kind of it; herd question)
+- `zoo`: zoo: "Canada lynx" folded into "Lynx" (a kind of it; herd question)
+- `zoo`: zoo: "Eurasian lynx" folded into "Lynx" (a kind of it; herd question)
+- `zoo`: zoo: "Iberian lynx" folded into "Lynx" (a kind of it; herd question)
+- `zoo`: zoo: "White tiger" folded into "Tiger" (a kind of it; herd question)
+- `zoo`: zoo: "Bengal tiger" folded into "Tiger" (a kind of it; herd question)
+- `zoo`: zoo: "Siberian tiger" folded into "Tiger" (a kind of it; herd question)
+- `zoo`: zoo: "Sumatran tiger" folded into "Tiger" (a kind of it; herd question)
+- `zoo`: zoo: "Malayan tiger" folded into "Tiger" (a kind of it; herd question)
+- `zoo`: zoo: "Indochinese tiger" folded into "Tiger" (a kind of it; herd question)
+- `zoo`: zoo: "South China tiger" folded into "Tiger" (a kind of it; herd question)
+- `zoo`: zoo: "Asiatic lion" folded into "Lion" (a kind of it; herd question)
+- `zoo`: zoo: "Barbary lion" folded into "Lion" (a kind of it; herd question)
+- `zoo`: zoo: "Amur leopard" folded into "Leopard" (a kind of it; herd question)
+- `zoo`: zoo: "Persian leopard" folded into "Leopard" (a kind of it; herd question)
+- `zoo`: zoo: "Cave lion" folded into "Lion" (a kind of it; herd question)
+- `zoo`: zoo: "American lion" folded into "Lion" (a kind of it; herd question)
+- `zoo`: zoo: "King cheetah" folded into "Cheetah" (a kind of it; herd question)
+- `zoo`: zoo: "Florida panther" folded into "Panther" (a kind of it; herd question)
+- `zoo`: zoo: "Sun bear" folded into "Bear" (a kind of it; herd question)
+- `zoo`: zoo: "Sloth bear" folded into "Bear" (a kind of it; herd question)
+- `zoo`: zoo: "Pygmy hippo" folded into "Hippo" (a kind of it; herd question)
+- `zoo`: zoo: "White rhino" folded into "Rhino" (a kind of it; herd question)
+- `breakfast`: breakfast: "Bagel and lox" folded into "Lox" (a kind of it; herd question)
+- `breakfast`: breakfast: "Kaya toast" folded into "Toast" (a kind of it; herd question)
+- `breakfast`: breakfast: "Baked beans on toast" folded into "Toast" (a kind of it; herd question)
+- `breakfast`: breakfast: "Vegemite toast" folded into "Toast" (a kind of it; herd question)
+- `breakfast`: breakfast: "Bircher muesli" folded into "Muesli" (a kind of it; herd question)
+- `breakfast`: breakfast: "Natto rice" folded into "Rice" (a kind of it; herd question)
+- `breakfast`: breakfast: "Soy milk" folded into "Milk" (a kind of it; herd question)
+- `breakfast`: breakfast: "Masala dosa" folded into "Dosa" (a kind of it; herd question)
+- `breakfast`: breakfast: "Aloo paratha" folded into "Paratha" (a kind of it; herd question)
+- `breakfast`: breakfast: "Tapioca crepe" folded into "Crepes" (a kind of it; herd question)
+- `pet`: pet: "Box turtle" folded into "Turtle" (a kind of it; herd question)
+- `pet`: pet: "Praying mantis" folded into "Mantis" (a kind of it; herd question)
+- `pet`: pet: "Miniature horse" folded into "Horse" (a kind of it; herd question)
+- `superpower`: superpower: "Animal shapeshifting" folded into "Shapeshifting" (a kind of it; herd question)
+- `superpower`: superpower: "Super luck" folded into "Luck" (a kind of it; herd question)
+- `headwear`: headwear: "Sun hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Chef's hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Trucker hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Panama hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Pith helmet" folded into "Helmet" (a kind of it; herd question)
+- `headwear`: headwear: "Pork pie hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Ten-gallon hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Trapper hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Pillbox hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Floppy hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Straw hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Conical hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Safari hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Campaign hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Bush hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Slouch hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Dad hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Jester hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Wizard hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Sailor hat" folded into "Hat" (a kind of it; herd question)
+- `headwear`: headwear: "Captain's hat" folded into "Hat" (a kind of it; herd question)
+- `holiday`: holiday: "King's Birthday" folded into "Birthday" (a kind of it; herd question)
+- `drink`: drink: "Diet Coke" folded into "Coke" (a kind of it; herd question)
+- `drink`: drink: "Vanilla Coke" folded into "Coke" (a kind of it; herd question)
+- `drink`: drink: "Cherry Coke" folded into "Coke" (a kind of it; herd question)
+- `drink`: drink: "Cream soda" folded into "Soda" (a kind of it; herd question)
+- `drink`: drink: "Jones Soda" folded into "Soda" (a kind of it; herd question)
+- `drink`: drink: "Diet Pepsi" folded into "Pepsi" (a kind of it; herd question)
+- `drink`: drink: "Mug Root Beer" folded into "Root beer" (a kind of it; herd question)
+- `drink`: drink: "IBC Root Beer" folded into "Root beer" (a kind of it; herd question)
+- `drink`: drink: "Dad's Root Beer" folded into "Root beer" (a kind of it; herd question)
+- `drink`: drink: "Mexican Coke" folded into "Coke" (a kind of it; herd question)
+- `drink`: drink: "Kola Champagne" folded into "Champagne" (a kind of it; herd question)
+- `drink`: drink: "Blenheim Ginger Ale" folded into "Ginger ale" (a kind of it; herd question)
+- `drink`: drink: "Kickapoo Joy Juice" folded into "Juice" (a kind of it; herd question)
+- `drink`: drink: "Crystal Pepsi" folded into "Pepsi" (a kind of it; herd question)
+- `drink`: drink: "Club-Mate" folded into "Mate" (a kind of it; herd question)
+- `drink`: drink: "Iced coffee" folded into "Coffee" (a kind of it; herd question)
+- `drink`: drink: "Black coffee" folded into "Coffee" (a kind of it; herd question)
+- `drink`: drink: "Irish coffee" folded into "Coffee" (a kind of it; herd question)
+- `drink`: drink: "Turkish coffee" folded into "Coffee" (a kind of it; herd question)
+- `drink`: drink: "Pumpkin spice latte" folded into "Latte" (a kind of it; herd question)
+- `drink`: drink: "Caramel macchiato" folded into "Macchiato" (a kind of it; herd question)
+- `drink`: drink: "Vanilla latte" folded into "Latte" (a kind of it; herd question)
+- `drink`: drink: "Nitro cold brew" folded into "Cold brew" (a kind of it; herd question)
+- `drink`: drink: "Dalgona coffee" folded into "Coffee" (a kind of it; herd question)
+- `drink`: drink: "Cuban coffee" folded into "Coffee" (a kind of it; herd question)
+- `drink`: drink: "Drip coffee" folded into "Coffee" (a kind of it; herd question)
+- `drink`: drink: "Iced latte" folded into "Latte" (a kind of it; herd question)
+- `drink`: drink: "Chai latte" folded into "Latte" (a kind of it; herd question)
+- `drink`: drink: "Dirty chai" folded into "Chai" (a kind of it; herd question)
+- `drink`: drink: "Vietnamese iced coffee" folded into "Coffee" (a kind of it; herd question)
+- `drink`: drink: "Matcha latte" folded into "Latte" (a kind of it; herd question)
+- `drink`: drink: "Oat milk latte" folded into "Latte" (a kind of it; herd question)
+- `drink`: drink: "White mocha" folded into "Mocha" (a kind of it; herd question)
+- `drink`: drink: "Peppermint mocha" folded into "Mocha" (a kind of it; herd question)
+- `drink`: drink: "Eggnog latte" folded into "Latte" (a kind of it; herd question)
+- `drink`: drink: "Shaken espresso" folded into "Espresso" (a kind of it; herd question)
+- `drink`: drink: "Vienna coffee" folded into "Coffee" (a kind of it; herd question)
+- `drink`: drink: "Percolator coffee" folded into "Coffee" (a kind of it; herd question)
+- `drink`: drink: "Cowboy coffee" folded into "Coffee" (a kind of it; herd question)
+- `drink`: drink: "Egg coffee" folded into "Coffee" (a kind of it; herd question)
+- `drink`: drink: "Coffee milk" folded into "Milk" (a kind of it; herd question)
+- `drink`: drink: "Bulletproof coffee" folded into "Coffee" (a kind of it; herd question)
+- `drink`: drink: "Green tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Black tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "White tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Herbal tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Lemon tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Ginger tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Thai tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Milk tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Lavender tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Rose tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Butterfly pea tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Nettle tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Dandelion tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Turmeric tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Cinnamon tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Fennel tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Licorice tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Valerian tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Butter tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Moroccan mint tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Barley tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Corn tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Yuzu tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Tulsi tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Fruit tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Berry tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Apple tea" folded into "Tea" (a kind of it; herd question)
+- `drink`: drink: "Ginger beer" folded into "Beer" (a kind of it; herd question)
+- `drink`: drink: "Birch beer" folded into "Beer" (a kind of it; herd question)
+- `drink`: drink: "Italian soda" folded into "Soda" (a kind of it; herd question)
+- `drink`: drink: "Mulled wine" folded into "Wine" (a kind of it; herd question)
+- `drink`: drink: "Hard cider" folded into "Cider" (a kind of it; herd question)
+- `drink`: drink: "Long Island iced tea" folded into "Iced tea" (a kind of it; herd question)
+- `drink`: drink: "Rum and Coke" folded into "Coke" (a kind of it; herd question)
+- `drink`: drink: "Vitamin Water" folded into "Water" (a kind of it; herd question)
+- `drink`: drink: "Hawaiian Punch" folded into "Punch" (a kind of it; herd question)
+- `drink`: drink: "Oat milk" folded into "Milk" (a kind of it; herd question)
+- `drink`: drink: "Almond milk" folded into "Milk" (a kind of it; herd question)
+- `drink`: drink: "Soy milk" folded into "Milk" (a kind of it; herd question)
+- `drink`: drink: "Pickle juice" folded into "Juice" (a kind of it; herd question)
+- `drink`: drink: "Prune juice" folded into "Juice" (a kind of it; herd question)
+- `drink`: drink: "Tonic water" folded into "Water" (a kind of it; herd question)
+- `noise`: noise: "Air horn" folded into "Horn" (a kind of it; herd question)
 - `teachersays`: skipped "There are no stupid questions" (empty or blocked word)
-- `teachersays`: teachersays: "Indoor recess" folded into "Recess" (a kind of it; herd question)
-- `teachersays`: teachersays: "One two three eyes on me" folded into "Eyes on me" (a kind of it; herd question)
-- `replace`: replace: "Car battery" folded into "Batteries" (a kind of it; herd question)
-- `replace`: replace: "Running shoes" folded into "Shoes" (a kind of it; herd question)
-- `replace`: replace: "Prescription glasses" folded into "Glasses" (a kind of it; herd question)
-- `replace`: replace: "Kitchen sponge" folded into "Sponge" (a kind of it; herd question)
-- `sportssnack`: sportssnack: "Potato chips" folded into "Chips" (a kind of it; herd question)
-- `sportssnack`: sportssnack: "Tortilla chips" folded into "Chips" (a kind of it; herd question)
-- `sportssnack`: sportssnack: "Chips and dip" folded into "Dip" (a kind of it; herd question)
-- `sportssnack`: sportssnack: "French onion dip" folded into "Dip" (a kind of it; herd question)
-- `sportssnack`: sportssnack: "Spinach dip" folded into "Dip" (a kind of it; herd question)
-- `sportssnack`: sportssnack: "Buffalo chicken dip" folded into "Dip" (a kind of it; herd question)
-- `sportssnack`: sportssnack: "Seven-layer dip" folded into "Dip" (a kind of it; herd question)
-- `sportssnack`: sportssnack: "Bean dip" folded into "Dip" (a kind of it; herd question)
-- `sportssnack`: sportssnack: "Hero sandwich" folded into "Sandwiches" (a kind of it; herd question)
-- `sportssnack`: sportssnack: "Soft pretzels" folded into "Pretzels" (a kind of it; herd question)
-- `sportssnack`: sportssnack: "Fried pickles" folded into "Pickles" (a kind of it; herd question)
-- `sigh`: sigh: "Finishing work" folded into "Work" (a kind of it; herd question)
-- `breakfastmenu`: breakfastmenu: "Coconut milk" folded into "Milk" (a kind of it; herd question)
-- `breakfastmenu`: breakfastmenu: "Almond milk" folded into "Milk" (a kind of it; herd question)
-- `breakfastmenu`: breakfastmenu: "Oat milk" folded into "Milk" (a kind of it; herd question)
-- `breakfastmenu`: breakfastmenu: "Soy milk" folded into "Milk" (a kind of it; herd question)
-- `breakfastmenu`: breakfastmenu: "Greek yogurt" folded into "Yogurt" (a kind of it; herd question)
-- `breakfastmenu`: breakfastmenu: "Frozen yogurt" folded into "Yogurt" (a kind of it; herd question)
-- `pizzanight`: pizzanight: "Boneless wings" folded into "Wings" (a kind of it; herd question)
-- `pizzanight`: pizzanight: "Caesar salad" folded into "Salad" (a kind of it; herd question)
-- `pizzanight`: pizzanight: "Garden salad" folded into "Salad" (a kind of it; herd question)
-- `pizzanight`: pizzanight: "Chocolate chip cookie" folded into "Cookie" (a kind of it; herd question)
-- `onvacation`: onvacation: "Fridge magnets" folded into "Magnets" (a kind of it; herd question)
-- `onvacation`: onvacation: "Coffee mugs" folded into "Mugs" (a kind of it; herd question)
-- `onvacation`: onvacation: "Bumper stickers" folded into "Stickers" (a kind of it; herd question)
-- `onvacation`: onvacation: "Hotel pens" folded into "Pens" (a kind of it; herd question)
-- `onvacation`: onvacation: "Christmas ornaments" folded into "Ornaments" (a kind of it; herd question)
-- `onvacation`: onvacation: "Bottles of sand" folded into "Sand" (a kind of it; herd question)
-- `onvacation`: onvacation: "Pressed flowers" folded into "Flowers" (a kind of it; herd question)
-- `onvacation`: onvacation: "Passport stamps" folded into "Stamps" (a kind of it; herd question)
-- `onvacation`: onvacation: "Souvenir spoons" folded into "Spoons" (a kind of it; herd question)
-- `saladbar`: saladbar: "Iceberg lettuce" folded into "Lettuce" (a kind of it; herd question)
-- `saladbar`: saladbar: "Cherry tomatoes" folded into "Tomatoes" (a kind of it; herd question)
-- `saladbar`: saladbar: "Shredded carrots" folded into "Carrots" (a kind of it; herd question)
-- `saladbar`: saladbar: "Red onions" folded into "Onions" (a kind of it; herd question)
-- `saladbar`: saladbar: "Green peppers" folded into "Peppers" (a kind of it; herd question)
-- `saladbar`: saladbar: "Red peppers" folded into "Peppers" (a kind of it; herd question)
-- `saladbar`: saladbar: "Kidney beans" folded into "Beans" (a kind of it; herd question)
-- `saladbar`: saladbar: "Black beans" folded into "Beans" (a kind of it; herd question)
-- `saladbar`: saladbar: "Garbanzo beans" folded into "Beans" (a kind of it; herd question)
-- `saladbar`: saladbar: "Banana peppers" folded into "Peppers" (a kind of it; herd question)
-- `saladbar`: saladbar: "Hard-boiled eggs" folded into "Eggs" (a kind of it; herd question)
-- `saladbar`: saladbar: "Grilled chicken" folded into "Chicken" (a kind of it; herd question)
-- `saladbar`: saladbar: "Blue cheese" folded into "Cheese" (a kind of it; herd question)
-- `saladbar`: saladbar: "Cottage cheese" folded into "Cheese" (a kind of it; herd question)
-- `saladbar`: saladbar: "Dried cranberries" folded into "Cranberries" (a kind of it; herd question)
-- `saladbar`: saladbar: "Crispy onions" folded into "Onions" (a kind of it; herd question)
-- `saladbar`: saladbar: "Italian dressing" folded into "Dressing" (a kind of it; herd question)
-- `saladbar`: saladbar: "Caesar dressing" folded into "Dressing" (a kind of it; herd question)
-- `saladbar`: saladbar: "Blue cheese dressing" folded into "Dressing" (a kind of it; herd question)
-- `saladbar`: saladbar: "French dressing" folded into "Dressing" (a kind of it; herd question)
-- `parade`: parade: "Giant balloons" folded into "Balloons" (a kind of it; herd question)
-- `parade`: parade: "Parade floats" folded into "Floats" (a kind of it; herd question)
-- `parade`: parade: "Mardi Gras beads" folded into "Beads" (a kind of it; herd question)
-- `parade`: parade: "Lion dancers" folded into "Dancers" (a kind of it; herd question)
-- `redwhiteblue`: redwhiteblue: "Team USA" folded into "USA" (a kind of it; herd question)
-- `orangeblack`: orangeblack: "Bengal tiger" folded into "Tiger" (a kind of it; herd question)
-- `orangeblack`: orangeblack: "Baltimore Orioles" folded into "Orioles" (a kind of it; herd question)
-- `orangeblack`: orangeblack: "Cincinnati Bengals" folded into "Bengals" (a kind of it; herd question)
-- `orangeblack`: orangeblack: "San Francisco Giants" folded into "Giants" (a kind of it; herd question)
-- `orangeblack`: orangeblack: "Philadelphia Flyers" folded into "Flyers" (a kind of it; herd question)
-- `orangeblack`: orangeblack: "Fire salamander" folded into "Salamander" (a kind of it; herd question)
-- `orangeblack`: orangeblack: "Red fox" folded into "Fox" (a kind of it; herd question)
-- `blackwhitething`: blackwhitething: "Penguin suit" folded into "Suit" (a kind of it; herd question)
-- `blackwhitething`: blackwhitething: "Piano keyboard" folded into "Keyboard" (a kind of it; herd question)
-- `shiny`: shiny: "Moon on water" folded into "Water" (a kind of it; herd question)
-- `shiny`: shiny: "Sun on water" folded into "Water" (a kind of it; herd question)
-- `shiny`: shiny: "Fresh snow" folded into "Snow" (a kind of it; herd question)
-- `shiny`: shiny: "Twilight vampires" folded into "Vampires" (a kind of it; herd question)
-- `shiny`: shiny: "Sparkling water" folded into "Water" (a kind of it; herd question)
-- `shiny`: shiny: "Crystal glass" folded into "Glass" (a kind of it; herd question)
-- `bumpy`: bumpy: "Dirt road" folded into "Road" (a kind of it; herd question)
-- `bumpy`: bumpy: "Rough road" folded into "Road" (a kind of it; herd question)
-- `bumpy`: bumpy: "Bumpy road" folded into "Road" (a kind of it; herd question)
-- `bumpy`: bumpy: "Horse ride" folded into "Ride" (a kind of it; herd question)
-- `bumpy`: bumpy: "Camel ride" folded into "Ride" (a kind of it; herd question)
-- `bumpy`: bumpy: "Bike ride" folded into "Ride" (a kind of it; herd question)
-- `bumpy`: bumpy: "Boat ride" folded into "Ride" (a kind of it; herd question)
-- `bumpy`: bumpy: "Tree bark" folded into "Bark" (a kind of it; herd question)
-- `bumpy`: bumpy: "Avocado skin" folded into "Skin" (a kind of it; herd question)
-- `bumpy`: bumpy: "Orange skin" folded into "Skin" (a kind of it; herd question)
-- `bumpy`: bumpy: "Toad skin" folded into "Skin" (a kind of it; herd question)
-- `bumpy`: bumpy: "Alligator skin" folded into "Skin" (a kind of it; herd question)
-- `bumpy`: bumpy: "Lizard skin" folded into "Skin" (a kind of it; herd question)
-- `bumpy`: bumpy: "Chicken skin" folded into "Skin" (a kind of it; herd question)
-- `bumpy`: bumpy: "Old mattress" folded into "Mattress" (a kind of it; herd question)
-- `bumpy`: bumpy: "Hiking trail" folded into "Trail" (a kind of it; herd question)
-- `bumpy`: bumpy: "Road rash" folded into "Rash" (a kind of it; herd question)
-- `loud`: loud: "Rock concert" folded into "Concert" (a kind of it; herd question)
-- `loud`: loud: "Football stadium" folded into "Stadium" (a kind of it; herd question)
-- `loud`: loud: "Sports bar" folded into "Bar" (a kind of it; herd question)
-- `loud`: loud: "Dance club" folded into "Club" (a kind of it; herd question)
-- `loud`: loud: "New York City" folded into "City" (a kind of it; herd question)
-- `loud`: loud: "Karaoke bar" folded into "Bar" (a kind of it; herd question)
-- `loud`: loud: "Birthday party" folded into "Party" (a kind of it; herd question)
-- `loud`: loud: "Frat party" folded into "Party" (a kind of it; herd question)
-- `loud`: loud: "House party" folded into "Party" (a kind of it; herd question)
-- `loud`: loud: "Pool party" folded into "Party" (a kind of it; herd question)
-- `crowded`: crowded: "Shopping mall" folded into "Mall" (a kind of it; herd question)
-- `crowded`: crowded: "New York City" folded into "City" (a kind of it; herd question)
-- `crowded`: crowded: "Outlet mall" folded into "Mall" (a kind of it; herd question)
-- `crowded`: crowded: "County fair" folded into "Fair" (a kind of it; herd question)
-- `crowded`: crowded: "State fair" folded into "Fair" (a kind of it; herd question)
-- `crowded`: crowded: "Public pool" folded into "Pool" (a kind of it; herd question)
-- `crowded`: crowded: "School hallway" folded into "Hallway" (a kind of it; herd question)
-- `crowded`: crowded: "Holi festival" folded into "Festival" (a kind of it; herd question)
-- `dark`: dark: "Inside a cave" folded into "Cave" (a kind of it; herd question)
-- `dark`: dark: "Coal mine" folded into "Mine" (a kind of it; herd question)
-- `dark`: dark: "Subway tunnel" folded into "Tunnel" (a kind of it; herd question)
-- `dark`: dark: "Crawl space" folded into "Space" (a kind of it; herd question)
-- `dark`: dark: "Wine cellar" folded into "Cellar" (a kind of it; herd question)
-- `dark`: dark: "Root cellar" folded into "Cellar" (a kind of it; herd question)
-- `dark`: dark: "Photo darkroom" folded into "Darkroom" (a kind of it; herd question)
-- `dark`: dark: "Outer space" folded into "Space" (a kind of it; herd question)
-- `dark`: dark: "Dark alley" folded into "Alley" (a kind of it; herd question)
-- `dark`: dark: "Bat cave" folded into "Cave" (a kind of it; herd question)
-- `dark`: dark: "Car trunk" folded into "Trunk" (a kind of it; herd question)
-- `dark`: dark: "Glove box" folded into "Box" (a kind of it; herd question)
-- `sunburnfix`: sunburnfix: "After-sun lotion" folded into "Lotion" (a kind of it; herd question)
-- `sunburnfix`: sunburnfix: "Body lotion" folded into "Lotion" (a kind of it; herd question)
-- `sunburnfix`: sunburnfix: "Calamine lotion" folded into "Lotion" (a kind of it; herd question)
-- `sunburnfix`: sunburnfix: "Apple cider vinegar" folded into "Vinegar" (a kind of it; herd question)
-- `sunburnfix`: sunburnfix: "White vinegar" folded into "Vinegar" (a kind of it; herd question)
-- `sunburnfix`: sunburnfix: "Greek yogurt" folded into "Yogurt" (a kind of it; herd question)
-- `sunburnfix`: sunburnfix: "Cold milk" folded into "Milk" (a kind of it; herd question)
-- `sunburnfix`: sunburnfix: "More sunscreen" folded into "Sunscreen" (a kind of it; herd question)
-- `frozenfood`: frozenfood: "Frozen pizza" folded into "Pizza" (a kind of it; herd question)
-- `frozenfood`: frozenfood: "Frozen peas" folded into "Peas" (a kind of it; herd question)
-- `frozenfood`: frozenfood: "Frozen corn" folded into "Corn" (a kind of it; herd question)
-- `frozenfood`: frozenfood: "Mixed vegetables" folded into "Vegetables" (a kind of it; herd question)
-- `frozenfood`: frozenfood: "Stir-fry vegetables" folded into "Vegetables" (a kind of it; herd question)
-- `frozenfood`: frozenfood: "Frozen waffles" folded into "Waffles" (a kind of it; herd question)
-- `frozenfood`: frozenfood: "Breakfast burritos" folded into "Burritos" (a kind of it; herd question)
-- `frozenfood`: frozenfood: "Frozen burritos" folded into "Burritos" (a kind of it; herd question)
-- `frozenfood`: frozenfood: "Frozen shrimp" folded into "Shrimp" (a kind of it; herd question)
-- `hotchocolate`: hotchocolate: "Chocolate chip cookie" folded into "Cookie" (a kind of it; herd question)
-- `hotchocolate`: hotchocolate: "Butter cookies" folded into "Cookies" (a kind of it; herd question)
-- `hotchocolate`: hotchocolate: "Digestive biscuits" folded into "Biscuits" (a kind of it; herd question)
-- `hotchocolate`: hotchocolate: "Rich tea biscuits" folded into "Biscuits" (a kind of it; herd question)
-- `hotchocolate`: hotchocolate: "Buttered toast" folded into "Toast" (a kind of it; herd question)
-- `hotchocolate`: hotchocolate: "Cinnamon toast" folded into "Toast" (a kind of it; herd question)
-- `hotchocolate`: hotchocolate: "Coffee cake" folded into "Cake" (a kind of it; herd question)
-- `hotchocolate`: hotchocolate: "Pound cake" folded into "Cake" (a kind of it; herd question)
-- `hotchocolate`: hotchocolate: "Banana bread" folded into "Bread" (a kind of it; herd question)
-- `hotchocolate`: hotchocolate: "Sweet roll" folded into "Rolls" (a kind of it; herd question)
-- `hotchocolate`: hotchocolate: "Tea cake" folded into "Cake" (a kind of it; herd question)
-- `wrapgift`: wrapgift: "Scotch tape" folded into "Tape" (a kind of it; herd question)
-- `wrapgift`: wrapgift: "Double-sided tape" folded into "Tape" (a kind of it; herd question)
-- `wrapgift`: wrapgift: "Clear tape" folded into "Tape" (a kind of it; herd question)
-- `wrapgift`: wrapgift: "Gift box" folded into "Box" (a kind of it; herd question)
-- `wrapgift`: wrapgift: "Cardboard box" folded into "Box" (a kind of it; herd question)
-- `wrapgift`: wrapgift: "Curling ribbon" folded into "Ribbon" (a kind of it; herd question)
-- `wrapgift`: wrapgift: "Greeting card" folded into "Card" (a kind of it; herd question)
-- `wrapgift`: wrapgift: "Finger to hold the ribbon" folded into "Ribbon" (a kind of it; herd question)
-- `bigmeal`: bigmeal: "Shrimp cocktail" folded into "Cocktails" (a kind of it; herd question)
-- `bigmeal`: bigmeal: "Twelve grapes" folded into "Grapes" (a kind of it; herd question)
-- `bigmeal`: bigmeal: "Soba noodles" folded into "Noodles" (a kind of it; herd question)
-- `bigmeal`: bigmeal: "Long noodles" folded into "Noodles" (a kind of it; herd question)
-- `bigmeal`: bigmeal: "Pickled herring" folded into "Herring" (a kind of it; herd question)
-- `bigmeal`: bigmeal: "King cake" folded into "Cake" (a kind of it; herd question)
-- `bigmeal`: bigmeal: "Ring-shaped cake" folded into "Cake" (a kind of it; herd question)
-- `hotel`: hotel: "Hair in the shower" folded into "Shower" (a kind of it; herd question)
-- `hotel`: hotel: "Small bed" folded into "Bed" (a kind of it; herd question)
-- `hotel`: hotel: "Slow wifi" folded into "Wifi" (a kind of it; herd question)
-- `hotel`: hotel: "No wifi" folded into "Wifi" (a kind of it; herd question)
-- `hotel`: hotel: "Slow elevator" folded into "Elevator" (a kind of it; herd question)
-- `hotel`: hotel: "No view" folded into "View" (a kind of it; herd question)
-- `hotel`: hotel: "Bad view" folded into "View" (a kind of it; herd question)
-- `hotel`: hotel: "Not enough towels" folded into "Towels" (a kind of it; herd question)
-- `hotel`: hotel: "Bed bugs" folded into "Bugs" (a kind of it; herd question)
-- `hotel`: hotel: "Smoke smell" folded into "Smell" (a kind of it; herd question)
-- `hotel`: hotel: "Musty smell" folded into "Smell" (a kind of it; herd question)
-- `hotel`: hotel: "Bad breakfast" folded into "Breakfast" (a kind of it; herd question)
-- `hotel`: hotel: "Construction noise" folded into "Noise" (a kind of it; herd question)
-- `hotel`: hotel: "Street noise" folded into "Noise" (a kind of it; herd question)
-- `hotel`: hotel: "No outlets" folded into "Outlets" (a kind of it; herd question)
-- `hotel`: hotel: "Clogged toilet" folded into "Toilet" (a kind of it; herd question)
-- `dinnerdate`: dinnerdate: "Raw onions" folded into "Onions" (a kind of it; herd question)
-- `dinnerdate`: dinnerdate: "Barbecue ribs" folded into "Ribs" (a kind of it; herd question)
-- `dinnerdate`: dinnerdate: "Chicken wings" folded into "Wings" (a kind of it; herd question)
-- `dinnerdate`: dinnerdate: "Big burger" folded into "Burger" (a kind of it; herd question)
-- `dinnerdate`: dinnerdate: "Hard shell tacos" folded into "Tacos" (a kind of it; herd question)
-- `dinnerdate`: dinnerdate: "Hot wings" folded into "Wings" (a kind of it; herd question)
-- `dinnerdate`: dinnerdate: "Egg salad" folded into "Salad" (a kind of it; herd question)
-- `dinnerdate`: dinnerdate: "Tuna salad" folded into "Salad" (a kind of it; herd question)
-- `fightover`: fightover: "Inheritance money" folded into "Money" (a kind of it; herd question)
-- `fightover`: fightover: "Bed covers" folded into "Covers" (a kind of it; herd question)
-- `fightover`: fightover: "Side of the bed" folded into "Bed" (a kind of it; herd question)
-- `fightover`: fightover: "Spot on the couch" folded into "Couch" (a kind of it; herd question)
-- `fightover`: fightover: "Bunk bed" folded into "Bed" (a kind of it; herd question)
-- `fightover`: fightover: "Halloween candy" folded into "Candy" (a kind of it; herd question)
-- `fightover`: fightover: "Foul ball" folded into "Ball" (a kind of it; herd question)
-- `fightover`: fightover: "Home run ball" folded into "Ball" (a kind of it; herd question)
-- `leftover`: leftover: "Cold pizza" folded into "Pizza" (a kind of it; herd question)
-- `leftover`: leftover: "Spaghetti and meatballs" folded into "Meatballs" (a kind of it; herd question)
-- `leftover`: leftover: "Beef stew" folded into "Stew" (a kind of it; herd question)
-- `leftover`: leftover: "Chicken soup" folded into "Soup" (a kind of it; herd question)
-- `leftover`: leftover: "Lentil soup" folded into "Soup" (a kind of it; herd question)
-- `leftover`: leftover: "Indian curry" folded into "Curry" (a kind of it; herd question)
-- `leftover`: leftover: "Thai curry" folded into "Curry" (a kind of it; herd question)
-- `leftover`: leftover: "Thanksgiving turkey" folded into "Turkey" (a kind of it; herd question)
-- `leftover`: leftover: "Tuna casserole" folded into "Casserole" (a kind of it; herd question)
-- `leftover`: leftover: "Green bean casserole" folded into "Casserole" (a kind of it; herd question)
-- `leftover`: leftover: "Apple pie" folded into "Pie" (a kind of it; herd question)
-- `leftover`: leftover: "Pumpkin pie" folded into "Pie" (a kind of it; herd question)
-- `leftover`: leftover: "Cold fried chicken" folded into "Fried chicken" (a kind of it; herd question)
-- `leftover`: leftover: "Kimchi stew" folded into "Stew" (a kind of it; herd question)
-- `grossjob`: grossjob: "Hotel housekeeper" folded into "Housekeeper" (a kind of it; herd question)
-- `grossjob`: grossjob: "Dairy farmer" folded into "Farmer" (a kind of it; herd question)
-- `grossjob`: grossjob: "Chicken farmer" folded into "Farmer" (a kind of it; herd question)
-- `grossjob`: grossjob: "Crab fisherman" folded into "Fisherman" (a kind of it; herd question)
-- `grossjob`: grossjob: "Car mechanic" folded into "Mechanic" (a kind of it; herd question)
-- `grossjob`: grossjob: "Leech farmer" folded into "Farmer" (a kind of it; herd question)
-- `grossjob`: grossjob: "Worm farmer" folded into "Farmer" (a kind of it; herd question)
-- `woods`: woods: "Take a walk" folded into "Walk" (a kind of it; herd question)
-- `woods`: woods: "Ghost hunt" folded into "Hunt" (a kind of it; herd question)
-- `kitchenhurt`: kitchenhurt: "Kitchen knife" folded into "Knife" (a kind of it; herd question)
-- `kitchenhurt`: kitchenhurt: "Chef's knife" folded into "Knife" (a kind of it; herd question)
-- `kitchenhurt`: kitchenhurt: "Steak knife" folded into "Knife" (a kind of it; herd question)
-- `kitchenhurt`: kitchenhurt: "Bread knife" folded into "Knife" (a kind of it; herd question)
-- `kitchenhurt`: kitchenhurt: "Pocket knife" folded into "Knife" (a kind of it; herd question)
-- `kitchenhurt`: kitchenhurt: "Hot stove" folded into "Stove" (a kind of it; herd question)
-- `kitchenhurt`: kitchenhurt: "Tea kettle" folded into "Kettle" (a kind of it; herd question)
-- `kitchenhurt`: kitchenhurt: "Table corner" folded into "Corner" (a kind of it; herd question)
-- `kitchenhurt`: kitchenhurt: "Stand mixer" folded into "Mixer" (a kind of it; herd question)
-- `kitchenhurt`: kitchenhurt: "Immersion blender" folded into "Blender" (a kind of it; herd question)
-- `kitchenhurt`: kitchenhurt: "Vegetable peeler" folded into "Peeler" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Spoiled milk" folded into "Milk" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Sour milk" folded into "Milk" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Heavy cream" folded into "Cream" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Cottage cheese" folded into "Cheese" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Cream cheese" folded into "Cheese" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Shredded cheese" folded into "Cheese" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Old leftovers" folded into "Leftovers" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Bagged salad" folded into "Salad" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Cut fruit" folded into "Fruit" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Deli meat" folded into "Meat" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Lunch meat" folded into "Meat" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Raw chicken" folded into "Chicken" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Orange juice" folded into "Juice" (a kind of it; herd question)
-- `fridgeold`: fridgeold: "Breast milk" folded into "Milk" (a kind of it; herd question)
-- `annoyingdriver`: annoyingdriver: "Talking on the phone" folded into "On the phone" (a kind of it; herd question)
-- `annoyingdriver`: annoyingdriver: "Illegal U-turns" folded into "U-turns" (a kind of it; herd question)
-- `annoyingdriver`: annoyingdriver: "Going the wrong way" folded into "Wrong way" (a kind of it; herd question)
-- `annoyingdriver`: annoyingdriver: "Street racing" folded into "Racing" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Birthday card" folded into "Card" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Picture books" folded into "Books" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Bath books" folded into "Books" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Cloth books" folded into "Books" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Building blocks" folded into "Blocks" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Push toy" folded into "Toys" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Ride-on toy" folded into "Toys" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Musical toy" folded into "Toys" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Plush toy" folded into "Toys" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Baby doll" folded into "Doll" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Baby shoes" folded into "Shoes" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Gift card" folded into "Card" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Smash cake" folded into "Cake" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Party hats" folded into "Hat" (a kind of it; herd question)
-- `firstbirthday`: firstbirthday: "Sensory toys" folded into "Toys" (a kind of it; herd question)
-- `smallspace`: smallspace: "Make small talk" folded into "Small talk" (a kind of it; herd question)
-- `bookworm`: bookworm: "In bed" folded into "Bed" (a kind of it; herd question)
-- `bookworm`: bookworm: "Back porch" folded into "Porch" (a kind of it; herd question)
-- `bookworm`: bookworm: "Front porch" folded into "Porch" (a kind of it; herd question)
-- `bookworm`: bookworm: "Doctor's office" folded into "Office" (a kind of it; herd question)
-- `bookworm`: bookworm: "Dentist's office" folded into "Office" (a kind of it; herd question)
-- `bookworm`: bookworm: "Blanket fort" folded into "Fort" (a kind of it; herd question)
-- `jogging`: jogging: "Upbeat music" folded into "Music" (a kind of it; herd question)
-- `jogging`: jogging: "Pop music" folded into "Music" (a kind of it; herd question)
-- `jogging`: jogging: "Electronic music" folded into "Music" (a kind of it; herd question)
-- `jogging`: jogging: "Dance music" folded into "Music" (a kind of it; herd question)
-- `jogging`: jogging: "Country music" folded into "Music" (a kind of it; herd question)
-- `jogging`: jogging: "Workout playlist" folded into "Playlist" (a kind of it; herd question)
-- `jogging`: jogging: "Apple Music" folded into "Music" (a kind of it; herd question)
-- `jogging`: jogging: "Running playlist" folded into "Playlist" (a kind of it; herd question)
-- `jogging`: jogging: "Talk radio" folded into "Radio" (a kind of it; herd question)
-- `jogging`: jogging: "Sports radio" folded into "Radio" (a kind of it; herd question)
-- `jogging`: jogging: "True crime podcast" folded into "Podcasts" (a kind of it; herd question)
-- `jogging`: jogging: "Comedy podcast" folded into "Podcasts" (a kind of it; herd question)
-- `jogging`: jogging: "80s music" folded into "Music" (a kind of it; herd question)
-- `jogging`: jogging: "90s music" folded into "Music" (a kind of it; herd question)
-- `jogging`: jogging: "House music" folded into "Music" (a kind of it; herd question)
-- `jogging`: jogging: "Classical music" folded into "Music" (a kind of it; herd question)
-- `jogging`: jogging: "Video game music" folded into "Music" (a kind of it; herd question)
-- `jogging`: jogging: "Latin music" folded into "Music" (a kind of it; herd question)
-- `brag`: brag: "New car" folded into "Car" (a kind of it; herd question)
-- `brag`: brag: "Gym selfie" folded into "Selfie" (a kind of it; herd question)
-- `hikinggear`: hikinggear: "Rain jacket" folded into "Jacket" (a kind of it; herd question)
-- `hikinggear`: hikinggear: "Sun hat" folded into "Hat" (a kind of it; herd question)
-- `hikinggear`: hikinggear: "Pocket knife" folded into "Knife" (a kind of it; herd question)
-- `hikinggear`: hikinggear: "Swiss Army knife" folded into "Knife" (a kind of it; herd question)
-- `hikinggear`: hikinggear: "Trail map" folded into "Map" (a kind of it; herd question)
-- `cityvsfarm`: cityvsfarm: "Corn fields" folded into "Fields" (a kind of it; herd question)
-- `cityvsfarm`: cityvsfarm: "Wheat fields" folded into "Fields" (a kind of it; herd question)
-- `cityvsfarm`: cityvsfarm: "Peace and quiet" folded into "Quiet" (a kind of it; herd question)
-- `cityvsfarm`: cityvsfarm: "Wild turkeys" folded into "Turkeys" (a kind of it; herd question)
-- `cityvsfarm`: cityvsfarm: "Smell of manure" folded into "Manure" (a kind of it; herd question)
-- `subway`: subway: "Subway map" folded into "Map" (a kind of it; herd question)
-- `subway`: subway: "Route map" folded into "Map" (a kind of it; herd question)
-- `subway`: subway: "Street performers" folded into "Performers" (a kind of it; herd question)
-- `subway`: subway: "Homeless people" folded into "People" (a kind of it; herd question)
-- `subway`: subway: "MTA worker" folded into "Workers" (a kind of it; herd question)
-- `subway`: subway: "Sleeping people" folded into "People" (a kind of it; herd question)
-- `subway`: subway: "Stand clear of the closing doors" folded into "Doors" (a kind of it; herd question)
-- `waterpark`: waterpark: "Kiddie pool" folded into "Pools" (a kind of it; herd question)
-- `waterpark`: waterpark: "Long lines" folded into "Lines" (a kind of it; herd question)
-- `vetvisit`: vetvisit: "Annual checkup" folded into "Checkup" (a kind of it; herd question)
-- `vetvisit`: vetvisit: "Rabies shot" folded into "Shots" (a kind of it; herd question)
-- `vetvisit`: vetvisit: "Booster shots" folded into "Shots" (a kind of it; herd question)
-- `blackfriday`: blackfriday: "Big screen TV" folded into "TV" (a kind of it; herd question)
-- `blackfriday`: blackfriday: "4k tv" folded into "TV" (a kind of it; herd question)
-- `blackfriday`: blackfriday: "Bluetooth speaker" folded into "Speakers" (a kind of it; herd question)
-- `blackfriday`: blackfriday: "Smart speaker" folded into "Speakers" (a kind of it; herd question)
-- `blackfriday`: blackfriday: "Christmas gifts" folded into "Gifts" (a kind of it; herd question)
-- `blackfriday`: blackfriday: "Holiday gifts" folded into "Gifts" (a kind of it; herd question)
-- `blackfriday`: blackfriday: "Power tools" folded into "Tools" (a kind of it; herd question)
-- `blackfriday`: blackfriday: "Kitchen appliances" folded into "Appliances" (a kind of it; herd question)
-- `blackfriday`: blackfriday: "Small appliances" folded into "Appliances" (a kind of it; herd question)
-- `theater`: theater: "Drinks at intermission" folded into "Intermission" (a kind of it; herd question)
-- `theater`: theater: "Bouquet of flowers" folded into "Flowers" (a kind of it; herd question)
-- `pastimes`: pastimes: "Jigsaw puzzles" folded into "Puzzles" (a kind of it; herd question)
-- `pastimes`: pastimes: "Babysitting grandkids" folded into "Grandkids" (a kind of it; herd question)
-- `pastimes`: pastimes: "Ballroom dancing" folded into "Dancing" (a kind of it; herd question)
-- `pastimes`: pastimes: "Line dancing" folded into "Dancing" (a kind of it; herd question)
-- `pastimes`: pastimes: "Square dancing" folded into "Dancing" (a kind of it; herd question)
-- `pastimes`: pastimes: "Mall walking" folded into "Walking" (a kind of it; herd question)
-- `skilodge`: skilodge: "Irish coffee" folded into "Coffee" (a kind of it; herd question)
-- `skilodge`: skilodge: "Apres ski" folded into "Ski" (a kind of it; herd question)
-- `magazine`: magazine: "Celebrity gossip" folded into "Gossip" (a kind of it; herd question)
-- `magazine`: magazine: "Personality quiz" folded into "Quiz" (a kind of it; herd question)
-- `magazine`: magazine: "Travel stories" folded into "Stories" (a kind of it; herd question)
-- `magazine`: magazine: "Product reviews" folded into "Reviews" (a kind of it; herd question)
-- `magazine`: magazine: "Movie reviews" folded into "Reviews" (a kind of it; herd question)
-- `magazine`: magazine: "Book reviews" folded into "Reviews" (a kind of it; herd question)
-- `magazine`: magazine: "Restaurant reviews" folded into "Reviews" (a kind of it; herd question)
-- `magazine`: magazine: "Music reviews" folded into "Reviews" (a kind of it; herd question)
-- `magazine`: magazine: "Best dressed list" folded into "Lists" (a kind of it; herd question)
-- `magazine`: magazine: "Worst dressed list" folded into "Lists" (a kind of it; herd question)
-- `worstgift`: worstgift: "Old socks" folded into "Socks" (a kind of it; herd question)
-- `worstgift`: worstgift: "Plain socks" folded into "Socks" (a kind of it; herd question)
-- `worstgift`: worstgift: "Lump of coal" folded into "Coal" (a kind of it; herd question)
-- `worstgift`: worstgift: "Bar of soap" folded into "Soap" (a kind of it; herd question)
-- `worstgift`: worstgift: "Ugly tie" folded into "Tie" (a kind of it; herd question)
-- `worstgift`: worstgift: "Generic candle" folded into "Candle" (a kind of it; herd question)
-- `buyonline`: buyonline: "Baby clothes" folded into "Clothes" (a kind of it; herd question)
-- `buyonline`: buyonline: "Printer ink" folded into "Ink" (a kind of it; herd question)
-- `buyonline`: buyonline: "Pet food" folded into "Food" (a kind of it; herd question)
-- `buyonline`: buyonline: "Dog food" folded into "Food" (a kind of it; herd question)
-- `donut`: donut: "Original glazed" folded into "Glazed" (a kind of it; herd question)
-- `donut`: donut: "Chocolate glazed" folded into "Glazed" (a kind of it; herd question)
-- `donut`: donut: "Chocolate sprinkle" folded into "Sprinkle" (a kind of it; herd question)
-- `donut`: donut: "Rainbow sprinkle" folded into "Sprinkle" (a kind of it; herd question)
-- `donut`: donut: "Chocolate cake donut" folded into "Cake donut" (a kind of it; herd question)
-- `donut`: donut: "Cinnamon twist" folded into "Twist" (a kind of it; herd question)
-- `donut`: donut: "French cruller" folded into "Cruller" (a kind of it; herd question)
-- `donut`: donut: "Toasted coconut" folded into "Coconut" (a kind of it; herd question)
-- `donut`: donut: "Blueberry fritter" folded into "Fritter" (a kind of it; herd question)
-- `donut`: donut: "Glazed old fashioned" folded into "Old-fashioned" (a kind of it; herd question)
-- `donut`: donut: "Chocolate old fashioned" folded into "Old-fashioned" (a kind of it; herd question)
-- `milkshake`: milkshake: "Double chocolate" folded into "Chocolate" (a kind of it; herd question)
-- `milkshake`: milkshake: "Chocolate malt" folded into "Malt" (a kind of it; herd question)
-- `milkshake`: milkshake: "Vanilla malt" folded into "Malt" (a kind of it; herd question)
-- `milkshake`: milkshake: "Strawberry banana" folded into "Banana" (a kind of it; herd question)
-- `milkshake`: milkshake: "Hot fudge" folded into "Fudge" (a kind of it; herd question)
-- `milkshake`: milkshake: "Black cherry" folded into "Cherry" (a kind of it; herd question)
-- `milkshake`: milkshake: "Cherry vanilla" folded into "Vanilla" (a kind of it; herd question)
-- `milkshake`: milkshake: "Strawberry cheesecake" folded into "Cheesecake" (a kind of it; herd question)
-- `bagel`: bagel: "Plain cream cheese" folded into "Cream cheese" (a kind of it; herd question)
-- `bagel`: bagel: "Scallion cream cheese" folded into "Cream cheese" (a kind of it; herd question)
-- `bagel`: bagel: "Veggie cream cheese" folded into "Cream cheese" (a kind of it; herd question)
-- `bagel`: bagel: "Strawberry cream cheese" folded into "Cream cheese" (a kind of it; herd question)
-- `bagel`: bagel: "Lox and cream cheese" folded into "Cream cheese" (a kind of it; herd question)
-- `bagel`: bagel: "Red onion" folded into "Onion" (a kind of it; herd question)
-- `bagel`: bagel: "Fried egg" folded into "Egg" (a kind of it; herd question)
-- `bagel`: bagel: "Scrambled egg" folded into "Egg" (a kind of it; herd question)
-- `bagel`: bagel: "Egg and cheese" folded into "Cheese" (a kind of it; herd question)
-- `bagel`: bagel: "Bacon egg and cheese" folded into "Cheese" (a kind of it; herd question)
-- `bagel`: bagel: "American cheese" folded into "Cheese" (a kind of it; herd question)
-- `bagel`: bagel: "Strawberry jam" folded into "Jam" (a kind of it; herd question)
-- `bagel`: bagel: "Grape jelly" folded into "Jelly" (a kind of it; herd question)
-- `bagel`: bagel: "Almond butter" folded into "Butter" (a kind of it; herd question)
-- `bagel`: bagel: "Apple butter" folded into "Butter" (a kind of it; herd question)
-- `bagel`: bagel: "Garlic butter" folded into "Butter" (a kind of it; herd question)
-- `hotpepper`: hotpepper: "Chile de arbol" folded into "Arbol" (a kind of it; herd question)
-- `hotpepper`: hotpepper: "Chocolate habanero" folded into "Habanero" (a kind of it; herd question)
-- `milktype`: milktype: "Heavy cream" folded into "Cream" (a kind of it; herd question)
-- `milktype`: milktype: "Sweetened condensed milk" folded into "Condensed milk" (a kind of it; herd question)
-- `pickyeater`: pickyeater: "Plain pizza" folded into "Pizza" (a kind of it; herd question)
-- `pickyeater`: pickyeater: "Cheese pizza" folded into "Pizza" (a kind of it; herd question)
-- `pickyeater`: pickyeater: "Cheese quesadilla" folded into "Quesadilla" (a kind of it; herd question)
-- `pickyeater`: pickyeater: "Plain toast" folded into "Toast" (a kind of it; herd question)
-- `pickyeater`: pickyeater: "White bread" folded into "Bread" (a kind of it; herd question)
-- `pickyeater`: pickyeater: "White rice" folded into "Rice" (a kind of it; herd question)
-- `pickyeater`: pickyeater: "Plain rice" folded into "Rice" (a kind of it; herd question)
-- `pickyeater`: pickyeater: "Goldfish crackers" folded into "Crackers" (a kind of it; herd question)
-- `pickyeater`: pickyeater: "String cheese" folded into "Cheese" (a kind of it; herd question)
-- `pickyeater`: pickyeater: "Chocolate milk" folded into "Milk" (a kind of it; herd question)
-- `pickyeater`: pickyeater: "Scrambled eggs" folded into "Eggs" (a kind of it; herd question)
-- `pickyeater`: pickyeater: "Smiley fries" folded into "Fries" (a kind of it; herd question)
-- `sleepawaycamp`: sleepawaycamp: "Nature trail" folded into "Trails" (a kind of it; herd question)
-- `sleepawaycamp`: sleepawaycamp: "Hiking trails" folded into "Trails" (a kind of it; herd question)
-- `sockdrawer`: sockdrawer: "Hidden money" folded into "Money" (a kind of it; herd question)
-- `sockdrawer`: sockdrawer: "Secret stash" folded into "Stash" (a kind of it; herd question)
-- `sockdrawer`: sockdrawer: "Love letters" folded into "Letters" (a kind of it; herd question)
-- `sockdrawer`: sockdrawer: "Greeting cards" folded into "Cards" (a kind of it; herd question)
-- `sockdrawer`: sockdrawer: "Old photos" folded into "Photos" (a kind of it; herd question)
-- `sockdrawer`: sockdrawer: "Hair ties" folded into "Ties" (a kind of it; herd question)
-- `sockdrawer`: sockdrawer: "Spare keys" folded into "Keys" (a kind of it; herd question)
-- `sockdrawer`: sockdrawer: "Old keys" folded into "Keys" (a kind of it; herd question)
-- `sockdrawer`: sockdrawer: "Sock lint" folded into "Lint" (a kind of it; herd question)
-- `backseat`: backseat: "Take a nap" folded into "Nap" (a kind of it; herd question)
-- `coffeenotcoffee`: coffeenotcoffee: "Hot tea" folded into "Tea" (a kind of it; herd question)
-- `coffeenotcoffee`: coffeenotcoffee: "Iced tea" folded into "Tea" (a kind of it; herd question)
-- `coffeenotcoffee`: coffeenotcoffee: "Green tea" folded into "Tea" (a kind of it; herd question)
-- `coffeenotcoffee`: coffeenotcoffee: "Herbal tea" folded into "Tea" (a kind of it; herd question)
-- `coffeenotcoffee`: coffeenotcoffee: "Chocolate milk" folded into "Milk" (a kind of it; herd question)
-- `coffeenotcoffee`: coffeenotcoffee: "Orange juice" folded into "Juice" (a kind of it; herd question)
-- `coffeenotcoffee`: coffeenotcoffee: "Sparkling water" folded into "Water" (a kind of it; herd question)
-- `coffeenotcoffee`: coffeenotcoffee: "Bottled water" folded into "Water" (a kind of it; herd question)
-- `coffeenotcoffee`: coffeenotcoffee: "Breakfast sandwich" folded into "Sandwich" (a kind of it; herd question)
-- `coffeenotcoffee`: coffeenotcoffee: "Chocolate croissant" folded into "Croissant" (a kind of it; herd question)
-- `coffeenotcoffee`: coffeenotcoffee: "Almond croissant" folded into "Croissant" (a kind of it; herd question)
-- `coffeenotcoffee`: coffeenotcoffee: "Avocado toast" folded into "Toast" (a kind of it; herd question)
-- `firstcar`: firstcar: "Vanilla air freshener" folded into "Air freshener" (a kind of it; herd question)
-- `firstcar`: firstcar: "Bumper stickers" folded into "Stickers" (a kind of it; herd question)
-- `firstcar`: firstcar: "Phone charger" folded into "Charger" (a kind of it; herd question)
-- `firstcar`: firstcar: "USB charger" folded into "Charger" (a kind of it; herd question)
-- `firstcar`: firstcar: "Wireless charger" folded into "Charger" (a kind of it; herd question)
-- `firstcar`: firstcar: "Seat organizer" folded into "Organizer" (a kind of it; herd question)
-- `firstcar`: firstcar: "Backseat organizer" folded into "Organizer" (a kind of it; herd question)
-- `bakesale`: bakesale: "Chocolate chip cookies" folded into "Cookies" (a kind of it; herd question)
-- `bakesale`: bakesale: "Sugar cookies" folded into "Cookies" (a kind of it; herd question)
-- `bakesale`: bakesale: "Oatmeal raisin cookies" folded into "Cookies" (a kind of it; herd question)
-- `bakesale`: bakesale: "Peanut butter cookies" folded into "Cookies" (a kind of it; herd question)
-- `bakesale`: bakesale: "Whoopie pies" folded into "Pie" (a kind of it; herd question)
-- `bakesale`: bakesale: "Magic bars" folded into "Bars" (a kind of it; herd question)
-- `bakesale`: bakesale: "Seven layer bars" folded into "Bars" (a kind of it; herd question)
-- `bakesale`: bakesale: "Pumpkin bars" folded into "Bars" (a kind of it; herd question)
-- `bakesale`: bakesale: "Cheesecake bars" folded into "Bars" (a kind of it; herd question)
-- `bakesale`: bakesale: "Mini muffins" folded into "Muffins" (a kind of it; herd question)
-- `bakesale`: bakesale: "Blueberry muffins" folded into "Muffins" (a kind of it; herd question)
-- `bakesale`: bakesale: "Pound cake" folded into "Cake" (a kind of it; herd question)
-- `bakesale`: bakesale: "Bundt cake" folded into "Cake" (a kind of it; herd question)
-- `bakesale`: bakesale: "Coffee cake" folded into "Cake" (a kind of it; herd question)
-- `bakesale`: bakesale: "Carrot cake" folded into "Cake" (a kind of it; herd question)
-- `bakesale`: bakesale: "Chocolate cake" folded into "Cake" (a kind of it; herd question)
-- `bakesale`: bakesale: "Sheet cake" folded into "Cake" (a kind of it; herd question)
-- `bakesale`: bakesale: "Layer cake" folded into "Cake" (a kind of it; herd question)
-- `bakesale`: bakesale: "Apple pie" folded into "Pie" (a kind of it; herd question)
-- `bakesale`: bakesale: "Cherry pie" folded into "Pie" (a kind of it; herd question)
-- `bakesale`: bakesale: "Pecan pie" folded into "Pie" (a kind of it; herd question)
-- `bakesale`: bakesale: "Pumpkin pie" folded into "Pie" (a kind of it; herd question)
-- `bakesale`: bakesale: "Hand pies" folded into "Pie" (a kind of it; herd question)
-- `bakesale`: bakesale: "Dinner rolls" folded into "Rolls" (a kind of it; herd question)
-- `bakesale`: bakesale: "Chocolate covered pretzels" folded into "Pretzels" (a kind of it; herd question)
-- `adultsleepover`: adultsleepover: "Deep talks" folded into "Talk" (a kind of it; herd question)
-- `adultsleepover`: adultsleepover: "Make cookies" folded into "Cookies" (a kind of it; herd question)
-- `adultsleepover`: adultsleepover: "Mimosa brunch" folded into "Brunch" (a kind of it; herd question)
-- `vacationhome`: vacationhome: "Screened porch" folded into "Porch" (a kind of it; herd question)
-- `vacationhome`: vacationhome: "Barbecue grill" folded into "Grill" (a kind of it; herd question)
-- `lunchtreat`: lunchtreat: "Chocolate chip cookies" folded into "Cookies" (a kind of it; herd question)
-- `lunchtreat`: lunchtreat: "Love note" folded into "Note" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Smoked turkey" folded into "Turkey" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Honey turkey" folded into "Turkey" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Oven roasted turkey" folded into "Turkey" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Black forest ham" folded into "Ham" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Honey ham" folded into "Ham" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Virginia ham" folded into "Ham" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Smoked ham" folded into "Ham" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Deli ham" folded into "Ham" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Genoa salami" folded into "Salami" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Hard salami" folded into "Salami" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Serrano ham" folded into "Ham" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Smoked chicken" folded into "Chicken" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Rotisserie chicken" folded into "Chicken" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Buffalo chicken" folded into "Chicken" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Beef tongue" folded into "Tongue" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Cotto salami" folded into "Salami" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Lebanon bologna" folded into "Bologna" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Peppered turkey" folded into "Turkey" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Mesquite turkey" folded into "Turkey" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Turkey ham" folded into "Ham" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Turkey pastrami" folded into "Pastrami" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Turkey bologna" folded into "Bologna" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Beef bologna" folded into "Bologna" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Peppered ham" folded into "Ham" (a kind of it; herd question)
-- `lunchmeat`: lunchmeat: "Maple ham" folded into "Ham" (a kind of it; herd question)
-- `slang`: slang: "Oh wow" folded into "Wow" (a kind of it; herd question)
-- `slang`: slang: "Say what" folded into "What" (a kind of it; herd question)
 - `slang`: skipped "Holy crap" (empty or blocked word)
-- `slang`: slang: "Wait what" folded into "What" (a kind of it; herd question)
-- `carnivalnotride`: carnivalnotride: "Carnival games" folded into "Games" (a kind of it; herd question)
-- `carnivalnotride`: carnivalnotride: "Strongman game" folded into "Games" (a kind of it; herd question)
-- `carnivalnotride`: carnivalnotride: "Goldfish prizes" folded into "Prizes" (a kind of it; herd question)
-- `carnivalnotride`: carnivalnotride: "Live music" folded into "Music" (a kind of it; herd question)
-- `carnivalnotride`: carnivalnotride: "Neon lights" folded into "Lights" (a kind of it; herd question)
-- `summerfood`: summerfood: "Fruit salad" folded into "Salad" (a kind of it; herd question)
-- `summerfood`: summerfood: "Pasta salad" folded into "Salad" (a kind of it; herd question)
-- `summerfood`: summerfood: "Macaroni salad" folded into "Salad" (a kind of it; herd question)
-- `summerfood`: summerfood: "Egg salad" folded into "Salad" (a kind of it; herd question)
-- `summerfood`: summerfood: "Caprese salad" folded into "Salad" (a kind of it; herd question)
-- `summerfood`: summerfood: "Cucumber salad" folded into "Salad" (a kind of it; herd question)
-- `summerfood`: summerfood: "Picnic sandwiches" folded into "Sandwiches" (a kind of it; herd question)
-- `summerfood`: summerfood: "Fish and chips" folded into "Chips" (a kind of it; herd question)
-- `teacherdesk`: teacherdesk: "Dry-erase markers" folded into "Markers" (a kind of it; herd question)
-- `teacherdesk`: teacherdesk: "Scotch tape" folded into "Tape" (a kind of it; herd question)
-- `teacherdesk`: teacherdesk: "Ungraded papers" folded into "Papers" (a kind of it; herd question)
-- `teaadd`: teaadd: "Raw sugar" folded into "Sugar" (a kind of it; herd question)
-- `teaadd`: teaadd: "Brown sugar" folded into "Sugar" (a kind of it; herd question)
-- `teaadd`: teaadd: "Condensed milk" folded into "Milk" (a kind of it; herd question)
-- `teaadd`: teaadd: "Evaporated milk" folded into "Milk" (a kind of it; herd question)
-- `teaadd`: teaadd: "Oat milk" folded into "Milk" (a kind of it; herd question)
-- `teaadd`: teaadd: "Almond milk" folded into "Milk" (a kind of it; herd question)
-- `teaadd`: teaadd: "Soy milk" folded into "Milk" (a kind of it; herd question)
-- `teaadd`: teaadd: "Coconut milk" folded into "Milk" (a kind of it; herd question)
-- `teaadd`: teaadd: "Fresh mint" folded into "Mint" (a kind of it; herd question)
-- `teaadd`: teaadd: "Cinnamon sugar" folded into "Sugar" (a kind of it; herd question)
-- `teaadd`: teaadd: "Lemon and honey" folded into "Honey" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Dog food" folded into "Food" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Puppy food" folded into "Food" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Wet food" folded into "Food" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Food bowl" folded into "Bowls" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Water bowl" folded into "Bowls" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Dog bowls" folded into "Bowls" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Retractable leash" folded into "Leash" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Name tag" folded into "Tag" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "ID tag" folded into "Tag" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Dog bed" folded into "Bed" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Dog crate" folded into "Crate" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Baby gate" folded into "Gate" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Squeaky toys" folded into "Toys" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Tennis balls" folded into "Balls" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Rope toy" folded into "Toys" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Training treats" folded into "Treats" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Dog shampoo" folded into "Shampoo" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Grooming brush" folded into "Brush" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Seat belt harness" folded into "Harness" (a kind of it; herd question)
-- `dogbuy`: dogbuy: "Pet camera" folded into "Camera" (a kind of it; herd question)
-- `catbuy`: catbuy: "Kitty litter" folded into "Litter" (a kind of it; herd question)
-- `catbuy`: catbuy: "Clumping litter" folded into "Litter" (a kind of it; herd question)
-- `catbuy`: catbuy: "Cat food" folded into "Food" (a kind of it; herd question)
-- `catbuy`: catbuy: "Wet cat food" folded into "Food" (a kind of it; herd question)
-- `catbuy`: catbuy: "Dry food" folded into "Food" (a kind of it; herd question)
-- `catbuy`: catbuy: "Food bowl" folded into "Bowls" (a kind of it; herd question)
-- `catbuy`: catbuy: "Water bowl" folded into "Bowls" (a kind of it; herd question)
-- `catbuy`: catbuy: "Automatic feeder" folded into "Feeder" (a kind of it; herd question)
-- `catbuy`: catbuy: "Cat bed" folded into "Bed" (a kind of it; herd question)
-- `catbuy`: catbuy: "Heated bed" folded into "Bed" (a kind of it; herd question)
-- `catbuy`: catbuy: "Cardboard scratcher" folded into "Scratcher" (a kind of it; herd question)
-- `catbuy`: catbuy: "Wand toy" folded into "Toys" (a kind of it; herd question)
-- `catbuy`: catbuy: "Crinkle balls" folded into "Balls" (a kind of it; herd question)
-- `catbuy`: catbuy: "Jingle balls" folded into "Balls" (a kind of it; herd question)
-- `catbuy`: catbuy: "Kicker toy" folded into "Toys" (a kind of it; herd question)
-- `catbuy`: catbuy: "Catnip toys" folded into "Toys" (a kind of it; herd question)
-- `catbuy`: catbuy: "Cat treats" folded into "Treats" (a kind of it; herd question)
-- `catbuy`: catbuy: "Cat carrier" folded into "Carrier" (a kind of it; herd question)
-- `catbuy`: catbuy: "Pet carrier" folded into "Carrier" (a kind of it; herd question)
-- `catbuy`: catbuy: "Breakaway collar" folded into "Collar" (a kind of it; herd question)
-- `catbuy`: catbuy: "Grooming brush" folded into "Brush" (a kind of it; herd question)
-- `catbuy`: catbuy: "Cardboard box" folded into "Box" (a kind of it; herd question)
-- `fishtank`: fishtank: "Neon tetras" folded into "Tetras" (a kind of it; herd question)
-- `fishtank`: fishtank: "Blue tang" folded into "Tang" (a kind of it; herd question)
-- `fishtank`: fishtank: "Cherry shrimp" folded into "Shrimp" (a kind of it; herd question)
-- `fishtank`: fishtank: "Ghost shrimp" folded into "Shrimp" (a kind of it; herd question)
-- `fishtank`: fishtank: "Mystery snails" folded into "Snail" (a kind of it; herd question)
-- `fishtank`: fishtank: "LED light" folded into "Light" (a kind of it; herd question)
-- `fishtank`: fishtank: "Live plants" folded into "Plants" (a kind of it; herd question)
-- `fishtank`: fishtank: "Fish food" folded into "Food" (a kind of it; herd question)
-- `nursery`: nursery: "Baby wipes" folded into "Wipes" (a kind of it; herd question)
-- `nursery`: nursery: "Crib mobile" folded into "Mobile" (a kind of it; herd question)
-- `nursery`: nursery: "Musical mobile" folded into "Mobile" (a kind of it; herd question)
-- `nursery`: nursery: "Baby toys" folded into "Toys" (a kind of it; herd question)
-- `nursery`: nursery: "Video monitor" folded into "Monitor" (a kind of it; herd question)
-- `nursery`: nursery: "Board books" folded into "Books" (a kind of it; herd question)
-- `hotelbuffet`: hotelbuffet: "Scrambled eggs" folded into "Eggs" (a kind of it; herd question)
-- `hotelbuffet`: hotelbuffet: "Hard-boiled eggs" folded into "Eggs" (a kind of it; herd question)
-- `hotelbuffet`: hotelbuffet: "Fried eggs" folded into "Eggs" (a kind of it; herd question)
-- `hotelbuffet`: hotelbuffet: "Turkey bacon" folded into "Bacon" (a kind of it; herd question)
-- `hotelbuffet`: hotelbuffet: "Belgian waffles" folded into "Waffles" (a kind of it; herd question)
-- `hotelbuffet`: hotelbuffet: "Peanut butter" folded into "Butter" (a kind of it; herd question)
-- `hotelbuffet`: hotelbuffet: "English muffins" folded into "Muffins" (a kind of it; herd question)
-- `hotelbuffet`: hotelbuffet: "Baked beans" folded into "Beans" (a kind of it; herd question)
-- `hotelbuffet`: hotelbuffet: "Orange juice" folded into "Juice" (a kind of it; herd question)
-- `hotelbuffet`: hotelbuffet: "Apple juice" folded into "Juice" (a kind of it; herd question)
-- `salonthing`: salonthing: "Salon chairs" folded into "Chairs" (a kind of it; herd question)
-- `salonthing`: salonthing: "Hydraulic chairs" folded into "Chairs" (a kind of it; herd question)
-- `salonthing`: salonthing: "Thinning shears" folded into "Shears" (a kind of it; herd question)
-- `salonthing`: salonthing: "Combs and brushes" folded into "Brushes" (a kind of it; herd question)
-- `salonthing`: salonthing: "Round brush" folded into "Brushes" (a kind of it; herd question)
-- `salonthing`: salonthing: "Paddle brush" folded into "Brushes" (a kind of it; herd question)
-- `salonthing`: salonthing: "Dry shampoo" folded into "Shampoo" (a kind of it; herd question)
-- `salonthing`: salonthing: "Fashion magazines" folded into "Magazines" (a kind of it; herd question)
-- `salonthing`: salonthing: "Hair magazines" folded into "Magazines" (a kind of it; herd question)
-- `gymbag`: gymbag: "Gym shoes" folded into "Shoes" (a kind of it; herd question)
-- `gymbag`: gymbag: "Running shoes" folded into "Shoes" (a kind of it; herd question)
-- `gymbag`: gymbag: "Shower shoes" folded into "Shoes" (a kind of it; herd question)
-- `gymbag`: gymbag: "Change of clothes" folded into "Clothes" (a kind of it; herd question)
-- `gymbag`: gymbag: "Workout clothes" folded into "Clothes" (a kind of it; herd question)
-- `gymbag`: gymbag: "Extra socks" folded into "Socks" (a kind of it; herd question)
-- `gymbag`: gymbag: "Gym towel" folded into "Towel" (a kind of it; herd question)
-- `gymbag`: gymbag: "Small towel" folded into "Towel" (a kind of it; herd question)
-- `gymbag`: gymbag: "Dry shampoo" folded into "Shampoo" (a kind of it; herd question)
-- `gymbag`: gymbag: "Combination lock" folded into "Lock" (a kind of it; herd question)
-- `gymbag`: gymbag: "Weightlifting gloves" folded into "Gloves" (a kind of it; herd question)
-- `gymbag`: gymbag: "Smelly socks" folded into "Socks" (a kind of it; herd question)
-- `gymbag`: gymbag: "Sweaty clothes" folded into "Clothes" (a kind of it; herd question)
-- `gymbag`: gymbag: "Boxing gloves" folded into "Gloves" (a kind of it; herd question)
-- `junkaisle`: junkaisle: "Potato chips" folded into "Chips" (a kind of it; herd question)
-- `junkaisle`: junkaisle: "Tortilla chips" folded into "Chips" (a kind of it; herd question)
-- `junkaisle`: junkaisle: "Corn chips" folded into "Chips" (a kind of it; herd question)
-- `junkaisle`: junkaisle: "Microwave popcorn" folded into "Popcorn" (a kind of it; herd question)
-- `junkaisle`: junkaisle: "Hard candy" folded into "Candy" (a kind of it; herd question)
-- `junkaisle`: junkaisle: "Animal crackers" folded into "Crackers" (a kind of it; herd question)
-- `junkaisle`: junkaisle: "Ritz crackers" folded into "Crackers" (a kind of it; herd question)
-- `junkaisle`: junkaisle: "Sugary cereal" folded into "Cereal" (a kind of it; herd question)
-- `doghome`: doghome: "Get the zoomies" folded into "Zoomies" (a kind of it; herd question)
-- `newyearseve`: newyearseve: "Go to a party" folded into "Party" (a kind of it; herd question)
-- `newyearseve`: newyearseve: "Throw a party" folded into "Party" (a kind of it; herd question)
-- `newyearseve`: newyearseve: "House party" folded into "Party" (a kind of it; herd question)
-- `newyearseve`: newyearseve: "Champagne toast" folded into "Toast" (a kind of it; herd question)
-- `valentine`: valentine: "Box of chocolates" folded into "Chocolate" (a kind of it; herd question)
-- `valentine`: valentine: "Valentine's card" folded into "Card" (a kind of it; herd question)
-- `valentine`: valentine: "Heart balloon" folded into "Balloons" (a kind of it; herd question)
-- `valentine`: valentine: "Engagement ring" folded into "Ring" (a kind of it; herd question)
-- `valentine`: valentine: "Romantic dinner" folded into "Dinner" (a kind of it; herd question)
-- `valentine`: valentine: "Gift card" folded into "Card" (a kind of it; herd question)
-- `valentine`: valentine: "Concert tickets" folded into "Tickets" (a kind of it; herd question)
-- `easter`: easter: "Easter egg hunt" folded into "Egg hunt" (a kind of it; herd question)
-- `easter`: easter: "Easter basket" folded into "Baskets" (a kind of it; herd question)
-- `easter`: easter: "Marshmallow chicks" folded into "Chicks" (a kind of it; herd question)
-- `easter`: easter: "Baby chicks" folded into "Chicks" (a kind of it; herd question)
-- `easter`: easter: "Easter lilies" folded into "Lilies" (a kind of it; herd question)
-- `easter`: easter: "Roast lamb" folded into "Lambs" (a kind of it; herd question)
-- `easter`: easter: "White House Easter Egg Roll" folded into "Egg roll" (a kind of it; herd question)
-- `fourthjuly`: fourthjuly: "Set off fireworks" folded into "Fireworks" (a kind of it; herd question)
-- `fourthjuly`: fourthjuly: "Light fireworks" folded into "Fireworks" (a kind of it; herd question)
-- `fourthjuly`: fourthjuly: "Pool party" folded into "Party" (a kind of it; herd question)
-- `fourthjuly`: fourthjuly: "Block party" folded into "Party" (a kind of it; herd question)
-- `fourthjuly`: fourthjuly: "Watch the Macy's fireworks" folded into "Fireworks" (a kind of it; herd question)
-- `newhousebuy`: newhousebuy: "Area rug" folded into "Rugs" (a kind of it; herd question)
-- `newhousebuy`: newhousebuy: "Shower curtain" folded into "Curtains" (a kind of it; herd question)
-- `newhousebuy`: newhousebuy: "Throw pillows" folded into "Pillows" (a kind of it; herd question)
-- `newhousebuy`: newhousebuy: "New locks" folded into "Locks" (a kind of it; herd question)
-- `newhousebuy`: newhousebuy: "Patio furniture" folded into "Furniture" (a kind of it; herd question)
-- `rv`: rv: "Queen bed" folded into "Bed" (a kind of it; herd question)
-- `rv`: rv: "Tiny bathroom" folded into "Bathroom" (a kind of it; herd question)
-- `rv`: rv: "Tiny shower" folded into "Shower" (a kind of it; herd question)
-- `rv`: rv: "Fresh water tank" folded into "Water tank" (a kind of it; herd question)
-- `rv`: rv: "Gray water tank" folded into "Water tank" (a kind of it; herd question)
-- `rv`: rv: "Black water tank" folded into "Water tank" (a kind of it; herd question)
-- `rv`: rv: "Road atlas" folded into "Atlas" (a kind of it; herd question)
-- `rv`: rv: "Fold-up table" folded into "Table" (a kind of it; herd question)
-- `rv`: rv: "RV toilet paper" folded into "Toilet paper" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Pocket knife" folded into "Knife" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Flathead screwdriver" folded into "Screwdriver" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Phillips screwdriver" folded into "Screwdriver" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Mini screwdriver" folded into "Screwdriver" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Nail file" folded into "File" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Metal file" folded into "File" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Wood saw" folded into "Saw" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Metal saw" folded into "Saw" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Multi-purpose hook" folded into "Hook" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Hex wrench" folded into "Wrench" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Bit wrench" folded into "Wrench" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Ballpoint pen" folded into "Pen" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Pressurized ballpoint pen" folded into "Pen" (a kind of it; herd question)
-- `swissarmy`: swissarmy: "Straight pin" folded into "Pin" (a kind of it; herd question)
-- `camera`: camera: "Famous landmarks" folded into "Landmarks" (a kind of it; herd question)
-- `camera`: camera: "Christmas tree" folded into "Trees" (a kind of it; herd question)
-- `camera`: camera: "New car" folded into "Car" (a kind of it; herd question)
-- `camera`: camera: "Mirror selfie" folded into "Selfie" (a kind of it; herd question)
-- `mailbox`: mailbox: "Bank statement" folded into "Statements" (a kind of it; herd question)
-- `mailbox`: mailbox: "Credit card bill" folded into "Bills" (a kind of it; herd question)
-- `mailbox`: mailbox: "Utility bill" folded into "Bills" (a kind of it; herd question)
-- `mailbox`: mailbox: "Electric bill" folded into "Bills" (a kind of it; herd question)
-- `mailbox`: mailbox: "Water bill" folded into "Bills" (a kind of it; herd question)
-- `mailbox`: mailbox: "Phone bill" folded into "Bills" (a kind of it; herd question)
-- `mailbox`: mailbox: "Medical bills" folded into "Bills" (a kind of it; herd question)
-- `mailbox`: mailbox: "Personal letters" folded into "Letters" (a kind of it; herd question)
-- `mailbox`: mailbox: "Greeting cards" folded into "Cards" (a kind of it; herd question)
-- `mailbox`: mailbox: "Birthday cards" folded into "Cards" (a kind of it; herd question)
-- `mailbox`: mailbox: "Christmas cards" folded into "Cards" (a kind of it; herd question)
-- `mailbox`: mailbox: "Wedding invitations" folded into "Invitations" (a kind of it; herd question)
-- `mailbox`: mailbox: "Party invitations" folded into "Invitations" (a kind of it; herd question)
-- `mailbox`: mailbox: "Small packages" folded into "Packages" (a kind of it; herd question)
-- `mailbox`: mailbox: "Amazon packages" folded into "Packages" (a kind of it; herd question)
-- `mailbox`: mailbox: "Sales flyers" folded into "Flyers" (a kind of it; herd question)
-- `mailbox`: mailbox: "Pre-approved credit cards" folded into "Cards" (a kind of it; herd question)
-- `mailbox`: mailbox: "Campaign flyers" folded into "Flyers" (a kind of it; herd question)
-- `mailbox`: mailbox: "Seeds catalogs" folded into "Catalogs" (a kind of it; herd question)
-- `mailbox`: mailbox: "Refund check" folded into "Checks" (a kind of it; herd question)
-- `mailbox`: mailbox: "Social Security check" folded into "Checks" (a kind of it; herd question)
-- `mailbox`: mailbox: "Stimulus check" folded into "Checks" (a kind of it; herd question)
-- `mailbox`: mailbox: "Gift cards" folded into "Cards" (a kind of it; herd question)
-- `mailbox`: mailbox: "Absentee ballot" folded into "Ballot" (a kind of it; herd question)
-- `mailbox`: mailbox: "Report card" folded into "Cards" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Diet Pepsi" folded into "Pepsi" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Club soda" folded into "Soda" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Sparkling water" folded into "Water" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Mineral water" folded into "Water" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Bottled water" folded into "Water" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Tap water" folded into "Water" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Ice water" folded into "Water" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Pink lemonade" folded into "Lemonade" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Strawberry lemonade" folded into "Lemonade" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Orange juice" folded into "Juice" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Apple juice" folded into "Juice" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Cranberry juice" folded into "Juice" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Pineapple juice" folded into "Juice" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Tomato juice" folded into "Juice" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Chocolate milk" folded into "Milk" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Iced coffee" folded into "Coffee" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Draft beer" folded into "Beer" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Red wine" folded into "Wine" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "White wine" folded into "Wine" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "House wine" folded into "Wine" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Vodka soda" folded into "Soda" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Gin and tonic" folded into "Tonic" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Long Island iced tea" folded into "Iced tea" (a kind of it; herd question)
-- `restaurantorder`: restaurantorder: "Thai iced tea" folded into "Iced tea" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Chocolate croissant" folded into "Croissant" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Almond croissant" folded into "Croissant" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Ham and cheese croissant" folded into "Croissant" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Apple fritter" folded into "Fritter" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Blueberry muffin" folded into "Muffin" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Bran muffin" folded into "Muffin" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Corn muffin" folded into "Muffin" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Banana nut muffin" folded into "Muffin" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Cheese danish" folded into "Danish" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Fruit danish" folded into "Danish" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Apple strudel" folded into "Strudel" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "English muffin" folded into "Muffin" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Fruit tart" folded into "Tart" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Cherry turnover" folded into "Turnover" (a kind of it; herd question)
-- `pastryshop`: pastryshop: "Apple turnover" folded into "Turnover" (a kind of it; herd question)
-- `hairtool`: hairtool: "Round brush" folded into "Brush" (a kind of it; herd question)
-- `hairtool`: hairtool: "Paddle brush" folded into "Brush" (a kind of it; herd question)
-- `hairtool`: hairtool: "Teasing comb" folded into "Comb" (a kind of it; herd question)
-- `hairtool`: hairtool: "Wide-tooth comb" folded into "Comb" (a kind of it; herd question)
-- `hairtool`: hairtool: "Afro pick" folded into "Pick" (a kind of it; herd question)
-- `hairtool`: hairtool: "Hot rollers" folded into "Rollers" (a kind of it; herd question)
-- `hairtool`: hairtool: "Velcro rollers" folded into "Rollers" (a kind of it; herd question)
-- `hairtool`: hairtool: "Hair gel" folded into "Gel" (a kind of it; herd question)
-- `hairtool`: hairtool: "Hair wax" folded into "Wax" (a kind of it; herd question)
-- `hairtool`: hairtool: "Claw clips" folded into "Clips" (a kind of it; herd question)
-- `hairtool`: hairtool: "Hair clips" folded into "Clips" (a kind of it; herd question)
-- `hairtool`: hairtool: "Banana clip" folded into "Clips" (a kind of it; herd question)
-- `hairtool`: hairtool: "Snap clips" folded into "Clips" (a kind of it; herd question)
-- `hairtool`: hairtool: "Butterfly clips" folded into "Clips" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Make toast" folded into "Toast" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Make French toast" folded into "French toast" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Make bread pudding" folded into "Bread pudding" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Make croutons" folded into "Croutons" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Make breadcrumbs" folded into "Breadcrumbs" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Make stuffing" folded into "Stuffing" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Make sandwiches" folded into "Sandwiches" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Make garlic bread" folded into "Garlic bread" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Make grilled cheese" folded into "Grilled cheese" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Garlic toast" folded into "Toast" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Cheese toast" folded into "Toast" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Cinnamon toast" folded into "Toast" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Savory bread pudding" folded into "Bread pudding" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "French bread pizza" folded into "Pizza" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Bread and butter pudding" folded into "Pudding" (a kind of it; herd question)
-- `leftoverbread`: leftoverbread: "Summer pudding" folded into "Pudding" (a kind of it; herd question)
-- `vibrates`: vibrates: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `vibrates`: vibrates: "Foot massager" folded into "Massager" (a kind of it; herd question)
-- `vibrates`: vibrates: "Back massager" folded into "Massager" (a kind of it; herd question)
-- `vibrates`: vibrates: "Boat engine" folded into "Engine" (a kind of it; herd question)
-- `vibrates`: vibrates: "Xbox controller" folded into "Controller" (a kind of it; herd question)
-- `vibrates`: vibrates: "PS5 controller" folded into "Controller" (a kind of it; herd question)
-- `vibrates`: vibrates: "Bass speaker" folded into "Speakers" (a kind of it; herd question)
-- `vibrates`: vibrates: "Ceiling fan" folded into "Fan" (a kind of it; herd question)
-- `vibrates`: vibrates: "Laptop fan" folded into "Fan" (a kind of it; herd question)
-- `showersong`: showersong: "Power ballads" folded into "Ballads" (a kind of it; herd question)
-- `showersong`: showersong: "Dancing Queen" folded into "Queen" (a kind of it; herd question)
-- `showersong`: showersong: "Commercial jingles" folded into "Jingles" (a kind of it; herd question)
-- `kidsquestion`: kidsquestion: "But why" folded into "Why" (a kind of it; herd question)
-- `kidsquestion`: kidsquestion: "Why do I have to" folded into "Do I have to" (a kind of it; herd question)
-- `dadjoke`: dadjoke: "Hogging the remote" folded into "Remote" (a kind of it; herd question)
-- `dadjoke`: dadjoke: "Don't touch the thermostat" folded into "Thermostat" (a kind of it; herd question)
-- `dadjoke`: dadjoke: "Fantasy football" folded into "Football" (a kind of it; herd question)
-- `dadjoke`: dadjoke: "Bear hugs" folded into "Hugs" (a kind of it; herd question)
-- `grandpa`: grandpa: "Telling stories" folded into "Stories" (a kind of it; herd question)
-- `grandpa`: grandpa: "War stories" folded into "Stories" (a kind of it; herd question)
-- `grandpa`: grandpa: "Old stories" folded into "Stories" (a kind of it; herd question)
-- `grandpa`: grandpa: "Corny jokes" folded into "Jokes" (a kind of it; herd question)
-- `grandpa`: grandpa: "Reading glasses" folded into "Glasses" (a kind of it; herd question)
-- `grandpa`: grandpa: "Black coffee" folded into "Coffee" (a kind of it; herd question)
-- `teenager`: teenager: "Bad attitude" folded into "Attitude" (a kind of it; herd question)
-- `teenager`: teenager: "Cell phones" folded into "Phones" (a kind of it; herd question)
-- `teenager`: teenager: "Loud music" folded into "Music" (a kind of it; herd question)
-- `teenager`: teenager: "New slang" folded into "Slang" (a kind of it; herd question)
-- `teenager`: teenager: "Breaking curfew" folded into "Curfew" (a kind of it; herd question)
-- `teenager`: teenager: "High school" folded into "School" (a kind of it; herd question)
-- `carsticker`: carsticker: "Dealer plate frame" folded into "Plate frame" (a kind of it; herd question)
-- `carsticker`: carsticker: "Trailer hitch" folded into "Hitch" (a kind of it; herd question)
-- `carsticker`: carsticker: "Political bumper sticker" folded into "Bumper sticker" (a kind of it; herd question)
-- `carsticker`: carsticker: "American flag" folded into "Flag" (a kind of it; herd question)
-- `carsticker`: carsticker: "Tow hitch" folded into "Hitch" (a kind of it; herd question)
-- `carsticker`: carsticker: "Spare tire cover" folded into "Tire cover" (a kind of it; herd question)
-- `sleephabit`: sleephabit: "Night sweats" folded into "Sweat" (a kind of it; herd question)
-- `sleephabit`: sleephabit: "Hitting snooze" folded into "Snooze" (a kind of it; herd question)
-- `familyboardgame`: familyboardgame: "Chinese checkers" folded into "Checkers" (a kind of it; herd question)
-- `minivan`: minivan: "Cracker crumbs" folded into "Crumbs" (a kind of it; herd question)
-- `minivan`: minivan: "Coloring books" folded into "Books" (a kind of it; herd question)
-- `minivan`: minivan: "Baby wipes" folded into "Wipes" (a kind of it; herd question)
-- `minivan`: minivan: "Fruit snacks" folded into "Snacks" (a kind of it; herd question)
-- `minivan`: minivan: "Happy Meal toys" folded into "Toys" (a kind of it; herd question)
-- `morningrush`: morningrush: "Early class" folded into "Class" (a kind of it; herd question)
-- `morningrush`: morningrush: "Sports practice" folded into "Practice" (a kind of it; herd question)
-- `morningrush`: morningrush: "Catching a flight" folded into "Flight" (a kind of it; herd question)
-- `morningrush`: morningrush: "Long commute" folded into "Commute" (a kind of it; herd question)
-- `morningrush`: morningrush: "Feed the baby" folded into "Baby" (a kind of it; herd question)
-- `morningrush`: morningrush: "Walk the dog" folded into "Dog" (a kind of it; herd question)
-- `morningrush`: morningrush: "Feed the dog" folded into "Dog" (a kind of it; herd question)
-- `morningrush`: morningrush: "Doctor's appointment" folded into "Appointment" (a kind of it; herd question)
-- `morningrush`: morningrush: "Job interview" folded into "Interview" (a kind of it; herd question)
-- `morningrush`: morningrush: "Watch the sunrise" folded into "Sunrise" (a kind of it; herd question)
-- `morningrush`: morningrush: "Making breakfast" folded into "Breakfast" (a kind of it; herd question)
-- `rainyweekend`: rainyweekend: "Take naps" folded into "Nap" (a kind of it; herd question)
-- `rainyweekend`: rainyweekend: "Jigsaw puzzle" folded into "Puzzles" (a kind of it; herd question)
-- `rainyweekend`: rainyweekend: "Play video games" folded into "Video games" (a kind of it; herd question)
-- `onhold`: onhold: "Complain about the wait" folded into "Wait" (a kind of it; herd question)
-- `meetingdistract`: meetingdistract: "Smile and nod" folded into "Nod" (a kind of it; herd question)
-- `trickortreat`: trickortreat: "Peanut M&Ms" folded into "M&M's" (a kind of it; herd question)
-- `treetopper`: treetopper: "Gold star" folded into "Star" (a kind of it; herd question)
-- `treetopper`: treetopper: "Silver star" folded into "Star" (a kind of it; herd question)
-- `treetopper`: treetopper: "Lit star" folded into "Star" (a kind of it; herd question)
-- `treetopper`: treetopper: "Moravian star" folded into "Star" (a kind of it; herd question)
-- `treetopper`: treetopper: "Christmas angel" folded into "Angel" (a kind of it; herd question)
-- `treetopper`: treetopper: "Big bow" folded into "Bow" (a kind of it; herd question)
-- `treetopper`: treetopper: "Red bow" folded into "Bow" (a kind of it; herd question)
-- `treetopper`: treetopper: "Glass finial" folded into "Finial" (a kind of it; herd question)
-- `treetopper`: treetopper: "Ball ornament" folded into "Ornament" (a kind of it; herd question)
-- `treetopper`: treetopper: "Star light" folded into "Lights" (a kind of it; herd question)
-- `treetopper`: treetopper: "Christmas lights" folded into "Lights" (a kind of it; herd question)
-- `treetopper`: treetopper: "Nativity star" folded into "Star" (a kind of it; herd question)
-- `treetopper`: treetopper: "Baby Yoda" folded into "Yoda" (a kind of it; herd question)
-- `treetopper`: treetopper: "Witch hat" folded into "Hat" (a kind of it; herd question)
-- `underbed`: underbed: "Pet hair" folded into "Hair" (a kind of it; herd question)
-- `underbed`: underbed: "Old shoes" folded into "Shoes" (a kind of it; herd question)
-- `underbed`: underbed: "Storage boxes" folded into "Boxes" (a kind of it; herd question)
-- `underbed`: underbed: "Extra blankets" folded into "Blankets" (a kind of it; herd question)
-- `underbed`: underbed: "Winter clothes" folded into "Clothes" (a kind of it; herd question)
-- `underbed`: underbed: "Out-of-season clothes" folded into "Clothes" (a kind of it; herd question)
-- `underbed`: underbed: "Lost socks" folded into "Socks" (a kind of it; herd question)
-- `underbed`: underbed: "Lost toys" folded into "Toys" (a kind of it; herd question)
-- `underbed`: underbed: "Candy wrappers" folded into "Wrappers" (a kind of it; herd question)
-- `underbed`: underbed: "Pizza box" folded into "Boxes" (a kind of it; herd question)
-- `underbed`: underbed: "Hiding cat" folded into "Cat" (a kind of it; herd question)
-- `kitchenfail`: kitchenfail: "Political arguments" folded into "Arguments" (a kind of it; herd question)
-- `kitchenfail`: kitchenfail: "Food allergies" folded into "Allergies" (a kind of it; herd question)
-- `farmsound`: farmsound: "Cow bells" folded into "Bells" (a kind of it; herd question)
-- `farmsound`: farmsound: "Bleating goats" folded into "Goats" (a kind of it; herd question)
-- `farmsound`: farmsound: "Dinner bell" folded into "Bells" (a kind of it; herd question)
-- `phonecall`: phonecall: "House fire" folded into "Fire" (a kind of it; herd question)
-- `phonecall`: phonecall: "Drug overdose" folded into "Overdose" (a kind of it; herd question)
-- `phonecall`: phonecall: "Fireworks injury" folded into "Injury" (a kind of it; herd question)
-- `ramp`: ramp: "Ski jump" folded into "Jump" (a kind of it; herd question)
-- `ramp`: ramp: "Moving truck" folded into "Truck" (a kind of it; herd question)
-- `ramp`: ramp: "Tow truck" folded into "Truck" (a kind of it; herd question)
-- `ramp`: ramp: "Horse trailer" folded into "Trailer" (a kind of it; herd question)
-- `ramp`: ramp: "Jet bridge" folded into "Bridge" (a kind of it; herd question)
-- `ramp`: ramp: "Kneeling bus" folded into "Bus" (a kind of it; herd question)
-- `partyfavor`: partyfavor: "Temporary tattoos" folded into "Tattoos" (a kind of it; herd question)
-- `partyfavor`: partyfavor: "Small toys" folded into "Toys" (a kind of it; herd question)
-- `partyfavor`: partyfavor: "Mini toys" folded into "Toys" (a kind of it; herd question)
-- `partyfavor`: partyfavor: "Glow bracelets" folded into "Bracelets" (a kind of it; herd question)
-- `partyfavor`: partyfavor: "Mini puzzle" folded into "Puzzle" (a kind of it; herd question)
-- `partyfavor`: partyfavor: "Sidewalk chalk" folded into "Chalk" (a kind of it; herd question)
-- `kindergarten`: kindergarten: "Building blocks" folded into "Blocks" (a kind of it; herd question)
-- `kindergarten`: kindergarten: "Picture books" folded into "Books" (a kind of it; herd question)
-- `kindergarten`: kindergarten: "Circle time rug" folded into "Rug" (a kind of it; herd question)
-- `kindergarten`: kindergarten: "Safety scissors" folded into "Scissors" (a kind of it; herd question)
-- `kindergarten`: kindergarten: "Finger paint" folded into "Paint" (a kind of it; herd question)
-- `drivingeat`: drivingeat: "French fries" folded into "Fries" (a kind of it; herd question)
-- `drivingeat`: drivingeat: "Breakfast burrito" folded into "Burrito" (a kind of it; herd question)
-- `drivingeat`: drivingeat: "Egg McMuffin" folded into "McMuffin" (a kind of it; herd question)
-- `drivingeat`: drivingeat: "Peanut butter crackers" folded into "Crackers" (a kind of it; herd question)
-- `drivingeat`: drivingeat: "Chicken sandwich" folded into "Sandwich" (a kind of it; herd question)
-- `drivingeat`: drivingeat: "Iced coffee" folded into "Coffee" (a kind of it; herd question)
-- `drivingeat`: drivingeat: "Chewing gum" folded into "Gum" (a kind of it; herd question)
-- `drivingeat`: drivingeat: "Mini muffins" folded into "Muffin" (a kind of it; herd question)
-- `partyfood`: partyfood: "Chicken wings" folded into "Wings" (a kind of it; herd question)
-- `partyfood`: partyfood: "Hot wings" folded into "Wings" (a kind of it; herd question)
-- `partyfood`: partyfood: "Boneless wings" folded into "Wings" (a kind of it; herd question)
-- `partyfood`: partyfood: "Barbecue ribs" folded into "Ribs" (a kind of it; herd question)
-- `partyfood`: partyfood: "Party sub" folded into "Subs" (a kind of it; herd question)
-- `partyfood`: partyfood: "Meatball subs" folded into "Subs" (a kind of it; herd question)
-- `partyfood`: partyfood: "Football cookies" folded into "Cookies" (a kind of it; herd question)
-- `foodtruck`: foodtruck: "Street tacos" folded into "Tacos" (a kind of it; herd question)
-- `foodtruck`: foodtruck: "Birria tacos" folded into "Tacos" (a kind of it; herd question)
-- `foodtruck`: foodtruck: "Smash burgers" folded into "Burgers" (a kind of it; herd question)
-- `foodtruck`: foodtruck: "Philly cheesesteak" folded into "Cheesesteak" (a kind of it; herd question)
-- `foodtruck`: foodtruck: "Fish tacos" folded into "Tacos" (a kind of it; herd question)
-- `foodtruck`: foodtruck: "Sushi burrito" folded into "Burritos" (a kind of it; herd question)
-- `foodtruck`: foodtruck: "Korean barbecue" folded into "Barbecue" (a kind of it; herd question)
-- `foodtruck`: foodtruck: "Korean tacos" folded into "Tacos" (a kind of it; herd question)
-- `foodtruck`: foodtruck: "Wood-fired pizza" folded into "Pizza" (a kind of it; herd question)
-- `foodtruck`: foodtruck: "Loaded fries" folded into "Fries" (a kind of it; herd question)
-- `foodtruck`: foodtruck: "Pulled pork sandwich" folded into "Sandwiches" (a kind of it; herd question)
-- `foodtruck`: foodtruck: "Ice cream sandwich" folded into "Sandwiches" (a kind of it; herd question)
-- `foodtruck`: foodtruck: "Mini donuts" folded into "Donuts" (a kind of it; herd question)
-- `grandmahouse`: grandmahouse: "Homemade cookies" folded into "Cookies" (a kind of it; herd question)
-- `grandmahouse`: grandmahouse: "Family photos" folded into "Photos" (a kind of it; herd question)
-- `grandmahouse`: grandmahouse: "Hummel figurines" folded into "Figurines" (a kind of it; herd question)
-- `grandmahouse`: grandmahouse: "Fine china" folded into "China" (a kind of it; herd question)
-- `grandmahouse`: grandmahouse: "Fresh pie" folded into "Pie" (a kind of it; herd question)
-- `doctorvisit`: doctorvisit: "Body weight" folded into "Weight" (a kind of it; herd question)
-- `doctorvisit`: doctorvisit: "Knee reflex" folded into "Reflexes" (a kind of it; herd question)
-- `roofcar`: roofcar: "Duffel bags" folded into "Bags" (a kind of it; herd question)
-- `roofcar`: roofcar: "Cargo bag" folded into "Bags" (a kind of it; herd question)
-- `roofcar`: roofcar: "Roof bag" folded into "Bags" (a kind of it; herd question)
-- `roofcar`: roofcar: "Jon boat" folded into "Boat" (a kind of it; herd question)
-- `roofcar`: roofcar: "Mountain bike" folded into "Bikes" (a kind of it; herd question)
-- `roofcar`: roofcar: "PVC pipes" folded into "Pipes" (a kind of it; herd question)
-- `roofcar`: roofcar: "Lawn chairs" folded into "Chairs" (a kind of it; herd question)
-- `roofcar`: roofcar: "Beach chairs" folded into "Chairs" (a kind of it; herd question)
-- `roofcar`: roofcar: "Mom's luggage" folded into "Luggage" (a kind of it; herd question)
-- `sour`: sour: "Dill pickles" folded into "Pickles" (a kind of it; herd question)
-- `sour`: sour: "Apple cider vinegar" folded into "Vinegar" (a kind of it; herd question)
-- `sour`: sour: "Greek yogurt" folded into "Yogurt" (a kind of it; herd question)
-- `pizzaplace`: pizzaplace: "Work lunch" folded into "Lunch" (a kind of it; herd question)
-- `pizzaplace`: pizzaplace: "Team lunch" folded into "Lunch" (a kind of it; herd question)
-- `pizzaplace`: pizzaplace: "Classroom celebration" folded into "Celebration" (a kind of it; herd question)
-- `pizzaplace`: pizzaplace: "Kids' dinner" folded into "Dinner" (a kind of it; herd question)
-- `pizzaplace`: pizzaplace: "Family movie night" folded into "Movie night" (a kind of it; herd question)
-- `morningsound`: morningsound: "Barking dog" folded into "Dog" (a kind of it; herd question)
-- `morningsound`: morningsound: "Hungry cat" folded into "Cat" (a kind of it; herd question)
-- `morningsound`: morningsound: "Husband snoring" folded into "Snoring" (a kind of it; herd question)
-- `morningsound`: morningsound: "Smell of coffee" folded into "Coffee" (a kind of it; herd question)
-- `morningsound`: morningsound: "Traffic noise" folded into "Noise" (a kind of it; herd question)
-- `morningsound`: morningsound: "Train horn" folded into "Horns" (a kind of it; herd question)
-- `morningsound`: morningsound: "Upstairs neighbor" folded into "Neighbors" (a kind of it; herd question)
-- `babything`: babything: "Baby wipes" folded into "Wipes" (a kind of it; herd question)
-- `babything`: babything: "Breast milk" folded into "Milk" (a kind of it; herd question)
-- `babything`: babything: "Baby bottles" folded into "Bottle" (a kind of it; herd question)
-- `babything`: babything: "Baby carrier" folded into "Carrier" (a kind of it; herd question)
-- `babything`: babything: "Rice cereal" folded into "Cereal" (a kind of it; herd question)
-- `babything`: babything: "Hooded towel" folded into "Towel" (a kind of it; herd question)
-- `newhouse`: newhouse: "Moving boxes" folded into "Boxes" (a kind of it; herd question)
-- `newhouse`: newhouse: "House keys" folded into "Keys" (a kind of it; herd question)
-- `newhouse`: newhouse: "Shower curtain" folded into "Curtains" (a kind of it; herd question)
-- `newhouse`: newhouse: "Paper plates" folded into "Plates" (a kind of it; herd question)
-- `newhouse`: newhouse: "Paper towels" folded into "Towels" (a kind of it; herd question)
-- `newhouse`: newhouse: "Hand soap" folded into "Soap" (a kind of it; herd question)
-- `mom`: mom: "Did you wash your hands" folded into "Wash your hands" (a kind of it; herd question)
-- `morningtv`: morningtv: "Eat dinner" folded into "Dinner" (a kind of it; herd question)
-- `morningtv`: morningtv: "Do homework" folded into "Homework" (a kind of it; herd question)
-- `handyman`: handyman: "Leaky pipe" folded into "Pipe" (a kind of it; herd question)
-- `handyman`: handyman: "Broken box" folded into "Box" (a kind of it; herd question)
-- `handyman`: handyman: "Cardboard box" folded into "Box" (a kind of it; herd question)
-- `handyman`: handyman: "Garden hose" folded into "Hose" (a kind of it; herd question)
-- `handyman`: handyman: "Broken glasses" folded into "Glasses" (a kind of it; herd question)
-- `handyman`: handyman: "Torn backpack" folded into "Backpack" (a kind of it; herd question)
-- `handyman`: handyman: "Ripped tent" folded into "Tent" (a kind of it; herd question)
-- `handyman`: handyman: "Broken window" folded into "Window" (a kind of it; herd question)
-- `handyman`: handyman: "Cracked window" folded into "Window" (a kind of it; herd question)
-- `handyman`: handyman: "Broken chair" folded into "Chair" (a kind of it; herd question)
-- `handyman`: handyman: "Charger cord" folded into "Cord" (a kind of it; herd question)
-- `handyman`: handyman: "Air duct" folded into "Duct" (a kind of it; herd question)
-- `handyman`: handyman: "Dryer vent" folded into "Vent" (a kind of it; herd question)
-- `nervous`: nervous: "Leg shaking" folded into "Shaking" (a kind of it; herd question)
-- `nervous`: nervous: "Nervous laugh" folded into "Laugh" (a kind of it; herd question)
-- `nervous`: nervous: "Can't eat" folded into "Eat" (a kind of it; herd question)
-- `nervous`: nervous: "Stress eat" folded into "Eat" (a kind of it; herd question)
-- `firstdate`: firstdate: "First kiss" folded into "Kiss" (a kind of it; herd question)
-- `ageswell`: ageswell: "Red wine" folded into "Wine" (a kind of it; herd question)
-- `ageswell`: ageswell: "Fine wine" folded into "Wine" (a kind of it; herd question)
-- `ageswell`: ageswell: "Aged cheese" folded into "Cheese" (a kind of it; herd question)
-- `ageswell`: ageswell: "Dry-aged steak" folded into "Steak" (a kind of it; herd question)
-- `ageswell`: ageswell: "Raw denim" folded into "Denim" (a kind of it; herd question)
-- `ageswell`: ageswell: "Oak tree" folded into "Trees" (a kind of it; herd question)
-- `nightwake`: nightwake: "Loud noise" folded into "Noise" (a kind of it; herd question)
-- `nightwake`: nightwake: "Child had a nightmare" folded into "Nightmare" (a kind of it; herd question)
-- `nightwake`: nightwake: "Smoke alarm" folded into "Alarm" (a kind of it; herd question)
-- `nightwake`: nightwake: "Car alarm" folded into "Alarm" (a kind of it; herd question)
-- `nightwake`: nightwake: "Partner snoring" folded into "Snoring" (a kind of it; herd question)
-- `nightwake`: nightwake: "Back pain" folded into "Pain" (a kind of it; herd question)
-- `complain`: complain: "Bad weather" folded into "Weather" (a kind of it; herd question)
-- `complain`: complain: "Customer service" folded into "Service" (a kind of it; herd question)
-- `complain`: complain: "Slow service" folded into "Service" (a kind of it; herd question)
-- `complain`: complain: "Cold food" folded into "Food" (a kind of it; herd question)
-- `complain`: complain: "Social media" folded into "Media" (a kind of it; herd question)
-- `procrastinate`: procrastinate: "School work" folded into "Work" (a kind of it; herd question)
-- `procrastinate`: procrastinate: "Folding laundry" folded into "Laundry" (a kind of it; herd question)
-- `procrastinate`: procrastinate: "Filing taxes" folded into "Taxes" (a kind of it; herd question)
-- `procrastinate`: procrastinate: "Answering emails" folded into "Emails" (a kind of it; herd question)
-- `procrastinate`: procrastinate: "Yard work" folded into "Work" (a kind of it; herd question)
-- `payfor`: payfor: "Income tax" folded into "Taxes" (a kind of it; herd question)
-- `payfor`: payfor: "Property tax" folded into "Taxes" (a kind of it; herd question)
-- `payfor`: payfor: "Sales tax" folded into "Taxes" (a kind of it; herd question)
-- `payfor`: payfor: "Electric bill" folded into "Bills" (a kind of it; herd question)
-- `payfor`: payfor: "Water bill" folded into "Bills" (a kind of it; herd question)
-- `payfor`: payfor: "Cell phone bill" folded into "Bills" (a kind of it; herd question)
-- `payfor`: payfor: "Phone bill" folded into "Bills" (a kind of it; herd question)
-- `payfor`: payfor: "Cable bill" folded into "Bills" (a kind of it; herd question)
-- `payfor`: payfor: "Speeding tickets" folded into "Tickets" (a kind of it; herd question)
-- `payfor`: payfor: "Car insurance" folded into "Insurance" (a kind of it; herd question)
-- `payfor`: payfor: "Health insurance" folded into "Insurance" (a kind of it; herd question)
-- `payfor`: payfor: "Hospital bills" folded into "Bills" (a kind of it; herd question)
-- `payfor`: payfor: "Credit card interest" folded into "Interest" (a kind of it; herd question)
-- `payfor`: payfor: "Bottled water" folded into "Water" (a kind of it; herd question)
-- `roadtrip`: roadtrip: "Car snacks" folded into "Snacks" (a kind of it; herd question)
-- `roadtrip`: roadtrip: "Road atlas" folded into "Atlas" (a kind of it; herd question)
-- `roadtrip`: roadtrip: "Full tank of gas" folded into "Gas" (a kind of it; herd question)
-- `roadtrip`: roadtrip: "Gas money" folded into "Money" (a kind of it; herd question)
-- `roadtrip`: roadtrip: "Neck pillow" folded into "Pillow" (a kind of it; herd question)
-- `roadtrip`: roadtrip: "Card games" folded into "Games" (a kind of it; herd question)
-- `roadtrip`: roadtrip: "Travel games" folded into "Games" (a kind of it; herd question)
-- `roadtrip`: roadtrip: "Car games" folded into "Games" (a kind of it; herd question)
-- `roadtrip`: roadtrip: "Road trip snacks" folded into "Snacks" (a kind of it; herd question)
-- `roadtrip`: roadtrip: "Energy drinks" folded into "Drinks" (a kind of it; herd question)
-- `texting`: texting: "Send texts" folded into "Text" (a kind of it; herd question)
-- `texting`: texting: "Make calls" folded into "Call" (a kind of it; herd question)
-- `texting`: texting: "Phone calls" folded into "Call" (a kind of it; herd question)
-- `texting`: texting: "Video calls" folded into "Call" (a kind of it; herd question)
-- `texting`: texting: "Scroll social media" folded into "Social media" (a kind of it; herd question)
-- `texting`: texting: "Grocery list" folded into "Lists" (a kind of it; herd question)
-- `hotday`: hotday: "Run through sprinklers" folded into "Sprinkler" (a kind of it; herd question)
-- `hotday`: hotday: "Ceiling fan" folded into "Fan" (a kind of it; herd question)
-- `hotday`: hotday: "Electric fan" folded into "Fan" (a kind of it; herd question)
-- `hotday`: hotday: "Hand fan" folded into "Fan" (a kind of it; herd question)
-- `hotday`: hotday: "Portable fan" folded into "Fan" (a kind of it; herd question)
-- `hotday`: hotday: "Misting fan" folded into "Fan" (a kind of it; herd question)
-- `snore`: snore: "Late caffeine" folded into "Caffeine" (a kind of it; herd question)
-- `snore`: snore: "Blue light" folded into "Light" (a kind of it; herd question)
-- `snore`: snore: "Loud neighbors" folded into "Neighbors" (a kind of it; herd question)
-- `snore`: snore: "Bright lights" folded into "Light" (a kind of it; herd question)
-- `snore`: snore: "Street lights" folded into "Light" (a kind of it; herd question)
-- `snore`: snore: "Sick kids" folded into "Kids" (a kind of it; herd question)
-- `snore`: snore: "Work stress" folded into "Stress" (a kind of it; herd question)
-- `snore`: snore: "Back pain" folded into "Pain" (a kind of it; herd question)
-- `compliment`: compliment: "You did a great job" folded into "Great job" (a kind of it; herd question)
-- `grandma`: grandma: "Knitted sweaters" folded into "Sweaters" (a kind of it; herd question)
-- `grandma`: grandma: "Butterscotch candy" folded into "Candy" (a kind of it; herd question)
-- `grandma`: grandma: "Telling stories" folded into "Stories" (a kind of it; herd question)
-- `grandma`: grandma: "Lipstick kisses" folded into "Kisses" (a kind of it; herd question)
-- `grandma`: grandma: "Secret recipe" folded into "Recipes" (a kind of it; herd question)
-- `cleanup`: cleanup: "Kitchen sink" folded into "Sink" (a kind of it; herd question)
-- `cleanup`: cleanup: "Kitchen floor" folded into "Floors" (a kind of it; herd question)
-- `cleanup`: cleanup: "Mop the floors" folded into "Floors" (a kind of it; herd question)
-- `cleanup`: cleanup: "Bed sheets" folded into "Sheets" (a kind of it; herd question)
-- `cleanup`: cleanup: "Change the sheets" folded into "Sheets" (a kind of it; herd question)
-- `cleanup`: cleanup: "Washing dishes" folded into "Dishes" (a kind of it; herd question)
-- `cleanup`: cleanup: "Take out trash" folded into "Trash" (a kind of it; herd question)
-- `cleanup`: cleanup: "Inside of car" folded into "Car" (a kind of it; herd question)
-- `bigpurchase`: bigpurchase: "New car" folded into "Car" (a kind of it; herd question)
-- `bigpurchase`: bigpurchase: "New phone" folded into "Phone" (a kind of it; herd question)
-- `bigpurchase`: bigpurchase: "Big TV" folded into "TV" (a kind of it; herd question)
-- `bigpurchase`: bigpurchase: "E-bike" folded into "Bike" (a kind of it; herd question)
-- `bigpurchase`: bigpurchase: "Lake house" folded into "House" (a kind of it; herd question)
-- `bigpurchase`: bigpurchase: "Pet surgery" folded into "Surgery" (a kind of it; herd question)
-- `talkabout`: talkabout: "Favorite movies" folded into "Movies" (a kind of it; herd question)
-- `talkabout`: talkabout: "Favorite music" folded into "Music" (a kind of it; herd question)
-- `talkabout`: talkabout: "Favorite food" folded into "Food" (a kind of it; herd question)
-- `talkabout`: talkabout: "Life goals" folded into "Goals" (a kind of it; herd question)
-- `talkabout`: talkabout: "Wanting kids" folded into "Kids" (a kind of it; herd question)
-- `rich`: rich: "Dream house" folded into "House" (a kind of it; herd question)
-- `rich`: rich: "Beach house" folded into "House" (a kind of it; herd question)
-- `rich`: rich: "Lake house" folded into "House" (a kind of it; herd question)
-- `rich`: rich: "New car" folded into "Car" (a kind of it; herd question)
-- `rich`: rich: "Private island" folded into "Island" (a kind of it; herd question)
-- `rich`: rich: "Designer clothes" folded into "Clothes" (a kind of it; herd question)
-- `rich`: rich: "Swimming pool" folded into "Pool" (a kind of it; herd question)
-- `garagesale`: garagesale: "Old clothes" folded into "Clothes" (a kind of it; herd question)
-- `garagesale`: garagesale: "Kids' clothes" folded into "Clothes" (a kind of it; herd question)
-- `garagesale`: garagesale: "Video games" folded into "Games" (a kind of it; herd question)
-- `garagesale`: garagesale: "Vinyl records" folded into "Records" (a kind of it; herd question)
-- `garagesale`: garagesale: "Comic books" folded into "Books" (a kind of it; herd question)
-- `garagesale`: garagesale: "Costume jewelry" folded into "Jewelry" (a kind of it; herd question)
-- `garagesale`: garagesale: "Power tools" folded into "Tools" (a kind of it; herd question)
-- `garagesale`: garagesale: "Garden tools" folded into "Tools" (a kind of it; herd question)
-- `waitroom`: waitroom: "Sit and wait" folded into "Wait" (a kind of it; herd question)
-- `waitroom`: waitroom: "Small talk" folded into "Talk" (a kind of it; herd question)
-- `fear`: fear: "Big dogs" folded into "Dogs" (a kind of it; herd question)
-- `fear`: fear: "Deep water" folded into "Water" (a kind of it; herd question)
-- `gonedoes`: gonedoes: "Cook on the grill" folded into "Grill" (a kind of it; herd question)
-- `honeymoon`: honeymoon: "Los Cabos" folded into "Cabo" (a kind of it; herd question)
-- `dreamvacation`: dreamvacation: "Get a tan" folded into "Tan" (a kind of it; herd question)
-- `marriage`: marriage: "Raising kids" folded into "Kids" (a kind of it; herd question)
-- `marriage`: marriage: "Having kids" folded into "Kids" (a kind of it; herd question)
-- `marriage`: marriage: "Mother-in-law" folded into "In-laws" (a kind of it; herd question)
-- `marriage`: marriage: "Where to spend holidays" folded into "Holidays" (a kind of it; herd question)
-- `marriage`: marriage: "Not enough time" folded into "Time" (a kind of it; herd question)
+- `salonthing`: salonthing: "Tint brush" folded into "Brushes" (a kind of it; herd question)
+- `salonthing`: salonthing: "Straight razor" folded into "Razor" (a kind of it; herd question)
+- `salonthing`: salonthing: "Headrest sink" folded into "Sinks" (a kind of it; herd question)
+- `salonthing`: salonthing: "Old magazines" folded into "Magazines" (a kind of it; herd question)
+- `salonthing`: salonthing: "Hair extensions" folded into "Extensions" (a kind of it; herd question)
+- `salonthing`: salonthing: "Rat tail comb" folded into "Combs" (a kind of it; herd question)
 - `saying`: skipped "Oh crap" (empty or blocked word)
 - `saying`: skipped "Crap" (empty or blocked word)
 - `saying`: skipped "Damn" (empty or blocked word)
-- `saying`: saying: "Ay ay ay" folded into "Ay" (a kind of it; herd question)
 - `saying`: skipped "Stupid table" (empty or blocked word)
 - `saying`: skipped "Stupid chair" (empty or blocked word)
-- `saying`: saying: "Oof that hurts" folded into "That hurt" (a kind of it; herd question)
-- `saying`: saying: "Gosh darn it" folded into "Darn it" (a kind of it; herd question)
-- `saying`: saying: "What the heck" folded into "Heck" (a kind of it; herd question)
-- `nomoney`: nomoney: "Use coupons" folded into "Coupons" (a kind of it; herd question)
-- `sunscreen`: sunscreen: "Dental floss" folded into "Floss" (a kind of it; herd question)
-- `sunscreen`: sunscreen: "Heating pad" folded into "Pads" (a kind of it; herd question)
-- `gifts`: gifts: "Coffee mug" folded into "Mug" (a kind of it; herd question)
-- `gifts`: gifts: "World's best teacher mug" folded into "Mug" (a kind of it; herd question)
-- `gifts`: gifts: "Starbucks gift card" folded into "Gift card" (a kind of it; herd question)
-- `gifts`: gifts: "Amazon gift card" folded into "Gift card" (a kind of it; herd question)
-- `gifts`: gifts: "Target gift card" folded into "Gift card" (a kind of it; herd question)
-- `gifts`: gifts: "Hand lotion" folded into "Lotion" (a kind of it; herd question)
-- `gifts`: gifts: "Christmas ornament" folded into "Ornament" (a kind of it; herd question)
-- `bucketlist`: bucketlist: "African safari" folded into "Safari" (a kind of it; herd question)
-- `morningpaper`: morningpaper: "Work email" folded into "Email" (a kind of it; herd question)
-- `morningpaper`: morningpaper: "Phone news" folded into "News" (a kind of it; herd question)
-- `morningpaper`: morningpaper: "Daily devotional" folded into "Devotional" (a kind of it; herd question)
-- `morningpaper`: morningpaper: "Prayer book" folded into "Book" (a kind of it; herd question)
-- `morningpaper`: morningpaper: "Sticky notes" folded into "Notes" (a kind of it; herd question)
-- `birthdaywish`: birthdaywish: "More money" folded into "Money" (a kind of it; herd question)
-- `birthdaywish`: birthdaywish: "Lots of money" folded into "Money" (a kind of it; herd question)
-- `birthdaywish`: birthdaywish: "True love" folded into "Love" (a kind of it; herd question)
-- `birthdaywish`: birthdaywish: "Find love" folded into "Love" (a kind of it; herd question)
-- `birthdaywish`: birthdaywish: "Good health" folded into "Health" (a kind of it; herd question)
-- `birthdaywish`: birthdaywish: "Family health" folded into "Health" (a kind of it; herd question)
-- `birthdaywish`: birthdaywish: "New car" folded into "A car" (a kind of it; herd question)
-- `birthdaywish`: birthdaywish: "First car" folded into "A car" (a kind of it; herd question)
-- `birthdaywish`: birthdaywish: "Sports car" folded into "A car" (a kind of it; herd question)
-- `birthdaywish`: birthdaywish: "New house" folded into "A house" (a kind of it; herd question)
-- `birthdaywish`: birthdaywish: "Dream house" folded into "A house" (a kind of it; herd question)
-- `birthdaywish`: birthdaywish: "More cake" folded into "Cake" (a kind of it; herd question)
-- `stormprep`: stormprep: "Bottled water" folded into "Water" (a kind of it; herd question)
-- `stormprep`: stormprep: "Gallons of water" folded into "Water" (a kind of it; herd question)
-- `stormprep`: stormprep: "Batteries for flashlights" folded into "Flashlights" (a kind of it; herd question)
-- `stormprep`: stormprep: "Extra batteries" folded into "Batteries" (a kind of it; herd question)
-- `stormprep`: stormprep: "Loaf of bread" folded into "Bread" (a kind of it; herd question)
-- `stormprep`: stormprep: "Bread and milk" folded into "Milk" (a kind of it; herd question)
-- `stormprep`: stormprep: "Weather radio" folded into "Radio" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Family photos" folded into "Photos" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "School photos" folded into "Photos" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Sports schedule" folded into "Schedule" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "School calendar" folded into "Calendar" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Lunch menu" folded into "Menu" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Takeout menus" folded into "Menus" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Pizza menu" folded into "Menu" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Love notes" folded into "Notes" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Sticky notes" folded into "Notes" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Wedding invitation" folded into "Invitations" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Party invitation" folded into "Invitations" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Baby photo" folded into "Photos" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Inspirational quotes" folded into "Quotes" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Souvenir magnets" folded into "Magnets" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Letter magnets" folded into "Magnets" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Alphabet magnets" folded into "Magnets" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Concert tickets" folded into "Tickets" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Doctor's appointment card" folded into "Appointment cards" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Dentist reminder" folded into "Reminders" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Vet reminder" folded into "Reminders" (a kind of it; herd question)
-- `fridgemagnet`: fridgemagnet: "Fridge poem" folded into "Poems" (a kind of it; herd question)
-- `lookfor`: lookfor: "Car keys" folded into "Keys" (a kind of it; herd question)
-- `lookfor`: lookfor: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `lookfor`: lookfor: "Ink pens" folded into "Pens" (a kind of it; herd question)
-- `lookfor`: lookfor: "Phone charger" folded into "Charger" (a kind of it; herd question)
-- `lookfor`: lookfor: "Kids' toys" folded into "Toys" (a kind of it; herd question)
-- `lookfor`: lookfor: "Face mask" folded into "Mask" (a kind of it; herd question)
-- `bedtimekids`: bedtimekids: "One more hug" folded into "Hug" (a kind of it; herd question)
-- `kitchenjunk`: kitchenjunk: "Recipe books" folded into "Books" (a kind of it; herd question)
-- `kitchenjunk`: kitchenjunk: "Instruction manuals" folded into "Manuals" (a kind of it; herd question)
-- `kitchenjunk`: kitchenjunk: "Old shoes" folded into "Shoes" (a kind of it; herd question)
-- `kitchenjunk`: kitchenjunk: "Decorative candles" folded into "Candles" (a kind of it; herd question)
-- `overslept`: overslept: "Common cold" folded into "Cold" (a kind of it; herd question)
-- `overslept`: overslept: "Head cold" folded into "Cold" (a kind of it; herd question)
-- `overslept`: overslept: "Stomach flu" folded into "Flu" (a kind of it; herd question)
-- `nightout`: nightout: "Comedy club" folded into "Club" (a kind of it; herd question)
-- `coffeeshop`: coffeeshop: "Mobile order" folded into "Order" (a kind of it; herd question)
-- `coffeeshop`: coffeeshop: "Pick up an order" folded into "Order" (a kind of it; herd question)
-- `coffeeshop`: coffeeshop: "Bible study" folded into "Study" (a kind of it; herd question)
-- `cliche`: cliche: "Creepy portraits" folded into "Portraits" (a kind of it; herd question)
-- `cliche`: cliche: "Broken mirrors" folded into "Mirrors" (a kind of it; herd question)
-- `carpacked`: carpacked: "Cell phone charger" folded into "Phone charger" (a kind of it; herd question)
-- `carpacked`: carpacked: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `carpacked`: carpacked: "Reading glasses" folded into "Glasses" (a kind of it; herd question)
-- `carpacked`: carpacked: "Dress shoes" folded into "Shoes" (a kind of it; herd question)
-- `carpacked`: carpacked: "Car keys" folded into "Keys" (a kind of it; herd question)
-- `carpacked`: carpacked: "Room key" folded into "Keys" (a kind of it; herd question)
-- `carpacked`: carpacked: "Shopping bags" folded into "Bags" (a kind of it; herd question)
-- `outofhand`: outofhand: "Green tea" folded into "Tea" (a kind of it; herd question)
-- `footballgame`: footballgame: "Make signs" folded into "Signs" (a kind of it; herd question)
-- `footballgame`: footballgame: "Hold up signs" folded into "Signs" (a kind of it; herd question)
-- `hurtwords`: hurtwords: "Paper on the exam table" folded into "Exam table" (a kind of it; herd question)
-- `hurtwords`: hurtwords: "Medical charts" folded into "Charts" (a kind of it; herd question)
-- `cookout`: cookout: "Potato chips" folded into "Chips" (a kind of it; herd question)
-- `cookout`: cookout: "Tortilla chips" folded into "Chips" (a kind of it; herd question)
-- `cookout`: cookout: "Baked mac and cheese" folded into "Mac and cheese" (a kind of it; herd question)
-- `cookout`: cookout: "Three bean salad" folded into "Bean salad" (a kind of it; herd question)
-- `cookout`: cookout: "Fresh fruit" folded into "Fruit" (a kind of it; herd question)
-- `cookout`: cookout: "French fries" folded into "Fries" (a kind of it; herd question)
-- `cookout`: cookout: "Hawaiian rolls" folded into "Rolls" (a kind of it; herd question)
-- `cookout`: cookout: "Red beans and rice" folded into "Rice" (a kind of it; herd question)
-- `cookout`: cookout: "Spanish rice" folded into "Rice" (a kind of it; herd question)
-- `cookout`: cookout: "Dirty rice" folded into "Rice" (a kind of it; herd question)
-- `breakfastdinner`: breakfastdinner: "Belgian waffles" folded into "Waffles" (a kind of it; herd question)
-- `breakfastdinner`: breakfastdinner: "Chicken and waffles" folded into "Waffles" (a kind of it; herd question)
-- `breakfastdinner`: breakfastdinner: "Scrambled eggs" folded into "Eggs" (a kind of it; herd question)
-- `breakfastdinner`: breakfastdinner: "Fried eggs" folded into "Eggs" (a kind of it; herd question)
-- `breakfastdinner`: breakfastdinner: "Eggs and bacon" folded into "Bacon" (a kind of it; herd question)
-- `breakfastdinner`: breakfastdinner: "Bacon and eggs" folded into "Eggs" (a kind of it; herd question)
-- `breakfastdinner`: breakfastdinner: "Steak and eggs" folded into "Eggs" (a kind of it; herd question)
-- `breakfastdinner`: breakfastdinner: "Shrimp and grits" folded into "Grits" (a kind of it; herd question)
-- `breakfastdinner`: breakfastdinner: "Cheesy grits" folded into "Grits" (a kind of it; herd question)
-- `breakfastdinner`: breakfastdinner: "Avocado toast" folded into "Toast" (a kind of it; herd question)
-- `breakfastdinner`: breakfastdinner: "Spam and eggs" folded into "Eggs" (a kind of it; herd question)
-- `mint`: mint: "Spearmint gum" folded into "Gum" (a kind of it; herd question)
-- `mint`: mint: "Peppermint gum" folded into "Gum" (a kind of it; herd question)
-- `mint`: mint: "Pep-O-Mint" folded into "Mints" (a kind of it; herd question)
-- `mint`: mint: "Polo mints" folded into "Mints" (a kind of it; herd question)
-- `mint`: mint: "Junior Mints" folded into "Mints" (a kind of it; herd question)
-- `mint`: mint: "Andes mints" folded into "Mints" (a kind of it; herd question)
-- `mint`: mint: "Mint tea" folded into "Tea" (a kind of it; herd question)
-- `mint`: mint: "Moroccan tea" folded into "Tea" (a kind of it; herd question)
-- `mint`: mint: "Fresh mint" folded into "Mints" (a kind of it; herd question)
-- `mint`: mint: "Tea tree shampoo" folded into "Shampoo" (a kind of it; herd question)
-- `bigcity`: bigcity: "Homeless people" folded into "People" (a kind of it; herd question)
-- `bigcity`: bigcity: "Coffee shops" folded into "Shops" (a kind of it; herd question)
-- `bigcity`: bigcity: "Business people" folded into "People" (a kind of it; herd question)
-- `bigcity`: bigcity: "Neon lights" folded into "Lights" (a kind of it; herd question)
-- `bigcity`: bigcity: "Central Park" folded into "Parks" (a kind of it; herd question)
-- `bigcity`: bigcity: "Traffic lights" folded into "Lights" (a kind of it; herd question)
-- `luggage`: luggage: "T-shirts" folded into "Shirts" (a kind of it; herd question)
-- `luggage`: luggage: "Phone charger" folded into "Charger" (a kind of it; herd question)
-- `luggage`: luggage: "Neck pillow" folded into "Pillow" (a kind of it; herd question)
-- `luggage`: luggage: "Dirty clothes" folded into "Clothes" (a kind of it; herd question)
-- `cheapdate`: cheapdate: "Take a walk" folded into "Walk" (a kind of it; herd question)
-- `cheapdate`: cheapdate: "Watch the sunset" folded into "Sunset" (a kind of it; herd question)
-- `cheapdate`: cheapdate: "Watch YouTube" folded into "YouTube" (a kind of it; herd question)
-- `cheapdate`: cheapdate: "Costco samples" folded into "Samples" (a kind of it; herd question)
-- `monday`: monday: "Going back to work" folded into "Work" (a kind of it; herd question)
-- `monday`: monday: "Going back to school" folded into "School" (a kind of it; herd question)
-- `monday`: monday: "Monday meetings" folded into "Meetings" (a kind of it; herd question)
-- `monday`: monday: "Staff meetings" folded into "Meetings" (a kind of it; herd question)
-- `monday`: monday: "Too many emails" folded into "Emails" (a kind of it; herd question)
-- `monday`: monday: "Catch-up work" folded into "Work" (a kind of it; herd question)
-- `doctorsays`: doctorsays: "Get more exercise" folded into "Exercise" (a kind of it; herd question)
-- `doctorsays`: doctorsays: "Turn your head and cough" folded into "Cough" (a kind of it; herd question)
-- `anniversary`: anniversary: "Bottle of wine" folded into "Wine" (a kind of it; herd question)
-- `anniversary`: anniversary: "Romantic dinner" folded into "Dinner" (a kind of it; herd question)
-- `anniversary`: anniversary: "Fancy dinner" folded into "Dinner" (a kind of it; herd question)
-- `anniversary`: anniversary: "Couples massage" folded into "Massage" (a kind of it; herd question)
-- `fixhome`: fixhome: "Clogged toilet" folded into "Toilet" (a kind of it; herd question)
-- `fixhome`: fixhome: "Hot water heater" folded into "Water heater" (a kind of it; herd question)
-- `fixhome`: fixhome: "Broken window" folded into "Windows" (a kind of it; herd question)
-- `fixhome`: fixhome: "Roof leak" folded into "Leaks" (a kind of it; herd question)
-- `fixhome`: fixhome: "Cabinet doors" folded into "Door" (a kind of it; herd question)
-- `stress`: stress: "Not enough time" folded into "Time" (a kind of it; herd question)
-- `stress`: stress: "Deadlines at work" folded into "Work" (a kind of it; herd question)
-- `newcar`: newcar: "Sticker price" folded into "Price" (a kind of it; herd question)
-- `newcar`: newcar: "Clean title" folded into "Title" (a kind of it; herd question)
-- `newcar`: newcar: "Insurance cost" folded into "Cost" (a kind of it; herd question)
-- `newcar`: newcar: "Leather seats" folded into "Seats" (a kind of it; herd question)
-- `newcar`: newcar: "Heated seats" folded into "Seats" (a kind of it; herd question)
-- `newcar`: newcar: "Dealer reviews" folded into "Reviews" (a kind of it; herd question)
-- `carsmell`: carsmell: "Rotten food" folded into "Food" (a kind of it; herd question)
-- `carsmell`: carsmell: "Cigarette smoke" folded into "Smoke" (a kind of it; herd question)
-- `carsmell`: carsmell: "Stinky feet" folded into "Feet" (a kind of it; herd question)
-- `carsmell`: carsmell: "Dirty diapers" folded into "Diapers" (a kind of it; herd question)
-- `carsmell`: carsmell: "Cheap air freshener" folded into "Air freshener" (a kind of it; herd question)
-- `hotelroom`: hotelroom: "King bed" folded into "Bed" (a kind of it; herd question)
-- `hotelroom`: hotelroom: "Queen bed" folded into "Bed" (a kind of it; herd question)
-- `hotelroom`: hotelroom: "Two beds" folded into "Bed" (a kind of it; herd question)
-- `hotelroom`: hotelroom: "Sofa bed" folded into "Bed" (a kind of it; herd question)
-- `hotelroom`: hotelroom: "Blackout curtains" folded into "Curtains" (a kind of it; herd question)
-- `hotelroom`: hotelroom: "Hand towels" folded into "Towels" (a kind of it; herd question)
-- `hotelroom`: hotelroom: "Little shampoo" folded into "Shampoo" (a kind of it; herd question)
-- `hotelroom`: hotelroom: "Makeup mirror" folded into "Mirror" (a kind of it; herd question)
-- `hotelroom`: hotelroom: "Gideon Bible" folded into "Bible" (a kind of it; herd question)
-- `backyard`: backyard: "BBQ grill" folded into "Grill" (a kind of it; herd question)
-- `backyard`: backyard: "Swimming pool" folded into "Pool" (a kind of it; herd question)
-- `backyard`: backyard: "Above-ground pool" folded into "Pool" (a kind of it; herd question)
-- `backyard`: backyard: "Kiddie pool" folded into "Pool" (a kind of it; herd question)
-- `backyard`: backyard: "Oak tree" folded into "Trees" (a kind of it; herd question)
-- `backyard`: backyard: "Fruit tree" folded into "Trees" (a kind of it; herd question)
-- `backyard`: backyard: "Vegetable garden" folded into "Garden" (a kind of it; herd question)
-- `backyard`: backyard: "Herb garden" folded into "Garden" (a kind of it; herd question)
-- `backyard`: backyard: "Koi pond" folded into "Pond" (a kind of it; herd question)
-- `gymreason`: gymreason: "Heart health" folded into "Health" (a kind of it; herd question)
-- `gymreason`: gymreason: "Relieve stress" folded into "Stress" (a kind of it; herd question)
-- `gymreason`: gymreason: "Mental health" folded into "Health" (a kind of it; herd question)
-- `gymreason`: gymreason: "Group classes" folded into "Classes" (a kind of it; herd question)
-- `gymreason`: gymreason: "Spin class" folded into "Classes" (a kind of it; herd question)
-- `mathclass`: mathclass: "Graphing calculator" folded into "Calculators" (a kind of it; herd question)
-- `mathclass`: mathclass: "Play money" folded into "Money" (a kind of it; herd question)
-- `mathclass`: mathclass: "Math teacher" folded into "Teacher" (a kind of it; herd question)
-- `carnoise`: carnoise: "Car horn" folded into "Horn" (a kind of it; herd question)
-- `parentslove`: parentslove: "Athletic scholarship" folded into "Scholarship" (a kind of it; herd question)
-- `parentslove`: parentslove: "Getting into college" folded into "College" (a kind of it; herd question)
-- `parentslove`: parentslove: "Great job" folded into "Job" (a kind of it; herd question)
-- `parentslove`: parentslove: "Good manners" folded into "Manners" (a kind of it; herd question)
-- `parentslove`: parentslove: "Their vacation" folded into "Vacation" (a kind of it; herd question)
-- `morningsmell`: morningsmell: "Fresh coffee" folded into "Coffee" (a kind of it; herd question)
-- `morningsmell`: morningsmell: "Brewing coffee" folded into "Coffee" (a kind of it; herd question)
-- `morningsmell`: morningsmell: "Sizzling bacon" folded into "Bacon" (a kind of it; herd question)
-- `morningsmell`: morningsmell: "Frying eggs" folded into "Eggs" (a kind of it; herd question)
-- `morningsmell`: morningsmell: "Maple syrup" folded into "Syrup" (a kind of it; herd question)
-- `morningsmell`: morningsmell: "Baking bread" folded into "Bread" (a kind of it; herd question)
-- `morningsmell`: morningsmell: "Burnt toast" folded into "Toast" (a kind of it; herd question)
-- `morningsmell`: morningsmell: "Fresh-cut grass" folded into "Cut grass" (a kind of it; herd question)
-- `morningsmell`: morningsmell: "Vanilla candle" folded into "Candles" (a kind of it; herd question)
-- `pizzatopping`: pizzatopping: "Black olives" folded into "Olives" (a kind of it; herd question)
-- `pizzatopping`: pizzatopping: "Green olives" folded into "Olives" (a kind of it; herd question)
-- `pizzatopping`: pizzatopping: "Red onions" folded into "Onions" (a kind of it; herd question)
-- `pizzatopping`: pizzatopping: "Barbecue chicken" folded into "Chicken" (a kind of it; herd question)
-- `pizzatopping`: pizzatopping: "Buffalo chicken" folded into "Chicken" (a kind of it; herd question)
-- `pizzatopping`: pizzatopping: "Fried egg" folded into "Egg" (a kind of it; herd question)
-- `pizzatopping`: pizzatopping: "Hard-boiled egg" folded into "Egg" (a kind of it; herd question)
-- `weirdfood`: weirdfood: "Beef liver" folded into "Liver" (a kind of it; herd question)
-- `weirdfood`: weirdfood: "Chicken liver" folded into "Liver" (a kind of it; herd question)
-- `weirdfood`: weirdfood: "Rocky Mountain oysters" folded into "Oysters" (a kind of it; herd question)
-- `weirdfood`: weirdfood: "Stinky tofu" folded into "Tofu" (a kind of it; herd question)
-- `weirdfood`: weirdfood: "Raw oysters" folded into "Oysters" (a kind of it; herd question)
-- `weirdfood`: weirdfood: "Black licorice" folded into "Licorice" (a kind of it; herd question)
-- `mostloud`: mostloud: "Fire alarm" folded into "Alarm" (a kind of it; herd question)
-- `mostloud`: mostloud: "Smoke alarm" folded into "Alarm" (a kind of it; herd question)
-- `mostloud`: mostloud: "Car alarm" folded into "Alarm" (a kind of it; herd question)
-- `mostloud`: mostloud: "Rock concert" folded into "Concert" (a kind of it; herd question)
-- `mostloud`: mostloud: "Freight train" folded into "Train" (a kind of it; herd question)
-- `mostloud`: mostloud: "Monster truck" folded into "Truck" (a kind of it; herd question)
-- `mostloud`: mostloud: "Stadium crowd" folded into "Crowd" (a kind of it; herd question)
-- `mostloud`: mostloud: "Referee whistle" folded into "Whistle" (a kind of it; herd question)
-- `mostloud`: mostloud: "Garbage truck" folded into "Truck" (a kind of it; herd question)
-- `shortcut`: shortcut: "Small talk" folded into "Talk" (a kind of it; herd question)
-- `hatework`: hatework: "File clerk" folded into "Clerk" (a kind of it; herd question)
-- `hatework`: hatework: "Office clerk" folded into "Clerk" (a kind of it; herd question)
-- `hatework`: hatework: "Data entry clerk" folded into "Clerk" (a kind of it; herd question)
-- `hatework`: hatework: "Crossing guard" folded into "Guard" (a kind of it; herd question)
-- `hatework`: hatework: "Museum guard" folded into "Guard" (a kind of it; herd question)
-- `hatework`: hatework: "Data analyst" folded into "Analyst" (a kind of it; herd question)
-- `bigday`: bigday: "Read cards" folded into "Cards" (a kind of it; herd question)
-- `bigday`: bigday: "Birthday party" folded into "Party" (a kind of it; herd question)
-- `bigday`: bigday: "Surprise party" folded into "Party" (a kind of it; herd question)
-- `bigday`: bigday: "Favorite restaurant" folded into "Restaurant" (a kind of it; herd question)
-- `bigday`: bigday: "Take the day off" folded into "Day off" (a kind of it; herd question)
-- `sickbed`: sickbed: "Bone broth" folded into "Broth" (a kind of it; herd question)
-- `sickbed`: sickbed: "Plain rice" folded into "Rice" (a kind of it; herd question)
-- `sickbed`: sickbed: "White rice" folded into "Rice" (a kind of it; herd question)
-- `sickbed`: sickbed: "Soda crackers" folded into "Crackers" (a kind of it; herd question)
-- `sickbed`: sickbed: "Dry toast" folded into "Toast" (a kind of it; herd question)
-- `sickbed`: sickbed: "Plain toast" folded into "Toast" (a kind of it; herd question)
-- `sickbed`: sickbed: "Ginger ale and crackers" folded into "Crackers" (a kind of it; herd question)
-- `sickbed`: sickbed: "Ginger tea" folded into "Tea" (a kind of it; herd question)
-- `sickbed`: sickbed: "Hot water with lemon" folded into "Lemon" (a kind of it; herd question)
-- `sickbed`: sickbed: "Herbal tea" folded into "Tea" (a kind of it; herd question)
-- `sickbed`: sickbed: "Green tea" folded into "Tea" (a kind of it; herd question)
-- `sickbed`: sickbed: "Buttered noodles" folded into "Noodles" (a kind of it; herd question)
-- `sickbed`: sickbed: "Coconut water" folded into "Water" (a kind of it; herd question)
-- `halloweencostume`: halloweencostume: "Bride of Frankenstein" folded into "Frankenstein" (a kind of it; herd question)
-- `halloweencostume`: halloweencostume: "Sexy cat" folded into "Cat" (a kind of it; herd question)
-- `grocerystore`: grocerystore: "Mints and gum" folded into "Gum" (a kind of it; herd question)
-- `grocerystore`: grocerystore: "Breath mints" folded into "Mints" (a kind of it; herd question)
-- `grocerystore`: grocerystore: "People magazine" folded into "Magazines" (a kind of it; herd question)
-- `grocerystore`: grocerystore: "Paper bags" folded into "Bags" (a kind of it; herd question)
-- `grocerystore`: grocerystore: "Reusable bags" folded into "Bags" (a kind of it; herd question)
-- `grocerystore`: grocerystore: "Barcode scanner" folded into "Scanner" (a kind of it; herd question)
-- `grocerystore`: grocerystore: "Cash register" folded into "Register" (a kind of it; herd question)
-- `grocerystore`: grocerystore: "AA batteries" folded into "Batteries" (a kind of it; herd question)
-- `grocerystore`: grocerystore: "Energy drinks" folded into "Drinks" (a kind of it; herd question)
-- `grocerystore`: grocerystore: "Cold drinks" folded into "Drinks" (a kind of it; herd question)
-- `nojob`: nojob: "Business suit" folded into "Suit" (a kind of it; herd question)
-- `nojob`: nojob: "Copies of resume" folded into "Resume" (a kind of it; herd question)
-- `nojob`: nojob: "List of references" folded into "References" (a kind of it; herd question)
-- `nojob`: nojob: "Firm handshake" folded into "Handshake" (a kind of it; herd question)
-- `moveout`: moveout: "Growing family" folded into "Family" (a kind of it; herd question)
-- `moveout`: moveout: "Grad school" folded into "School" (a kind of it; herd question)
-- `moveout`: moveout: "Better schools" folded into "School" (a kind of it; herd question)
-- `moveout`: moveout: "Closer to family" folded into "Family" (a kind of it; herd question)
-- `moveout`: moveout: "Warmer weather" folded into "Weather" (a kind of it; herd question)
-- `moveout`: moveout: "Better weather" folded into "Weather" (a kind of it; herd question)
-- `moveout`: moveout: "Lower taxes" folded into "Taxes" (a kind of it; herd question)
-- `datelie`: datelie: "Real age" folded into "Age" (a kind of it; herd question)
-- `datelie`: datelie: "Their job" folded into "Job" (a kind of it; herd question)
-- `datelie`: datelie: "Their height" folded into "Height" (a kind of it; herd question)
-- `datelie`: datelie: "Having kids" folded into "Kids" (a kind of it; herd question)
-- `datelie`: datelie: "Wanting kids" folded into "Kids" (a kind of it; herd question)
-- `scaryanimal`: scaryanimal: "Great white shark" folded into "Shark" (a kind of it; herd question)
-- `scaryanimal`: scaryanimal: "Grizzly bear" folded into "Bear" (a kind of it; herd question)
-- `scaryanimal`: scaryanimal: "Polar bear" folded into "Bear" (a kind of it; herd question)
-- `scaryanimal`: scaryanimal: "Murder hornet" folded into "Hornets" (a kind of it; herd question)
-- `scaryanimal`: scaryanimal: "Box jellyfish" folded into "Jellyfish" (a kind of it; herd question)
-- `scaryanimal`: scaryanimal: "Moray eel" folded into "Eel" (a kind of it; herd question)
-- `scaryanimal`: scaryanimal: "Black cat" folded into "Cats" (a kind of it; herd question)
-- `slippery`: slippery: "Black ice" folded into "Ice" (a kind of it; herd question)
-- `slippery`: slippery: "Bar of soap" folded into "Soap" (a kind of it; herd question)
-- `slippery`: slippery: "Wet rocks" folded into "Rocks" (a kind of it; herd question)
-- `slippery`: slippery: "River rocks" folded into "Rocks" (a kind of it; herd question)
-- `slippery`: slippery: "Cooking oil" folded into "Oil" (a kind of it; herd question)
-- `slippery`: slippery: "Olive oil" folded into "Oil" (a kind of it; herd question)
-- `slippery`: slippery: "Baby oil" folded into "Oil" (a kind of it; herd question)
-- `slippery`: slippery: "Slip and slide" folded into "Slide" (a kind of it; herd question)
-- `slippery`: slippery: "Water slide" folded into "Slide" (a kind of it; herd question)
-- `slippery`: slippery: "Playground slide" folded into "Slide" (a kind of it; herd question)
-- `slippery`: slippery: "Wet slide" folded into "Slide" (a kind of it; herd question)
-- `blanket`: blanket: "Pretend to sleep" folded into "Sleep" (a kind of it; herd question)
-- `pockets`: pockets: "Car keys" folded into "Keys" (a kind of it; herd question)
-- `pockets`: pockets: "House keys" folded into "Keys" (a kind of it; herd question)
-- `pockets`: pockets: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `pockets`: pockets: "Curling iron" folded into "Iron" (a kind of it; herd question)
-- `pockets`: pockets: "Back door" folded into "Door" (a kind of it; herd question)
-- `pockets`: pockets: "Garage door" folded into "Door" (a kind of it; herd question)
-- `pockets`: pockets: "Appointment time" folded into "Time" (a kind of it; herd question)
-- `pockets`: pockets: "Diaper bag" folded into "Bag" (a kind of it; herd question)
-- `lunchspot`: lunchspot: "Desk phone" folded into "Phone" (a kind of it; herd question)
-- `lunchspot`: lunchspot: "Desk lamp" folded into "Lamp" (a kind of it; herd question)
-- `lunchspot`: lunchspot: "Desk calendar" folded into "Calendar" (a kind of it; herd question)
-- `lunchspot`: lunchspot: "Family photo" folded into "Photos" (a kind of it; herd question)
-- `reunion`: reunion: "Line dance" folded into "Dance" (a kind of it; herd question)
-- `reunion`: reunion: "Oldest relative award" folded into "Awards" (a kind of it; herd question)
-- `bad`: bad: "Stress eat" folded into "Eat" (a kind of it; herd question)
-- `bake2`: bake2: "All-purpose flour" folded into "Flour" (a kind of it; herd question)
-- `bake2`: bake2: "Cake flour" folded into "Flour" (a kind of it; herd question)
-- `bake2`: bake2: "Self-rising flour" folded into "Flour" (a kind of it; herd question)
-- `bake2`: bake2: "Granulated sugar" folded into "Sugar" (a kind of it; herd question)
-- `bake2`: bake2: "Powdered sugar" folded into "Sugar" (a kind of it; herd question)
-- `bake2`: bake2: "Brown sugar" folded into "Sugar" (a kind of it; herd question)
-- `bake2`: bake2: "Vegetable oil" folded into "Oil" (a kind of it; herd question)
-- `bake2`: bake2: "Canola oil" folded into "Oil" (a kind of it; herd question)
-- `bake2`: bake2: "Cake pan" folded into "Pan" (a kind of it; herd question)
-- `bake2`: bake2: "Round pan" folded into "Pan" (a kind of it; herd question)
-- `bake2`: bake2: "Bundt pan" folded into "Pan" (a kind of it; herd question)
-- `bake2`: bake2: "Sheet pan" folded into "Pan" (a kind of it; herd question)
-- `bake2`: bake2: "Cupcake pan" folded into "Pan" (a kind of it; herd question)
-- `roundfood`: roundfood: "Bell pepper" folded into "Pepper" (a kind of it; herd question)
-- `roundfood`: roundfood: "Chili peppers" folded into "Pepper" (a kind of it; herd question)
-- `roundfood`: roundfood: "Butternut squash" folded into "Squash" (a kind of it; herd question)
-- `roundfood`: roundfood: "Spaghetti squash" folded into "Squash" (a kind of it; herd question)
-- `roundfood`: roundfood: "Acorn squash" folded into "Squash" (a kind of it; herd question)
-- `roundfood`: roundfood: "Custard apple" folded into "Apple" (a kind of it; herd question)
-- `roundfood`: roundfood: "Everything bagel" folded into "Bagel" (a kind of it; herd question)
-- `cheesy`: cheesy: "Cheese pizza" folded into "Pizza" (a kind of it; herd question)
-- `cheesy`: cheesy: "Pepperoni pizza" folded into "Pizza" (a kind of it; herd question)
-- `cheesy`: cheesy: "Philly cheesesteak" folded into "Cheesesteak" (a kind of it; herd question)
-- `cheesy`: cheesy: "Cheese quesadilla" folded into "Quesadilla" (a kind of it; herd question)
-- `cheesy`: cheesy: "Bacon cheeseburger" folded into "Cheeseburger" (a kind of it; herd question)
-- `cheesy`: cheesy: "Double cheeseburger" folded into "Cheeseburger" (a kind of it; herd question)
-- `cheesy`: cheesy: "Chili cheese fries" folded into "Cheese fries" (a kind of it; herd question)
-- `loudhouse`: loudhouse: "Dish washer" folded into "Washer" (a kind of it; herd question)
-- `loudhouse`: loudhouse: "Ceiling fan" folded into "Fans" (a kind of it; herd question)
-- `loudhouse`: loudhouse: "Cuckoo clock" folded into "Clock" (a kind of it; herd question)
-- `loudhouse`: loudhouse: "Grandfather clock" folded into "Clock" (a kind of it; herd question)
-- `loudhouse`: loudhouse: "Squeaky door" folded into "Doors" (a kind of it; herd question)
-- `loudhouse`: loudhouse: "Rain on the roof" folded into "Roof" (a kind of it; herd question)
-- `loudhouse`: loudhouse: "Garage door" folded into "Doors" (a kind of it; herd question)
-- `loudhouse`: loudhouse: "Upstairs neighbors" folded into "Neighbors" (a kind of it; herd question)
-- `loudhouse`: loudhouse: "Hair dryer" folded into "Dryer" (a kind of it; herd question)
-- `housefire`: housefire: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `housefire`: housefire: "Car keys" folded into "Keys" (a kind of it; herd question)
-- `housefire`: housefire: "House keys" folded into "Keys" (a kind of it; herd question)
-- `housefire`: housefire: "Family heirloom" folded into "Heirlooms" (a kind of it; herd question)
-- `housefire`: housefire: "Baby blanket" folded into "Blanket" (a kind of it; herd question)
-- `housefire`: housefire: "Love letters" folded into "Letters" (a kind of it; herd question)
-- `housefire`: housefire: "Wallet and keys" folded into "Keys" (a kind of it; herd question)
-- `sneakmovie`: sneakmovie: "Homemade popcorn" folded into "Popcorn" (a kind of it; herd question)
-- `sneakmovie`: sneakmovie: "Microwave popcorn" folded into "Popcorn" (a kind of it; herd question)
-- `sneakmovie`: sneakmovie: "Subway sandwich" folded into "Sandwich" (a kind of it; herd question)
-- `soupfind`: soupfind: "Long hair" folded into "Hair" (a kind of it; herd question)
-- `soupfind`: soupfind: "Pubic hair" folded into "Hair" (a kind of it; herd question)
-- `soupfind`: soupfind: "Arm hair" folded into "Hair" (a kind of it; herd question)
-- `soupfind`: soupfind: "Piece of plastic" folded into "Plastic" (a kind of it; herd question)
-- `soupfind`: soupfind: "Chewed gum" folded into "Gum" (a kind of it; herd question)
-- `soupfind`: soupfind: "Used toothpick" folded into "Toothpick" (a kind of it; herd question)
-- `soupfind`: soupfind: "Fish bone" folded into "Bone" (a kind of it; herd question)
-- `soupfind`: soupfind: "Eyebrow hair" folded into "Hair" (a kind of it; herd question)
-- `leaveparty`: leaveparty: "Family emergency" folded into "Emergency" (a kind of it; herd question)
-- `morningfirst`: morningfirst: "Take a shower" folded into "Shower" (a kind of it; herd question)
-- `worstword`: worstword: "Tooth decay" folded into "Decay" (a kind of it; herd question)
-- `hotelbest`: hotelbest: "Swimming pool" folded into "Pool" (a kind of it; herd question)
-- `hotelbest`: hotelbest: "Order room service" folded into "Room service" (a kind of it; herd question)
-- `hotelbest`: hotelbest: "Ocean view" folded into "View" (a kind of it; herd question)
-- `hotelbest`: hotelbest: "City view" folded into "View" (a kind of it; herd question)
-- `hotelbest`: hotelbest: "Peace and quiet" folded into "Quiet" (a kind of it; herd question)
-- `breakfastfave`: breakfastfave: "Blueberry pancakes" folded into "Pancakes" (a kind of it; herd question)
-- `breakfastfave`: breakfastfave: "Chocolate chip pancakes" folded into "Pancakes" (a kind of it; herd question)
-- `breakfastfave`: breakfastfave: "Buttermilk pancakes" folded into "Pancakes" (a kind of it; herd question)
-- `breakfastfave`: breakfastfave: "Chicken and waffles" folded into "Waffles" (a kind of it; herd question)
-- `breakfastfave`: breakfastfave: "Crispy bacon" folded into "Bacon" (a kind of it; herd question)
-- `breakfastfave`: breakfastfave: "Scrambled eggs" folded into "Eggs" (a kind of it; herd question)
-- `breakfastfave`: breakfastfave: "Fried eggs" folded into "Eggs" (a kind of it; herd question)
-- `breakfastfave`: breakfastfave: "Poached eggs" folded into "Eggs" (a kind of it; herd question)
-- `breakfastfave`: breakfastfave: "Steak and eggs" folded into "Eggs" (a kind of it; herd question)
-- `breakfastfave`: breakfastfave: "Shrimp and grits" folded into "Grits" (a kind of it; herd question)
-- `firstmorning`: firstmorning: "Commute time" folded into "Time" (a kind of it; herd question)
-- `foodcomfort`: foodcomfort: "Cheese pizza" folded into "Pizza" (a kind of it; herd question)
-- `foodcomfort`: foodcomfort: "Grilled cheese and tomato soup" folded into "Tomato soup" (a kind of it; herd question)
-- `foodcomfort`: foodcomfort: "Meatloaf and mashed potatoes" folded into "Mashed potatoes" (a kind of it; herd question)
-- `foodcomfort`: foodcomfort: "Chicken pot pie" folded into "Pot pie" (a kind of it; herd question)
-- `foodcomfort`: foodcomfort: "Fried rice" folded into "Rice" (a kind of it; herd question)
-- `foodcomfort`: foodcomfort: "Biscuits and gravy" folded into "Gravy" (a kind of it; herd question)
-- `foodcomfort`: foodcomfort: "Peach cobbler" folded into "Cobbler" (a kind of it; herd question)
-- `foodcomfort`: foodcomfort: "Hot chocolate" folded into "Chocolate" (a kind of it; herd question)
-- `bestsmell`: bestsmell: "Baking bread" folded into "Bread" (a kind of it; herd question)
-- `bestsmell`: bestsmell: "Fresh coffee" folded into "Coffee" (a kind of it; herd question)
-- `bestsmell`: bestsmell: "Movie theater popcorn" folded into "Popcorn" (a kind of it; herd question)
-- `grossfood`: grossfood: "Black coffee" folded into "Coffee" (a kind of it; herd question)
-- `grossfood`: grossfood: "Green olives" folded into "Olives" (a kind of it; herd question)
-- `grossfood`: grossfood: "Black olives" folded into "Olives" (a kind of it; herd question)
-- `grossfood`: grossfood: "Hot peppers" folded into "Peppers" (a kind of it; herd question)
-- `grossfood`: grossfood: "Dijon mustard" folded into "Mustard" (a kind of it; herd question)
-- `bucketitem`: bucketitem: "Throw a party" folded into "Party" (a kind of it; herd question)
-- `bucketitem`: bucketitem: "Celebration party" folded into "Party" (a kind of it; herd question)
-- `bucketitem`: bucketitem: "Victory dance" folded into "Dance" (a kind of it; herd question)
-- `bucketitem`: bucketitem: "Touchdown dance" folded into "Dance" (a kind of it; herd question)
-- `bucketitem`: bucketitem: "Group hug" folded into "Hug" (a kind of it; herd question)
-- `bucketitem`: bucketitem: "Spray champagne" folded into "Champagne" (a kind of it; herd question)
-- `sundayplan`: sundayplan: "Afternoon nap" folded into "Nap" (a kind of it; herd question)
-- `bodyache`: bodyache: "Upper back" folded into "Back" (a kind of it; herd question)
-- `bodyache`: bodyache: "Neck and shoulders" folded into "Shoulders" (a kind of it; herd question)
-- `bodyache`: bodyache: "Tired eyes" folded into "Eyes" (a kind of it; herd question)
-- `firstapartment`: firstapartment: "Bath towels" folded into "Towels" (a kind of it; herd question)
-- `firstapartment`: firstapartment: "Hand towels" folded into "Towels" (a kind of it; herd question)
-- `firstapartment`: firstapartment: "Dish towels" folded into "Towels" (a kind of it; herd question)
-- `firstapartment`: firstapartment: "Paper towels" folded into "Towels" (a kind of it; herd question)
-- `cantlivewithout`: cantlivewithout: "My phone" folded into "Phone" (a kind of it; herd question)
-- `cantlivewithout`: cantlivewithout: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `cantlivewithout`: cantlivewithout: "Spicy food" folded into "Food" (a kind of it; herd question)
-- `cantlivewithout`: cantlivewithout: "Best friend" folded into "Friends" (a kind of it; herd question)
-- `cantlivewithout`: cantlivewithout: "Hot water" folded into "Water" (a kind of it; herd question)
-- `tooold`: tooold: "Having fun" folded into "Fun" (a kind of it; herd question)
-- `tooold`: tooold: "Calling your mom" folded into "Mom" (a kind of it; herd question)
-- `warnlabel`: warnlabel: "Warning signs" folded into "Signs" (a kind of it; herd question)
-- `warnlabel`: warnlabel: "Instruction manual" folded into "Manuals" (a kind of it; herd question)
-- `warnlabel`: warnlabel: "Speed limit signs" folded into "Signs" (a kind of it; herd question)
-- `warnlabel`: warnlabel: "Stop signs" folded into "Signs" (a kind of it; herd question)
-- `warnlabel`: warnlabel: "No parking signs" folded into "Signs" (a kind of it; herd question)
-- `warnlabel`: warnlabel: "Wet floor signs" folded into "Signs" (a kind of it; herd question)
-- `warnlabel`: warnlabel: "Do not enter signs" folded into "Signs" (a kind of it; herd question)
-- `warnlabel`: warnlabel: "Fire alarm" folded into "Alarms" (a kind of it; herd question)
-- `warnlabel`: warnlabel: "Car alarms" folded into "Alarms" (a kind of it; herd question)
-- `warnlabel`: warnlabel: "Parents' advice" folded into "Advice" (a kind of it; herd question)
-- `warnlabel`: warnlabel: "Phone updates" folded into "Updates" (a kind of it; herd question)
-- `warnlabel`: warnlabel: "Nutrition labels" folded into "Labels" (a kind of it; herd question)
-- `warnlabel`: warnlabel: "Recycling rules" folded into "Rules" (a kind of it; herd question)
-- `firstdatewear`: firstdatewear: "Take a shower" folded into "Shower" (a kind of it; herd question)
-- `worstpacked`: worstpacked: "Drinking water" folded into "Water" (a kind of it; herd question)
-- `worstpacked`: worstpacked: "Rain jacket" folded into "Jacket" (a kind of it; herd question)
-- `worstpacked`: worstpacked: "Camp chairs" folded into "Chairs" (a kind of it; herd question)
-- `vacationback`: vacationback: "Do laundry" folded into "Laundry" (a kind of it; herd question)
-- `teenroom`: teenroom: "I need privacy" folded into "Privacy" (a kind of it; herd question)
-- `teenroom`: teenroom: "I'm fine" folded into "Fine" (a kind of it; herd question)
-- `gymexcuse`: gymexcuse: "Too much work" folded into "Work" (a kind of it; herd question)
-- `gymexcuse`: gymexcuse: "Too sore" folded into "Sore" (a kind of it; herd question)
-- `gymexcuse`: gymexcuse: "Bad weather" folded into "Weather" (a kind of it; herd question)
-- `gymexcuse`: gymexcuse: "Just washed my hair" folded into "Hair" (a kind of it; herd question)
-- `partyhost`: partyhost: "Finish cooking" folded into "Cooking" (a kind of it; herd question)
-- `bigdaynerves`: bigdaynerves: "Baby crying" folded into "Crying" (a kind of it; herd question)
-- `roomclean`: roomclean: "Guest bathroom" folded into "Bathroom" (a kind of it; herd question)
-- `roomclean`: roomclean: "Windows and mirrors" folded into "Mirrors" (a kind of it; herd question)
-- `roomclean`: roomclean: "Kitchen floor" folded into "Floors" (a kind of it; herd question)
-- `roomclean`: roomclean: "Mop floors" folded into "Floors" (a kind of it; herd question)
-- `roomclean`: roomclean: "Front porch" folded into "Porch" (a kind of it; herd question)
-- `roomclean`: roomclean: "Front door" folded into "Doors" (a kind of it; herd question)
-- `roomclean`: roomclean: "Hall closet" folded into "Closet" (a kind of it; herd question)
-- `bigpurchase2`: bigpurchase2: "AI features" folded into "Features" (a kind of it; herd question)
-- `stayhome`: stayhome: "Feeling sick" folded into "Sick" (a kind of it; herd question)
-- `stayhome`: stayhome: "Too tired" folded into "Tired" (a kind of it; herd question)
-- `stayhome`: stayhome: "Bad weather" folded into "Weather" (a kind of it; herd question)
-- `stayhome`: stayhome: "Sick kids" folded into "Kids" (a kind of it; herd question)
-- `stayhome`: stayhome: "No money" folded into "Money" (a kind of it; herd question)
-- `stayhome`: stayhome: "Social anxiety" folded into "Anxiety" (a kind of it; herd question)
-- `stayhome`: stayhome: "Pet is sick" folded into "Sick" (a kind of it; herd question)
-- `worstweather`: worstweather: "Heavy rain" folded into "Rain" (a kind of it; herd question)
-- `worstweather`: worstweather: "Freezing rain" folded into "Rain" (a kind of it; herd question)
-- `worstweather`: worstweather: "High winds" folded into "Wind" (a kind of it; herd question)
-- `worstweather`: worstweather: "Extreme heat" folded into "Heat" (a kind of it; herd question)
-- `worstweather`: worstweather: "Scorching heat" folded into "Heat" (a kind of it; herd question)
-- `worstweather`: worstweather: "Dense fog" folded into "Fog" (a kind of it; herd question)
-- `worstweather`: worstweather: "Freezing cold" folded into "Cold" (a kind of it; herd question)
-- `worstweather`: worstweather: "Flash flood" folded into "Flood" (a kind of it; herd question)
-- `grocerysample`: grocerysample: "Frozen pizza" folded into "Pizza" (a kind of it; herd question)
-- `grocerysample`: grocerysample: "Rotisserie chicken" folded into "Chicken" (a kind of it; herd question)
-- `grocerysample`: grocerysample: "Polish sausage" folded into "Sausage" (a kind of it; herd question)
-- `grocerysample`: grocerysample: "Spinach dip" folded into "Dip" (a kind of it; herd question)
-- `grocerysample`: grocerysample: "Tortilla chips" folded into "Chips" (a kind of it; herd question)
-- `grocerysample`: grocerysample: "Pita chips" folded into "Chips" (a kind of it; herd question)
-- `grocerysample`: grocerysample: "Frozen yogurt" folded into "Yogurt" (a kind of it; herd question)
-- `grocerysample`: grocerysample: "Orange juice" folded into "Juice" (a kind of it; herd question)
-- `grocerysample`: grocerysample: "Mac and cheese" folded into "Cheese" (a kind of it; herd question)
-- `grocerysample`: grocerysample: "Crab cakes" folded into "Cake" (a kind of it; herd question)
-- `thermostat`: thermostat: "Asking for directions" folded into "Directions" (a kind of it; herd question)
-- `thermostat`: thermostat: "Bad driving" folded into "Driving" (a kind of it; herd question)
-- `thermostat`: thermostat: "Finding parking" folded into "Parking" (a kind of it; herd question)
-- `thermostat`: thermostat: "When to get gas" folded into "Gas" (a kind of it; herd question)
-- `thermostat`: thermostat: "Running out of gas" folded into "Gas" (a kind of it; herd question)
-- `thermostat`: thermostat: "Texting while driving" folded into "Driving" (a kind of it; herd question)
-- `thanksgivingtalk`: thanksgivingtalk: "House chores" folded into "Chores" (a kind of it; herd question)
-- `thanksgivingtalk`: thanksgivingtalk: "When are you having kids" folded into "Kids" (a kind of it; herd question)
-- `thanksgivingtalk`: thanksgivingtalk: "Gas prices" folded into "Prices" (a kind of it; herd question)
-- `breakup2`: breakup2: "Can't sleep" folded into "Sleep" (a kind of it; herd question)
-- `firstpay`: firstpay: "Designer shoes" folded into "Shoes" (a kind of it; herd question)
-- `firstpay`: firstpay: "Designer clothes" folded into "Clothes" (a kind of it; herd question)
-- `firstpay`: firstpay: "Sports car" folded into "Cars" (a kind of it; herd question)
-- `offlimits`: offlimits: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `offlimits`: offlimits: "Power tools" folded into "Tools" (a kind of it; herd question)
-- `fridgedoor`: fridgedoor: "Peanut butter" folded into "Butter" (a kind of it; herd question)
-- `fridgedoor`: fridgedoor: "Chocolate syrup" folded into "Syrup" (a kind of it; herd question)
-- `fridgedoor`: fridgedoor: "Orange juice" folded into "Juice" (a kind of it; herd question)
-- `fridgedoor`: fridgedoor: "Apple juice" folded into "Juice" (a kind of it; herd question)
-- `fridgedoor`: fridgedoor: "Coffee creamer" folded into "Creamer" (a kind of it; herd question)
-- `fridgedoor`: fridgedoor: "Lemon juice" folded into "Juice" (a kind of it; herd question)
-- `fridgedoor`: fridgedoor: "Lime juice" folded into "Juice" (a kind of it; herd question)
-- `fridgedoor`: fridgedoor: "Baking soda" folded into "Soda" (a kind of it; herd question)
-- `drawerkitchen`: drawerkitchen: "AA batteries" folded into "Batteries" (a kind of it; herd question)
-- `drawerkitchen`: drawerkitchen: "Scotch tape" folded into "Tape" (a kind of it; herd question)
-- `drawerkitchen`: drawerkitchen: "Duct tape" folded into "Tape" (a kind of it; herd question)
-- `drawerkitchen`: drawerkitchen: "Measuring tape" folded into "Tape" (a kind of it; herd question)
-- `drawerkitchen`: drawerkitchen: "Spare keys" folded into "Keys" (a kind of it; herd question)
-- `drawerkitchen`: drawerkitchen: "Old keys" folded into "Keys" (a kind of it; herd question)
-- `drawerkitchen`: drawerkitchen: "Super glue" folded into "Glue" (a kind of it; herd question)
-- `drawerkitchen`: drawerkitchen: "Meat thermometer" folded into "Thermometer" (a kind of it; herd question)
-- `grownupsay`: grownupsay: "Go on a diet" folded into "Diet" (a kind of it; herd question)
-- `grownupsay`: grownupsay: "Do laundry" folded into "Laundry" (a kind of it; herd question)
-- `grownupsay`: grownupsay: "Fold laundry" folded into "Laundry" (a kind of it; herd question)
-- `grownupsay`: grownupsay: "Do the dishes" folded into "Dishes" (a kind of it; herd question)
-- `hidefrom`: hidefrom: "Embarrassing photos" folded into "Photos" (a kind of it; herd question)
-- `hidefrom`: hidefrom: "Adult toys" folded into "Toys" (a kind of it; herd question)
-- `hidefrom`: hidefrom: "Good snacks" folded into "Snacks" (a kind of it; herd question)
-- `hidefrom`: hidefrom: "Dog toys" folded into "Toys" (a kind of it; herd question)
-- `hidefrom`: hidefrom: "Kids' toys" folded into "Toys" (a kind of it; herd question)
-- `hidefrom`: hidefrom: "Ugly gifts" folded into "Gifts" (a kind of it; herd question)
-- `hidefrom`: hidefrom: "The guest room mess" folded into "Mess" (a kind of it; herd question)
-- `checkprice`: checkprice: "New cars" folded into "Cars" (a kind of it; herd question)
-- `offended`: offended: "Shoe size" folded into "Size" (a kind of it; herd question)
-- `ratecar`: ratecar: "Salvage title" folded into "Title" (a kind of it; herd question)
-- `ratecar`: ratecar: "Spare tire" folded into "Tires" (a kind of it; herd question)
-- `callback`: callback: "Too busy" folded into "Busy" (a kind of it; herd question)
-- `bigbox`: bigbox: "Bottled water" folded into "Water" (a kind of it; herd question)
-- `bigbox`: bigbox: "Fruit snacks" folded into "Snacks" (a kind of it; herd question)
-- `bigbox`: bigbox: "Olive oil" folded into "Oil" (a kind of it; herd question)
-- `bigbox`: bigbox: "Peanut butter" folded into "Butter" (a kind of it; herd question)
-- `catname`: catname: "Mr. Whiskers" folded into "Whiskers" (a kind of it; herd question)
-- `hardtocut`: hardtocut: "Frozen bread" folded into "Bread" (a kind of it; herd question)
-- `hardtocut`: hardtocut: "Crusty bread" folded into "Bread" (a kind of it; herd question)
-- `hardtocut`: hardtocut: "Fresh bread" folded into "Bread" (a kind of it; herd question)
-- `hardtocut`: hardtocut: "Tough steak" folded into "Steak" (a kind of it; herd question)
-- `hardtocut`: hardtocut: "Spaghetti squash" folded into "Squash" (a kind of it; herd question)
-- `hardtocut`: hardtocut: "Acorn squash" folded into "Squash" (a kind of it; herd question)
-- `hardtocut`: hardtocut: "Thick hair" folded into "Hair" (a kind of it; herd question)
-- `hardtocut`: hardtocut: "Kids' hair" folded into "Hair" (a kind of it; herd question)
-- `worstpart`: worstpart: "Painful cleaning" folded into "Cleaning" (a kind of it; herd question)
-- `worstpart`: worstpart: "Jaw pain" folded into "Pain" (a kind of it; herd question)
-- `worstpart`: worstpart: "Getting a cavity" folded into "Cavities" (a kind of it; herd question)
-- `dayoff`: dayoff: "Amusement park" folded into "Park" (a kind of it; herd question)
-- `misplace`: misplace: "Borrowed books" folded into "Books" (a kind of it; herd question)
-- `misplace`: misplace: "Borrowed money" folded into "Money" (a kind of it; herd question)
-- `misplace`: misplace: "Casserole dish" folded into "Dishes" (a kind of it; herd question)
-- `misplace`: misplace: "Hotel pens" folded into "Pens" (a kind of it; herd question)
-- `misplace`: misplace: "Library DVDs" folded into "DVDs" (a kind of it; herd question)
-- `misplace`: misplace: "Spare key" folded into "Keys" (a kind of it; herd question)
-- `misplace`: misplace: "Baking pans" folded into "Pans" (a kind of it; herd question)
-- `wink`: wink: "Flirty texts" folded into "Text" (a kind of it; herd question)
-- `wink`: wink: "Slow dance" folded into "Dance" (a kind of it; herd question)
-- `hairysituation`: hairysituation: "Lip fillers" folded into "Fillers" (a kind of it; herd question)
-- `hairysituation`: hairysituation: "Beauty sleep" folded into "Sleep" (a kind of it; herd question)
-- `doorbell`: doorbell: "Neighbor kids" folded into "Kids" (a kind of it; herd question)
-- `doorbell`: doorbell: "Best friend" folded into "Friend" (a kind of it; herd question)
-- `doorbell`: doorbell: "Kids' friends" folded into "Friend" (a kind of it; herd question)
-- `doorbell`: doorbell: "Solar salesman" folded into "Salesman" (a kind of it; herd question)
-- `doorbell`: doorbell: "Pest control salesman" folded into "Salesman" (a kind of it; herd question)
-- `doorbell`: doorbell: "Vacuum salesman" folded into "Salesman" (a kind of it; herd question)
-- `doorbell`: doorbell: "Mormon missionaries" folded into "Missionaries" (a kind of it; herd question)
-- `coins`: coins: "TV remote" folded into "Remote" (a kind of it; herd question)
-- `coins`: coins: "Cracker crumbs" folded into "Crumbs" (a kind of it; herd question)
-- `coins`: coins: "Cookie crumbs" folded into "Crumbs" (a kind of it; herd question)
-- `coins`: coins: "Car keys" folded into "Keys" (a kind of it; herd question)
-- `coins`: coins: "House keys" folded into "Keys" (a kind of it; herd question)
-- `coins`: coins: "Lost keys" folded into "Keys" (a kind of it; herd question)
-- `coins`: coins: "Pet hair" folded into "Hair" (a kind of it; herd question)
-- `coins`: coins: "Dog hair" folded into "Hair" (a kind of it; herd question)
-- `coins`: coins: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `coins`: coins: "Used tissues" folded into "Tissues" (a kind of it; herd question)
-- `coins`: coins: "Dog toys" folded into "Toys" (a kind of it; herd question)
-- `coins`: coins: "Cat toys" folded into "Toys" (a kind of it; herd question)
-- `steal`: steal: "Bath towels" folded into "Towels" (a kind of it; herd question)
-- `steal`: steal: "Hand towels" folded into "Towels" (a kind of it; herd question)
-- `steal`: steal: "Mini shampoos" folded into "Shampoo" (a kind of it; herd question)
-- `steal`: steal: "Bars of soap" folded into "Soap" (a kind of it; herd question)
-- `steal`: steal: "Hotel pens" folded into "Pens" (a kind of it; herd question)
-- `steal`: steal: "Gideon Bible" folded into "Bible" (a kind of it; herd question)
-- `steal`: steal: "Coffee mugs" folded into "Mugs" (a kind of it; herd question)
-- `steal`: steal: "Wine glasses" folded into "Glasses" (a kind of it; herd question)
-- `steal`: steal: "TV remote" folded into "Remote" (a kind of it; herd question)
-- `marry`: marry: "True love" folded into "Love" (a kind of it; herd question)
-- `marry`: marry: "In love" folded into "Love" (a kind of it; herd question)
-- `marry`: marry: "Have kids" folded into "Kids" (a kind of it; herd question)
-- `marry`: marry: "Financial security" folded into "Security" (a kind of it; herd question)
-- `marry`: marry: "Health benefits" folded into "Benefits" (a kind of it; herd question)
-- `breakup`: breakup: "Constant fighting" folded into "Fighting" (a kind of it; herd question)
-- `breakup`: breakup: "Long distance" folded into "Distance" (a kind of it; herd question)
-- `breakup`: breakup: "Wanting kids" folded into "Kids" (a kind of it; herd question)
-- `breakup`: breakup: "Not wanting kids" folded into "Kids" (a kind of it; herd question)
-- `breakup`: breakup: "Cheated with ex" folded into "Ex" (a kind of it; herd question)
-- `lunchbreak`: lunchbreak: "Go out to eat" folded into "Eat" (a kind of it; herd question)
-- `lunchbreak`: lunchbreak: "Online shopping" folded into "Shopping" (a kind of it; herd question)
-- `lunchbreak`: lunchbreak: "Catch up on work" folded into "Work" (a kind of it; herd question)
-- `lunchbreak`: lunchbreak: "Coffee run" folded into "Run" (a kind of it; herd question)
-- `lunchbreak`: lunchbreak: "Starbucks run" folded into "Run" (a kind of it; herd question)
-- `grocerybuy`: grocerybuy: "Christmas gifts" folded into "Gifts" (a kind of it; herd question)
-- `grocerybuy`: grocerybuy: "Last minute gifts" folded into "Gifts" (a kind of it; herd question)
-- `grocerybuy`: grocerybuy: "Milk and bread" folded into "Bread" (a kind of it; herd question)
-- `grocerybuy`: grocerybuy: "Bag of ice" folded into "Ice" (a kind of it; herd question)
-- `grocerybuy`: grocerybuy: "Party snacks" folded into "Snacks" (a kind of it; herd question)
-- `grocerybuy`: grocerybuy: "Halloween costumes" folded into "Costume" (a kind of it; herd question)
-- `grocerybuy`: grocerybuy: "Halloween candy" folded into "Candy" (a kind of it; herd question)
-- `grocerybuy`: grocerybuy: "Cold medicine" folded into "Medicine" (a kind of it; herd question)
-- `grocerybuy`: grocerybuy: "Plane tickets" folded into "Tickets" (a kind of it; herd question)
-- `grocerybuy`: grocerybuy: "Concert tickets" folded into "Tickets" (a kind of it; herd question)
-- `grocerybuy`: grocerybuy: "Lottery tickets" folded into "Tickets" (a kind of it; herd question)
-- `tvshow`: tvshow: "Traffic accidents" folded into "Accidents" (a kind of it; herd question)
-- `tvshow`: tvshow: "House fires" folded into "Fires" (a kind of it; herd question)
-- `ruin`: ruin: "Stomach bug" folded into "Bugs" (a kind of it; herd question)
-- `ruin`: ruin: "Bed bugs" folded into "Bugs" (a kind of it; herd question)
-- `phonecheck`: phonecheck: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `phonecheck`: phonecheck: "Bathroom scale" folded into "Scale" (a kind of it; herd question)
-- `phonecheck`: phonecheck: "Work email" folded into "Email" (a kind of it; herd question)
-- `paint`: paint: "Master bedroom" folded into "Bedroom" (a kind of it; herd question)
-- `paint`: paint: "Kids' bedroom" folded into "Bedroom" (a kind of it; herd question)
-- `paint`: paint: "Home office" folded into "Office" (a kind of it; herd question)
-- `paint`: paint: "Guest bedroom" folded into "Bedroom" (a kind of it; herd question)
-- `paycash`: paycash: "School fundraiser" folded into "Fundraisers" (a kind of it; herd question)
-- `reunionworry`: reunionworry: "Gaining weight" folded into "Weight" (a kind of it; herd question)
-- `reunionworry`: reunionworry: "Gray hair" folded into "Hair" (a kind of it; herd question)
-- `reunionworry`: reunionworry: "No job" folded into "Job" (a kind of it; herd question)
-- `reunionworry`: reunionworry: "Bad job" folded into "Job" (a kind of it; herd question)
-- `reunionworry`: reunionworry: "No kids" folded into "Kids" (a kind of it; herd question)
-- `reunionworry`: reunionworry: "Popular kids" folded into "Kids" (a kind of it; herd question)
-- `animalsmart`: animalsmart: "Bottlenose dolphin" folded into "Dolphin" (a kind of it; herd question)
-- `animalsmart`: animalsmart: "Capuchin monkey" folded into "Monkey" (a kind of it; herd question)
-- `animalsmart`: animalsmart: "African grey parrot" folded into "Parrot" (a kind of it; herd question)
-- `animalsmart`: animalsmart: "Killer whale" folded into "Whales" (a kind of it; herd question)
-- `animalsmart`: animalsmart: "Humpback whale" folded into "Whales" (a kind of it; herd question)
-- `animalsmart`: animalsmart: "Sperm whale" folded into "Whales" (a kind of it; herd question)
-- `animalsmart`: animalsmart: "Pilot whale" folded into "Whales" (a kind of it; herd question)
-- `animalsmart`: animalsmart: "Sea otters" folded into "Otters" (a kind of it; herd question)
-- `animalsmart`: animalsmart: "Koko the gorilla" folded into "Gorilla" (a kind of it; herd question)
-- `cuteanimal`: cuteanimal: "Sea otter" folded into "Otter" (a kind of it; herd question)
-- `cuteanimal`: cuteanimal: "Fennec fox" folded into "Fox" (a kind of it; herd question)
-- `cuteanimal`: cuteanimal: "Husky puppy" folded into "Puppy" (a kind of it; herd question)
-- `cuteanimal`: cuteanimal: "Polar bear cub" folded into "Bear cub" (a kind of it; herd question)
-- `cuteanimal`: cuteanimal: "Baby owl" folded into "Owl" (a kind of it; herd question)
-- `cuteanimal`: cuteanimal: "Arctic fox" folded into "Fox" (a kind of it; herd question)
-- `slowanimal`: slowanimal: "Box turtle" folded into "Turtle" (a kind of it; herd question)
-- `slowanimal`: slowanimal: "Three-toed sloth" folded into "Sloth" (a kind of it; herd question)
-- `slowanimal`: slowanimal: "Garden snail" folded into "Snail" (a kind of it; herd question)
-- `slowanimal`: slowanimal: "Dwarf seahorse" folded into "Seahorse" (a kind of it; herd question)
-- `slowanimal`: slowanimal: "Ocean sunfish" folded into "Sunfish" (a kind of it; herd question)
-- `nightanimal`: nightanimal: "Barn owl" folded into "Owl" (a kind of it; herd question)
-- `nightanimal`: nightanimal: "Fruit bat" folded into "Bat" (a kind of it; herd question)
-- `nightanimal`: nightanimal: "Honey badger" folded into "Badger" (a kind of it; herd question)
-- `nightanimal`: nightanimal: "Wolf spider" folded into "Spiders" (a kind of it; herd question)
-- `nightanimal`: nightanimal: "Vampire bat" folded into "Bat" (a kind of it; herd question)
-- `loudanimal`: loudanimal: "Blue whale" folded into "Whale" (a kind of it; herd question)
-- `loudanimal`: loudanimal: "Sperm whale" folded into "Whale" (a kind of it; herd question)
-- `loudanimal`: loudanimal: "Humpback whale" folded into "Whale" (a kind of it; herd question)
-- `loudanimal`: loudanimal: "Coqui frog" folded into "Frog" (a kind of it; herd question)
-- `loudanimal`: loudanimal: "Elephant seals" folded into "Seals" (a kind of it; herd question)
-- `sleepanimal`: sleepanimal: "Grizzly bear" folded into "Bear" (a kind of it; herd question)
-- `sleepanimal`: sleepanimal: "Black bear" folded into "Bear" (a kind of it; herd question)
-- `sleepanimal`: sleepanimal: "Brown bat" folded into "Bat" (a kind of it; herd question)
-- `sleepanimal`: sleepanimal: "House cat" folded into "Cat" (a kind of it; herd question)
-- `sleepanimal`: sleepanimal: "Ground squirrel" folded into "Squirrels" (a kind of it; herd question)
-- `wise`: wise: "Old owl" folded into "Owl" (a kind of it; herd question)
-- `wise`: wise: "Wise old owl" folded into "Owl" (a kind of it; herd question)
-- `wise`: wise: "Great horned owl" folded into "Owl" (a kind of it; herd question)
-- `wise`: wise: "Snowy owl" folded into "Owl" (a kind of it; herd question)
-- `wise`: wise: "Blue whale" folded into "Whale" (a kind of it; herd question)
-- `wise`: wise: "White stag" folded into "Stag" (a kind of it; herd question)
-- `wise`: wise: "Sacred cow" folded into "Cow" (a kind of it; herd question)
-- `wise`: wise: "Grandfather Turtle" folded into "Turtle" (a kind of it; herd question)
-- `newbaby`: newbaby: "Baby weight" folded into "Weight" (a kind of it; herd question)
-- `newbaby`: newbaby: "Postpartum hair loss" folded into "Hair loss" (a kind of it; herd question)
-- `newbaby`: newbaby: "Peace and quiet" folded into "Quiet" (a kind of it; herd question)
-- `newbaby`: newbaby: "Baby socks" folded into "Socks" (a kind of it; herd question)
-- `putice`: putice: "Sprained wrist" folded into "Wrist" (a kind of it; herd question)
-- `putice`: putice: "Head bump" folded into "Bump" (a kind of it; herd question)
-- `putice`: putice: "Lower back" folded into "Back" (a kind of it; herd question)
-- `putice`: putice: "Fat lip" folded into "Lip" (a kind of it; herd question)
-- `putice`: putice: "Busted lip" folded into "Lip" (a kind of it; herd question)
-- `putice`: putice: "Broken nose" folded into "Nose" (a kind of it; herd question)
-- `putice`: putice: "Bloody nose" folded into "Nose" (a kind of it; herd question)
-- `putice`: putice: "Forehead with fever" folded into "Fever" (a kind of it; herd question)
-- `playgroundget`: playgroundget: "New friends" folded into "Friends" (a kind of it; herd question)
-- `playgroundget`: playgroundget: "Head lice" folded into "Lice" (a kind of it; herd question)
-- `playgroundget`: playgroundget: "Hot slide burn" folded into "Slide burn" (a kind of it; herd question)
-- `sizzle`: sizzle: "Sizzling bacon" folded into "Bacon" (a kind of it; herd question)
-- `sizzle`: sizzle: "Sizzling fajitas" folded into "Fajitas" (a kind of it; herd question)
-- `sizzle`: sizzle: "Chicken fajitas" folded into "Fajitas" (a kind of it; herd question)
-- `sizzle`: sizzle: "Fried eggs" folded into "Eggs" (a kind of it; herd question)
-- `sizzle`: sizzle: "Fried chicken" folded into "Chicken" (a kind of it; herd question)
-- `coldfood`: coldfood: "Frozen yogurt" folded into "Yogurt" (a kind of it; herd question)
-- `coldfood`: coldfood: "Caesar salad" folded into "Salad" (a kind of it; herd question)
-- `coldfood`: coldfood: "Cobb salad" folded into "Salad" (a kind of it; herd question)
-- `coldfood`: coldfood: "Chef salad" folded into "Salad" (a kind of it; herd question)
-- `coldfood`: coldfood: "Greek salad" folded into "Salad" (a kind of it; herd question)
-- `coldfood`: coldfood: "Fruit salad" folded into "Salad" (a kind of it; herd question)
-- `coldfood`: coldfood: "Macaroni salad" folded into "Salad" (a kind of it; herd question)
-- `coldfood`: coldfood: "Egg salad" folded into "Salad" (a kind of it; herd question)
-- `coldfood`: coldfood: "Tuna salad" folded into "Salad" (a kind of it; herd question)
-- `coldfood`: coldfood: "Chicken salad" folded into "Salad" (a kind of it; herd question)
-- `coldfood`: coldfood: "Crab salad" folded into "Salad" (a kind of it; herd question)
-- `handfood`: handfood: "Tortilla chips" folded into "Chips" (a kind of it; herd question)
-- `handfood`: handfood: "Lettuce wraps" folded into "Wraps" (a kind of it; herd question)
-- `handfood`: handfood: "Finger sandwiches" folded into "Sandwich" (a kind of it; herd question)
-- `chopsticks`: chopsticks: "White rice" folded into "Rice" (a kind of it; herd question)
-- `chopsticks`: chopsticks: "Rice noodles" folded into "Noodles" (a kind of it; herd question)
-- `chopsticks`: chopsticks: "Glass noodles" folded into "Noodles" (a kind of it; herd question)
-- `chopsticks`: chopsticks: "Soup dumplings" folded into "Dumplings" (a kind of it; herd question)
-- `chopsticks`: chopsticks: "Mapo tofu" folded into "Tofu" (a kind of it; herd question)
-- `breakfastside`: breakfastside: "Turkey bacon" folded into "Bacon" (a kind of it; herd question)
-- `breakfastside`: breakfastside: "Sourdough toast" folded into "Toast" (a kind of it; herd question)
-- `breakfastside`: breakfastside: "Rye toast" folded into "Toast" (a kind of it; herd question)
-- `breakfastside`: breakfastside: "Wheat toast" folded into "Toast" (a kind of it; herd question)
-- `breakfastside`: breakfastside: "Breakfast potatoes" folded into "Potatoes" (a kind of it; herd question)
-- `breakfastside`: breakfastside: "Canadian bacon" folded into "Bacon" (a kind of it; herd question)
-- `breakfastside`: breakfastside: "Cheese grits" folded into "Grits" (a kind of it; herd question)
-- `breakfastside`: breakfastside: "Fresh fruit" folded into "Fruit" (a kind of it; herd question)
-- `breakfastside`: breakfastside: "Grilled tomato" folded into "Tomato" (a kind of it; herd question)
-- `breakfastside`: breakfastside: "Baked beans" folded into "Beans" (a kind of it; herd question)
-- `breakfastside`: breakfastside: "Black beans" folded into "Beans" (a kind of it; herd question)
-- `breakfastside`: breakfastside: "Refried beans" folded into "Beans" (a kind of it; herd question)
-- `breakfastside`: breakfastside: "Fried rice" folded into "Rice" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Table salt" folded into "Salt" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Sea salt" folded into "Salt" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Black pepper" folded into "Pepper" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Shredded cheese" folded into "Cheese" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Brown sugar" folded into "Sugar" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Cinnamon sugar" folded into "Sugar" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Crushed nuts" folded into "Nuts" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Rainbow sprinkles" folded into "Sprinkles" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Sanding sugar" folded into "Sugar" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Edible glitter" folded into "Glitter" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Sesame seeds" folded into "Seeds" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Poppy seeds" folded into "Seeds" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Chia seeds" folded into "Seeds" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Sunflower seeds" folded into "Seeds" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Bird seed" folded into "Seeds" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Grass seed" folded into "Seeds" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Holy water" folded into "Water" (a kind of it; herd question)
-- `sprinkles`: sprinkles: "Rock salt" folded into "Salt" (a kind of it; herd question)
-- `whip`: whip: "Whipped cream" folded into "Cream" (a kind of it; herd question)
-- `whip`: whip: "Heavy cream" folded into "Cream" (a kind of it; herd question)
-- `whip`: whip: "Mashed potatoes" folded into "Potatoes" (a kind of it; herd question)
-- `whip`: whip: "Cake batter" folded into "Batter" (a kind of it; herd question)
-- `whip`: whip: "Whipped coffee" folded into "Coffee" (a kind of it; herd question)
-- `whip`: whip: "Dalgona coffee" folded into "Coffee" (a kind of it; herd question)
-- `whip`: whip: "Chocolate mousse" folded into "Mousse" (a kind of it; herd question)
-- `whip`: whip: "Sweet potatoes" folded into "Potatoes" (a kind of it; herd question)
-- `whip`: whip: "Sour cream" folded into "Cream" (a kind of it; herd question)
-- `whip`: whip: "Pancake batter" folded into "Batter" (a kind of it; herd question)
-- `whip`: whip: "Waffle batter" folded into "Batter" (a kind of it; herd question)
-- `whip`: whip: "Whipped butter" folded into "Butter" (a kind of it; herd question)
-- `whip`: whip: "Seven-minute frosting" folded into "Frosting" (a kind of it; herd question)
-- `whip`: whip: "Whipped sweet potato" folded into "Potatoes" (a kind of it; herd question)
-- `whip`: whip: "Whipped shea butter" folded into "Butter" (a kind of it; herd question)
-- `whip`: whip: "Body butter" folded into "Butter" (a kind of it; herd question)
-- `whip`: whip: "Shaving cream" folded into "Cream" (a kind of it; herd question)
-- `dip`: dip: "Mango salsa" folded into "Salsa" (a kind of it; herd question)
-- `dip`: dip: "Black bean dip" folded into "Bean dip" (a kind of it; herd question)
-- `dip`: dip: "Refried bean dip" folded into "Bean dip" (a kind of it; herd question)
-- `dip`: dip: "Chili con queso" folded into "Queso" (a kind of it; herd question)
-- `dip`: dip: "Honey mustard" folded into "Mustard" (a kind of it; herd question)
-- `dip`: dip: "Sriracha mayo" folded into "Mayo" (a kind of it; herd question)
-- `dip`: dip: "Greek yogurt" folded into "Yogurt" (a kind of it; herd question)
-- `dessertafter`: dessertafter: "New York cheesecake" folded into "Cheesecake" (a kind of it; herd question)
-- `dessertafter`: dessertafter: "Chocolate lava cake" folded into "Lava cake" (a kind of it; herd question)
-- `dessertafter`: dessertafter: "Molten chocolate cake" folded into "Chocolate cake" (a kind of it; herd question)
-- `dessertafter`: dessertafter: "Peach cobbler" folded into "Cobbler" (a kind of it; herd question)
-- `dessertafter`: dessertafter: "Mochi ice cream" folded into "Ice cream" (a kind of it; herd question)
-- `dessertafter`: dessertafter: "Fried ice cream" folded into "Ice cream" (a kind of it; herd question)
-- `dessertafter`: dessertafter: "Chocolate fondue" folded into "Fondue" (a kind of it; herd question)
-- `dessertafter`: dessertafter: "Chocolate souffle" folded into "Souffle" (a kind of it; herd question)
-- `fruitbasket`: fruitbasket: "Seeded watermelon" folded into "Watermelon" (a kind of it; herd question)
-- `fruitbasket`: fruitbasket: "Blood orange" folded into "Orange" (a kind of it; herd question)
-- `smellfood`: smellfood: "Raw onion" folded into "Onions" (a kind of it; herd question)
-- `smellfood`: smellfood: "Tuna fish" folded into "Fish" (a kind of it; herd question)
-- `smellfood`: smellfood: "Stinky cheese" folded into "Cheese" (a kind of it; herd question)
-- `smellfood`: smellfood: "Boiled eggs" folded into "Eggs" (a kind of it; herd question)
-- `smellfood`: smellfood: "Deviled eggs" folded into "Eggs" (a kind of it; herd question)
-- `smellfood`: smellfood: "Fermented fish" folded into "Fish" (a kind of it; herd question)
-- `smellfood`: smellfood: "Burnt popcorn" folded into "Popcorn" (a kind of it; herd question)
-- `smellfood`: smellfood: "Microwave popcorn" folded into "Popcorn" (a kind of it; herd question)
-- `smellfood`: smellfood: "Apple cider vinegar" folded into "Vinegar" (a kind of it; herd question)
-- `messyfood`: messyfood: "Barbecue ribs" folded into "Ribs" (a kind of it; herd question)
-- `messyfood`: messyfood: "Baby back ribs" folded into "Ribs" (a kind of it; herd question)
-- `messyfood`: messyfood: "Hard tacos" folded into "Tacos" (a kind of it; herd question)
-- `messyfood`: messyfood: "Juicy burger" folded into "Burger" (a kind of it; herd question)
-- `messyfood`: messyfood: "Melting ice cream" folded into "Ice cream" (a kind of it; herd question)
-- `messyfood`: messyfood: "French onion soup" folded into "Soup" (a kind of it; herd question)
-- `messyfood`: messyfood: "Funnel cake" folded into "Cake" (a kind of it; herd question)
-- `orderlast`: orderlast: "Double cheeseburger" folded into "Cheeseburger" (a kind of it; herd question)
-- `orderlast`: orderlast: "Bacon cheeseburger" folded into "Cheeseburger" (a kind of it; herd question)
-- `orderlast`: orderlast: "French fries" folded into "Fries" (a kind of it; herd question)
-- `orderlast`: orderlast: "Large fries" folded into "Fries" (a kind of it; herd question)
-- `orderlast`: orderlast: "Spicy chicken sandwich" folded into "Chicken sandwich" (a kind of it; herd question)
-- `orderlast`: orderlast: "Breakfast burrito" folded into "Burrito" (a kind of it; herd question)
-- `orderlast`: orderlast: "Iced coffee" folded into "Coffee" (a kind of it; herd question)
-- `kitchenmess`: kitchenmess: "Burnt toast" folded into "Toast" (a kind of it; herd question)
-- `kitchenmess`: kitchenmess: "Microwave popcorn" folded into "Popcorn" (a kind of it; herd question)
-- `kitchenmess`: kitchenmess: "Crispy bacon" folded into "Bacon" (a kind of it; herd question)
-- `kitchenmess`: kitchenmess: "Scrambled eggs" folded into "Eggs" (a kind of it; herd question)
-- `kitchenmess`: kitchenmess: "Fried eggs" folded into "Eggs" (a kind of it; herd question)
-- `kitchenmess`: kitchenmess: "Frozen pizza" folded into "Pizza" (a kind of it; herd question)
-- `kitchenmess`: kitchenmess: "Pine nuts" folded into "Nuts" (a kind of it; herd question)
-- `kitchenmess`: kitchenmess: "Tomato sauce" folded into "Sauce" (a kind of it; herd question)
-- `kitchenmess`: kitchenmess: "Cheese sauce" folded into "Sauce" (a kind of it; herd question)
-- `kitchenmess`: kitchenmess: "Garlic bread" folded into "Bread" (a kind of it; herd question)
-- `kitchenmess`: kitchenmess: "Their hand" folded into "Hand" (a kind of it; herd question)
-- `knockon`: knockon: "Front door" folded into "Door" (a kind of it; herd question)
-- `knockon`: knockon: "Wooden table" folded into "Table" (a kind of it; herd question)
-- `knockon`: knockon: "Knock on wood" folded into "Wood" (a kind of it; herd question)
-- `knockon`: knockon: "Someone's head" folded into "Head" (a kind of it; herd question)
-- `knockon`: knockon: "Bathroom door" folded into "Door" (a kind of it; herd question)
-- `knockon`: knockon: "Stall door" folded into "Door" (a kind of it; herd question)
-- `knockon`: knockon: "Bedroom door" folded into "Door" (a kind of it; herd question)
-- `knockon`: knockon: "Office door" folded into "Door" (a kind of it; herd question)
-- `knockon`: knockon: "Hotel room door" folded into "Door" (a kind of it; herd question)
-- `knockon`: knockon: "Neighbor's door" folded into "Door" (a kind of it; herd question)
-- `knockon`: knockon: "Wine glass" folded into "Glass" (a kind of it; herd question)
-- `knockon`: knockon: "Aquarium glass" folded into "Glass" (a kind of it; herd question)
-- `knockon`: knockon: "Tree trunk" folded into "Trunk" (a kind of it; herd question)
-- `knockon`: knockon: "Heaven's door" folded into "Door" (a kind of it; herd question)
-- `slowmo`: slowmo: "Last day of school" folded into "School" (a kind of it; herd question)
-- `slowmo`: slowmo: "Countdown to Christmas" folded into "Christmas" (a kind of it; herd question)
-- `slowmo`: slowmo: "Road work" folded into "Work" (a kind of it; herd question)
-- `slowmo`: slowmo: "Medical school" folded into "School" (a kind of it; herd question)
-- `slowmo`: slowmo: "Wife getting ready" folded into "Getting ready" (a kind of it; herd question)
-- `sweat`: sweat: "Summer heat" folded into "Heat" (a kind of it; herd question)
-- `sweat`: sweat: "Hot yoga" folded into "Yoga" (a kind of it; herd question)
-- `tickle`: tickle: "Soles of feet" folded into "Feet" (a kind of it; herd question)
-- `tickle`: tickle: "Bottom of feet" folded into "Feet" (a kind of it; herd question)
-- `tickle`: tickle: "Back of the neck" folded into "Neck" (a kind of it; herd question)
-- `tickle`: tickle: "Back of the knee" folded into "Knees" (a kind of it; herd question)
-- `tickle`: tickle: "Between toes" folded into "Toes" (a kind of it; herd question)
-- `tickle`: tickle: "Inside the ear" folded into "Ears" (a kind of it; herd question)
-- `tickle`: tickle: "Lower back" folded into "Back" (a kind of it; herd question)
-- `tickle`: tickle: "Under the chin" folded into "Chin" (a kind of it; herd question)
-- `tickle`: tickle: "Inner thigh" folded into "Thighs" (a kind of it; herd question)
-- `tickle`: tickle: "Inner elbow" folded into "Elbows" (a kind of it; herd question)
-- `tickle`: tickle: "Upper lip" folded into "Lips" (a kind of it; herd question)
-- `tickle`: tickle: "Between fingers" folded into "Fingers" (a kind of it; herd question)
-- `tickle`: tickle: "Back of the arm" folded into "Arms" (a kind of it; herd question)
-- `sunburn`: sunburn: "Face and nose" folded into "Nose" (a kind of it; herd question)
-- `sunburn`: sunburn: "Upper back" folded into "Back" (a kind of it; herd question)
-- `sunburn`: sunburn: "Back of the neck" folded into "Neck" (a kind of it; herd question)
-- `sunburn`: sunburn: "Back of legs" folded into "Legs" (a kind of it; herd question)
-- `sunburn`: sunburn: "Top of ears" folded into "Ears" (a kind of it; herd question)
-- `sunburn`: sunburn: "Top of feet" folded into "Feet" (a kind of it; herd question)
-- `sunburn`: sunburn: "Back of hands" folded into "Hands" (a kind of it; herd question)
-- `sunburn`: sunburn: "Lower back" folded into "Back" (a kind of it; herd question)
-- `itch`: itch: "Wool sweater" folded into "Sweaters" (a kind of it; herd question)
-- `itch`: itch: "Scratchy wool" folded into "Wool" (a kind of it; herd question)
-- `itch`: itch: "Itchy sweaters" folded into "Sweaters" (a kind of it; herd question)
-- `itch`: itch: "Head lice" folded into "Lice" (a kind of it; herd question)
-- `itch`: itch: "Clothing tags" folded into "Tags" (a kind of it; herd question)
-- `shakeup`: shakeup: "Shake hands" folded into "Hands" (a kind of it; herd question)
-- `shakeup`: shakeup: "Ketchup bottle" folded into "Bottle" (a kind of it; herd question)
-- `shakeup`: shakeup: "Bottle of ketchup" folded into "Ketchup" (a kind of it; herd question)
-- `shakeup`: shakeup: "Water bottle" folded into "Bottle" (a kind of it; herd question)
-- `shakeup`: shakeup: "Baby rattle" folded into "Rattle" (a kind of it; herd question)
-- `shakeup`: shakeup: "Medicine bottle" folded into "Bottle" (a kind of it; herd question)
-- `shakeup`: shakeup: "Pill bottle" folded into "Bottle" (a kind of it; herd question)
-- `shakeup`: shakeup: "Christmas present" folded into "Present" (a kind of it; herd question)
-- `shakeup`: shakeup: "Apple tree" folded into "Tree" (a kind of it; herd question)
-- `beep`: beep: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `beep`: beep: "Kitchen timer" folded into "Timer" (a kind of it; herd question)
-- `beep`: beep: "Barcode scanner" folded into "Scanner" (a kind of it; herd question)
-- `forgetbirthday`: forgetbirthday: "Car keys" folded into "Keys" (a kind of it; herd question)
-- `forgetbirthday`: forgetbirthday: "Someone's name" folded into "Names" (a kind of it; herd question)
-- `forgetbirthday`: forgetbirthday: "People's names" folded into "Names" (a kind of it; herd question)
-- `forgetbirthday`: forgetbirthday: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `forgetbirthday`: forgetbirthday: "Doctor's appointment" folded into "Appointments" (a kind of it; herd question)
-- `forgetbirthday`: forgetbirthday: "Reading glasses" folded into "Glasses" (a kind of it; herd question)
-- `forgetbirthday`: forgetbirthday: "Paying bills" folded into "Bills" (a kind of it; herd question)
-- `forgetbirthday`: forgetbirthday: "Dentist appointment" folded into "Appointments" (a kind of it; herd question)
-- `forgetbirthday`: forgetbirthday: "Homework due date" folded into "Dates" (a kind of it; herd question)
-- `interviewprep`: interviewprep: "Take a shower" folded into "Shower" (a kind of it; herd question)
-- `worstchore`: worstchore: "Washing dishes" folded into "Dishes" (a kind of it; herd question)
-- `worstchore`: worstchore: "Doing dishes" folded into "Dishes" (a kind of it; herd question)
-- `worstchore`: worstchore: "Doing laundry" folded into "Laundry" (a kind of it; herd question)
-- `worstchore`: worstchore: "Putting away laundry" folded into "Laundry" (a kind of it; herd question)
-- `worstchore`: worstchore: "Scrubbing grout" folded into "Grout" (a kind of it; herd question)
-- `worstchore`: worstchore: "Sorting laundry" folded into "Laundry" (a kind of it; herd question)
-- `favchore`: favchore: "Wash dishes" folded into "Dishes" (a kind of it; herd question)
-- `favchore`: favchore: "Dry dishes" folded into "Dishes" (a kind of it; herd question)
-- `favchore`: favchore: "Put away laundry" folded into "Laundry" (a kind of it; herd question)
-- `sewingkit`: sewingkit: "Spool of thread" folded into "Thread" (a kind of it; herd question)
-- `sewingkit`: sewingkit: "Small scissors" folded into "Scissors" (a kind of it; herd question)
-- `sewingkit`: sewingkit: "Straight pins" folded into "Pins" (a kind of it; herd question)
-- `sewingkit`: sewingkit: "Pins and needles" folded into "Needle" (a kind of it; herd question)
-- `sewingkit`: sewingkit: "Tomato pincushion" folded into "Pincushion" (a kind of it; herd question)
-- `sewingkit`: sewingkit: "Iron-on patches" folded into "Patches" (a kind of it; herd question)
-- `sewingkit`: sewingkit: "Tailor's chalk" folded into "Chalk" (a kind of it; herd question)
-- `sewingkit`: sewingkit: "Darning needle" folded into "Needle" (a kind of it; herd question)
-- `sewingkit`: sewingkit: "Sewing pattern" folded into "Pattern" (a kind of it; herd question)
-- `sewingkit`: sewingkit: "Cookie tin" folded into "Tin" (a kind of it; herd question)
-- `sewingkit`: sewingkit: "Grandma's cookie tin" folded into "Tin" (a kind of it; herd question)
-- `beforesleep`: beforesleep: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `beforesleep`: beforesleep: "Front door" folded into "Doors" (a kind of it; herd question)
-- `beforesleep`: beforesleep: "Back door" folded into "Doors" (a kind of it; herd question)
-- `beforesleep`: beforesleep: "Garage door" folded into "Doors" (a kind of it; herd question)
-- `beforesleep`: beforesleep: "Brushed teeth" folded into "Teeth" (a kind of it; herd question)
-- `beforesleep`: beforesleep: "Curling iron" folded into "Iron" (a kind of it; herd question)
-- `pregame`: pregame: "Pump-up music" folded into "Music" (a kind of it; herd question)
-- `pregame`: pregame: "Batting practice" folded into "Practice" (a kind of it; herd question)
-- `pregame`: pregame: "Team chant" folded into "Chant" (a kind of it; herd question)
-- `concert`: concert: "Chant encore" folded into "Encore" (a kind of it; herd question)
-- `bdaycake`: bdaycake: "Happy birthday + name" folded into "Name" (a kind of it; herd question)
-- `bdaycake`: bdaycake: "Their name" folded into "Name" (a kind of it; herd question)
-- `bdaycake`: bdaycake: "The person's name" folded into "Name" (a kind of it; herd question)
-- `bdaycake`: bdaycake: "I love you" folded into "Love you" (a kind of it; herd question)
-- `bdaycake`: bdaycake: "We love you" folded into "Love you" (a kind of it; herd question)
-- `bdaycake`: bdaycake: "World's best dad" folded into "Best Dad" (a kind of it; herd question)
-- `sleepwear`: sleepwear: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `sleepwear`: sleepwear: "Electric fan" folded into "Fan" (a kind of it; herd question)
-- `sleepwear`: sleepwear: "Box fan" folded into "Fan" (a kind of it; herd question)
-- `sleepwear`: sleepwear: "Electric blanket" folded into "Blanket" (a kind of it; herd question)
-- `sleepwear`: sleepwear: "Weighted blanket" folded into "Blanket" (a kind of it; herd question)
-- `sleepwear`: sleepwear: "Hot water bottle" folded into "Water bottle" (a kind of it; herd question)
-- `hatewait`: hatewait: "Amazon package" folded into "Package" (a kind of it; herd question)
-- `hatewait`: hatewait: "Delayed flights" folded into "Flights" (a kind of it; herd question)
-- `lotto`: lotto: "Pull the wishbone" folded into "Wishbone" (a kind of it; herd question)
-- `lotto`: lotto: "Buy a lottery ticket" folded into "Lottery ticket" (a kind of it; herd question)
-- `superstition`: superstition: "Saluting magpies" folded into "Magpies" (a kind of it; herd question)
-- `whereparty`: whereparty: "Green bean casserole" folded into "Casserole" (a kind of it; herd question)
-- `whereparty`: whereparty: "Tater tot casserole" folded into "Casserole" (a kind of it; herd question)
-- `whereparty`: whereparty: "Tuna casserole" folded into "Casserole" (a kind of it; herd question)
-- `whereparty`: whereparty: "Green salad" folded into "Salad" (a kind of it; herd question)
-- `whereparty`: whereparty: "Jello salad" folded into "Salad" (a kind of it; herd question)
-- `whereparty`: whereparty: "Seven layer dip" folded into "Dips" (a kind of it; herd question)
-- `whereparty`: whereparty: "Spinach dip" folded into "Dips" (a kind of it; herd question)
-- `whereparty`: whereparty: "Macaroni salad" folded into "Salad" (a kind of it; herd question)
-- `whereparty`: whereparty: "Swedish meatballs" folded into "Meatballs" (a kind of it; herd question)
-- `summercamp`: summercamp: "Night hikes" folded into "Hike" (a kind of it; herd question)
-- `shoplift`: shoplift: "Porch packages" folded into "Packages" (a kind of it; herd question)
-- `shoplift`: shoplift: "Amazon packages" folded into "Packages" (a kind of it; herd question)
-- `shoplift`: shoplift: "Office lunch" folded into "Lunch" (a kind of it; herd question)
-- `shoplift`: shoplift: "Street signs" folded into "Signs" (a kind of it; herd question)
-- `shoplift`: shoplift: "Yard signs" folded into "Signs" (a kind of it; herd question)
-- `cartroubles`: cartroubles: "Bad brakes" folded into "Brakes" (a kind of it; herd question)
-- `cartroubles`: cartroubles: "Squeaky brakes" folded into "Brakes" (a kind of it; herd question)
-- `cartroubles`: cartroubles: "Ran out of gas" folded into "Out of gas" (a kind of it; herd question)
-- `cartroubles`: cartroubles: "Bad alternator" folded into "Alternator" (a kind of it; herd question)
-- `cartroubles`: cartroubles: "Bad starter" folded into "Starter" (a kind of it; herd question)
-- `cartroubles`: cartroubles: "Broken radiator" folded into "Radiator" (a kind of it; herd question)
-- `cartroubles`: cartroubles: "Power steering" folded into "Steering" (a kind of it; herd question)
-- `phonebreak`: phonebreak: "Dropped in water" folded into "Water" (a kind of it; herd question)
-- `phonebreak`: phonebreak: "Dropped in the pool" folded into "Pool" (a kind of it; herd question)
-- `phonebreak`: phonebreak: "Car ran over it" folded into "Ran over it" (a kind of it; herd question)
-- `phonebreak`: phonebreak: "Baby threw it" folded into "Threw it" (a kind of it; herd question)
-- `rewards`: rewards: "New toy" folded into "Toys" (a kind of it; herd question)
-- `rewards`: rewards: "Extra screen time" folded into "Screen time" (a kind of it; herd question)
-- `rewards`: rewards: "Honor roll bumper sticker" folded into "Stickers" (a kind of it; herd question)
-- `rewards`: rewards: "New phone" folded into "Phone" (a kind of it; herd question)
-- `rewards`: rewards: "Shopping trip" folded into "Trip" (a kind of it; herd question)
-- `rewards`: rewards: "College money" folded into "Money" (a kind of it; herd question)
-- `reasons`: reasons: "Food fight" folded into "Fight" (a kind of it; herd question)
-- `nervousspeech`: nervousspeech: "Opening joke" folded into "Joke" (a kind of it; herd question)
-- `nervousspeech`: nervousspeech: "Saying um" folded into "Um" (a kind of it; herd question)
-- `nervousspeech`: nervousspeech: "Long pauses" folded into "Pause" (a kind of it; herd question)
-- `mostpopularpet`: mostpopularpet: "Betta fish" folded into "Fish" (a kind of it; herd question)
-- `mostpopularpet`: mostpopularpet: "Corn snake" folded into "Snake" (a kind of it; herd question)
-- `mostpopularpet`: mostpopularpet: "Small dog" folded into "Dog" (a kind of it; herd question)
-- `mostpopularpet`: mostpopularpet: "Lazy dog" folded into "Dog" (a kind of it; herd question)
-- `mostpopularpet`: mostpopularpet: "Pet rock" folded into "Rock" (a kind of it; herd question)
-- `bigpet`: bigpet: "Pot-bellied pig" folded into "Pig" (a kind of it; herd question)
-- `bigpet`: bigpet: "Mini pig" folded into "Pig" (a kind of it; herd question)
-- `bigpet`: bigpet: "Monitor lizard" folded into "Lizard" (a kind of it; herd question)
-- `bigpet`: bigpet: "Pygmy goat" folded into "Goat" (a kind of it; herd question)
-- `bigpet`: bigpet: "Fennec fox" folded into "Fox" (a kind of it; herd question)
-- `bigpet`: bigpet: "Mini horse" folded into "Horse" (a kind of it; herd question)
-- `bigpet`: bigpet: "Poison dart frog" folded into "Frog" (a kind of it; herd question)
-- `uniformjob`: uniformjob: "ER doctor" folded into "Doctor" (a kind of it; herd question)
-- `uniformjob`: uniformjob: "Night stocker" folded into "Stocker" (a kind of it; herd question)
-- `jobhands`: jobhands: "Tattoo artists" folded into "Artist" (a kind of it; herd question)
-- `jobhands`: jobhands: "Pastry chefs" folded into "Chef" (a kind of it; herd question)
-- `jobhands`: jobhands: "Sushi chefs" folded into "Chef" (a kind of it; herd question)
-- `jobtravel`: jobtravel: "Touring musicians" folded into "Musician" (a kind of it; herd question)
-- `jobtravel`: jobtravel: "Professional athletes" folded into "Athlete" (a kind of it; herd question)
-- `jobtravel`: jobtravel: "Field engineers" folded into "Engineers" (a kind of it; herd question)
-- `jobtravel`: jobtravel: "Travel nurses" folded into "Nurses" (a kind of it; herd question)
-- `jobtravel`: jobtravel: "Wedding photographers" folded into "Photographer" (a kind of it; herd question)
-- `jobtravel`: jobtravel: "Long-haul truckers" folded into "Truckers" (a kind of it; herd question)
-- `joboutside`: joboutside: "Wildlife biologists" folded into "Biologists" (a kind of it; herd question)
-- `jobdanger`: jobdanger: "Wildland firefighters" folded into "Firefighter" (a kind of it; herd question)
-- `jobdanger`: jobdanger: "Coal miners" folded into "Miner" (a kind of it; herd question)
-- `jobdanger`: jobdanger: "Commercial fishermen" folded into "Fishermen" (a kind of it; herd question)
-- `jobdanger`: jobdanger: "Crab fishermen" folded into "Fishermen" (a kind of it; herd question)
-- `jobdanger`: jobdanger: "Bush pilots" folded into "Pilot" (a kind of it; herd question)
-- `jobdanger`: jobdanger: "Test pilots" folded into "Pilot" (a kind of it; herd question)
-- `jobstress`: jobstress: "ER doctors" folded into "Doctor" (a kind of it; herd question)
-- `jobstress`: jobstress: "ER nurses" folded into "Nurse" (a kind of it; herd question)
-- `jobstress`: jobstress: "Investment bankers" folded into "Bankers" (a kind of it; herd question)
-- `jobpaid`: jobpaid: "Heart surgeons" folded into "Surgeon" (a kind of it; herd question)
-- `jobpaid`: jobpaid: "Software engineers" folded into "Engineer" (a kind of it; herd question)
-- `jobpaid`: jobpaid: "Airline pilots" folded into "Pilot" (a kind of it; herd question)
-- `jobpaid`: jobpaid: "Orthopedic surgeons" folded into "Surgeon" (a kind of it; herd question)
-- `jobpaid`: jobpaid: "Tech executives" folded into "Executives" (a kind of it; herd question)
-- `jobpaid`: jobpaid: "Management consultants" folded into "Consultants" (a kind of it; herd question)
-- `jobpaid`: jobpaid: "Petroleum engineers" folded into "Engineer" (a kind of it; herd question)
-- `jobkids`: jobkids: "Preschool teacher" folded into "Teacher" (a kind of it; herd question)
-- `jobkids`: jobkids: "Kindergarten teacher" folded into "Teacher" (a kind of it; herd question)
-- `jobkids`: jobkids: "Elementary teacher" folded into "Teacher" (a kind of it; herd question)
-- `jobkids`: jobkids: "Youth coach" folded into "Coach" (a kind of it; herd question)
-- `jobkids`: jobkids: "School librarian" folded into "Librarians" (a kind of it; herd question)
-- `jobkids`: jobkids: "Special education teacher" folded into "Teacher" (a kind of it; herd question)
-- `jobkids`: jobkids: "School bus driver" folded into "Bus driver" (a kind of it; herd question)
-- `jobkids`: jobkids: "Sunday school teacher" folded into "Teacher" (a kind of it; herd question)
-- `jobkids`: jobkids: "Dance teacher" folded into "Teacher" (a kind of it; herd question)
-- `jobkids`: jobkids: "Gymnastics coach" folded into "Coach" (a kind of it; herd question)
-- `jobkids`: jobkids: "Music teacher" folded into "Teacher" (a kind of it; herd question)
-- `jobkids`: jobkids: "Art teacher" folded into "Teacher" (a kind of it; herd question)
-- `jobkids`: jobkids: "Piano teacher" folded into "Teacher" (a kind of it; herd question)
-- `jobkids`: jobkids: "Little League coach" folded into "Coach" (a kind of it; herd question)
-- `jobcar`: jobcar: "Long-haul trucker" folded into "Truckers" (a kind of it; herd question)
-- `jobcar`: jobcar: "School bus driver" folded into "Bus driver" (a kind of it; herd question)
-- `jobcar`: jobcar: "Garbage truck driver" folded into "Truck driver" (a kind of it; herd question)
-- `jobcar`: jobcar: "Ice cream truck driver" folded into "Truck driver" (a kind of it; herd question)
-- `jobfun`: jobfun: "Wildlife photographer" folded into "Photographer" (a kind of it; herd question)
-- `jobfun`: jobfun: "Radio DJ" folded into "DJ" (a kind of it; herd question)
-- `morningperson`: morningperson: "Gratitude journal" folded into "Journal" (a kind of it; herd question)
-- `morningperson`: morningperson: "Cold shower" folded into "Shower" (a kind of it; herd question)
-- `waste`: waste: "Wasting time" folded into "Time" (a kind of it; herd question)
-- `waste`: waste: "Leftover food" folded into "Food" (a kind of it; herd question)
-- `waste`: waste: "Tap water" folded into "Water" (a kind of it; herd question)
-- `waste`: waste: "Running water" folded into "Water" (a kind of it; herd question)
-- `waste`: waste: "Printer paper" folded into "Paper" (a kind of it; herd question)
-- `waste`: waste: "Toilet paper" folded into "Paper" (a kind of it; herd question)
-- `waste`: waste: "Second chances" folded into "Chances" (a kind of it; herd question)
-- `waste`: waste: "Vacation days" folded into "Days" (a kind of it; herd question)
-- `waste`: waste: "Sick days" folded into "Days" (a kind of it; herd question)
-- `collect`: collect: "Postage stamps" folded into "Stamps" (a kind of it; herd question)
-- `collect`: collect: "Trading cards" folded into "Cards" (a kind of it; herd question)
-- `collect`: collect: "Pokemon cards" folded into "Cards" (a kind of it; herd question)
-- `collect`: collect: "Magic cards" folded into "Cards" (a kind of it; herd question)
-- `collect`: collect: "Sports cards" folded into "Cards" (a kind of it; herd question)
-- `collect`: collect: "Football cards" folded into "Cards" (a kind of it; herd question)
-- `collect`: collect: "Basketball cards" folded into "Cards" (a kind of it; herd question)
-- `collect`: collect: "Barbie dolls" folded into "Dolls" (a kind of it; herd question)
-- `collect`: collect: "Vinyl records" folded into "Records" (a kind of it; herd question)
-- `garagekeep`: garagekeep: "Power tools" folded into "Tools" (a kind of it; herd question)
-- `garagekeep`: garagekeep: "Moving boxes" folded into "Boxes" (a kind of it; herd question)
-- `garagekeep`: garagekeep: "Storage boxes" folded into "Boxes" (a kind of it; herd question)
-- `garagekeep`: garagekeep: "Old boxes" folded into "Boxes" (a kind of it; herd question)
-- `garagekeep`: garagekeep: "Garden tools" folded into "Tools" (a kind of it; herd question)
-- `garagekeep`: garagekeep: "Chest freezer" folded into "Freezer" (a kind of it; herd question)
-- `garagekeep`: garagekeep: "Second fridge" folded into "Fridge" (a kind of it; herd question)
-- `garagekeep`: garagekeep: "Beer fridge" folded into "Fridge" (a kind of it; herd question)
-- `garagekeep`: garagekeep: "Old paint" folded into "Paint" (a kind of it; herd question)
-- `garagekeep`: garagekeep: "Home gym" folded into "Gym" (a kind of it; herd question)
-- `reception`: reception: "Champagne toast" folded into "Toasts" (a kind of it; herd question)
-- `reception`: reception: "Sparkler send-off" folded into "Send-off" (a kind of it; herd question)
-- `reception`: reception: "Uncle dancing" folded into "Dancing" (a kind of it; herd question)
-- `reception`: reception: "Kids dancing" folded into "Dancing" (a kind of it; herd question)
-- `noisy`: noisy: "Howling wind" folded into "Wind" (a kind of it; herd question)
-- `noisy`: noisy: "Ambulance sirens" folded into "Sirens" (a kind of it; herd question)
-- `noisy`: noisy: "Police sirens" folded into "Sirens" (a kind of it; herd question)
-- `noisy`: noisy: "Ceiling fan" folded into "Fan" (a kind of it; herd question)
-- `noisy`: noisy: "Car alarm" folded into "Alarm" (a kind of it; herd question)
-- `seriesstreaming`: seriesstreaming: "Junk food" folded into "Food" (a kind of it; herd question)
-- `seriesstreaming`: seriesstreaming: "Fast food" folded into "Food" (a kind of it; herd question)
-- `seriesstreaming`: seriesstreaming: "Movie series" folded into "Series" (a kind of it; herd question)
-- `seriesstreaming`: seriesstreaming: "Marvel movies" folded into "Movies" (a kind of it; herd question)
-- `seriesstreaming`: seriesstreaming: "Harry Potter movies" folded into "Movies" (a kind of it; herd question)
-- `seriesstreaming`: seriesstreaming: "Book series" folded into "Series" (a kind of it; herd question)
-- `seriesstreaming`: seriesstreaming: "Online shopping" folded into "Shopping" (a kind of it; herd question)
-- `seriesstreaming`: seriesstreaming: "Comic books" folded into "Books" (a kind of it; herd question)
-- `whispers`: whispers: "Test answers" folded into "Answers" (a kind of it; herd question)
-- `whispers`: whispers: "Be quiet" folded into "Quiet" (a kind of it; herd question)
-- `whispers`: whispers: "Stage directions" folded into "Directions" (a kind of it; herd question)
-- `whispers`: whispers: "Dirty jokes" folded into "Jokes" (a kind of it; herd question)
-- `whispers`: whispers: "Pickup lines" folded into "Lines" (a kind of it; herd question)
-- `nap`: nap: "Doctor's office" folded into "Office" (a kind of it; herd question)
-- `nap`: nap: "Friend's couch" folded into "Couch" (a kind of it; herd question)
-- `nap`: nap: "Sleeper car" folded into "Car" (a kind of it; herd question)
-- `nap`: nap: "Day bed" folded into "Bed" (a kind of it; herd question)
-- `lostitem`: lostitem: "Car keys" folded into "Keys" (a kind of it; herd question)
-- `lostitem`: lostitem: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `lostitem`: lostitem: "TV remote" folded into "Remote" (a kind of it; herd question)
-- `lostitem`: lostitem: "Reading glasses" folded into "Glasses" (a kind of it; herd question)
-- `lostitem`: lostitem: "Single sock" folded into "Socks" (a kind of it; herd question)
-- `lostitem`: lostitem: "Matching sock" folded into "Socks" (a kind of it; herd question)
-- `lostitem`: lostitem: "Phone charger" folded into "Charger" (a kind of it; herd question)
-- `anniversaryday`: anniversaryday: "Slow dance" folded into "Dance" (a kind of it; herd question)
-- `laundromat`: laundromat: "Scroll phone" folded into "Phone" (a kind of it; herd question)
-- `sickcall`: sickcall: "Common cold" folded into "Cold" (a kind of it; herd question)
-- `sickcall`: sickcall: "Stomach flu" folded into "Flu" (a kind of it; herd question)
-- `sickcall`: sickcall: "Bad mood" folded into "Mood" (a kind of it; herd question)
-- `sickcall`: sickcall: "Good mood" folded into "Mood" (a kind of it; herd question)
-- `birthdayget`: birthdayget: "Birthday cake" folded into "Cake" (a kind of it; herd question)
-- `birthdayget`: birthdayget: "Birthday cards" folded into "Cards" (a kind of it; herd question)
-- `birthdayget`: birthdayget: "Birthday money" folded into "Money" (a kind of it; herd question)
-- `birthdayget`: birthdayget: "Surprise party" folded into "Party" (a kind of it; herd question)
-- `birthdayget`: birthdayget: "A year older" folded into "Older" (a kind of it; herd question)
-- `birthdayget`: birthdayget: "Birthday wishes" folded into "Wishes" (a kind of it; herd question)
-- `birthdayget`: birthdayget: "Happy Birthday song" folded into "Songs" (a kind of it; herd question)
-- `birthdayget`: birthdayget: "Birthday kisses" folded into "Kisses" (a kind of it; herd question)
-- `relaxing`: relaxing: "Calm music" folded into "Music" (a kind of it; herd question)
-- `relaxing`: relaxing: "Nature walk" folded into "Walk" (a kind of it; herd question)
-- `relaxing`: relaxing: "Lie on the beach" folded into "Beach" (a kind of it; herd question)
-- `amusement`: amusement: "Plush toy" folded into "Toy" (a kind of it; herd question)
-- `amusement`: amusement: "Big stuffed animal" folded into "Stuffed animal" (a kind of it; herd question)
-- `amusement`: amusement: "Cowboy hat" folded into "Hat" (a kind of it; herd question)
-- `amusement`: amusement: "Inflatable toy" folded into "Toy" (a kind of it; herd question)
-- `amusement`: amusement: "Banana plush" folded into "Plush" (a kind of it; herd question)
-- `amusement`: amusement: "Minion plush" folded into "Plush" (a kind of it; herd question)
-- `amusement`: amusement: "Pikachu plush" folded into "Plush" (a kind of it; herd question)
-- `amusement`: amusement: "Unicorn plush" folded into "Plush" (a kind of it; herd question)
-- `amusement`: amusement: "Snake toy" folded into "Toy" (a kind of it; herd question)
-- `amusement`: amusement: "Fuzzy dice" folded into "Dice" (a kind of it; herd question)
-- `amusement`: amusement: "Prize tickets" folded into "Tickets" (a kind of it; herd question)
-- `ballgame`: ballgame: "Roasted peanuts" folded into "Peanuts" (a kind of it; herd question)
-- `ballgame`: ballgame: "Soft pretzel" folded into "Pretzel" (a kind of it; herd question)
-- `ballgame`: ballgame: "French fries" folded into "Fries" (a kind of it; herd question)
-- `ballgame`: ballgame: "Cheese fries" folded into "Fries" (a kind of it; herd question)
-- `ballgame`: ballgame: "Crab fries" folded into "Fries" (a kind of it; herd question)
-- `ballgame`: ballgame: "Fish tacos" folded into "Tacos" (a kind of it; herd question)
-- `ballgame`: ballgame: "Peanuts and Cracker Jack" folded into "Cracker Jack" (a kind of it; herd question)
-- `ballgame`: ballgame: "Frozen lemonade" folded into "Lemonade" (a kind of it; herd question)
-- `ballgame`: ballgame: "Fried pickle" folded into "Pickle" (a kind of it; herd question)
-- `kitchentrash`: kitchentrash: "Expired food" folded into "Food" (a kind of it; herd question)
-- `kitchentrash`: kitchentrash: "Product boxes" folded into "Boxes" (a kind of it; herd question)
-- `kitchentrash`: kitchentrash: "Gift bags" folded into "Bags" (a kind of it; herd question)
-- `kitchentrash`: kitchentrash: "Lottery tickets" folded into "Tickets" (a kind of it; herd question)
-- `kitchentrash`: kitchentrash: "Winning ticket" folded into "Tickets" (a kind of it; herd question)
-- `kitchentrash`: kitchentrash: "Birthday cards" folded into "Cards" (a kind of it; herd question)
-- `kitchentrash`: kitchentrash: "Baseball cards" folded into "Cards" (a kind of it; herd question)
-- `teacherhate`: teacherhate: "Cell phones" folded into "Phones" (a kind of it; herd question)
-- `teacherhate`: teacherhate: "Chewing gum" folded into "Gum" (a kind of it; herd question)
-- `teacherhate`: teacherhate: "Faculty meetings" folded into "Meetings" (a kind of it; herd question)
-- `teacherhate`: teacherhate: "Staff meetings" folded into "Meetings" (a kind of it; herd question)
-- `teacherhate`: teacherhate: "Helicopter parents" folded into "Parents" (a kind of it; herd question)
-- `teacherhate`: teacherhate: "Angry parents" folded into "Parents" (a kind of it; herd question)
-- `kidshate`: kidshate: "Green peas" folded into "Peas" (a kind of it; herd question)
-- `kidshate`: kidshate: "Liver and onions" folded into "Onions" (a kind of it; herd question)
-- `kidshate`: kidshate: "Tuna casserole" folded into "Casserole" (a kind of it; herd question)
-- `grownuplove`: grownuplove: "Peace and quiet" folded into "Quiet" (a kind of it; herd question)
-- `grownuplove`: grownuplove: "Early bedtime" folded into "Bedtime" (a kind of it; herd question)
-- `grownuplove`: grownuplove: "Watching golf" folded into "Golf" (a kind of it; herd question)
-- `teethstuck`: teethstuck: "Poppy seeds" folded into "Seeds" (a kind of it; herd question)
-- `teethstuck`: teethstuck: "Chia seeds" folded into "Seeds" (a kind of it; herd question)
-- `teethstuck`: teethstuck: "Raspberry seeds" folded into "Seeds" (a kind of it; herd question)
-- `teethstuck`: teethstuck: "Black pepper" folded into "Pepper" (a kind of it; herd question)
-- `teethstuck`: teethstuck: "Sunflower seed" folded into "Seeds" (a kind of it; herd question)
-- `teethstuck`: teethstuck: "Food in braces" folded into "Braces" (a kind of it; herd question)
-- `hairsalon`: hairsalon: "Wash and blow dry" folded into "Blow dry" (a kind of it; herd question)
-- `hairsalon`: hairsalon: "Keratin treatment" folded into "Treatment" (a kind of it; herd question)
-- `hairsalon`: hairsalon: "Beard trim" folded into "Trim" (a kind of it; herd question)
-- `hairsalon`: hairsalon: "Lash extensions" folded into "Extensions" (a kind of it; herd question)
-- `clown`: clown: "Rainbow wig" folded into "Wig" (a kind of it; herd question)
-- `clown`: clown: "Curly wig" folded into "Wig" (a kind of it; herd question)
-- `clown`: clown: "Bike horn" folded into "Horn" (a kind of it; herd question)
-- `clown`: clown: "Honking horn" folded into "Horn" (a kind of it; herd question)
-- `clown`: clown: "Big bow tie" folded into "Bow tie" (a kind of it; herd question)
-- `clown`: clown: "Cream pie" folded into "Pie" (a kind of it; herd question)
-- `clown`: clown: "Tiny hat" folded into "Hat" (a kind of it; herd question)
-- `clown`: clown: "Top hat" folded into "Hat" (a kind of it; herd question)
-- `clown`: clown: "White gloves" folded into "Gloves" (a kind of it; herd question)
-- `clown`: clown: "Bucket of confetti" folded into "Confetti" (a kind of it; herd question)
-- `clown`: clown: "Magic tricks" folded into "Tricks" (a kind of it; herd question)
-- `pirate`: pirate: "Pirate ship" folded into "Ship" (a kind of it; herd question)
-- `pirate`: pirate: "Pirate hat" folded into "Hat" (a kind of it; herd question)
-- `pirate`: pirate: "Tricorn hat" folded into "Hat" (a kind of it; herd question)
-- `pirate`: pirate: "Treasure map" folded into "Map" (a kind of it; herd question)
-- `pirate`: pirate: "Black flag" folded into "Flag" (a kind of it; herd question)
-- `pirate`: pirate: "Long beard" folded into "Beard" (a kind of it; herd question)
-- `pirate`: pirate: "Bottle of rum" folded into "Rum" (a kind of it; herd question)
-- `pirate`: pirate: "Walk the plank" folded into "Plank" (a kind of it; herd question)
-- `pirate`: pirate: "Gold earring" folded into "Earring" (a kind of it; herd question)
-- `pirate`: pirate: "Deserted island" folded into "Island" (a kind of it; herd question)
-- `pirate`: pirate: "Captain Hook" folded into "Hook" (a kind of it; herd question)
-- `wizard`: wizard: "Magic wand" folded into "Wand" (a kind of it; herd question)
-- `wizard`: wizard: "Wizard hat" folded into "Hat" (a kind of it; herd question)
-- `wizard`: wizard: "Pointy hat" folded into "Hat" (a kind of it; herd question)
-- `wizard`: wizard: "Long beard" folded into "Beard" (a kind of it; herd question)
-- `wizard`: wizard: "White beard" folded into "Beard" (a kind of it; herd question)
-- `wizard`: wizard: "Wooden staff" folded into "Staff" (a kind of it; herd question)
-- `wizard`: wizard: "Pet owl" folded into "Owl" (a kind of it; herd question)
-- `wizard`: wizard: "Magic potions" folded into "Potions" (a kind of it; herd question)
-- `wizard`: wizard: "Black cat" folded into "Cat" (a kind of it; herd question)
-- `wizard`: wizard: "Stars on robe" folded into "Robe" (a kind of it; herd question)
-- `wizard`: wizard: "Sorting Hat" folded into "Hat" (a kind of it; herd question)
-- `wizard`: wizard: "Elder Wand" folded into "Wand" (a kind of it; herd question)
-- `witch`: witch: "Magic wand" folded into "Wand" (a kind of it; herd question)
-- `witch`: witch: "Full moon" folded into "Moon" (a kind of it; herd question)
-- `astronaut`: astronaut: "Space helmet" folded into "Helmet" (a kind of it; herd question)
-- `astronaut`: astronaut: "Space food" folded into "Food" (a kind of it; herd question)
-- `astronaut`: astronaut: "Freeze-dried food" folded into "Food" (a kind of it; herd question)
-- `astronaut`: astronaut: "Drinking water" folded into "Water" (a kind of it; herd question)
-- `astronaut`: astronaut: "Astronaut training" folded into "Training" (a kind of it; herd question)
-- `astronaut`: astronaut: "Moon boots" folded into "Boots" (a kind of it; herd question)
-- `astronaut`: astronaut: "Space toilet" folded into "Toilet" (a kind of it; herd question)
-- `astronaut`: astronaut: "American flag" folded into "Flag" (a kind of it; herd question)
-- `chef`: chef: "Chef's knife" folded into "Knife" (a kind of it; herd question)
-- `chef`: chef: "Frying pan" folded into "Pan" (a kind of it; herd question)
-- `chef`: chef: "Stock pot" folded into "Pot" (a kind of it; herd question)
-- `chef`: chef: "Chef's hat" folded into "Hat" (a kind of it; herd question)
-- `chef`: chef: "Wooden spoon" folded into "Spoon" (a kind of it; herd question)
-- `chef`: chef: "Kitchen towels" folded into "Towels" (a kind of it; herd question)
-- `chef`: chef: "Tasting spoons" folded into "Spoon" (a kind of it; herd question)
-- `doctor`: doctor: "Patient chart" folded into "Chart" (a kind of it; herd question)
-- `doctor`: doctor: "Medical charts" folded into "Chart" (a kind of it; herd question)
-- `doctor`: doctor: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `doctor`: doctor: "Hospital badge" folded into "Badge" (a kind of it; herd question)
-- `doctor`: doctor: "ID badge" folded into "Badge" (a kind of it; herd question)
-- `doctor`: doctor: "Latex gloves" folded into "Gloves" (a kind of it; herd question)
-- `doctor`: doctor: "Face mask" folded into "Mask" (a kind of it; herd question)
-- `doctor`: doctor: "Measuring tape" folded into "Tape" (a kind of it; herd question)
-- `cowboy`: cowboy: "Cowboy hat" folded into "Hat" (a kind of it; herd question)
-- `cowboy`: cowboy: "Ten gallon hat" folded into "Hat" (a kind of it; herd question)
-- `cowboy`: cowboy: "Cowboy boots" folded into "Boots" (a kind of it; herd question)
-- `cowboy`: cowboy: "Big belt buckle" folded into "Belt buckle" (a kind of it; herd question)
-- `cowboy`: cowboy: "Leather vest" folded into "Vest" (a kind of it; herd question)
-- `cowboy`: cowboy: "Sheriff badge" folded into "Badge" (a kind of it; herd question)
-- `cowboy`: cowboy: "Star badge" folded into "Badge" (a kind of it; herd question)
-- `heroitems`: heroitems: "Super speed" folded into "Speed" (a kind of it; herd question)
-- `heroitems`: heroitems: "Utility belt" folded into "Belt" (a kind of it; herd question)
-- `heroitems`: heroitems: "Invisible jet" folded into "Jet" (a kind of it; herd question)
-- `sciencefair`: sciencefair: "Baking soda volcano" folded into "Volcano" (a kind of it; herd question)
-- `sciencefair`: sciencefair: "Plant experiments" folded into "Experiments" (a kind of it; herd question)
-- `sciencefair`: sciencefair: "Bean plants" folded into "Plants" (a kind of it; herd question)
-- `sciencefair`: sciencefair: "Blue ribbons" folded into "Ribbons" (a kind of it; herd question)
-- `sciencefair`: sciencefair: "Potato batteries" folded into "Batteries" (a kind of it; herd question)
-- `sciencefair`: sciencefair: "Lemon battery" folded into "Batteries" (a kind of it; herd question)
-- `sciencefair`: sciencefair: "Bottle rockets" folded into "Rockets" (a kind of it; herd question)
-- `sciencefair`: sciencefair: "Popsicle stick bridge" folded into "Bridges" (a kind of it; herd question)
-- `morningcoffee`: morningcoffee: "To wake up" folded into "Wake up" (a kind of it; herd question)
-- `morningcoffee`: morningcoffee: "Morning routine" folded into "Routine" (a kind of it; herd question)
-- `morningcoffee`: morningcoffee: "Withdrawal headache" folded into "Headache" (a kind of it; herd question)
-- `morningcoffee`: morningcoffee: "With breakfast" folded into "Breakfast" (a kind of it; herd question)
-- `wingsnotbird`: wingsnotbird: "Hang glider" folded into "Glider" (a kind of it; herd question)
-- `wingsnotbird`: wingsnotbird: "Fighter jet" folded into "Jet" (a kind of it; herd question)
-- `wingsnotbird`: wingsnotbird: "Sugar glider" folded into "Glider" (a kind of it; herd question)
-- `legsnotanimal`: legsnotanimal: "Bar stool" folded into "Stool" (a kind of it; herd question)
-- `legsnotanimal`: legsnotanimal: "Coffee table" folded into "Table" (a kind of it; herd question)
-- `legsnotanimal`: legsnotanimal: "Card table" folded into "Table" (a kind of it; herd question)
-- `legsnotanimal`: legsnotanimal: "Picnic table" folded into "Table" (a kind of it; herd question)
-- `legsnotanimal`: legsnotanimal: "High chair" folded into "Chair" (a kind of it; herd question)
-- `legsnotanimal`: legsnotanimal: "Rocking chair" folded into "Chair" (a kind of it; herd question)
-- `legsnotanimal`: legsnotanimal: "Camera tripod" folded into "Tripod" (a kind of it; herd question)
-- `legsnotanimal`: legsnotanimal: "Lawn chair" folded into "Chair" (a kind of it; herd question)
-- `legsnotanimal`: legsnotanimal: "Folding chair" folded into "Chair" (a kind of it; herd question)
-- `legsnotanimal`: legsnotanimal: "Drafting compass" folded into "Compass" (a kind of it; herd question)
-- `eyesnotanimal`: eyesnotanimal: "Shoe eyelet" folded into "Eyelet" (a kind of it; herd question)
-- `eyesnotanimal`: eyesnotanimal: "Sewing machine needle" folded into "Needle" (a kind of it; herd question)
-- `eyesnotanimal`: eyesnotanimal: "Security camera" folded into "Camera" (a kind of it; herd question)
-- `facenotperson`: facenotperson: "Man in the moon" folded into "Moon" (a kind of it; herd question)
-- `facenotperson`: facenotperson: "Playing cards" folded into "Card" (a kind of it; herd question)
-- `facenotperson`: facenotperson: "Face cards" folded into "Card" (a kind of it; herd question)
-- `facenotperson`: facenotperson: "Sun in cartoons" folded into "Cartoon" (a kind of it; herd question)
-- `handsnotperson`: handsnotperson: "Hand puppet" folded into "Puppet" (a kind of it; herd question)
-- `handsnotperson`: handsnotperson: "Sock puppet" folded into "Puppet" (a kind of it; herd question)
-- `handsnotperson`: handsnotperson: "Mickey Mouse" folded into "Mouse" (a kind of it; herd question)
-- `handsnotperson`: handsnotperson: "Garden gloves" folded into "Glove" (a kind of it; herd question)
-- `headnotanimal`: headnotanimal: "Head of the table" folded into "Table" (a kind of it; herd question)
-- `headnotanimal`: headnotanimal: "Head of a river" folded into "River" (a kind of it; herd question)
-- `headnotanimal`: headnotanimal: "Head on beer" folded into "Beer" (a kind of it; herd question)
-- `mouthnotperson`: mouthnotperson: "Sock puppet" folded into "Puppet" (a kind of it; herd question)
-- `mouthnotperson`: mouthnotperson: "Lion fountain" folded into "Fountain" (a kind of it; herd question)
-- `mouthnotperson`: mouthnotperson: "Hungry Hungry Hippos" folded into "Hippo" (a kind of it; herd question)
-- `tonguenotanimal`: tonguenotanimal: "Sock puppet" folded into "Puppet" (a kind of it; herd question)
-- `tonguenotanimal`: tonguenotanimal: "Jacket zipper" folded into "Zipper" (a kind of it; herd question)
-- `necknotperson`: necknotperson: "Wine bottle" folded into "Bottle" (a kind of it; herd question)
-- `necknotperson`: necknotperson: "Beer bottle" folded into "Bottle" (a kind of it; herd question)
-- `necknotperson`: necknotperson: "T-shirt" folded into "Shirt" (a kind of it; herd question)
-- `necknotperson`: necknotperson: "Vase lamp" folded into "Lamp" (a kind of it; herd question)
-- `spineno`: spineno: "Model skeleton" folded into "Skeleton" (a kind of it; herd question)
-- `spineno`: spineno: "Comic book" folded into "Book" (a kind of it; herd question)
-- `nosenotface`: nosenotface: "Star-nosed mole" folded into "Mole" (a kind of it; herd question)
-- `nosenotface`: nosenotface: "Bullet train" folded into "Train" (a kind of it; herd question)
-- `nosenotface`: nosenotface: "Needle-nose pliers" folded into "Pliers" (a kind of it; herd question)
-- `nosenotface`: nosenotface: "Racing car" folded into "Car" (a kind of it; herd question)
-- `armsnotperson`: armsnotperson: "Spiral galaxy" folded into "Galaxy" (a kind of it; herd question)
-- `armsnotperson`: armsnotperson: "Desk lamp" folded into "Lamp" (a kind of it; herd question)
-- `armsnotperson`: armsnotperson: "Rocking chair" folded into "Chair" (a kind of it; herd question)
-- `armsnotperson`: armsnotperson: "Ceiling fan" folded into "Fan" (a kind of it; herd question)
-- `armsnotperson`: armsnotperson: "Company branch" folded into "Branches" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Sweet corn" folded into "Corn" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Green peas" folded into "Peas" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Snap peas" folded into "Peas" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Sugar snap peas" folded into "Peas" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Snow peas" folded into "Peas" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Red bell pepper" folded into "Bell pepper" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Sugar beet" folded into "Beets" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Acorn squash" folded into "Squash" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Spaghetti squash" folded into "Squash" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Delicata squash" folded into "Squash" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Vidalia onion" folded into "Onion" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Sweet onion" folded into "Onion" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Red onion" folded into "Onion" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Caramelized onions" folded into "Onion" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Cherry tomatoes" folded into "Tomato" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Red cabbage" folded into "Cabbage" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Napa cabbage" folded into "Cabbage" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Baby carrots" folded into "Carrots" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Butter lettuce" folded into "Lettuce" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Purple yam" folded into "Yam" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Grape tomato" folded into "Tomato" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Kabocha squash" folded into "Squash" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Sugar pumpkin" folded into "Pumpkin" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Golden beet" folded into "Beets" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Water chestnut" folded into "Chestnut" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Purple sweet potato" folded into "Sweet potato" (a kind of it; herd question)
-- `sweetnotdessert`: sweetnotdessert: "Japanese sweet potato" folded into "Sweet potato" (a kind of it; herd question)
-- `sleepnot`: sleepnot: "Dormant volcano" folded into "Volcano" (a kind of it; herd question)
-- `sleepnot`: sleepnot: "Hibernating bear" folded into "Bear" (a kind of it; herd question)
-- `sleepnot`: sleepnot: "Small town" folded into "Town" (a kind of it; herd question)
-- `sleepnot`: sleepnot: "Flower bulb" folded into "Bulb" (a kind of it; herd question)
-- `sleepnot`: sleepnot: "Sleeping giant" folded into "Giant" (a kind of it; herd question)
-- `sleepnot`: sleepnot: "Sleeping dragon" folded into "Dragon" (a kind of it; herd question)
-- `sleepnot`: sleepnot: "Dormant account" folded into "Account" (a kind of it; herd question)
-- `sleepnot`: sleepnot: "Bank account" folded into "Account" (a kind of it; herd question)
-- `sleepnot`: sleepnot: "Ghost town" folded into "Town" (a kind of it; herd question)
-- `runsnotlegs`: runsnotlegs: "Running water" folded into "Water" (a kind of it; herd question)
-- `runsnotlegs`: runsnotlegs: "Runny nose" folded into "Nose" (a kind of it; herd question)
-- `runsnotlegs`: runsnotlegs: "Washing machine" folded into "Machines" (a kind of it; herd question)
-- `runsnotlegs`: runsnotlegs: "Candle wax" folded into "Wax" (a kind of it; herd question)
-- `wavenotwater`: wavenotwater: "Wavy hair" folded into "Hair" (a kind of it; herd question)
-- `wavenotwater`: wavenotwater: "Beauty queens" folded into "Queen" (a kind of it; herd question)
-- `wavenotwater`: wavenotwater: "Truck drivers" folded into "Drivers" (a kind of it; herd question)
-- `wavenotwater`: wavenotwater: "Sea of hands" folded into "Hand" (a kind of it; herd question)
-- `wavenotwater`: wavenotwater: "Concert crowd" folded into "Crowd" (a kind of it; herd question)
-- `wavenotwater`: wavenotwater: "Magic wands" folded into "Wands" (a kind of it; herd question)
-- `hawaii`: hawaii: "Flower leis" folded into "Leis" (a kind of it; herd question)
-- `francething`: francething: "City of Love" folded into "Love" (a kind of it; herd question)
-- `francething`: francething: "Sidewalk cafes" folded into "Cafes" (a kind of it; herd question)
-- `egypt`: egypt: "Great Pyramid" folded into "Pyramids" (a kind of it; herd question)
-- `egypt`: egypt: "Desert sand" folded into "Sand" (a kind of it; herd question)
-- `egypt`: egypt: "Eye of Horus" folded into "Horus" (a kind of it; herd question)
-- `egypt`: egypt: "Mummy's curse" folded into "Curses" (a kind of it; herd question)
-- `australiathing`: australiathing: "Saltwater crocodile" folded into "Crocodiles" (a kind of it; herd question)
-- `australiathing`: australiathing: "Great white shark" folded into "Sharks" (a kind of it; herd question)
-- `australiathing`: australiathing: "Bondi Beach" folded into "Beaches" (a kind of it; herd question)
-- `chinathing`: chinathing: "Giant pandas" folded into "Pandas" (a kind of it; herd question)
-- `chinathing`: chinathing: "Chinese dragon" folded into "Dragons" (a kind of it; herd question)
-- `chinathing`: chinathing: "Fried rice" folded into "Rice" (a kind of it; herd question)
-- `chinathing`: chinathing: "Green tea" folded into "Tea" (a kind of it; herd question)
-- `chinathing`: chinathing: "Paper lanterns" folded into "Lanterns" (a kind of it; herd question)
-- `chinathing`: chinathing: "Year of the Dragon" folded into "Dragons" (a kind of it; herd question)
-- `chinathing`: chinathing: "Kung Fu Panda" folded into "Pandas" (a kind of it; herd question)
-- `chinathing`: chinathing: "Pandas eating bamboo" folded into "Bamboo" (a kind of it; herd question)
-- `newyork`: newyork: "Yellow taxis" folded into "Taxis" (a kind of it; herd question)
-- `newyork`: newyork: "New York pizza" folded into "Pizza" (a kind of it; herd question)
-- `paris`: paris: "Sidewalk cafes" folded into "Cafes" (a kind of it; herd question)
-- `paris`: paris: "Street artists" folded into "Artists" (a kind of it; herd question)
-- `paris`: paris: "Love lock bridge" folded into "Bridges" (a kind of it; herd question)
-- `vegas`: vegas: "Bright lights" folded into "Lights" (a kind of it; herd question)
-- `vegas`: vegas: "Magic shows" folded into "Shows" (a kind of it; herd question)
-- `vegas`: vegas: "Bellagio fountains" folded into "Fountains" (a kind of it; herd question)
-- `vegas`: vegas: "Yard-long drinks" folded into "Drinks" (a kind of it; herd question)
-- `vegas`: vegas: "Comedy shows" folded into "Shows" (a kind of it; herd question)
-- `arctic`: arctic: "Snow and ice" folded into "Ice" (a kind of it; herd question)
-- `arctic`: arctic: "Sea ice" folded into "Ice" (a kind of it; herd question)
-- `arctic`: arctic: "Beluga whales" folded into "Whales" (a kind of it; herd question)
-- `arctic`: arctic: "Bowhead whale" folded into "Whales" (a kind of it; herd question)
-- `desertthing`: desertthing: "Sand dunes" folded into "Dunes" (a kind of it; herd question)
-- `desertthing`: desertthing: "Hot sun" folded into "Sun" (a kind of it; herd question)
-- `desertthing`: desertthing: "Cow skull" folded into "Skulls" (a kind of it; herd question)
-- `desertthing`: desertthing: "Wild horses" folded into "Horses" (a kind of it; herd question)
-- `jungle`: jungle: "Tall trees" folded into "Trees" (a kind of it; herd question)
-- `jungle`: jungle: "Rainforest trees" folded into "Trees" (a kind of it; herd question)
-- `jungle`: jungle: "Poison dart frogs" folded into "Frogs" (a kind of it; herd question)
-- `jungle`: jungle: "Tree frogs" folded into "Frogs" (a kind of it; herd question)
-- `jungle`: jungle: "Leafcutter ants" folded into "Ants" (a kind of it; herd question)
-- `jungle`: jungle: "Amazon River" folded into "Rivers" (a kind of it; herd question)
-- `jungle`: jungle: "Exotic flowers" folded into "Flowers" (a kind of it; herd question)
-- `underwater`: underwater: "Reef fish" folded into "Fish" (a kind of it; herd question)
-- `underwater`: underwater: "Tropical fish" folded into "Fish" (a kind of it; herd question)
-- `underwater`: underwater: "Reef shark" folded into "Sharks" (a kind of it; herd question)
-- `underwater`: underwater: "Whale shark" folded into "Sharks" (a kind of it; herd question)
-- `underwater`: underwater: "Nurse shark" folded into "Sharks" (a kind of it; herd question)
-- `underwater`: underwater: "Sea turtles" folded into "Turtles" (a kind of it; herd question)
-- `underwater`: underwater: "Moray eel" folded into "Eels" (a kind of it; herd question)
-- `underwater`: underwater: "Schools of fish" folded into "Fish" (a kind of it; herd question)
-- `underwater`: underwater: "Humpback whale" folded into "Whales" (a kind of it; herd question)
-- `underwater`: underwater: "Other divers" folded into "Divers" (a kind of it; herd question)
-- `mountaintop`: mountaintop: "Breathtaking view" folded into "View" (a kind of it; herd question)
-- `mountaintop`: mountaintop: "Sea of clouds" folded into "Clouds" (a kind of it; herd question)
-- `mountaintop`: mountaintop: "Pine trees" folded into "Trees" (a kind of it; herd question)
-- `mountaintop`: mountaintop: "Mountain goats" folded into "Goats" (a kind of it; herd question)
-- `mountaintop`: mountaintop: "Prayer flags" folded into "Flag" (a kind of it; herd question)
-- `farmersmarket`: farmersmarket: "Fresh vegetables" folded into "Vegetables" (a kind of it; herd question)
-- `farmersmarket`: farmersmarket: "Fresh fruit" folded into "Fruit" (a kind of it; herd question)
-- `farmersmarket`: farmersmarket: "Local honey" folded into "Honey" (a kind of it; herd question)
-- `farmersmarket`: farmersmarket: "Fresh flowers" folded into "Flowers" (a kind of it; herd question)
-- `farmersmarket`: farmersmarket: "Farm eggs" folded into "Eggs" (a kind of it; herd question)
-- `farmersmarket`: farmersmarket: "Fresh bread" folded into "Bread" (a kind of it; herd question)
-- `farmersmarket`: farmersmarket: "Local cheese" folded into "Cheese" (a kind of it; herd question)
-- `farmersmarket`: farmersmarket: "Heirloom tomatoes" folded into "Tomatoes" (a kind of it; herd question)
-- `farmersmarket`: farmersmarket: "Sweet corn" folded into "Corn" (a kind of it; herd question)
-- `farmersmarket`: farmersmarket: "Kettle corn" folded into "Corn" (a kind of it; herd question)
-- `dollarstore`: dollarstore: "Party decorations" folded into "Decorations" (a kind of it; herd question)
-- `dollarstore`: dollarstore: "Party balloons" folded into "Balloons" (a kind of it; herd question)
-- `dollarstore`: dollarstore: "Dish soap" folded into "Soap" (a kind of it; herd question)
-- `dollarstore`: dollarstore: "Halloween decorations" folded into "Decorations" (a kind of it; herd question)
-- `dollarstore`: dollarstore: "Christmas decorations" folded into "Decorations" (a kind of it; herd question)
-- `dollarstore`: dollarstore: "Easter baskets" folded into "Baskets" (a kind of it; herd question)
-- `dollarstore`: dollarstore: "Valentine's candy" folded into "Candy" (a kind of it; herd question)
-- `dollarstore`: dollarstore: "Pet toys" folded into "Toys" (a kind of it; herd question)
-- `dollarstore`: dollarstore: "Pool toys" folded into "Toys" (a kind of it; herd question)
-- `pharmacy`: pharmacy: "Cold medicine" folded into "Medicine" (a kind of it; herd question)
-- `pharmacy`: pharmacy: "Flu medicine" folded into "Medicine" (a kind of it; herd question)
-- `pharmacy`: pharmacy: "Allergy medicine" folded into "Medicine" (a kind of it; herd question)
-- `pharmacy`: pharmacy: "Heating pad" folded into "Pads" (a kind of it; herd question)
-- `hardware`: hardware: "Hand tools" folded into "Tools" (a kind of it; herd question)
-- `hardware`: hardware: "Power tools" folded into "Tools" (a kind of it; herd question)
-- `hardware`: hardware: "PVC pipe" folded into "Pipes" (a kind of it; herd question)
-- `hardware`: hardware: "Duct tape" folded into "Tape" (a kind of it; herd question)
-- `hardware`: hardware: "Electrical tape" folded into "Tape" (a kind of it; herd question)
-- `hardware`: hardware: "Super glue" folded into "Glue" (a kind of it; herd question)
-- `hardware`: hardware: "Wood glue" folded into "Glue" (a kind of it; herd question)
-- `gasstation`: gasstation: "Bottled water" folded into "Water" (a kind of it; herd question)
-- `gasstation`: gasstation: "Potato chips" folded into "Chips" (a kind of it; herd question)
-- `gasstation`: gasstation: "Bag of ice" folded into "Ice" (a kind of it; herd question)
-- `gasstation`: gasstation: "Fountain drink" folded into "Drinks" (a kind of it; herd question)
-- `airportbuy`: airportbuy: "Bottled water" folded into "Water" (a kind of it; herd question)
-- `airportbuy`: airportbuy: "Fast food" folded into "Food" (a kind of it; herd question)
-- `museum`: museum: "Suits of armor" folded into "Armor" (a kind of it; herd question)
-- `museum`: museum: "Moon rocks" folded into "Rocks" (a kind of it; herd question)
-- `museum`: museum: "Interactive exhibits" folded into "Exhibits" (a kind of it; herd question)
-- `church`: church: "Votive candles" folded into "Candles" (a kind of it; herd question)
-- `church`: church: "Pipe organ" folded into "Organ" (a kind of it; herd question)
-- `castlething`: castlething: "Knights in armor" folded into "Armor" (a kind of it; herd question)
-- `castlething`: castlething: "Suits of armor" folded into "Armor" (a kind of it; herd question)
-- `castlething`: castlething: "Court jester" folded into "Jester" (a kind of it; herd question)
-- `spaceship`: spaceship: "Space toilet" folded into "Toilet" (a kind of it; herd question)
-- `classtrip`: classtrip: "Art museum" folded into "Museum" (a kind of it; herd question)
-- `classtrip`: classtrip: "Science museum" folded into "Museum" (a kind of it; herd question)
-- `classtrip`: classtrip: "History museum" folded into "Museum" (a kind of it; herd question)
-- `classtrip`: classtrip: "Natural history museum" folded into "Museum" (a kind of it; herd question)
-- `classtrip`: classtrip: "Children's museum" folded into "Museum" (a kind of it; herd question)
-- `classtrip`: classtrip: "National park" folded into "Park" (a kind of it; herd question)
-- `classtrip`: classtrip: "State park" folded into "Park" (a kind of it; herd question)
-- `classtrip`: classtrip: "Chocolate factory" folded into "Factory" (a kind of it; herd question)
-- `classtrip`: classtrip: "Cereal factory" folded into "Factory" (a kind of it; herd question)
-- `classtrip`: classtrip: "State capitol" folded into "Capitol" (a kind of it; herd question)
-- `classtrip`: classtrip: "Amusement park" folded into "Park" (a kind of it; herd question)
-- `classtrip`: classtrip: "Water park" folded into "Park" (a kind of it; herd question)
-- `classtrip`: classtrip: "Outdoor education camp" folded into "Camp" (a kind of it; herd question)
-- `datespot`: datespot: "Fancy restaurant" folded into "Restaurant" (a kind of it; herd question)
-- `datespot`: datespot: "Wine bar" folded into "Bar" (a kind of it; herd question)
-- `datespot`: datespot: "Rooftop bar" folded into "Bar" (a kind of it; herd question)
-- `datespot`: datespot: "Trampoline park" folded into "Park" (a kind of it; herd question)
-- `kidsparty`: kidsparty: "Swimming pool" folded into "Pool" (a kind of it; herd question)
-- `kidsparty`: kidsparty: "Inflatable park" folded into "Park" (a kind of it; herd question)
-- `kidsparty`: kidsparty: "Indoor playground" folded into "Playground" (a kind of it; herd question)
-- `kidsparty`: kidsparty: "Petting zoo" folded into "Zoo" (a kind of it; herd question)
-- `kidsparty`: kidsparty: "Children's museum" folded into "Museum" (a kind of it; herd question)
-- `kidsparty`: kidsparty: "Theme park" folded into "Park" (a kind of it; herd question)
-- `kidsparty`: kidsparty: "Water park" folded into "Park" (a kind of it; herd question)
-- `hideout`: hideout: "Cardboard box" folded into "Box" (a kind of it; herd question)
-- `hideout`: hideout: "Up a tree" folded into "Trees" (a kind of it; herd question)
-- `hideout`: hideout: "Behind a car" folded into "Car" (a kind of it; herd question)
-- `sweatyplace`: sweatyplace: "Pizza oven" folded into "Oven" (a kind of it; herd question)
-- `coldplace`: coldplace: "Walk-in freezer" folded into "Freezer" (a kind of it; herd question)
-- `coldplace`: coldplace: "Outer space" folded into "Space" (a kind of it; herd question)
-- `quietplace`: quietplace: "During a test" folded into "Test" (a kind of it; herd question)
-- `dirtyplace`: dirtyplace: "Kitchen sink" folded into "Sink" (a kind of it; herd question)
-- `dirtyplace`: dirtyplace: "Airport bathroom" folded into "Bathroom" (a kind of it; herd question)
-- `dirtyplace`: dirtyplace: "Restaurant kitchen" folded into "Kitchen" (a kind of it; herd question)
-- `dirtyplace`: dirtyplace: "City streets" folded into "Streets" (a kind of it; herd question)
-- `presidentface`: presidentface: "Dollar coin" folded into "Coins" (a kind of it; herd question)
-- `presidentface`: presidentface: "Postage stamps" folded into "Stamps" (a kind of it; herd question)
-- `presidentface`: presidentface: "Campaign posters" folded into "Posters" (a kind of it; herd question)
-- `presidentface`: presidentface: "Campaign buttons" folded into "Buttons" (a kind of it; herd question)
-- `presidentface`: presidentface: "History books" folded into "Books" (a kind of it; herd question)
-- `presidentface`: presidentface: "Time magazine" folded into "Magazines" (a kind of it; herd question)
-- `presidentface`: presidentface: "Halloween masks" folded into "Masks" (a kind of it; herd question)
-- `presidentface`: presidentface: "Coffee mugs" folded into "Mugs" (a kind of it; herd question)
-- `oldcar`: oldcar: "Turn on hazard lights" folded into "Hazard lights" (a kind of it; herd question)
-- `oldcar`: oldcar: "Sit and wait" folded into "Wait" (a kind of it; herd question)
-- `broken`: broken: "Wine glass" folded into "Glass" (a kind of it; herd question)
-- `broken`: broken: "Cell phone" folded into "Phone" (a kind of it; herd question)
-- `broken`: broken: "Coffee mug" folded into "Mugs" (a kind of it; herd question)
-- `broken`: broken: "Car mirror" folded into "Mirror" (a kind of it; herd question)
-- `broken`: broken: "Christmas ornaments" folded into "Ornament" (a kind of it; herd question)
-- `tobring`: tobring: "Baby bottles" folded into "Bottles" (a kind of it; herd question)
-- `tobring`: tobring: "Board books" folded into "Books" (a kind of it; herd question)
-- `tobring`: tobring: "Children's books" folded into "Books" (a kind of it; herd question)
-- `tobring`: tobring: "Gift card" folded into "Card" (a kind of it; herd question)
-- `tobring`: tobring: "Baby book" folded into "Books" (a kind of it; herd question)
-- `tobring`: tobring: "Knitted blanket" folded into "Blanket" (a kind of it; herd question)
-- `tobring`: tobring: "Mom's gift" folded into "Gift" (a kind of it; herd question)
-- `firstdayschool`: firstdayschool: "Spiral notebook" folded into "Notebook" (a kind of it; herd question)
-- `firstdayschool`: firstdayschool: "Colored pencils" folded into "Pencils" (a kind of it; herd question)
-- `firstdayschool`: firstdayschool: "School supplies" folded into "Supplies" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Mashed potatoes and gravy" folded into "Gravy" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Turkey gravy" folded into "Gravy" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Dinner rolls" folded into "Rolls" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Creamed corn" folded into "Corn" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Glazed carrots" folded into "Carrots" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Butternut squash" folded into "Squash" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Waldorf salad" folded into "Salad" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Jello salad" folded into "Salad" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Spiral ham" folded into "Ham" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Wild rice" folded into "Rice" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Dirty rice" folded into "Rice" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Oyster stuffing" folded into "Stuffing" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Sausage stuffing" folded into "Stuffing" (a kind of it; herd question)
-- `thanksgivingside`: thanksgivingside: "Pumpkin soup" folded into "Soup" (a kind of it; herd question)
-- `restroom`: restroom: "Hand soap" folded into "Soap" (a kind of it; herd question)
-- `restroom`: restroom: "Bad smell" folded into "Smell" (a kind of it; herd question)
-- `restroom`: restroom: "Broken lock" folded into "Lock" (a kind of it; herd question)
-- `restroom`: restroom: "Coat hook" folded into "Hooks" (a kind of it; herd question)
-- `restroom`: restroom: "Purse hook" folded into "Hooks" (a kind of it; herd question)
-- `restroom`: restroom: "Wash hands sign" folded into "Signs" (a kind of it; herd question)
-- `restroom`: restroom: "Out of order sign" folded into "Signs" (a kind of it; herd question)
-- `restroom`: restroom: "Gap in the stall door" folded into "Stall doors" (a kind of it; herd question)
-- `restroom`: restroom: "Wet floor sign" folded into "Signs" (a kind of it; herd question)
-- `restroom`: restroom: "Wet toilet paper" folded into "Toilet paper" (a kind of it; herd question)
-- `restroom`: restroom: "Clogged toilet" folded into "Toilet" (a kind of it; herd question)
-- `restroom`: restroom: "Exhaust fan" folded into "Fan" (a kind of it; herd question)
-- `nightstand`: nightstand: "Reading lamp" folded into "Lamp" (a kind of it; herd question)
-- `nightstand`: nightstand: "Phone charger" folded into "Charger" (a kind of it; herd question)
-- `nightstand`: nightstand: "Wireless charger" folded into "Charger" (a kind of it; herd question)
-- `nightstand`: nightstand: "Reading glasses" folded into "Glasses" (a kind of it; herd question)
-- `nightstand`: nightstand: "Glass of water" folded into "Water" (a kind of it; herd question)
-- `nightstand`: nightstand: "Box of tissues" folded into "Tissues" (a kind of it; herd question)
-- `nightstand`: nightstand: "Hand lotion" folded into "Lotion" (a kind of it; herd question)
-- `nightstand`: nightstand: "TV remote" folded into "Remote" (a kind of it; herd question)
-- `nightstand`: nightstand: "Family photo" folded into "Photo" (a kind of it; herd question)
-- `statefair`: statefair: "Deep-fried Oreos" folded into "Oreos" (a kind of it; herd question)
-- `statefair`: statefair: "Fried Oreos" folded into "Oreos" (a kind of it; herd question)
-- `statefair`: statefair: "Fried Twinkies" folded into "Twinkies" (a kind of it; herd question)
-- `statefair`: statefair: "Deep-fried Twinkies" folded into "Twinkies" (a kind of it; herd question)
-- `statefair`: statefair: "Fried butter" folded into "Butter" (a kind of it; herd question)
-- `statefair`: statefair: "Fried candy bars" folded into "Candy bars" (a kind of it; herd question)
-- `statefair`: statefair: "Deep-fried Snickers" folded into "Snickers" (a kind of it; herd question)
-- `statefair`: statefair: "Fried Snickers" folded into "Snickers" (a kind of it; herd question)
-- `statefair`: statefair: "Fried pickles" folded into "Pickles" (a kind of it; herd question)
-- `statefair`: statefair: "Fried cheese curds" folded into "Cheese curds" (a kind of it; herd question)
-- `statefair`: statefair: "Fried chicken" folded into "Chicken" (a kind of it; herd question)
-- `statefair`: statefair: "Fried ice cream" folded into "Ice cream" (a kind of it; herd question)
-- `statefair`: statefair: "Fried Kool-Aid" folded into "Kool-Aid" (a kind of it; herd question)
-- `statefair`: statefair: "Fried corn on the cob" folded into "Corn on the cob" (a kind of it; herd question)
-- `mostannoying`: mostannoying: "Finger tapping" folded into "Tapping" (a kind of it; herd question)
-- `mostannoying`: mostannoying: "Foot tapping" folded into "Tapping" (a kind of it; herd question)
-- `mostannoying`: mostannoying: "Upstairs neighbors" folded into "Neighbors" (a kind of it; herd question)
-- `mostannoying`: mostannoying: "Microphone feedback" folded into "Feedback" (a kind of it; herd question)
-- `mostannoying`: mostannoying: "Styrofoam squeaking" folded into "Squeaking" (a kind of it; herd question)
-- `mostannoying`: mostannoying: "Balloon squeaking" folded into "Squeaking" (a kind of it; herd question)
-- `mostannoying`: mostannoying: "Ice chewing" folded into "Chewing" (a kind of it; herd question)
-- `fastanimal`: fastanimal: "Racing pigeon" folded into "Pigeon" (a kind of it; herd question)
-- `fastanimal`: fastanimal: "Black marlin" folded into "Marlin" (a kind of it; herd question)
-- `fastanimal`: fastanimal: "Bluefin tuna" folded into "Tuna" (a kind of it; herd question)
-- `fastanimal`: fastanimal: "Thomson's gazelle" folded into "Gazelle" (a kind of it; herd question)
-- `fastanimal`: fastanimal: "Quarter horse" folded into "Horse" (a kind of it; herd question)
-- `fastanimal`: fastanimal: "Red fox" folded into "Fox" (a kind of it; herd question)
-- `fastanimal`: fastanimal: "Gray fox" folded into "Fox" (a kind of it; herd question)
-- `fastanimal`: fastanimal: "Red kangaroo" folded into "Kangaroo" (a kind of it; herd question)
-- `fastanimal`: fastanimal: "Basilisk lizard" folded into "Lizard" (a kind of it; herd question)
-- `fastanimal`: fastanimal: "Gentoo penguin" folded into "Penguin" (a kind of it; herd question)
-- `england`: england: "Tower of London" folded into "London" (a kind of it; herd question)
-- `england`: england: "Houses of Parliament" folded into "Parliament" (a kind of it; herd question)
-- `england`: england: "River Thames" folded into "Thames" (a kind of it; herd question)
-- `england`: england: "Windsor Castle" folded into "Castles" (a kind of it; herd question)
-- `england`: england: "Afternoon tea" folded into "Tea" (a kind of it; herd question)
-- `england`: england: "Tea and crumpets" folded into "Crumpets" (a kind of it; herd question)
-- `england`: england: "British accent" folded into "Accent" (a kind of it; herd question)
-- `england`: england: "Posh accent" folded into "Accent" (a kind of it; herd question)
-- `england`: england: "Winston Churchill" folded into "Churchill" (a kind of it; herd question)
-- `england`: england: "White Cliffs of Dover" folded into "Dover" (a kind of it; herd question)
-- `england`: england: "British Empire" folded into "Empire" (a kind of it; herd question)
+- `sneakmovie`: dropped alias "food" of "Outside food" (taken or broad)
+- `nightanimal`: nightanimal: "Fennec fox" folded into "Fox" (a kind of it; herd question)
+- `nightanimal`: nightanimal: "Flying fox" folded into "Fox" (a kind of it; herd question)

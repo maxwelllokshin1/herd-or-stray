@@ -2,15 +2,22 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { setPastureGame } from '../scene/gameStore'
 import { NIGHT_CHOICES, TIME_CHOICES, getSettings, nightsLabel, updateSettings, useSettings } from '../settings/settings'
 import { Choice } from '../settings/SettingsScreen'
-import { SLIDES } from '../tutorial/slides'
 import { dailyApi, unlimitedApi } from './api'
-import { recordDaily } from './best'
+import { bestBefore, recordDaily, recordNight } from './best'
 import { nightStats, sceneFor, walkFor } from './progress'
 import { LANDSCAPE_EVERY, biomeAt } from '../scene/biomes'
 import { fadeOutMusic, resumeMusic } from '../audio/music'
-import { badgeFor, maxOf, nightName, rankFor, shareText, titleFor } from './titles'
-import Sticker from './Sticker'
-import { LabelBadge, Question } from './QuestionCard'
+import * as sfx from '../audio/sfx'
+import { MAX_POINTS, badgeFor, flipName, maxOf, nightName, rankFor, shareText, titleFor, whyFor } from './titles'
+import { dayAfter, themeOf, themeOn, untilNext } from './themes'
+import ScoreMeter from './ScoreMeter'
+import { NewSheep } from './MyFlock'
+import Week from './Week'
+import { collect } from './collection'
+import PixelIcon from '../components/PixelIcon'
+import { CardBack, Deck, Fan, FlipCard, Rules, StrayLine } from './Cards'
+import { FLIP_MS, celebrate } from './moves'
+import { LabelBadge, Question, SideBanner } from './QuestionCard'
 import './DailyScreen.css'
 
 // ---- unlimited games: several nights (rounds) in a row ----------------------
@@ -24,13 +31,11 @@ function saveGame(game) {
   return game
 }
 
-// the tutorial's words for a part of the game, so the two never disagree
-const introText = (part) => SLIDES.find((s) => s.intro === part)?.text.replace(/\n\n/g, ' ') ?? ''
-
-// 3, 2, 1 before a round starts, then go()
-function Countdown({ go }) {
+// 3, 2, 1 on the back of the first card, then go()
+function Countdown({ icon, go }) {
   const [n, setN] = useState(3)
   const goRef = useRef(go)
+  useEffect(() => sfx.countdown(n), [n])
   useEffect(() => {
     if (n === 0) {
       goRef.current()
@@ -40,61 +45,52 @@ function Countdown({ go }) {
     return () => clearTimeout(t)
   }, [n])
   return (
-    <section className="daily-card countdown" aria-live="assertive">
-      <p className="daily-card__meta">Get ready...</p>
+    <CardBack icon={icon} className="countdown" aria-live="assertive">
       <span key={n} className="countdown__number">
         {n || 'Go!'}
       </span>
-    </section>
+    </CardBack>
   )
 }
 
-const pct = (share) => (share == null ? '' : `${share < 0.01 ? '<1' : Math.round(share * 100)}%`)
-
-function Ready({ q, onOpen }) {
+// Points so far. `gain`: just won, so it's added once its own count has landed.
+function Total({ total, gain = 0 }) {
+  const [added, setAdded] = useState(!gain)
+  useEffect(() => {
+    if (added) return
+    const t = setTimeout(() => setAdded(true), 1300)
+    return () => clearTimeout(t)
+  }, [added])
   return (
-    <section className="daily-card">
-      <p className="daily-card__meta">
-        Question {q.number} of 5 <LabelBadge label={q.label} />
+    <span key={String(added)} className={`card-top__total${gain && added ? ' daily-card__pop' : ''}`}>
+      {added ? total : total - gain} points
+    </span>
+  )
+}
+
+// Above every question: the deck, the points so far, and which side this is
+function CardTop({ q, daily, gain, banner = true }) {
+  return (
+    <>
+      <p className="daily-card__meta card-top">
+        <Deck questions={daily.questions} active={q.card} />
+        <Total total={daily.total ?? 0} gain={gain} />
       </p>
-      <button type="button" className="big-button" onClick={onOpen}>
-        Show question
+      {banner && <SideBanner label={q.label} />}
+    </>
+  )
+}
+
+// Only seen after leaving in the middle: the clock waits until you're ready
+function Ready({ q, daily, onOpen }) {
+  const flip = q.sides > 1 && q.label === 'stray'
+  return (
+    <section className={`daily-card daily-card--${q.label}`}>
+      <CardTop q={q} daily={daily} />
+      <button type="button" className={`big-button${flip ? ' flip-button' : ''}`} data-sound={flip ? 'none' : undefined} onClick={onOpen}>
+        {flip ? 'Flip it!' : 'Show question'}
       </button>
     </section>
-  )
-}
-
-// A score that counts up fast from 0; a higher
-// score takes a little longer to climb. The title stamps in once it lands.
-// Out of 100 it reads as a percent, otherwise as value/max.
-function ScoreMeter({ value, max = 100, title, sticker, best, big = false }) {
-  const still = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
-  const [counted, setShown] = useState(0)
-  const shown = still ? value : counted
-  useEffect(() => {
-    if (still) return
-    const ms = 300 + (value / max) * 900
-    let start = null
-    let id = requestAnimationFrame(function tick(now) {
-      start ??= now
-      const t = Math.min(1, (now - start) / ms)
-      setShown(Math.round(value * (1 - (1 - t) ** 3)))
-      if (t < 1) id = requestAnimationFrame(tick)
-    })
-    return () => cancelAnimationFrame(id)
-  }, [value, max, still])
-  const landed = shown === value
-  return (
-    <div className={`score-meter${big ? ' score-meter--big' : ''}${landed && best ? ' score-meter--best' : ''}`}>
-      <p className="score-meter__number">
-        {shown}
-        {max === 100 ? '%' : <span>/{max}</span>}
-      </p>
-      <p className={`score-meter__title${landed ? ' score-meter__title--in' : ''}`}>
-        {sticker && <Sticker name={sticker} />}
-        {title}
-      </p>
-    </div>
   )
 }
 
@@ -151,10 +147,9 @@ async function copyText(text) {
   }
 }
 
-const NEXT_AFTER_S = 10 // the result stays up this long, then the game moves on by itself
-
-function Result({ q, effect, onNext, last, walk }) {
-  const [left, setLeft] = useState(NEXT_AFTER_S)
+// Moves the game on by itself after `seconds` (or when next() is called): once.
+function useAutoNext(seconds, onNext) {
+  const [left, setLeft] = useState(seconds)
   const moved = useRef(false)
   const next = useCallback(() => {
     if (moved.current) return
@@ -169,99 +164,161 @@ function Result({ q, effect, onNext, last, walk }) {
     const t = setTimeout(() => setLeft(left - 1), 1000)
     return () => clearTimeout(t)
   }, [left, next])
-  let story = 'Time ran out. You stood still: nothing happened.'
-  if (effect?.sheep) story = `${effect.sheep} sheep joined your flock!`
-  else if (effect && q.label === 'stray' && walk) {
-    // Unlimited's walk: you don't wander off, you hide in the crowd
-    story = `You slip deeper into the flock so nobody notices. Your costume is ${Math.round(walk.wolf * 100)}% unzipped.`
-  } else if (effect && q.label === 'stray') {
-    story =
-      effect.wolf >= 0.999
-        ? 'You strayed and the costume fell off. You are all wolf!'
-        : `You strayed from the flock and unzipped your costume: ${Math.round(effect.wolf * 100)}% wolf.`
+  return [Math.max(left, 0), next]
+}
+
+const FLIP_AFTER_S = 6
+const NEXT_AFTER_S = 12
+
+// The Herd side is answered: what it scored, then over it goes (tap the button,
+// swipe the card, or wait)
+function HerdResult({ q, daily, onFlip }) {
+  const [left, flip] = useAutoNext(FLIP_AFTER_S, onFlip)
+  return (
+    <section className="daily-card daily-card--herd daily-card--enter">
+      <CardTop q={q} daily={daily} gain={q.points} />
+      <h2 className="daily-card__prompt">{q.prompt}</h2>
+      {q.answer && <p className="daily-card__answer">{q.answer}</p>}
+      <ScoreMeter
+        value={q.points ?? 0}
+        title={titleFor(q)}
+        sticker={badgeFor(q).sticker}
+        best={q.points >= MAX_POINTS}
+        onLand={() => sfx.landed(q.points)}
+      />
+      <p className="daily-card__outcome">{whyFor(q)}</p>
+      <button type="button" className="big-button flip-button" data-sound="none" onClick={flip}>
+        Flip it! <span className="next-in">{left}</span>
+      </button>
+      <p className="daily-card__small">or swipe the card</p>
+    </section>
+  )
+}
+
+// The whole card is done: how far you strayed, both answers, and what others said
+function CardResult({ q, daily, onNext, last }) {
+  const [left, next] = useAutoNext(NEXT_AFTER_S, onNext)
+  const sides = daily.questions.filter((x) => x.card === q.card)
+  const peek = daily.peeks?.[q.card]
+  const points = sides.reduce((s, x) => s + (x.points ?? 0), 0)
+  const max = MAX_POINTS * sides.length
+  const land = () => {
+    sfx.landed(points / sides.length)
+    if (points === max) celebrate()
   }
-  const title = titleFor(q)
   return (
     <section className="daily-card daily-card--compact daily-card--enter">
-      <p className="daily-card__meta">
-        Question {q.number} of 5 <LabelBadge label={q.label} />
-      </p>
-      {!q.timedOut && (
-        <p className="daily-card__answer">
-          <strong>{q.answer}</strong>: {pct(q.share)} of people said it
+      <CardTop q={q} daily={daily} gain={q.points} banner={false} />
+      <h2 className="daily-card__prompt">{q.prompt}</h2>
+      <ScoreMeter value={points} max={max} title={flipName(points, max)} best={points === max} onLand={land} />
+      <StrayLine sides={sides} />
+      <div className="card-sides">
+        {sides.map((x) => (
+          <div key={x.position} className={`card-side card-side--${x.label}`}>
+            <LabelBadge label={x.label} />
+            <span className="card-side__answer">{x.timedOut ? '...' : x.answer}</span>
+            <span className="card-side__points">+{x.points ?? 0}</span>
+            <small>{whyFor(x)}</small>
+          </div>
+        ))}
+      </div>
+      {peek && (
+        <p className="card-peek">
+          <span>Most said: {peek.top.join(', ')}</span>
+          {peek.rare.length > 0 && <span>Rare finds: {peek.rare.join(', ')}</span>}
         </p>
       )}
-      <ScoreMeter value={q.points ?? 0} title={title} sticker={badgeFor(q).sticker} best={q.points >= 90} />
-      <p className="daily-card__outcome">{story}</p>
-      <button type="button" className="big-button" onClick={next}>
-        {last ? 'Feeding time' : 'Next question'} <span className="next-in">{Math.max(left, 0)}</span>
+      <button type="button" className="big-button" data-sound={last ? undefined : 'none'} onClick={next}>
+        {last ? 'See your score' : 'Next card'} <span className="next-in">{left}</span>
       </button>
     </section>
   )
 }
 
-// The end of the night: which night, how many sheep the wolf ate, the wolf you
-// turned out to be, your stats (hidden until you reveal them), and what next.
-function Summary({ daily, scene, onBack, game, onNextNight, onNewGame, onEndWalk }) {
+// Days in a row you've played, and when the next daily comes
+function StreakLine({ streak, day }) {
+  const [left, setLeft] = useState(() => untilNext())
+  useEffect(() => {
+    const id = setInterval(() => setLeft(untilNext()), 30_000)
+    return () => clearInterval(id)
+  }, [])
+  const current = streak?.current ?? 0
+  return (
+    <p className="final__streak">
+      {current > 0 && (
+        <span className="final__streak-days">
+          <PixelIcon name="turf" /> Turf fire lit {current} day{current === 1 ? '' : 's'}
+          {streak.minded ? <small> (Shep minded it yesterday)</small> : streak.best > current && <small> (best {streak.best})</small>}
+        </span>
+      )}
+      <span className="final__next">
+        {themeOn(dayAfter(day)).name} in {left}
+      </span>
+    </p>
+  )
+}
+
+// The end of the night: all the points added up, the wolf you turned out to be,
+// your cards (hidden until you ask, so the feast stays in view), and what next.
+function Summary({ daily, scene, onBack, onUnlimited, game, onNextNight, onNewGame, onEndWalk }) {
   const [reveal, setReveal] = useState(false)
-  const { herd, eaten, mode, end } = scene.target
+  const { mode, end } = scene.target
   // Unlimited's walk only stops at the very end of the game
   const walking = mode === 'endless' && !end
   const more = game && !game.ended && (game.nights === 0 || game.night < game.nights)
+  const theme = game ? null : themeOf(daily.theme)
+  const max = maxOf(daily)
+  const cards = [...new Set(daily.questions.map((q) => q.card))].map((card) => daily.questions.filter((q) => q.card === card))
+  const good = daily.total >= max * 0.7
+  const solo = !!game || daily.mode === 'unlimited'
+  const night = solo ? `unlimited:${daily.round}` : `daily:${daily.day}`
+  // your best before this one, and any sheep this night won you (a preview counts for neither)
+  const [before] = useState(() => (daily.preview ? null : solo ? recordNight(night, daily.total) : bestBefore(daily.day)))
+  const [won] = useState(() => (daily.preview ? null : collect(night, { mode: solo ? 'unlimited' : 'daily', questions: daily.questions, total: daily.total, max, streak: daily.streak })))
+  const record = before != null && daily.total / max > before
+  const land = () => {
+    sfx.finale(daily.total / max)
+    if (good) celebrate()
+  }
   return (
     <section className="daily-card daily-card--compact daily-card--enter">
       <p className="daily-card__meta">
         {game ? `Night ${game.night}${game.nights ? ` of ${game.nights}` : ''}` : nightName({ daily, game })}
+        {theme && (
+          <>
+            <PixelIcon name={theme.icon} /> {theme.name}
+          </>
+        )}
       </p>
-      {walking ? (
-        <p className="final__eaten">Your flock: {herd} sheep</p>
-      ) : mode === 'endless' ? (
-        <p className="final__eaten">The wolf ate all {eaten}!</p>
-      ) : (
-        <p className="final__eaten">
-          Eaten {eaten} of {herd}
+      <ScoreMeter value={daily.total} max={max} title={rankFor(daily)} best={good} big onLand={land} />
+      {(record || daily.beat >= 20) && (
+        <p className="final__brag">
+          {record && <span className="final__record">New best!</span>}
+          {daily.beat >= 20 && <span>You beat {daily.beat}% of today&apos;s players</span>}
         </p>
       )}
-      <p className="final__title score-meter__title--in">{rankFor(daily)}</p>
+      <Deck questions={daily.questions} points />
+      {!solo && !daily.preview && <Week day={daily.day} />}
+      {!solo && <StreakLine streak={daily.streak} day={daily.day} />}
+      {won && <NewSheep result={won} />}
       <button type="button" onClick={() => setReveal((v) => !v)} aria-expanded={reveal}>
-        {reveal ? 'Hide stats' : 'Reveal stats'}
+        {reveal ? 'Hide your cards' : 'See your cards'}
       </button>
       {reveal && (
-        <div className="final__stats daily-card__pop">
-          <p className="final__total">
-            {daily.total}
-            <small>/{maxOf(daily)}</small>
-          </p>
-          <ol className="summary">
-            {[...daily.questions]
-              .sort((a, b) => a.number - b.number)
-              .map((x) => (
-                <li key={x.position}>
+        <ol className="summary daily-card__pop">
+          {cards.map((sides) => (
+            <li key={sides[0].card}>
+              <span className="summary__prompt">{sides[0].prompt}</span>
+              {sides.map((x) => (
+                <span key={x.position} className="summary__side">
                   <LabelBadge label={x.label} />
-                  <span className="summary__prompt">{x.prompt}</span>
-                  <span className="summary__answer">
-                    {x.timedOut ? (
-                      'Time ran out'
-                    ) : (
-                      <>
-                        <strong>{x.answer}</strong>: {pct(x.share)} said the same
-                      </>
-                    )}
-                  </span>
-                  {x.timedOut ? (
-                    <span className="summary__points timer timer--done" aria-label="Time ran out: 0" style={{ '--gone': '100%' }}>
-                      <span className="timer__text">0</span>
-                    </span>
-                  ) : (
-                    <span className="summary__points">
-                      {x.points ?? 0}
-                      <small>/100</small>
-                    </span>
-                  )}
-                </li>
+                  <span className="summary__answer">{x.timedOut ? 'Time ran out' : x.answer}</span>
+                  <span className="summary__points">{x.points ?? 0}</span>
+                </span>
               ))}
-          </ol>
-        </div>
+            </li>
+          ))}
+        </ol>
       )}
       <div className="final__buttons">
         {/* the daily is once a day: no new game, just back to the pasture */}
@@ -275,10 +332,15 @@ function Summary({ daily, scene, onBack, game, onNextNight, onNewGame, onEndWalk
             End the walk
           </button>
         )}
+        {!solo && !daily.preview && (
+          <button type="button" className="final__wide final__more" onClick={onUnlimited}>
+            Keep playing: Unlimited
+          </button>
+        )}
         <button type="button" className={game && !walking ? undefined : 'final__wide'} onClick={onBack}>
           Back to pasture
         </button>
-        <ShareButtons text={() => shareText({ daily, scene, game })} />
+        <ShareButtons text={() => shareText({ daily, game })} />
       </div>
     </section>
   )
@@ -290,6 +352,7 @@ function UnlimitedSetup({ onStart }) {
   return (
     <section className="daily-card unlimited-setup">
       <h2>New game</h2>
+      <Rules />
       <div className="unlimited-setup__row">
         <div className="unlimited-setup__options">
           <Choice
@@ -306,20 +369,22 @@ function UnlimitedSetup({ onStart }) {
         </button>
       </div>
       <p className="daily-card__small">
-        {s.nights === 0 ? 'Night after night until you stop' : nightsLabel(s.nights)} of 5 random questions. These don't
-        count toward the daily.
+        {s.nights === 0 ? 'Night after night until you stop' : nightsLabel(s.nights)} of 3 random cards. These don't count toward
+        the daily.
       </p>
     </section>
   )
 }
 
-export default function DailyScreen({ name, onBack, mode = 'daily' }) {
+export default function DailyScreen({ name, onBack, onUnlimited, mode = 'daily' }) {
   const unlimited = mode === 'unlimited'
   const api = unlimited ? unlimitedApi : dailyApi
   const [daily, setDaily] = useState(null)
   const [error, setError] = useState('')
   const [showing, setShowing] = useState(null) // the locked question whose result is on screen
   const [game, setGame] = useState(() => (unlimited ? loadGame() : null))
+  const [turn, setTurn] = useState(null) // how the card is moving (see FlipCard)
+  const moving = useRef(false)
   const [countdown, setCountdown] = useState(null) // what to run after 3, 2, 1
 
   const refresh = useCallback(async (action) => {
@@ -376,6 +441,35 @@ export default function DailyScreen({ name, onBack, mode = 'daily' }) {
   // then its card stays up, flashing green)
   const result = daily?.questions.find((x) => x.position === showing && x.state === 'locked')
   const current = daily?.questions.find((x) => x.state !== 'locked')
+  // Moves the card off (out / toss), does `change` while it can't be seen, and
+  // brings the next one on (in / deal). A question's clock starts in `change`,
+  // so every side gets the same time.
+  const moveCard = async (off, on, change, spin) => {
+    if (moving.current) return
+    moving.current = true
+    setTurn({ kind: off, ...spin })
+    await new Promise((done) => setTimeout(done, FLIP_MS))
+    await change()
+    setTurn(on && { kind: on, dir: spin?.dir })
+    setTimeout(() => {
+      moving.current = false
+      setTurn(null)
+    }, FLIP_MS)
+  }
+  // over to the Stray side (deg: how far a swipe has already turned it)
+  const flipTo = (position, deg = 0) => {
+    if (moving.current) return
+    sfx.flip()
+    moveCard(
+      'out',
+      'in',
+      async () => {
+        await refresh(() => api.open(position))
+        setShowing(null)
+      },
+      { from: deg, dir: deg < 0 ? -1 : 1 },
+    )
+  }
   const atSummary = !!daily?.started && !result && !current
   // Unlimited's game (a round that belongs to none counts as a game of one night)
   const thisGame = unlimited && daily?.started ? (game?.round === daily.round ? game : { id: daily.round, round: daily.round, nights: 1, night: 1, past: [] }) : null
@@ -425,13 +519,20 @@ export default function DailyScreen({ name, onBack, mode = 'daily' }) {
   }, [sceneKey])
   useEffect(() => () => setPastureGame({ active: false }), [])
 
+  const theme = themeOf(daily?.theme)
   let body
+  let swipe // a finger can turn the card over right now
+  const icon = theme?.icon ?? 'shamrock'
   if (countdown) {
     body = (
       <Countdown
-        go={async () => {
-          await countdown() // "Go!" stays up until the first question is here
-          setCountdown(null)
+        icon={icon}
+        go={() => {
+          sfx.flip()
+          moveCard('out', 'in', async () => {
+            await countdown()
+            setCountdown(null)
+          })
         }}
       />
     )
@@ -451,43 +552,39 @@ export default function DailyScreen({ name, onBack, mode = 'daily' }) {
   } else if (!daily.started) {
     body = (
       <section className="daily-card">
-        <h2>Today's daily</h2>
-        <p>5 questions. You get {daily.timeLimitMs / 1000} seconds for each.</p>
-        <p>
-          <LabelBadge label="herd" /> {introText('herd')}
+        <Fan icon={icon} />
+        <h2>{theme?.name ?? "Today's daily"}</h2>
+        {theme && <p>{theme.about}</p>}
+        <Rules />
+        <p className="rules__note">
+          {theme ? 'Same question on both sides.' : `${daily.questions.length} questions.`} {daily.timeLimitMs / 1000} seconds {theme ? 'a side.' : 'each.'}
         </p>
-        <p>
-          <LabelBadge label="stray" /> {introText('stray')}
-        </p>
-        <p>{introText('feast')}</p>
         <button type="button" className="big-button" onClick={startDaily}>
           Start
         </button>
       </section>
     )
   } else {
-    if (result) {
-      // straight into the next question (its timer starts now)
-      const next = async () => {
-        if (current?.state === 'new') await refresh(() => api.open(current.position))
-        setShowing(null)
+    if (result && current?.card === result.card) {
+      swipe = (deg) => flipTo(current.position, deg)
+      body = <HerdResult key={result.position} q={result} daily={daily} onFlip={() => flipTo(current.position)} />
+    } else if (result) {
+      // the card goes, and the next one is dealt (its timer starts then)
+      const next = () => {
+        if (current) sfx.deal()
+        moveCard('toss', current && 'deal', async () => {
+          if (current?.state === 'new') await refresh(() => api.open(current.position))
+          setShowing(null)
+        })
       }
-      body = (
-        <Result
-          key={result.position}
-          q={result}
-          effect={scene.effects[result.position]}
-          walk={scene.target.mode === 'endless' ? scene.target : null}
-          onNext={next}
-          last={!current}
-        />
-      )
+      body = <CardResult key={result.position} q={result} daily={daily} onNext={next} last={!current} />
     } else if (!current) {
       body = (
         <Summary
           daily={daily}
           scene={scene}
           onBack={onBack}
+          onUnlimited={onUnlimited}
           game={thisGame}
           onNextNight={() => startNight(0)}
           onEndWalk={() => setGame(saveGame({ ...thisGame, ended: true }))}
@@ -504,6 +601,8 @@ export default function DailyScreen({ name, onBack, mode = 'daily' }) {
           key={current.position}
           q={current}
           limitMs={daily.timeLimitMs}
+          side={current.label}
+          meta={<CardTop q={current} daily={daily} />}
           api={api}
           onLocked={() => {
             setShowing(current.position)
@@ -512,7 +611,9 @@ export default function DailyScreen({ name, onBack, mode = 'daily' }) {
         />
       )
     } else {
-      body = <Ready q={current} onOpen={() => refresh(() => api.open(current.position))} />
+      const over = current.sides > 1 && current.label === 'stray'
+      if (over) swipe = (deg) => flipTo(current.position, deg)
+      body = <Ready q={current} daily={daily} onOpen={() => (over ? flipTo(current.position) : refresh(() => api.open(current.position)))} />
     }
   }
 
@@ -530,10 +631,12 @@ export default function DailyScreen({ name, onBack, mode = 'daily' }) {
       </div>
       {place && (
         <p className="walk-place" role="status">
-          {place.emoji} {place.name}
+          {place.name}
         </p>
       )}
-      {body}
+      <FlipCard turn={turn} onSwipe={swipe}>
+        {body}
+      </FlipCard>
     </main>
   )
 }

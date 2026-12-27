@@ -6,10 +6,9 @@
 //                  npm run daily -- diagnose --send (posts it to Discord)
 import { pool } from '../db.js'
 import { DAILY_TZ, addDays, gameDay } from '../daily/clock.js'
-import { PLAN_AHEAD_DAYS, readBank } from '../daily/content.js'
+import { PLAN_AHEAD_DAYS, PROMPTS_PER_DAY, bothWaysBank } from '../daily/content.js'
 import { dayLabel, learnedLines, n, plain } from './format.js'
 
-const PER_DAY = 2.5 // each daily uses 2 or 3 of each label
 const SHOW_ERRORS = 8
 
 const clock = (ms) =>
@@ -27,10 +26,10 @@ export async function gatherReport(env = process.env, now = new Date()) {
     addDays(today, PLAN_AHEAD_DAYS),
   ])
   const repeats = await q(
-    `SELECT dp.day, p.text, (SELECT max(e.day) FROM daily_prompts e WHERE e.prompt_id = dp.prompt_id AND e.day < dp.day) AS last
+    `SELECT DISTINCT ON (dp.day, dp.prompt_id) dp.day, p.text, (SELECT max(e.day) FROM daily_prompts e WHERE e.prompt_id = dp.prompt_id AND e.day < dp.day) AS last
      FROM daily_prompts dp JOIN prompts p ON p.id = dp.prompt_id
      WHERE dp.day >= $1 AND EXISTS (SELECT 1 FROM daily_prompts e WHERE e.prompt_id = dp.prompt_id AND e.day < dp.day)
-     ORDER BY dp.day, dp.position`,
+     ORDER BY dp.day, dp.prompt_id, dp.position`,
     [today],
   )
   const [stats] = await q(
@@ -47,15 +46,15 @@ export async function gatherReport(env = process.env, now = new Date()) {
     `SELECT a.prompt_id, p.text, a.name, a.learned_players AS players
      FROM answers a JOIN prompts p ON p.id = a.prompt_id
      WHERE a.source = 'learned' AND a.learned_at > $1::timestamptz - interval '24 hours'
+       AND a.learned_players IS NOT NULL -- (null: you added it on the stats page)
      ORDER BY a.learned_at`,
     [now],
   )
-  // questions in the bank (and loaded) that have never been a daily up to today
-  const bank = new Map((await readBank()).map((p) => [p.id, p.label]))
+  // questions that work both ways (and are loaded) and have never been a daily up to today
+  const bank = await bothWaysBank()
   const used = new Set((await q('SELECT DISTINCT prompt_id FROM daily_prompts WHERE day <= $1', [today])).map((r) => r.prompt_id))
   const loaded = (await q('SELECT id FROM prompts')).map((r) => r.id)
-  const unused = { herd: 0, stray: 0 }
-  for (const id of loaded) if (bank.has(id) && !used.has(id)) unused[bank.get(id)]++
+  const unused = loaded.filter((id) => bank.has(id) && !used.has(id)).length
 
   const errors = await q(
     `SELECT kind, place, hint, count(*)::int AS times, max(message) AS message
@@ -126,10 +125,9 @@ export function formatReport(r) {
   }
   out.push('')
 
-  const unused = r.unused.herd + r.unused.stray
-  const days = Math.floor(Math.min(r.unused.herd, r.unused.stray) / PER_DAY)
+  const days = Math.floor(r.unused / PROMPTS_PER_DAY)
   const icon = days < 10 ? '🔴' : days < 50 ? '⚠️' : '✅'
-  out.push(`${icon} Questions never used: ${n(unused)} (~${n(days)} days left)`)
+  out.push(`${icon} Questions never used: ${n(r.unused)} (~${n(days)} days left)`)
 
   if (r.errors.length) {
     const total = r.errors.reduce((t, e) => t + e.times, 0)

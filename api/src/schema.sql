@@ -101,7 +101,7 @@ ALTER TABLE plays ADD COLUMN IF NOT EXISTS question_order smallint[];
 -- The prompt's label, so rounds can be picked straight from the database.
 ALTER TABLE prompts ADD COLUMN IF NOT EXISTS label text;
 
--- Unlimited mode: practice rounds of 5 random prompts, as many as you like.
+-- Unlimited mode: practice rounds of 3 random cards, as many as you like.
 -- They never change the answer counts.
 CREATE TABLE IF NOT EXISTS unlimited_rounds (
   id         serial PRIMARY KEY,
@@ -186,7 +186,8 @@ ALTER TABLE answer_spellings ADD CONSTRAINT answer_spellings_kind_check
 ALTER TABLE answers ADD COLUMN IF NOT EXISTS learned_at timestamptz;
 ALTER TABLE answers ADD COLUMN IF NOT EXISTS learned_players integer;
 
--- Spellings removed with `npm run daily -- unlearn`: never learned again.
+-- Spellings removed with `npm run daily -- unlearn`, or turned down on the
+-- stats page (api/src/ops/review.js): never learned or listed again.
 CREATE TABLE IF NOT EXISTS unlearned (
   prompt_id  text NOT NULL REFERENCES prompts(id) ON DELETE CASCADE,
   spelling   text NOT NULL,
@@ -224,3 +225,21 @@ CREATE TABLE IF NOT EXISTS barn_tallies (
   created_at timestamptz NOT NULL DEFAULT now(),
   PRIMARY KEY (player_id, prompt_id, key)
 );
+
+-- Where a new player came from, saved once per device on its first visit: a
+-- tag from the link (?ref=reddit, a share, a friends invite) or the site that
+-- linked to the game (its host name only). For the stats page.
+CREATE TABLE IF NOT EXISTS arrivals (
+  player_id  text PRIMARY KEY,
+  source     text NOT NULL,          -- e.g. 'reddit', 'share', 'invite', 'direct'
+  referrer   text NOT NULL DEFAULT '', -- e.g. 'www.reddit.com'
+  created_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS arrivals_created_idx ON arrivals (created_at);
+
+-- A daily is 3 cards, each one prompt asked both ways (Herd, then Stray): 6
+-- positions, and a prompt runs once per side.
+ALTER TABLE daily_prompts DROP CONSTRAINT IF EXISTS daily_prompts_position_check;
+ALTER TABLE daily_prompts ADD CONSTRAINT daily_prompts_position_check CHECK (position BETWEEN 1 AND 6);
+ALTER TABLE daily_prompts DROP CONSTRAINT IF EXISTS daily_prompts_day_prompt_id_key;
+CREATE UNIQUE INDEX IF NOT EXISTS daily_prompts_side_idx ON daily_prompts (day, prompt_id, label);

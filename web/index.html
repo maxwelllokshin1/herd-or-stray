@@ -14,9 +14,15 @@
          filled in at build time (compose.prod.yaml sets it from SITE_URL). -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Herd or Stray" />
-    <meta property="og:description" content="Guess what the flock would say, or stray from the herd. 5 new questions every day." />
+    <meta property="og:description" content="Guess what the flock would say, or stray from the herd. 3 new cards every day." />
     <meta property="og:url" content="%VITE_SITE_URL%/" />
-    <meta property="og:image" content="%VITE_SITE_URL%/og-image.png" />
+    <!-- today's question, drawn by the API (api/src/ops/og.js). Caddy fills in
+         the game day (web/Caddyfile: templates), so each day has its own address
+         and apps that keep a preview by its address show the new one. -->
+    <meta property="og:image" content="%VITE_SITE_URL%/api/og/{{dateInZone `2006-01-02` now (env `DAILY_TZ` | default `America/New_York`)}}.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Today's Herd or Stray question" />
     <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>

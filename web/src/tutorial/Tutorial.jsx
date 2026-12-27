@@ -1,6 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import { SLIDES } from './slides'
+import { FlipDemo, StrayLine } from '../daily/Cards'
 import './Tutorial.css'
+
+// the best a card can do: the sheep with everyone, the wolf all alone
+const BEST = [
+  { position: 1, label: 'herd', points: 120 },
+  { position: 2, label: 'stray', points: 120 },
+]
 
 // Every picture in src/assets/tutorial/, by file name. Vite bundles whatever
 // is in the folder, so adding a picture is just dropping the file in.
@@ -54,6 +61,8 @@ export default function Tutorial({ onClose }) {
           How to play: {index + 1} of {SLIDES.length}
         </p>
         <Picture name={slide.picture} title={slide.title} />
+        {slide.demo === 'flip' && <FlipDemo />}
+        {slide.demo === 'line' && <StrayLine sides={BEST} />}
         <h2 className="tutorial__title">{slide.title}</h2>
         {slide.text.split('\n\n').map((para, i) => (
           <p key={i} className="tutorial__text">

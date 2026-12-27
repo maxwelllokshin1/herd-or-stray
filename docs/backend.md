@@ -12,9 +12,10 @@ links to the code. Line numbers can drift, but function names stay the same.
   decides whether it counts, how many points it's worth, and whether time ran out.
 - Answers are matched by a **pure, rule-based matcher** (no AI): exact name →
   other names → plurals → known typos → "too broad" → "a kind of" → near-miss spelling.
-- **Scores are popularity.** Herd rewards the most common answer (100);
-  Stray rewards rare ones. Counts start from hand-written guesses in
-  `prompts.json` and grow every time someone plays.
+- **Scores are popularity.** A daily is 3 cards, each one question asked
+  twice: the Herd side rewards common answers, then the card flips and the Stray
+  side rewards rare ones. Every answer scores 0, 30, 60, 90 or 120. Counts start from hand-written guesses in
+  `prompts.json` and grow with every Herd answer.
 - **The daily runs on a minute timer.** At midnight (New York time) yesterday
   closes, today's counts are frozen, and the day goes live.
 - **No accounts.** A player is a random ID kept in the browser's localStorage.
@@ -47,15 +48,18 @@ Vite dev server ── proxies /api ──► Express API (:3000 in Docker, :300
 | [api/src/daily/text.js](../api/src/daily/text.js) | **Answer checking**: `normalize`, `singular`, `makeMatcher`, `kindOf`, `closest`, `distance`, `slack`. Pure functions, no database. |
 | [api/src/daily/learn.js](../api/src/daily/learn.js) | **Learns new answers** from what players type (hourly). |
 | [api/src/daily/guess.js](../api/src/daily/guess.js) | Loads a prompt's spellings and broad terms from the DB and runs the matcher. |
-| [api/src/daily/scoring.js](../api/src/daily/scoring.js) | `score()` (1–100 points) and `outcome()` (which animation plays). |
-| [api/src/daily/content.js](../api/src/daily/content.js) | Reads the prompt bank, checks it, syncs it to the DB, picks each day's 5 prompts. |
+| [api/src/daily/scoring.js](../api/src/daily/scoring.js) | `judge()` (30 to 120 points), `score()` (friends mode's 1–100 bonus) and `outcome()` (which animation plays). |
+| [api/src/daily/content.js](../api/src/daily/content.js) | Reads the prompt bank, checks it, syncs it to the DB, picks each day's 3 prompts. |
+| [api/src/daily/cards.js](../api/src/daily/cards.js) | Pairs a day's 6 questions into 3 two-sided cards, and picks the answers shown after each. |
+| [api/src/daily/themes.js](../api/src/daily/themes.js) | Each weekday's theme, and which prompts work both ways. |
 | [api/src/daily/clock.js](../api/src/daily/clock.js) | "What day is it" in `DAILY_TZ` (America/New_York). |
 | [api/src/daily/privacy.js](../api/src/daily/privacy.js) | "Delete my data". |
 | [api/src/feedback/spam.js](../api/src/feedback/spam.js) | The feedback spam filter (pure, tested in `api/test/feedback.test.js`). |
 | [api/src/feedback/feedback.js](../api/src/feedback/feedback.js) | Saves feedback, applies the limits, forwards good messages to GitHub Actions. |
 | [.github/workflows/feedback.yml](../.github/workflows/feedback.yml) | Turns each forwarded message into a GitHub issue. |
 | [api/scripts/daily.js](../api/scripts/daily.js) | The `npm run daily -- …` admin commands. |
-| [api/content/prompts.json](../api/content/prompts.json) | **The question bank**: 120 prompts with answers, other names, typos, starting counts. |
+| [api/content/prompts.json](../api/content/prompts.json) | **The question bank**: prompts with answers, other names, typos, starting counts. |
+| [api/content/retired.txt](../api/content/retired.txt) | Prompts that are no longer asked: opinions, and ones almost anything could answer. Only factual ones are left (an answer can be looked up). Delete a line to bring one back. |
 | [api/content/blocked-words.txt](../api/content/blocked-words.txt) | Words that may never appear in a prompt or answer. |
 | [api/test/daily.test.js](../api/test/daily.test.js) | Unit tests (matcher, scoring, picker, content checks). |
 | [web/src/daily/api.js](../web/src/daily/api.js) | The browser side: every API call, player ID, saved round. |
@@ -113,7 +117,7 @@ Defined in [api/src/schema.sql](../api/src/schema.sql).
 | Table | Holds |
 | --- | --- |
 | `dailies` | One row per day: `status` = `scheduled` → `live` → `closed`. |
-| `daily_prompts` | The 5 prompts of a day (position, label). |
+| `daily_prompts` | The 6 questions of a day (position, label): 3 prompts, each once as Herd and once as Stray. |
 | `daily_counts` | **Frozen copy** of `answers.count` taken when the day went live, so everyone that day is scored against the same numbers. |
 
 **Player data (personal)**
@@ -124,7 +128,7 @@ Defined in [api/src/schema.sql](../api/src/schema.sql).
 | `play_answers` | Each daily question: `opened_at`, `locked_at`, `answer_id`, raw `input`, `share`, `points`, `timed_out`, and **`tries`**: every guess typed on it (up to 20). |
 | `misses` | Every guess that wasn't accepted (`not_listed` or `too_broad`), with the raw and normalized text. **This is how you find answers to add.** |
 | `unlimited_rounds` | One per Unlimited round: `player_id`, `time_limit_ms`. |
-| `unlimited_questions` | The 5 questions of a round, same columns as `play_answers` (including `tries`). |
+| `unlimited_questions` | The 6 questions of a round, same columns as `play_answers` (including `tries`). |
 | `feedback` | Messages from the form: `kind`, `message`, `status` (`pending` → `sent`, or `held` / `spam`), `reason`, `player_id` (never sent on). |
 | `judgements` | Left over from the removed AI referee; empty. |
 
@@ -231,6 +235,7 @@ First hit wins:
 | 6 | too broad | `broad_terms` | `too_broad` (retry) |
 | 7 | a kind of a listed answer | `kindOf()` | **suggest**, `general` |
 | 8 | near-miss spelling | `closest()` then `closestTail()` | **suggest**, `fuzzy` |
+| 9 | sounds the same, or run together ("zues", "vango", "bobafet") | `soundsLike()` | **suggest**, `fuzzy` |
 | – | nothing | | `not_listed` (retry) |
 
 ### 6.4 "A kind of" — `kindOf()`
@@ -262,8 +267,14 @@ confirms it.
 ### 6.6 Where to change matching
 
 - Add accepted spellings in `prompts.json` (`aliases`, `typos`). This is the safest fix.
+- Add many answers at once in `api/content/expand/*.txt`, then run
+  `python3 api/scripts/gen_umbrella.py && python3 api/scripts/expand_bank.py`. The
+  first shares narrow lists with the broad question above them (every "bird of
+  prey" is also "a bird"; the pairs are in `UNDER`), the second merges and checks.
 - Change the rules in [text.js](../api/src/daily/text.js) and add a test in
   [daily.test.js](../api/test/daily.test.js). Run `docker compose exec -T api npm test`.
+- To try party mode alone, host a game and run `docker compose exec api npm run bots -- CODE`
+  ([bots.js](../api/scripts/bots.js)): three pretend friends join and play.
 
 ---
 
@@ -289,24 +300,54 @@ DELETE FROM answers WHERE id = … AND source = 'learned';
 ```
 To keep a learned answer permanently, add it to `prompts.json`. It becomes a bank answer and keeps its count.
 
+**Refused guesses on the stats page** ([review.js](../api/src/ops/review.js)).
+Learning needs several trusted players to agree, so `/api/stats` also lists what
+was refused in the last 90 days, most refused first, for you to decide on:
+*Accept* (a new answer, stored like a learned one but with no `learned_players`),
+*Same as…* (another name for a listed answer) or *No* (goes in `unlearned`, so it
+isn't listed or learned again). Each can be undone while the page is open. They
+count right away and survive a reload of `prompts.json`; `unlearn` removes an
+accepted one later. Requests that change something must be JSON, so another site
+can't send them with your saved password.
+
 **Risk:** player IDs are free to make, so a script could teach the game a junk answer. The blocked-word list and the 3-player minimum help. Raise `minPlayers` once traffic grows.
 
-## 7. Scoring — `score()` in scoring.js
+## 6.8 Coming back: streaks, ranks and the day's job
 
-```
-top  = the highest count among this prompt's answers
-near = count / top                      (0 … 1)
-Herd:  points = round(100 × near)       most popular = 100
-Stray: points = round(100 × (1 − near)) most popular ≈ 1, rare answers ≈ 100
-points are clamped to 1 … 100; a time-out is 0
-```
+- **Streak** ([streak.js](../api/src/daily/streak.js), the same rules in `web/src/daily/streak.js`
+  for the title screen): days in a row with a daily. The sheepdog covers one missed day in any 7.
+- **Rank** (`web/src/daily/ranks.js`), **the day's job** (`jobs.js`) and the **flock**
+  (`collection.js`) are only on the player's device and never change a score. Each rank adds
+  something to the title screen's meadow (`web/src/scene/farm.js`, drawn in `farmArt.js`).
+
+## 7. Scoring — `judge()` in scoring.js
+
+An answer's points come from where it ranks among everyone's answers to the prompt:
+
+| Points | Herd | Stray |
+| --- | --- | --- |
+| 120 | #1 | tied for the fewest, or past #25 |
+| 90 | #2 or #3 | #7 to #25 |
+| 60 | #4 to #10 | #4 to #6 |
+| 30 | anything else | the top 3 |
+| 0 | time ran out | time ran out |
 
 - The **daily** uses `daily_counts` (frozen when the day went live), so a score
   never changes during the day and everyone plays against the same numbers. An
   answer added to the bank after the freeze uses its live count.
-- `share = count / total` is also returned and shown as "% said the same".
-- `outcome()` picks the animation (90+ and under 30 are the cut-offs).
-- The maximum total is 500 (`MAX_TOTAL`).
+- `share = count / total` is also returned: it moves the scene and the share text.
+- `outcome()` picks the animation (90+ and 30 are the cut-offs).
+- The maximum total is 720 (6 x `MAX_POINTS`).
+- Friends mode uses the same points, with one twist a side (`scoreRound()` in
+  friends/scoring.js): on the Herd side matching a friend is +30 (120 at most), on
+  the Stray side it's a clash, worth only 30. The last card is golden: its points
+  count double. A game is 3, 4 or 6 cards, each played both ways; the leaderboard
+  comes after each card, and so may the wolf (safe with an answer worth 90+,
+  otherwise -30% to the nearest 30). Only Herd answers and likes feed the counts.
+- `state()` also returns `beat`: the share of the day's other finished plays your
+  total beats (null until 5 others have finished).
+- The sheep and badge collection, the week's stamps and Unlimited's best night live only in
+  the browser (web/src/daily/collection.js, best.js).
 
 ---
 
@@ -315,12 +356,12 @@ points are clamped to 1 … 100; a time-out is 0
 `startScheduler()` runs `tick()` at start and every minute:
 
 1. **Plan.** `planDays()` ([content.js](../api/src/daily/content.js)) keeps today
-   plus the next 7 days scheduled. `pickFor()` chooses 5 prompts: 2 or 3 Herd,
-   in the level order easy, medium, hard, hard, hard. It prefers prompts that
-   have never run, then the ones furthest from any other day they appear.
+   plus the next 7 days scheduled. `pickFor()` chooses 3 prompts
+   (easy, medium, hard) from the weekday's theme that work both ways. It prefers
+   prompts that haven't run in 90 days, and skips two that are too alike.
    Prompts that fail their checks are skipped.
 2. **Close.** Any day that is still `live` but in the past: each non-preview
-   answer is added to `answers.count`, and the status becomes `closed`. **This
+   Herd answer is added to `answers.count`, and the status becomes `closed`. **This
    is how the daily "learns".**
 3. **Publish.** If today is `scheduled`, the current counts are copied into
    `daily_counts` and the status becomes `live`.
@@ -337,10 +378,10 @@ once can't double-count.
 
 ## 9. Unlimited mode — unlimited.js
 
-- `newRound` picks 5 prompts with the same easy-to-hard shape. It avoids today's
+- `newRound` picks 3 prompts (6 questions) with the same easy-to-hard shape. It avoids today's
   daily prompts and the ones this player saw recently. Each player may start at
   most **60 rounds an hour**.
-- It scores against **live** counts and adds **+1 to the chosen answer at once**,
+- It scores against **live** counts and adds **+1 to a chosen Herd answer at once**,
   but only the **first time a player answers that prompt**. Replaying a prompt
   doesn't add a second vote.
 

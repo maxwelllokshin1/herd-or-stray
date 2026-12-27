@@ -74,6 +74,9 @@ export function makeMatcher(spellings, broad = []) {
     //    also inside a longer guess ("monarch buterfly")
     const near = closest(one, plural) ?? closestTail(one, plural)
     if (near) return { result: 'match', answerId: near, via: 'fuzzy', text }
+    // 6. spelled the way it sounds, or run together ("zues", "vango", "bobafet")
+    const alike = soundsLike(text, plural) ?? soundsLike(one, plural)
+    if (alike) return { result: 'match', answerId: alike, via: 'fuzzy', text }
     return { result: 'not_listed', text }
   }
 }
@@ -139,6 +142,60 @@ export function distance(a, b, max = Infinity) {
     prev = row
   }
   return prev[b.length]
+}
+
+/**
+ * Roughly how a word sounds: spelling habits evened out, doubled letters and
+ * every vowel but a first one dropped ("weasley" and "weasly" are both "wsl").
+ */
+export function soundOf(text) {
+  const s = text
+    .replace(/ /g, '')
+    .replace(/^(kn|gn|pn)/, 'n')
+    .replace(/^wr/, 'r')
+    .replace(/^ps/, 's')
+    .replace(/ph/g, 'f')
+    .replace(/gh/g, '')
+    .replace(/sch|ch(?=[lr])/g, 'k')
+    .replace(/tch|ch/g, 'C')
+    .replace(/sh/g, 'S')
+    .replace(/c(?=[eiy])/g, 's')
+    .replace(/ck|[cq]/g, 'k')
+    .replace(/x/g, 'ks')
+    .replace(/z/g, 's')
+    .replace(/dg/g, 'j')
+    .replace(/(?<=.)h/g, '')
+    .replace(/w(?=[aeiou]*$)/g, '')
+  return (s.replace(/^[aeiouy]+/, 'a').replace(/(?<=.)[aeiouy]+/g, '.') + '.')
+    .replace(/(\w)\1+/g, '$1')
+    .replace(/\./g, '')
+    .replace(/(..)s$/, '$1') // (the list is kept in the singular)
+}
+
+// The one answer that sounds the same as the guess (and isn't spelled wildly
+// differently), or that it is but for spaces and a slip or two. Only asked about,
+// never locked in: see SUGGEST_VIA.
+function soundsLike(text, spellings) {
+  const squashed = text.replace(/ /g, '')
+  if (squashed.length < 4) return null
+  const sound = soundOf(squashed)
+  let best = Infinity
+  let found = new Set()
+  for (const [spelling, id] of spellings) {
+    const other = spelling.replace(/ /g, '')
+    if (other.length < 4) continue
+    const long = Math.max(squashed.length, other.length)
+    const same = sound.length > 1 && soundOf(other) === sound
+    const max = same ? Math.floor(long * 0.45) : squashed[0] === other[0] ? slack(squashed) : -1
+    if (max < 0) continue
+    const d = distance(squashed, other, max)
+    if (d > max) continue
+    if (d < best) {
+      best = d
+      found = new Set([id])
+    } else if (d === best) found.add(id)
+  }
+  return found.size === 1 ? [...found][0] : null
 }
 
 // The one answer a guess is a near-miss of, or null when none (or several) are.

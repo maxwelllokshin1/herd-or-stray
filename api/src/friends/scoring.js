@@ -1,32 +1,29 @@
-// Scoring for friends mode. With a handful of players a share of the room
-// jumps in big steps (20% with 5 players), so the daily's cutoffs don't work.
-// The room comes first, then a bonus from the worldwide counts:
+// Scoring for friends mode: the daily's points (0, 30, 60, 90 or 120 by how
+// common the answer is worldwide: judge() in daily/scoring.js), with one twist
+// a side for playing in a room:
 //
-//   Herd   up to 70 for the friends who matched you (each one is worth
-//          70 / the number of other players who answered), plus up to 30 if
-//          your answer is also common worldwide
-//   Stray  70 if no friend matched you, split between you if someone did
-//          (70 / the number of you), plus up to 30 if it's rare worldwide
+//   Herd   a friend said it too: one step up (+30, 120 at most)
+//   Stray  a friend said it too: a clash, and it's only worth 30
 //
-// The bonus rewards knowing the world and not just your friends, and stops a
-// room winning by all typing the same obscure thing. Most a round: 100.
-import { score } from '../daily/scoring.js'
+// The last card is golden: its points count double.
+import { MAX_POINTS, judge } from '../daily/scoring.js'
 
-export const ROOM_POINTS = 70
-export const WORLD_POINTS = 30
+export const STEP = 30
+export const GOLDEN = 2 // the last card's points, times this
 
 /**
- * One round's groups and points.
+ * One side's groups and points.
  *   answers  { seat: { answerId, name } }  (seats that answered; others score 0)
  *   world    { answerId: count }  worldwide counts for the prompt's answers
- * Returns { groups: [{ key, answerId, name, seats, wolf, share }], points: { seat: { room, bonus, total, matches } } }
- * Groups are biggest first; a wolf is an answer only one player gave (when at
- * least two answered).
+ *   times    what the points are multiplied by (GOLDEN on the last card)
+ * Returns { groups: [{ key, answerId, name, seats, wolf, share, points, clash }],
+ *           points: { seat: { base, total, matches } } }
+ * A group's points (and `base`) are 0 to 120; `total` is what was added to the
+ * score. Groups are biggest first; a wolf is an answer only one player gave
+ * (when at least two answered).
  */
-export function scoreRound({ label, answers, world }) {
+export function scoreRound({ label, answers, world, times = 1 }) {
   const counts = Object.values(world).map(Number)
-  const total = counts.reduce((s, n) => s + n, 0)
-  const top = Math.max(0, ...counts)
 
   const byAnswer = new Map()
   for (const [seat, a] of Object.entries(answers)) {
@@ -39,15 +36,18 @@ export function scoreRound({ label, answers, world }) {
 
   const points = {}
   for (const g of groups) {
-    g.wolf = g.seats.length === 1 && answered > 1
+    const together = g.seats.length > 1
+    g.wolf = !together && answered > 1
+    // (no worldwide counts to go by: the room alone decides)
+    const known = counts.some((n) => n > 0)
     const count = Number(world[g.answerId] ?? 0)
-    g.share = total ? count / total : 0
-    const matches = g.seats.length - 1
-    let room
-    if (label === 'herd') room = answered > 1 ? Math.round((ROOM_POINTS * matches) / (answered - 1)) : 0
-    else room = Math.round(ROOM_POINTS / (matches + 1))
-    const bonus = Math.round((WORLD_POINTS * score(label, count, total, top).points) / 100)
-    for (const seat of g.seats) points[seat] = { room, bonus, total: room + bonus, matches }
+    const all = world[g.answerId] == null ? [...counts, count] : counts
+    const world_ = known ? judge(label, count, all) : { share: 0, points: label === 'herd' ? 60 : MAX_POINTS }
+    g.share = world_.share
+    g.clash = label === 'stray' && together
+    if (label === 'herd') g.points = Math.min(MAX_POINTS, world_.points + (together ? STEP : 0))
+    else g.points = together ? STEP : world_.points
+    for (const seat of g.seats) points[seat] = { base: g.points, total: g.points * times, matches: g.seats.length - 1 }
   }
   return { groups, points }
 }
@@ -57,6 +57,7 @@ export function scoreRound({ label, answers, world }) {
  *   Chief Shepherd          most friends matched, over the whole game
  *   Lone Wolf of the Night  most answers nobody else in the room gave
  *   Wool Twins              the two who gave the same answer most often
+ *   Flip of the Night       most points from the two sides of one card
  * Ties go to the higher score. An award nobody earned is left out.
  */
 export function awardsFor(results, scores) {
@@ -93,6 +94,20 @@ export function awardsFor(results, scores) {
     const both = (key) => key.split('+').reduce((s, seat) => s + (scores[seat] ?? 0), 0)
     const key = Object.keys(pairs).filter((k) => pairs[k] === topPair).sort((a, b) => both(b) - both(a))[0]
     awards.push({ id: 'twins', name: 'Wool Twins', about: `Said the same thing ${topPair} time${topPair === 1 ? '' : 's'}`, seats: key.split('+'), count: topPair })
+  }
+  // (each result knows its card; the golden card's doubling doesn't count here)
+  const flips = {}
+  for (const r of results) {
+    if (r.card == null) continue
+    for (const [seat, p] of Object.entries(r.points)) {
+      const key = `${r.card}+${seat}`
+      flips[key] = (flips[key] ?? 0) + p.base
+    }
+  }
+  const topFlip = Math.max(0, ...Object.values(flips))
+  if (topFlip) {
+    const seat = Object.keys(flips).filter((k) => flips[k] === topFlip).map((k) => k.split('+')[1]).sort(better)[0]
+    awards.push({ id: 'flip', name: 'Flip of the Night', about: `${topFlip} of ${2 * MAX_POINTS} on one card`, seats: [seat], count: topFlip })
   }
   return awards
 }

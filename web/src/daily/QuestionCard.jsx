@@ -1,6 +1,8 @@
 // The question card: the prompt, the timer and the answer box, with "Did you
 // mean ...?" and "Guess again". Used by the daily, Unlimited and friends.
 import { useEffect, useRef, useState } from 'react'
+import * as sfx from '../audio/sfx'
+import Sticker from './Sticker'
 
 const LABELS = {
   herd: { name: 'Herd' },
@@ -15,6 +17,22 @@ const RETRY = {
 
 export function LabelBadge({ label }) {
   return <span className={`label-badge label-badge--${label}`}>{LABELS[label].name}</span>
+}
+
+// The two sides of a card: which one this is, and the one thing to do on it
+const SIDES = {
+  herd: { sticker: 'sheep', goal: <>Say what <b>MOST</b> people say</> },
+  stray: { sticker: 'wolf', goal: <>Say what almost <b>NOBODY</b> says</> },
+}
+
+export function SideBanner({ label }) {
+  return (
+    <p className={`side-banner side-banner--${label}`}>
+      <Sticker name={SIDES[label].sticker} />
+      <span className="side-banner__name">{LABELS[label].name}</span>
+      <span className="side-banner__goal">{SIDES[label].goal}</span>
+    </p>
+  )
 }
 
 export function Timer({ remainingMs, limitMs, onDone }) {
@@ -37,6 +55,10 @@ export function Timer({ remainingMs, limitMs, onDone }) {
   }, [remainingMs])
   const frac = left / limitMs
   const seconds = Math.ceil(left / 1000)
+  // the last 5 seconds tick
+  useEffect(() => {
+    if (seconds > 0 && seconds <= 5) sfx.clock(seconds)
+  }, [seconds])
   // the solid ring empties clockwise from the top middle
   return (
     <div
@@ -69,8 +91,9 @@ function shake(el) {
   )
 }
 
-// `of`: how many questions in the round; `meta` replaces the line above the prompt
-export function Question({ q, limitMs, onLocked, api, of = 5, meta, onText }) {
+// `of`: how many questions in the round; `meta` replaces the line above the
+// prompt; `side`: colour the card as its Herd or Stray side
+export function Question({ q, limitMs, onLocked, api, of = 5, meta, onText, side }) {
   const [text, setText] = useState('')
   // (friends mode's survival round shows what you type, live)
   const onTextRef = useRef(onText)
@@ -115,7 +138,11 @@ export function Question({ q, limitMs, onLocked, api, of = 5, meta, onText }) {
       const r = await api.answer(q.position, text)
       if (r.status === 'locked') {
         done.current = true
-        if (r.timedOut) return onLocked()
+        if (r.timedOut) {
+          sfx.timeUp()
+          return onLocked()
+        }
+        sfx.lockIn()
         // it counts: a beat of green before the result card
         setVerdict('right')
         setGot(r.answer ?? text)
@@ -124,11 +151,13 @@ export function Question({ q, limitMs, onLocked, api, of = 5, meta, onText }) {
         setTimeout(onLocked, RIGHT_HOLD_MS)
       } else if (r.status === 'suggest') {
         setVerdict('maybe')
+        sfx.maybe()
         setSuggestion({ name: r.suggestion, from: text })
         setMessage('')
         setTries((n) => n + 1)
       } else {
         setVerdict('wrong')
+        sfx.wrong()
         shake(input.current)
         setSuggestion(null)
         setMessage(r.why || RETRY[r.reason] || 'Guess again')
@@ -157,11 +186,12 @@ export function Question({ q, limitMs, onLocked, api, of = 5, meta, onText }) {
     if (done.current) return // already answered: the result is on its way
     done.current = true
     setTimeUp(true)
+    sfx.timeUp()
     setTimeout(onLocked, 2200)
   }
 
   return (
-    <section className={`daily-card${verdict === 'right' ? ' daily-card--flash' : ''}`}>
+    <section className={`daily-card${verdict === 'right' ? ' daily-card--flash' : ''}${side ? ` daily-card--${side}` : ''}`}>
       {meta ?? (
         <p className="daily-card__meta">
           Question {q.number} of {of} <LabelBadge label={q.label} />

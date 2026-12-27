@@ -207,7 +207,7 @@ export function regroup(w, result, n, t, size, at) {
   const groupOf = {}
   for (const g of result.groups) for (const s of g.seats) groupOf[s] = g
   w.lag = new Set(result.asleep ?? [])
-  const pts = (seats) => seats.reduce((a, s) => a + (result.points?.[s]?.total ?? 0), 0) / Math.max(1, seats.length) / 100
+  const pts = (seats) => seats.reduce((a, s) => a + (result.points?.[s]?.base ?? 0), 0) / Math.max(1, seats.length) / 120
   const cap = Math.max(2, Math.round(n * 0.35)) // the most that go off with a stray
   const here = (seats) => {
     const ps = seats.map((s) => at(`p-${s}`)).filter(Boolean)

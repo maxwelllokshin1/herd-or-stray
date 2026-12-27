@@ -6,6 +6,8 @@
 //         can open its share of the zipper: all rare answers = fully a wolf.
 //  End:   the wolf eats (flock x wolf showing) sheep.
 
+import { themeOf } from './themes'
+
 export const BASE_FLOCK = 2 // sheep with you before the first question
 
 export function sheepFor(share) {
@@ -57,15 +59,17 @@ export function sceneFor(daily, { feast = false } = {}) {
   const eaten = Math.round(herd * wolf)
   // the sun moves on with every answered question; night falls for the feast
   const answered = daily.questions.filter((q) => q.state === 'locked').length
-  const phase = feast ? 6 : answered
-  return { target: { active: true, herd, wolf, lastRarity, feast, eaten, phase }, effects }
+  const phase = feast ? 6 : (5 * answered) / (daily.questions.length || 1)
+  // the day's theme picks the landscape
+  const biome = themeOf(daily.theme)?.biome ?? 0
+  return { target: { active: true, biome, herd, wolf, lastRarity, feast, eaten, phase }, effects }
 }
 
 // ---- Unlimited: one long walk across every night of a game ----------------
 //
 // The flock and the costume carry on from night to night (the meadow keeps
 // walking: see scene/endlessWalk.js). The light stays soft and still, with no
-// sun going down to hurry you; the landscape changes every 10 questions
+// sun going down to hurry you; the landscape changes every 12 questions
 // (scene/biomes.js); at the very end of the game night falls and the wolf
 // eats every sheep.
 

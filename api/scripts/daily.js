@@ -6,6 +6,9 @@
 //   sync            load content/prompts.json into the database (keeps counts players added)
 //   plan [--redo]   make sure today and the next 7 days are scheduled (the server also does this every minute);
 //                   --redo picks every day that isn't live yet again (after big changes to the bank)
+//   rebuild [--force]
+//                   pick today's daily again, now, with new questions. Today's plays are deleted, so it
+//                   needs --force once anyone has played
 //   show [day]      what's scheduled for a day (default: today)
 //   preview <day>   print the link to play a scheduled day on your phone
 //   report [day]    after the day: misses, timeouts, and whether the next week is ready
@@ -20,7 +23,8 @@
 //                   (on the server, deploy/diagnose.sh runs this every morning)
 import { pool, withTx } from '../src/db.js'
 import { addDays, gameDay, isDay } from '../src/daily/clock.js'
-import { MANUAL_CHECKS, checkPrompt, planDays, readBank, readBlocked, syncBank } from '../src/daily/content.js'
+import { MANUAL_CHECKS, PROMPTS_PER_DAY, checkPrompt, planDays, readBank, readBlocked, reopenDay, syncBank } from '../src/daily/content.js'
+import { worksBothWays } from '../src/daily/themes.js'
 import { migrate } from '../src/setup.js'
 import { tick } from '../src/daily/service.js'
 import { learnAnswers, listLearned, unlearnAnswer, unlearnCommand } from '../src/daily/learn.js'
@@ -46,9 +50,8 @@ async function check() {
     if (ids.has(p.id)) problems.push(`prompt id "${p.id}" is used twice`)
     ids.add(p.id)
   }
-  const herd = bank.filter((p) => p.label === 'herd').length
-  const stray = bank.filter((p) => p.label === 'stray').length
-  console.log(`${bank.length} prompts: ${herd} Herd, ${stray} Stray (about ${Math.floor(bank.length / 5)} days before repeats)\n`)
+  const cards = bank.filter(worksBothWays).length
+  console.log(`${bank.length} prompts, ${cards} of them work both ways (about ${Math.floor(cards / PROMPTS_PER_DAY)} days of dailies)\n`)
   console.log('Automatic checks:')
   if (problems.length) problems.forEach((p) => console.log(`  ✗ ${p}`))
   else console.log('  ✓ every prompt has a label, answers with counts of at least 1, no spelling pointing to two answers, no blocked words')
@@ -136,6 +139,15 @@ try {
     case 'plan':
       console.log((await withTx(async (c) => planDays(c, await readBank(), gameDay(), undefined, { redo: args.includes('--redo') }))).join('\n') || 'the next week is already planned')
       break
+    case 'rebuild': {
+      const today = gameDay()
+      const { rows } = await pool.query('SELECT count(*)::int AS n FROM plays WHERE day = $1', [today])
+      if (rows[0].n && !args.includes('--force')) fail(`${rows[0].n} play(s) today would be deleted, and those players start again. If that's fine: npm run daily -- rebuild --force`)
+      await withTx((c) => reopenDay(c, today))
+      console.log((await tick()).join('\n'))
+      await show(today)
+      break
+    }
     case 'show':
       await show(days([args[0] ?? gameDay()])[0])
       break
@@ -158,7 +170,7 @@ try {
       const list = await listLearned(Number(args[0]) || 7)
       if (!list.length) console.log('nothing learned in that time')
       for (const a of list) {
-        console.log(`${a.learned_at.toISOString().slice(0, 16).replace('T', ' ')}  ${a.prompt_id}: "${a.name}" (${a.players ?? '?'} players, count ${a.count})`)
+        console.log(`${a.learned_at.toISOString().slice(0, 16).replace('T', ' ')}  ${a.prompt_id}: "${a.name}" (${a.players ? `${a.players} players` : 'added by you'}, count ${a.count})`)
         console.log(`    ${a.text}\n    remove: ${unlearnCommand(a.prompt_id, a.name)}`)
       }
       break
@@ -176,7 +188,7 @@ try {
       break
     }
     default:
-      console.log('Commands: check, sync, plan [--redo], show [day], preview <day>, report [day], tick, learn [--dry], learned [days], unlearn <prompt> <answer>, diagnose [--send]')
+      console.log('Commands: check, sync, plan [--redo], rebuild [--force], show [day], preview <day>, report [day], tick, learn [--dry], learned [days], unlearn <prompt> <answer>, diagnose [--send]')
   }
 } catch (err) {
   console.error(err.message)

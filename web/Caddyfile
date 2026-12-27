@@ -35,6 +35,9 @@ www.{$SITE_DOMAIN} {
 		header @hashed Cache-Control "public, max-age=31536000, immutable"
 		@page path / /index.html
 		header @page Cache-Control "no-cache"
+		# index.html's link preview picture has today's date in its address
+		# (the {{ }} in index.html; DAILY_TZ comes from .env)
+		templates @page
 
 		try_files {path} /index.html
 		file_server

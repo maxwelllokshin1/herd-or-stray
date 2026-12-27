@@ -6,8 +6,8 @@
 //            Leave it out for a slide with no picture.
 //   title    the heading
 //   text     your explanation. Use \n\n to start a new paragraph.
-//   intro    (optional) herd, stray or feast: this slide's text is also shown
-//            on the card before each round starts
+//   demo     (optional, instead of a picture) flip: a card turning over and
+//            back; line: the Stray Line (Tutorial.jsx)
 //
 // Add, remove or reorder slides as you like.
 
@@ -15,29 +15,16 @@ export const SLIDES = [
   {
     picture: 'welcome.png',
     title: 'Welcome to Herd or Stray',
-    text: "You're a wolf hiding in a sheep's clothes.\n\nEvery day there are 5 new questions containing either Herd or Stray questions.",
+    text: "You're a wolf hiding in a sheep's clothes.\n\nEvery day there are 3 new cards to play.",
   },
   {
-    picture: 'herd.png',
-    intro: 'herd',
-    title: 'Herd questions',
-    text: 'Try to guess the most common answer. The more popular your answer, the more sheep join your flock.',
+    demo: 'flip',
+    title: 'One question, two sides',
+    text: 'First blend in with the Herd. Then flip the card and Stray: same question, same time.',
   },
   {
-    picture: 'stray.png',
-    intro: 'stray',
-    title: 'Stray questions',
-    text: "Try to guess the most unique answer. The rarer, the more sheep you can eat.",
+    demo: 'line',
+    title: 'How far can you stray?',
+    text: 'Each side gets 30, 60, 90 or 120 points. Run out of time and it\'s 0. At the end they all add up.',
   },
-  // {
-  //   picture: 'timer.png',
-  //   title: 'Beat the clock',
-  //   text: 'You have 20 seconds for each question.\n\nYou better guess something good before the time runs out.',
-  // },
-  // {
-  //   picture: 'feast.png',
-  //   intro: 'feast',
-  //   title: 'Feeding time',
-  //   text: 'Once the night comes the wolf wants to eat. The more sheep you lured in and more youre out of the costume, the larger you get.',
-  // },
 ]

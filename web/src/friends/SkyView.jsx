@@ -102,8 +102,8 @@ function layout(barn, movers, world, gone) {
     for (const p of players) {
       const g = groupOf[p.seat]
       const verdict = verdictFor(label, g)
-      // only a Stray round's 1% answer gets the lone wolf (on a Herd round it's no good thing)
-      const lone = label === 'stray' && verdict?.good
+      // only a rare Stray answer gets the lone wolf (on a Herd side it's no good thing)
+      const lone = !!verdict?.lone
       const asleep = result.asleep.includes(p.seat)
       if (barn.phase === 'reveal') spots[p.seat] = { ...here(p.seat), mode: asleep ? 'asleep' : lone ? 'wolf' : 'judged' }
       const key = g && `${g.key}-${world.seatFlock[p.seat]}`
@@ -476,7 +476,8 @@ const CARD_PAD = 30 // px round a card that a sheep keeps clear of (about its ow
 function measureCards() {
   const W = window.innerWidth
   const H = window.innerHeight
-  return [...document.querySelectorAll('.barn > *:not(.barn-notice)')]
+  // (a card that turns sits in a box as wide as the screen: measure the card)
+  return [...document.querySelectorAll('.barn > *:not(.barn-notice, .flip), .barn .flip__card > *')]
     .map((el) => el.getBoundingClientRect())
     .filter((b) => b.width > 0 && b.height > 0 && b.bottom > 0 && b.top < H)
     .map((b) => ({

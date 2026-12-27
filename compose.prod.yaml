@@ -24,6 +24,7 @@ services:
       - "443:443/udp" # HTTP/3
     environment:
       SITE_DOMAIN: ${SITE_DOMAIN}
+      DAILY_TZ: ${DAILY_TZ:-America/New_York} # the game day, for the link preview's address
     volumes:
       - caddy-data:/data # the HTTPS certificates. Keep this volume.
       - caddy-config:/config

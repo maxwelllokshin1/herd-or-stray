@@ -1,6 +1,7 @@
 // A very plain stats page: who's playing right now, players hour by hour
 // today (and yesterday, to compare), and the numbers the daily Discord report
-// sends. At https://<your site>/api/stats, behind a password.
+// sends. Also where you go through refused guesses (review.js). At
+// https://<your site>/api/stats, behind a password.
 //
 // Off unless DASHBOARD_PASSWORD is set (in .env on the server). The browser
 // asks for it: any username, that password.
@@ -9,6 +10,7 @@ import { Router } from 'express'
 import { pool } from '../db.js'
 import { DAILY_TZ, addDays, gameDay } from '../daily/clock.js'
 import { gatherReport } from './report.js'
+import { ReviewError, findAnswers, listRefused, review, undoReview } from './review.js'
 
 const LIVE_MINUTES = 5 // "playing now" = did something in the last 5 minutes
 const REPORT_CACHE_MS = 5 * 60_000 // the Discord numbers barely change: worked out every 5 minutes
@@ -78,8 +80,37 @@ export async function gatherStats({ flock = { rooms: 0, players: [] }, now = new
     [fromToday, today, DAILY_TZ],
   )
 
+  // where new players came from (ops/arrivals.js), the last 7 days, and how
+  // many of them went on to play a daily
+  const sources = await q(
+    `SELECT a.source, count(*)::int AS players,
+            count(*) FILTER (WHERE EXISTS (SELECT 1 FROM plays p WHERE p.player_id = a.player_id AND NOT p.preview))::int AS played
+     FROM arrivals a WHERE a.created_at > $1::timestamptz - interval '7 days' GROUP BY 1 ORDER BY 2 DESC, 1 LIMIT 12`,
+    [now],
+  )
+  const referrers = await q(
+    `SELECT referrer, count(*)::int AS players FROM arrivals
+     WHERE created_at > $1::timestamptz - interval '7 days' AND referrer <> '' GROUP BY 1 ORDER BY 2 DESC, 1 LIMIT 8`,
+    [now],
+  )
+  // coming back: of the players whose first daily was in the last few weeks,
+  // how many played again the next day, and within a week
+  const [back] = await q(
+    `WITH firsts AS (SELECT player_id, min(day) AS first FROM plays WHERE NOT preview GROUP BY player_id)
+     SELECT
+       count(*) FILTER (WHERE first BETWEEN $1::date - 14 AND $1::date - 1)::int AS "dayBase",
+       count(*) FILTER (WHERE first BETWEEN $1::date - 14 AND $1::date - 1
+         AND EXISTS (SELECT 1 FROM plays p WHERE p.player_id = f.player_id AND NOT p.preview AND p.day = f.first + 1))::int AS "dayBack",
+       count(*) FILTER (WHERE first BETWEEN $1::date - 28 AND $1::date - 7)::int AS "weekBase",
+       count(*) FILTER (WHERE first BETWEEN $1::date - 28 AND $1::date - 7
+         AND EXISTS (SELECT 1 FROM plays p WHERE p.player_id = f.player_id AND NOT p.preview AND p.day BETWEEN f.first + 1 AND f.first + 7))::int AS "weekBack"
+     FROM firsts f`,
+    [today],
+  )
+
   return {
     now: now.getTime(),
+    growth: { sources, referrers, back },
     timeZone: DAILY_TZ,
     today,
     live: {
@@ -117,7 +148,29 @@ async function reportCached(now) {
   return report
 }
 
-/** /api/stats (the page) and /api/stats/data (its numbers). */
+// The browser sends the password by itself, even when another site makes the
+// request. Another site can't send JSON here (that needs our permission, which
+// we never give), so anything that changes data has to be JSON.
+function jsonOnly(req, res, next) {
+  if (req.is('application/json') && req.body) return next()
+  res.status(415).json({ error: 'Send JSON' })
+}
+
+// replies with what fn returns, or says why a decision couldn't be carried out
+const reply = (fn) => async (req, res, next) => {
+  try {
+    res.json(await fn(req))
+  } catch (err) {
+    if (err instanceof ReviewError) res.status(err.status).json({ error: err.message })
+    else next(err)
+  }
+}
+
+/**
+ * /api/stats (the page), /api/stats/data (its numbers), and the refused
+ * guesses: /refused (the list), /answers (search one question's answers),
+ * /review and /undo (decide on one, and take it back).
+ */
 export function statsRoutes(liveFlock) {
   const router = Router()
   router.use(guard)
@@ -125,13 +178,11 @@ export function statsRoutes(liveFlock) {
     res.set('Cache-Control', 'no-store')
     next()
   })
-  router.get('/data', async (_req, res, next) => {
-    try {
-      res.json(await gatherStats({ flock: liveFlock() }))
-    } catch (err) {
-      next(err)
-    }
-  })
+  router.get('/data', reply(() => gatherStats({ flock: liveFlock() })))
+  router.get('/refused', reply(() => listRefused()))
+  router.get('/answers', reply((req) => findAnswers(req.query.prompt, req.query.q)))
+  router.post('/review', jsonOnly, reply((req) => review(req.body)))
+  router.post('/undo', jsonOnly, reply((req) => undoReview(req.body)))
   router.get('/', (_req, res) => {
     const nonce = randomBytes(16).toString('base64')
     res.set(
@@ -173,7 +224,16 @@ const PAGE = `<!DOCTYPE html>
   .tip { position: absolute; pointer-events: none; background: #2a1d3a; color: #fff; font-size: 13px; line-height: 1.35;
          padding: 6px 9px; border-radius: 6px; white-space: nowrap; transform: translate(-50%, calc(-100% - 8px)); }
   .tip b { display: block; font-size: 12px; color: #d9d3c3; font-weight: 600; }
-  .tip[hidden] { display: none; }
+  [hidden] { display: none !important; }
+  #refused { list-style: none; padding: 0; }
+  #refused li { border-top: 1px solid #e2dccd; padding: 10px 0; display: grid; gap: 6px; }
+  .guess { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  input, button { font: inherit; border-radius: 6px; padding: 6px 10px; min-height: 38px; box-sizing: border-box; }
+  input { border: 1px solid #b9b0a0; background: #fff; color: inherit; flex: 1 1 180px; min-width: 0; }
+  button { border: 1px solid #b9b0a0; background: #f6f3ea; color: #2a1d3a; cursor: pointer; }
+  button.yes { background: #2f6b3f; border-color: #2f6b3f; color: #fff; }
+  button:disabled { opacity: .5; cursor: default; }
+  button:focus-visible, input:focus-visible { outline: 3px solid #ff8a00; outline-offset: 1px; }
 </style>
 </head>
 <body>
@@ -194,6 +254,23 @@ const PAGE = `<!DOCTYPE html>
   <section class="card">
     <h2>Today so far</h2>
     <div class="row" id="today"></div>
+  </section>
+  <section class="card">
+    <h2>Refused guesses</h2>
+    <p class="muted">What players typed that wasn't on the list, most refused first. <b>Accept</b> adds it as an answer (fix the spelling first if you need to), <b>Same as…</b> makes it another name for an answer that's there, <b>No</b> hides it for good. It counts in the game right away.</p>
+    <ul id="refused"></ul>
+    <p class="muted" id="refusedNote" role="status">Loading…</p>
+    <button id="refusedMore" hidden>Show more</button>
+  </section>
+  <section class="card">
+    <h2>New players, last 7 days: where they came from</h2>
+    <ul id="sources"></ul>
+    <p class="muted" id="referrers"></p>
+    <p class="muted">Tag your links with ?ref=… (for example herdorstray.games/?ref=reddit) to see each post here. Shares and invites are tagged by the game.</p>
+  </section>
+  <section class="card">
+    <h2>Coming back</h2>
+    <div class="row" id="back"></div>
   </section>
   <section class="card">
     <h2>Yesterday (as in the Discord report)</h2>
@@ -279,9 +356,17 @@ async function load() {
       el('span', {}, '(active in the last ' + s.live.minutes + ' min)'))
     chart(s.hours)
     $('today').replaceChildren(stat(s.todaySoFar.players, 'players'), stat(s.todaySoFar.answers, 'daily answers'), stat(s.todaySoFar.rounds, 'unlimited rounds'))
+    const g = s.growth
+    $('sources').replaceChildren(...(g.sources.length ? g.sources.map((x) => li(x.source + ': ' + players(x.players) + ' (' + n(x.played) + ' played a daily)')) : [li('Nobody new yet', 'muted')]))
+    $('referrers').textContent = g.referrers.length ? 'Linked from: ' + g.referrers.map((x) => x.referrer + ' (' + n(x.players) + ')').join(', ') : ''
+    const pctOf = (a, b) => (b ? Math.round((a / b) * 100) + '%' : '–')
+    const backStat = (a, b, label) => { const d = el('div', { class: 'stat' }); d.append(el('b', {}, pctOf(a, b)), el('span', {}, label + ' (' + n(a) + ' of ' + n(b) + ')')); return d }
+    $('back').replaceChildren(
+      backStat(g.back.dayBack, g.back.dayBase, 'played again the next day'),
+      backStat(g.back.weekBack, g.back.weekBase, 'came back within a week'))
     const r = s.report
     $('yesterday').replaceChildren(stat(r.yesterday.players, 'played'), stat(r.yesterday.answers, 'daily answers'), stat(r.yesterday.rounds, 'unlimited rounds'), stat(r.learned, 'answers learned (24h)'))
-    const unused = r.unused.herd + r.unused.stray, days = Math.floor(Math.min(r.unused.herd, r.unused.stray) / 2.5)
+    const unused = r.unused, days = Math.floor(unused / 3)
     $('health').replaceChildren(
       li("Today's daily: " + r.todayStatus, r.todayStatus === 'live' ? 'good' : 'bad'),
       li(r.planned + ' of the next ' + r.planAhead + ' days planned', r.planned < r.planAhead ? 'warn' : 'good'),
@@ -296,6 +381,106 @@ async function load() {
 }
 load()
 setInterval(load, 30000)
+
+// ---- refused guesses: not part of the 30 s refresh, so a row never moves
+// while you're deciding on it
+
+async function ask(path, body) {
+  const res = await fetch('/api/stats/' + path, body
+    ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }
+    : { cache: 'no-store' })
+  const data = await res.json().catch(() => ({}))
+  if (!res.ok) throw new Error(data.error || "That didn't work (" + res.status + ')')
+  return data
+}
+const button = (text, cls = '') => el('button', { type: 'button', class: cls }, text)
+
+let rowIds = 0
+function refusedRow(item) {
+  const row = el('li')
+  const others = item.spellings.length > 1 ? ' · typed as ' + item.spellings.slice(0, 6).join(', ') + (item.spellings.length > 6 ? '…' : '') : ''
+  const about = el('div')
+  about.append(el('b', {}, item.question), el('span', { class: 'muted' }, ' · refused ' + (item.times === 1 ? 'once' : n(item.times) + ' times') + others))
+  const status = el('span', { class: 'bad', role: 'alert' })
+
+  const decide = el('div', { class: 'guess' })
+  const name = el('input', { 'aria-label': 'Answer', maxlength: 60, autocomplete: 'off' })
+  name.value = item.name
+  const yes = button('Accept', 'yes'), same = button('Same as…'), no = button('No')
+  decide.append(name, yes, same, no)
+
+  const pick = el('div', { class: 'guess' })
+  pick.hidden = true
+  const listId = 'answers' + rowIds++
+  const answer = el('input', { 'aria-label': 'Same as which answer', placeholder: '“' + item.name + '” is the same as…', list: listId, autocomplete: 'off' })
+  const options = el('datalist', { id: listId })
+  const link = button('Save', 'yes'), back = button('Back')
+  pick.append(answer, options, link, back)
+
+  const done = el('div', { class: 'guess' })
+  done.hidden = true
+  const said = el('span', { class: 'good' }), undo = button('Undo')
+  done.append(said, undo)
+  row.append(about, decide, pick, done, status)
+
+  const only = (part) => { for (const p of [decide, pick, done]) p.hidden = p !== part }
+  let undoWith = null
+  async function run(path, body, then) {
+    status.textContent = ''
+    for (const b of row.querySelectorAll('button')) b.disabled = true
+    try { then(await ask(path, body)) } catch (err) { status.textContent = err.message }
+    for (const b of row.querySelectorAll('button')) b.disabled = false
+  }
+  const send = (action, text) => run('review', { prompt: item.prompt, action, spellings: item.spellings, name: text }, (r) => {
+    undoWith = r.undo
+    said.textContent = '“' + item.name + '”: ' + r.message
+    row.dataset.done = '1'
+    only(done)
+    undo.focus({ preventScroll: true })
+    refusedLeft()
+  })
+  yes.onclick = () => send('add', name.value)
+  no.onclick = () => send('no')
+  same.onclick = () => { status.textContent = ''; only(pick); answer.focus() }
+  back.onclick = () => { status.textContent = ''; only(decide); same.focus() }
+  link.onclick = () => send('same', answer.value)
+  undo.onclick = () => run('undo', undoWith, () => { delete row.dataset.done; only(decide); name.focus(); refusedLeft() })
+  name.onkeydown = (e) => { if (e.key === 'Enter' && !yes.disabled) yes.click() }
+  answer.onkeydown = (e) => { if (e.key === 'Enter' && !link.disabled) link.click() }
+  let wait
+  answer.oninput = () => {
+    clearTimeout(wait)
+    wait = setTimeout(async () => {
+      const q = answer.value
+      const found = await ask('answers?prompt=' + encodeURIComponent(item.prompt) + '&q=' + encodeURIComponent(q)).catch(() => [])
+      if (q === answer.value) options.replaceChildren(...found.map((v) => el('option', { value: v })))
+    }, 200)
+  }
+  return row
+}
+
+let refusedMore = false
+function refusedLeft() {
+  const left = $('refused').querySelectorAll('li:not([data-done])').length
+  $('refusedNote').textContent = left ? n(left) + ' to go' + (refusedMore ? ', and more after these' : '') : refusedMore ? 'These are done.' : 'Nothing waiting.'
+  $('refusedMore').hidden = !(refusedMore && !left)
+}
+async function loadRefused() {
+  try {
+    const r = await ask('refused')
+    refusedMore = r.more
+    $('refused').replaceChildren(...r.items.map(refusedRow))
+    refusedLeft()
+  } catch (err) {
+    $('refusedNote').textContent = "Couldn't load the refused guesses: " + err.message
+    $('refusedMore').textContent = 'Try again'
+    $('refusedMore').hidden = false
+    return
+  }
+  $('refusedMore').textContent = 'Show more'
+}
+$('refusedMore').onclick = loadRefused
+loadRefused()
 </script>
 </body>
 </html>`
