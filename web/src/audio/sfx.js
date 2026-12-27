@@ -159,6 +159,19 @@ export const woof = sound((where) => {
   dogSays({ size, ...where, wait: (where?.wait ?? 0) + 0.27 })
 })
 
+/** The barn doors: two big planks of wood meeting. */
+export const doorsShut = sound(() => {
+  drum(0, { level: 0.5, hz: 64 })
+  knock(0, { hz: 170, level: 0.5 })
+  knock(0.07, { hz: 210, level: 0.26 })
+})
+/** ...and open on the other place: `to` a party (a run up the harp, and a bleat) or home. */
+export const doorsOpen = sound((to) => {
+  knock(0, { hz: 240, level: 0.24 })
+  tune(to === 'home' ? [['G5', 0.04], ['D5', 0.12], ['G4', 0.2]] : [['G4', 0.04], ['B4', 0.1], ['D5', 0.16], ['G5', 0.22]], { level: 0.13, ring: 0.6 })
+  if (to === 'party') sheepSays({ kind: 'ewe', wait: 0.35, level: 0.3 })
+})
+
 /** Seeing off the wolf: a growl, then a big bark. */
 export const growl = sound((where) => {
   duck(1.4)

@@ -1,6 +1,7 @@
-// Friends mode's backdrop: the meadow seen from very high in the sky, with
-// everyone's sheep, and the world's sheep (the NPCs, the popularity vote),
-// all of them in flocks (flocks.js has the flocks' state machine):
+// Friends mode's backdrop: the green down the hill from the title
+// (partyField.js), with everyone's sheep, and the world's sheep (the NPCs, the
+// popularity vote), all of them in flocks (flocks.js has the flocks' state
+// machine):
 //
 //   start           everyone in one flock, walking together
 //   reveal          each player's answer pops up over their sheep, with how
@@ -19,13 +20,15 @@
 //                   the player off. Next round they all come back, in a poof.
 //                   A dog sent to guard someone sits by them; if the wolf comes
 //                   for them, it chases him off instead.
-//   Herd / Stray    the meadow flips between day (Herd) and night (Stray)
+//   Herd / Stray    the green flips between day (Herd) and night (Stray)
 //   leaderboard     the crown flies down to whoever's in the lead
 //
 // Everything moves in steps, like pixel art. Purely decorative (the cards on
 // top say the same things in words).
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { paintField } from './fieldArt'
+import { loadScenery } from '../scene/scenery'
+import { isStill } from '../daily/moves'
+import { ART_PX, FIELD_AT, partyField } from './partyField'
 import DogPicture from '../components/DogPicture'
 import Puff from './Puff'
 import { useFriendsArt } from './art'
@@ -36,7 +39,6 @@ import { verdictFor } from './verdict'
 import { emptyWorld, gapOf, places as placesOf, radiusOf, regroup, reunite, step, sync } from './flocks'
 import './SkyView.css'
 
-const ART_PX = 3 // screen pixels per art pixel
 const FLOCK_TICK_MS = 600 // the flocks move on this often
 const SCARED_PHASES = ['danger', 'survive', 'fate']
 const RUN_PX_S = 90 // a sheep hurrying over to another flock
@@ -60,7 +62,7 @@ const NPC_COLORS = ['white', 'cream', 'white', 'grey', 'white', 'cream', 'charco
 // how many of the world's sheep: a few for each player (so a small room's
 // meadow isn't crowded), fewer on a phone's smaller meadow
 const npcCount = (size, players) => {
-  const [each, least, most] = narrowOf(size) ? [4, 8, 28] : [6, 12, 44]
+  const [each, least, most] = narrowOf(size) ? [4, 8, 26] : [5, 12, 36]
   return clamp(players * each, least, most)
 }
 
@@ -145,7 +147,7 @@ function unstack(marks, spots, size, fixed = []) {
         seat,
         x: (s.x * size.w) / 100 + s.dx,
         // (a label sits on its sheep's head: the sheep is centred on its spot)
-        y: (s.y * size.h) / 100 + s.dy - (narrow ? 12 : 13),
+        y: (s.y * size.h) / 100 + s.dy - (narrow ? 14 : 18),
         w: labelWidth(text, size),
         h: (m.verdict ? (narrow ? 42 : 47) : narrow ? 26 : 30) + 10,
       }
@@ -252,6 +254,13 @@ function useFlocks(barn, n, size, cards, moversRef) {
       sync(w, seats, n, home, t)
       const scared = SCARED_PHASES.includes(barn.phase)
       if (!scared) step(w, dt, t, size, fitsFor(size, cards), openFor(size, cards))
+      else if (barn.phase !== 'fate') {
+        // (frozen to the spot, but never behind a card: you'd miss the wolf)
+        for (const f of Object.values(w.flocks)) {
+          const r = radiusOf(f.npcs.length + f.seats.length, size)
+          if (!fitsFor(size, cards)(f.x, f.y, r)) Object.assign(f, openFor(size, cards)(f.x, f.y, r))
+        }
+      }
       setSpots(placesOf(w, size, scared))
     }
     tickRef.current = tick
@@ -480,7 +489,8 @@ function useMovers(targets) {
 
 
 // the meadow a wandering puff may go about in, as % of the screen
-const ROAM = { x0: 6, x1: 94, y0: 12, y1: 92 }
+// (below the wall along the top of the green: partyField.js)
+const ROAM = { x0: 5, x1: 95, y0: FIELD_AT * 100 + 7, y1: 93 }
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v))
 
 // ---- keeping out from under the cards ----
@@ -562,10 +572,15 @@ function useSize() {
   return size
 }
 
+const MOOD_MS = 700 // day into night, and back
+
 const sharePct = (share) => (share == null ? '' : `${share < 0.01 ? '<1' : Math.round(share * 100)}%`)
 
 // a world sheep's place: its target, plus where it has grazed to round it
-const npcStyle = (n) => ({
+// (the nearer one stands in front: `h` is the screen's height)
+const depth = (s, h) => Math.max(1, Math.round((s.y * h) / 100 + s.dy + (s.gy ?? 0)))
+const npcStyle = (n, h) => ({
+  zIndex: depth(n, h),
   left: `calc(${n.x}% + ${n.dx + n.gx}px)`,
   top: `calc(${n.y}% + ${n.dy + n.gy}px)`,
   transitionDelay: `${n.delay}ms`,
@@ -596,30 +611,79 @@ export default function SkyView({ barn }) {
   const size = useSize()
   const art = useFriendsArt() // your meadow, if you've drawn one (art.js)
 
-  // paint the meadow for this screen size
+  // the green, painted for this screen's size, in the round's mood
+  const mood = SCARED_PHASES.includes(barn.phase) ? 'wolf' : barn.round?.label === 'stray' && barn.phase !== 'lobby' && barn.phase !== 'end' ? 'night' : 'day'
+  const moodRef = useRef(mood)
   useEffect(() => {
-    const draw = () => {
-      const cnv = ref.current
-      if (!cnv) return
+    moodRef.current = mood
+  }, [mood])
+  const ownMeadow = !!art.meadow
+  useEffect(() => {
+    if (ownMeadow) return
+    const cnv = ref.current
+    const g = cnv.getContext('2d')
+    const still = isStill()
+    let scene = null
+    let scenery = null
+    let shown = moodRef.current // the mood it's in, and the one it's leaving
+    let was = null
+    let since = 0
+    let later = []
+    const paint = () => {
+      if (!scene) return
+      const now = performance.now()
+      const time = still ? 0 : Math.floor((now * 60) / 1000)
+      if (moodRef.current !== shown) {
+        was = shown
+        shown = moodRef.current
+        since = now
+      }
+      const t = was && !still ? Math.min(1, Math.ceil(((now - since) / MOOD_MS) * 5) / 5) : 1
+      if (t >= 1) was = null
+      if (was) scene.paint(g, was, time)
+      if (!was) return scene.paint(g, shown, time)
+      // (one over the other, in a few steps)
+      fade ??= document.createElement('canvas')
+      if (fade.width !== cnv.width || fade.height !== cnv.height) Object.assign(fade, { width: cnv.width, height: cnv.height })
+      scene.paint(fade.getContext('2d'), shown, time)
+      g.globalAlpha = t
+      g.drawImage(fade, 0, 0)
+      g.globalAlpha = 1
+    }
+    let fade = null
+    const make = () => {
       const W = Math.ceil(window.innerWidth / ART_PX)
       const H = Math.ceil(window.innerHeight / ART_PX)
-      const art = paintField(W, H)
+      scene = partyField(W, H, scenery)
       cnv.width = W
       cnv.height = H
-      cnv.getContext('2d').drawImage(art, 0, 0)
+      paint()
+      // the other moods, one at a time, before they're wanted
+      later.forEach(clearTimeout)
+      const made = scene
+      later = ['day', 'night', 'wolf'].flatMap((m) => [0, 1].map((sway) => [m, sway])).map(([m, sway], i) => setTimeout(() => made.ready(m, sway), 2600 + i * 160))
     }
-    draw()
+    let gone = false
+    loadScenery().then((own) => {
+      if (gone) return
+      scenery = own
+      make()
+    })
+    const id = setInterval(paint, 80)
     let t
     const onResize = () => {
       clearTimeout(t)
-      t = setTimeout(draw, 150)
+      t = setTimeout(make, 150)
     }
     window.addEventListener('resize', onResize)
     return () => {
+      gone = true
+      clearInterval(id)
       clearTimeout(t)
+      later.forEach(clearTimeout)
       window.removeEventListener('resize', onResize)
     }
-  }, [])
+  }, [ownMeadow])
 
   // the flocks, and every sheep walking with its flock
   const cards = useCards()
@@ -700,7 +764,7 @@ export default function SkyView({ barn }) {
 
   const label = barn.round?.label
   const wolfVisit = SCARED_PHASES.includes(barn.phase)
-  const night = wolfVisit || (label === 'stray' && barn.phase !== 'lobby' && barn.phase !== 'end')
+  const night = mood !== 'day'
   // the crown flies to whoever's in the lead, wherever they are
   const leaders = barn.phase === 'board' || barn.phase === 'end' ? leadersOf(barn.players) : new Set()
 
@@ -744,13 +808,8 @@ export default function SkyView({ barn }) {
       ) : (
         <canvas ref={ref} className="sky__field" />
       )}
-      <div className="sky__clouds">
-        <span />
-        <span />
-        <span />
-      </div>
-      {!art.night && <div className="sky__night" />}
-      {/* the meadow flips between day and night with a flash */}
+      {art.meadow && !art.night && <div className="sky__night" />}
+      {/* it flips between day and night with a flash */}
       <div key={`${barn.round?.number}-${label}`} className="sky__flash" />
       {glows.map((seat) => (
         <div key={`spot-${seat}`} className="sky__spotlight" style={moveStyle(spots[seat])} />
@@ -758,7 +817,7 @@ export default function SkyView({ barn }) {
       {/* the world's sheep, under the players' */}
       {npcs.map((m, i) =>
         m ? (
-          <div key={`npc-${i}`} className={`sky__sheep sky__npc${m.mood === 'walking' ? ' is-walking' : ''}${m.pop ? ' is-pop' : ''}${eaten.has(i) ? ' is-eaten' : ''}`} style={npcStyle(m)}>
+          <div key={`npc-${i}`} className={`sky__sheep sky__npc${m.mood === 'walking' ? ' is-walking' : ''}${m.pop ? ' is-pop' : ''}${eaten.has(i) ? ' is-eaten' : ''}`} style={npcStyle(m, size.h)}>
             <Puff color={NPC_COLORS[i % NPC_COLORS.length]} action={m.mood} facing={m.facing} />
             {(m.pop || eaten.has(i)) && <Poof key={`${m.popKey}-${eaten.has(i)}`} />}
           </div>
@@ -770,7 +829,7 @@ export default function SkyView({ barn }) {
       {barn.players.map((p) => {
         const s = spots[p.seat]
         return (
-          <div key={p.seat} className={sheepClass(p, s, barn)} style={moveStyle(s)}>
+          <div key={p.seat} className={sheepClass(p, s, barn)} style={{ ...moveStyle(s), zIndex: depth(s, size.h) }}>
             <Puff color={p.color} action={s.mood ?? 'idle'} facing={s.facing} />
             <span className="sky__name">{p.seat === barn.you ? 'You' : p.name}</span>
             {!chasing.has(p.seat) && guardsOf(p.seat).length > 0 && (

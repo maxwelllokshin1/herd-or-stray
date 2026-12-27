@@ -13,6 +13,8 @@ import { seeded } from './pixels'
 import { FEET, frameOf, loadFlockArt, nextMood, randomBreed } from './flockArt'
 import { loadWolfArt } from './wolf'
 import { makeSprites } from './sprites'
+import { dogArt } from './dogStore'
+import { createRoadside } from './roadside'
 import { flowerFrame, halved, loadScenery } from './scenery'
 import { buildWorld } from './world'
 import './Pasture.css'
@@ -44,6 +46,7 @@ const LINE_TAKE_OFF = (LINE_HOP_SPEED * LINE_HOP_STEPS) / 2
  */
 export default function Pasture() {
   const ref = useRef(null)
+  const lampRef = useRef(null)
   const tintRef = useRef(null)
   const landRef = useRef(null)
   const nameRef = useRef(null)
@@ -51,6 +54,8 @@ export default function Pasture() {
   useEffect(() => {
     const cnv = ref.current
     const ctx = cnv.getContext('2d')
+    const lamps = lampRef.current.getContext('2d')
+    let lampsOut = true
     const rand = seeded(99)
     const between = (a, b) => a + rand() * (b - a)
     const sprites = makeSprites()
@@ -67,6 +72,9 @@ export default function Pasture() {
     let mine = { sheep: [], level: 1, visiting: false } // your farm (farmStore)
     let scale = 2
     let fenceX = 0
+    let road = null // the wall, the lane and the lantern poles (roadside.js)
+    let walked = 0 // where the camera was, and how long since it moved: is your dog walking?
+    let rested = 99
     let plants = []
     let clouds = []
     let wisps = []
@@ -122,12 +130,15 @@ export default function Pasture() {
       cnv.height = H
       cnv.style.width = `${W * scale}px`
       cnv.style.height = `${H * scale}px`
+      Object.assign(lamps.canvas, { width: W, height: H })
+      Object.assign(lamps.canvas.style, { width: cnv.style.width, height: cnv.style.height })
       ctx.imageSmoothingEnabled = false
       world = buildWorld(W, H, scenery.layers)
       looks = new Map()
       const { groundY } = world
 
       fenceX = Math.round(W * 0.62)
+      road = createRoadside(world, fenceX, sprites.fence.width)
 
       fillMeadow()
       farm.layout(world)
@@ -716,6 +727,13 @@ export default function Pasture() {
       drawCastles('midHills') // in front of the hill's sheep: they walk behind it
 
       drawLayer('meadow')
+      const slid = off(world.meadow)
+      const look = { from: biomeFrom, to: biome, fade }
+      const lit = Math.max(0, Math.min(1, sky - 4.4)) // the lanterns, from sunset on
+      road.drawLane(ctx, slid, look)
+      if (lit > 0.3 || !lampsOut) lamps.clearRect(0, 0, W, H)
+      lampsOut = lit <= 0.3
+      if (!lampsOut) road.drawLamps(lamps, slid, lit)
 
       // meadow: plants, the fence and the sheep, back to front
       const items = [
@@ -726,10 +744,25 @@ export default function Pasture() {
               : sprites[p.kind][p.variant % sprites[p.kind].length][Math.floor((time + p.phase) / 36) % 2]
           ctx.drawImage(img, Math.round(wrapX(p.x, world.meadow)), p.y - img.height)
         } })),
-        { y: groundY, draw: () => ctx.drawImage(sprites.fence, Math.round(wrapX(fenceX, world.meadow, W + 160)), groundY - sprites.fence.height + 1) },
+        { y: groundY, draw: () => ctx.drawImage(sprites.fence, Math.round(road.at(fenceX, slid)), groundY - sprites.fence.height + 1) },
+        ...road.items({ slid, time, lit, look, cottages: !!daily }).map((item) => ({ y: item.y, draw: () => item.draw(ctx) })),
       ]
       if (daily) {
         for (const item of daily.items()) items.push({ y: item.y, draw: () => item.draw(ctx) })
+        // your dog, at the back of the flock (and well away once the wolf's out)
+        if (!game.feast) {
+          rested = cam() === walked ? rested + 1 : 0
+          walked = cam()
+          const looks = dogArt()
+          const pic = (rested < 6 ? looks.walk[Math.floor(time / 11) % 2] : looks.sit)[1]
+          const x = Math.round(W * (W < 200 ? 0.02 : 0.1))
+          const foot = Math.round(groundY + (H - groundY) * 0.62)
+          items.push({ y: 0, draw: () => {
+            ctx.fillStyle = '#3f8a2a'
+            ctx.fillRect(x + 4, foot, pic.width - 8, 1)
+          } })
+          items.push({ y: foot, draw: () => ctx.drawImage(pic, x, foot + 1 - pic.height) })
+        }
       } else if (flockArt) {
         for (const item of farm.items(mine.level)) items.push({ y: item.y, draw: () => item.draw(ctx) })
         for (const s of meadowSheep) {
@@ -781,6 +814,7 @@ export default function Pasture() {
       <canvas ref={ref} />
       <div ref={tintRef} className="pasture__tint" />
       <div ref={landRef} className="pasture__land-glow" />
+      <canvas ref={lampRef} className="pasture__lamps" />
       <span ref={nameRef} className="pasture__name" hidden />
     </div>
   )

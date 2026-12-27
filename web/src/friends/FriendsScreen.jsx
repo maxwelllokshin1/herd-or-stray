@@ -18,6 +18,7 @@
 import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import * as sfx from '../audio/sfx'
 import DogPicture from '../components/DogPicture'
+import { setFarm } from '../scene/farmStore'
 import { Deck, FlipCard } from '../daily/Cards'
 import Kennel from '../daily/Kennel'
 import { LabelBadge, Question, SideBanner } from '../daily/QuestionCard'
@@ -1044,10 +1045,14 @@ export default function FriendsScreen({ mode, name, initialCode, onBack }) {
   const [notice, setNotice] = useState('')
   const { barn, error, accept } = useBarn(code)
 
-  // up into the sky: the countryside drops away (SkyView.css)
+  // out on the green: the title's countryside rests (SkyView is over it)
   useEffect(() => {
-    document.body.classList.add('sky-high')
-    return () => document.body.classList.remove('sky-high')
+    document.body.classList.add('at-party')
+    setFarm({ visiting: true })
+    return () => {
+      document.body.classList.remove('at-party')
+      setFarm({ visiting: false })
+    }
   }, [])
 
   // Start a barn: make one straight away
@@ -1083,11 +1088,12 @@ export default function FriendsScreen({ mode, name, initialCode, onBack }) {
     [accept],
   )
 
-  const leave = async () => {
-    if (code) await barnApi.leave(code).catch(() => {})
-    rememberBarn(null)
-    onBack()
-  }
+  // (you're gone from the room once the barn doors have shut behind you)
+  const leave = () =>
+    onBack(() => {
+      if (code) barnApi.leave(code).catch(() => {})
+      rememberBarn(null)
+    })
 
   const joined = (v) => {
     rememberBarn(v.code)
@@ -1142,7 +1148,7 @@ export default function FriendsScreen({ mode, name, initialCode, onBack }) {
       <SkyView barn={seated ? barn : { players: [], phase: 'lobby', you: null }} />
       <main className={`screen barn${low ? ' barn--low' : ''}`}>
         <div className="daily__top">
-          <button type="button" onClick={seated ? leave : onBack}>
+          <button type="button" onClick={seated ? leave : () => onBack()}>
             {seated ? 'Leave' : 'Back'}
           </button>
           <h1 className="daily__title">{seated ? `Flock ${barn.code}` : 'Flock'}</h1>

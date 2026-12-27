@@ -1,16 +1,7 @@
-/* ---- going up: the side-on countryside drops away as the camera rises
-   through the clouds, and the meadow appears far below ---- */
-.pasture {
-  transition:
-    transform 1.6s cubic-bezier(0.5, 0, 0.75, 0),
-    opacity 1.3s ease-in 0.3s,
-    filter 1.6s ease-in;
-}
-
-body.sky-high .pasture {
-  transform: translateY(55%) scale(1.35);
-  opacity: 0;
-  filter: blur(3px);
+/* the title's countryside, while you're out on the green (you come and go
+   through the barn doors: scene/BarnDoors.jsx) */
+body.at-party .pasture {
+  visibility: hidden;
 }
 
 .sky {
@@ -19,15 +10,8 @@ body.sky-high .pasture {
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
-  background: #4cb42c;
-  animation: sky-in 2.2s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   --puff-scale: 3; /* screen pixels per pixel of a sheep's art (the cloud puffs) */
-  --sprite-scale: 1.5; /* ...and of the sprite sheep and wolf */
-}
-
-@keyframes sky-in {
-  0%, 30% { opacity: 0; transform: scale(2.4); filter: blur(6px); }
-  100% { opacity: 1; transform: scale(1); filter: blur(0); }
+  --sprite-scale: 2; /* ...and of the sprite sheep and wolf (as the field's: partyField.js) */
 }
 
 .sky__field {
@@ -53,45 +37,7 @@ body.sky-high .pasture {
   opacity: 1;
 }
 
-/* the clouds you came up through, rushing past, then their shadows drifting
-   over the meadow */
-.sky::after {
-  content: '';
-  position: absolute;
-  inset: -20%;
-  background:
-    radial-gradient(closest-side, #fff 60%, transparent) 10% 20% / 40% 30% no-repeat,
-    radial-gradient(closest-side, #fff 60%, transparent) 70% 30% / 45% 35% no-repeat,
-    radial-gradient(closest-side, #fff 60%, transparent) 40% 75% / 50% 35% no-repeat,
-    radial-gradient(closest-side, #fff 60%, transparent) 90% 80% / 40% 30% no-repeat;
-  animation: sky-rush 2s ease-in forwards;
-}
-
-@keyframes sky-rush {
-  0% { opacity: 1; transform: scale(1); }
-  100% { opacity: 0; transform: scale(2.6); }
-}
-
-.sky__clouds span {
-  position: absolute;
-  width: 34vmax;
-  height: 18vmax;
-  border-radius: 50%;
-  background: rgba(20, 50, 30, 0.16);
-  filter: blur(14px);
-  animation: sky-drift 70s linear infinite;
-}
-
-.sky__clouds span:nth-child(1) { top: 5%; animation-delay: -10s; }
-.sky__clouds span:nth-child(2) { top: 45%; animation-duration: 90s; animation-delay: -55s; }
-.sky__clouds span:nth-child(3) { top: 75%; animation-duration: 80s; animation-delay: -30s; }
-
-@keyframes sky-drift {
-  from { transform: translateX(-40vmax); }
-  to { transform: translateX(110vw); }
-}
-
-/* Stray rounds are played at night */
+/* your own meadow, with no night of its own: darkened for Stray rounds */
 .sky__night {
   position: absolute;
   inset: 0;
@@ -126,18 +72,19 @@ body.sky-high .pasture {
 
 .sky__spotlight {
   position: absolute;
-  width: 150px;
-  height: 120px;
-  transform: translate(-50%, -50%);
+  width: 160px;
+  height: 84px;
+  transform: translate(-50%, -30%);
   border-radius: 50%;
-  background: radial-gradient(closest-side, rgba(255, 246, 190, 0.9), rgba(255, 246, 190, 0.45) 55%, transparent);
+  /* a pool of light on the grass, in rings like the moon's */
+  background: radial-gradient(closest-side, rgba(255, 246, 190, 0.75) 0 48%, rgba(255, 246, 190, 0.42) 49% 74%, rgba(255, 246, 190, 0.2) 75% 100%, transparent);
   mix-blend-mode: screen;
   animation: spot-in 0.6s steps(3) 1.1s both;
 }
 
 @keyframes spot-in {
-  from { opacity: 0; transform: translate(-50%, -50%) scale(0.3); }
-  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  from { opacity: 0; transform: translate(-50%, -30%) scale(0.3); }
+  to { opacity: 1; transform: translate(-50%, -30%) scale(1); }
 }
 
 /* ---- the sheep ---- */
@@ -156,14 +103,38 @@ body.sky-high .pasture {
 /* the stickers' layer: an invisible copy of each sheep that carries its
    sticker (or the wolf), drawn above every sheep */
 .sky__ghost .puff,
-.sky__ghost .sky__name {
+.sky__sheep:not(.sky__ghost) .sky__name {
   visibility: hidden;
+}
+
+/* sheep stand in front of each other by how near they are (their z-index is
+   how far down the screen they are); these go over them all. Names are on the
+   copy, so no sheep stands in front of one */
+.sky__sheep.sky__ghost {
+  z-index: 10002;
+}
+
+.sky__sheep.sky__ghost:has(.sky__mark) {
+  z-index: 10003; /* an answer goes over everyone's names */
+}
+
+.sky__wolfrun {
+  z-index: 10000;
+}
+
+.sky__best {
+  z-index: 10001;
+}
+
+.sky__float,
+.sky__flash {
+  z-index: 10003;
 }
 
 .sky__sheep .puff {
   width: calc(var(--w, 18) * var(--puff-scale) * 1px);
   image-rendering: pixelated;
-  filter: drop-shadow(3px 4px 0 rgba(0, 40, 0, 0.35));
+  filter: drop-shadow(0 3px 0 rgba(16, 60, 20, 0.45)); /* on the grass, under its feet */
   animation: puff-bob 1.6s steps(2) infinite;
 }
 
@@ -203,7 +174,7 @@ body.sky-high .pasture {
 }
 
 .sky__spotlight--danger {
-  background: radial-gradient(closest-side, rgba(255, 120, 110, 0.4), rgba(255, 120, 110, 0.12) 70%, transparent);
+  background: radial-gradient(closest-side, rgba(255, 110, 100, 0.55) 0 48%, rgba(255, 110, 100, 0.32) 49% 74%, rgba(255, 110, 100, 0.15) 75% 100%, transparent);
 }
 
 .sky__sheep--danger .puff {
@@ -255,7 +226,7 @@ body.sky-high .pasture {
   width: calc(var(--w) * var(--sprite-scale) * 1px);
   aspect-ratio: var(--w) / var(--h);
   image-rendering: pixelated;
-  filter: drop-shadow(3px 4px 0 rgba(0, 0, 0, 0.35));
+  filter: drop-shadow(0 3px 0 rgba(10, 30, 16, 0.45));
   animation: wolf-turn 0.01s steps(1) both;
 }
 
@@ -450,7 +421,7 @@ body.sky-high .pasture {
 @media (max-width: 640px) {
   .sky {
     --puff-scale: 2.2;
-    --sprite-scale: 1.25;
+    --sprite-scale: 1.5;
   }
   .sky__name {
     font-size: 0.6rem;
@@ -465,9 +436,6 @@ body.sky-high .pasture {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .pasture,
-  .sky,
-  .sky::after,
   .sky__sheep,
   .sky__sheep .puff,
   .sky__flash,
@@ -479,12 +447,6 @@ body.sky-high .pasture {
   .sky__mark {
     animation: none;
     transition: none;
-  }
-  .sky::after {
-    display: none;
-  }
-  body.sky-high .pasture {
-    transform: none;
   }
 }
 
@@ -666,7 +628,7 @@ body.sky-high .pasture {
   width: calc(var(--w) * var(--sprite-scale) * 1.2px);
   aspect-ratio: var(--w) / var(--h);
   image-rendering: pixelated;
-  filter: drop-shadow(3px 4px 0 rgba(0, 0, 0, 0.35));
+  filter: drop-shadow(0 3px 0 rgba(10, 30, 16, 0.45));
 }
 
 /* a gulp: it bobs */
@@ -708,7 +670,7 @@ body.sky-high .pasture {
   bottom: 0;
   left: 88%;
   display: flex;
-  filter: drop-shadow(3px 4px 0 rgba(0, 0, 0, 0.35));
+  filter: drop-shadow(0 3px 0 rgba(10, 30, 16, 0.45));
 }
 
 .sky__guards .dog-picture + .dog-picture,
@@ -720,5 +682,5 @@ body.sky-high .pasture {
   position: absolute;
   bottom: 0;
   display: flex;
-  filter: drop-shadow(3px 4px 0 rgba(0, 0, 0, 0.35));
+  filter: drop-shadow(0 3px 0 rgba(10, 30, 16, 0.45));
 }

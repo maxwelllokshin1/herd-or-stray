@@ -16,6 +16,7 @@ import Feedback from './feedback/Feedback'
 import Pasture from './scene/Pasture'
 import VisitFarm from './scene/VisitFarm'
 import Stampede from './scene/Stampede'
+import BarnDoors from './scene/BarnDoors'
 import { isStill } from './daily/moves'
 import SettingsScreen from './settings/SettingsScreen'
 import FriendsScreen from './friends/FriendsScreen'
@@ -251,6 +252,16 @@ function TitleScreen({ name, onNameChange, onSelect }) {
 function App() {
   const [start] = useState(firstScreen)
   const [screen, setScreen] = useState(start.screen)
+  // from one place to another, behind the barn doors (or straight there, if
+  // you'd rather things didn't move). `then` runs once they've shut
+  const [doors, setDoors] = useState(null) // { to: a sign (BarnDoors.jsx), screen, then }
+  const go = useCallback((screen, then) => {
+    const to = FRIENDS.has(screen) ? 'party' : 'home'
+    if (!isStill()) return setDoors((now) => now ?? { to, screen, then })
+    setScreen(screen)
+    then?.()
+  }, [])
+  const select = (screen) => (FRIENDS.has(screen) ? go(screen) : setScreen(screen))
   const [name, setName] = useState(() => cleanName(localStorage.getItem('playerName')))
   // the how-to-play slides open with the game (unless turned off in Settings)
   const [tutorial, setTutorial] = useState(() => start.screen === 'title' && getSettings().tutorialOnStart)
@@ -275,14 +286,24 @@ function App() {
       <Pasture />
       {screen === 'title' && <TutorialButton onClick={() => setTutorial(true)} />}
       {screen === 'title' ? (
-        <TitleScreen name={name} onNameChange={handleNameChange} onSelect={setScreen} />
+        <TitleScreen name={name} onNameChange={handleNameChange} onSelect={select} />
       ) : screen === 'daily' || screen === 'unlimited' ? (
         <DailyScreen key={screen} mode={screen} name={name} onBack={() => setScreen('title')} onUnlimited={() => setScreen('unlimited')} />
       ) : screen === 'settings' ? (
         <SettingsScreen onBack={() => setScreen('title')} onFeedback={() => setFeedback(true)} onPrivacy={() => setPrivacy(true)} />
       ) : FRIENDS.has(screen) ? (
-        <FriendsScreen key={screen} mode={screen} name={name} initialCode={start.code} onBack={() => setScreen('title')} />
+        <FriendsScreen key={screen} mode={screen} name={name} initialCode={start.code} onBack={(then) => go('title', then)} />
       ) : null}
+      {doors && (
+        <BarnDoors
+          to={doors.to}
+          onCover={() => {
+            setScreen(doors.screen)
+            doors.then?.()
+          }}
+          onEnd={() => setDoors(null)}
+        />
+      )}
       {tutorial && <Tutorial onClose={() => setTutorial(false)} />}
       <PrivacyLink onOpen={() => setPrivacy(true)} />
       <VersionTag />

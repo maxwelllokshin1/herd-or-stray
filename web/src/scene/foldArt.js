@@ -116,11 +116,38 @@ const DIRT = ['#a67c48', '#94693a', '#b58c56'] // trodden earth: most of it, the
 const MUD = '#74502c'
 
 /**
+ * Trodden ground at (x, y), or null where the grass has held. `w`: how worn it
+ * is there (over 0 it shows, and 1 is bare mud). `dark`: the grass's shade.
+ */
+export function trodden(x, y, w, dark) {
+  if (w <= -0.6) return null
+  // (in blocks of two, so its edges are as chunky as everything else)
+  const bx = x >> 1
+  const by = y >> 1
+  const rough = w + (blotch(bx, by, 5, 61) - 0.5) * 1.15 + (hash(bx, by, 62) - 0.5) * 0.35
+  if (rough > 0.3) {
+    // tufts that have hung on, pebbles, and hoofprints
+    const tuft = blotch(bx, by, 3, 63)
+    if (tuft > 0.72 && rough < 1.05) return hash(x, by, 64) < 0.45 ? RIM : dark
+    const chip = hash(x >> 1, y, 65)
+    if (chip > 0.987) return '#c4c4c4'
+    if (chip > 0.975) return '#8c8c8c'
+    const hx = ((x % 11) + 11) % 11
+    const hy = y % 9
+    if (hash(Math.floor(x / 11), Math.floor(y / 9), 66) < 0.3 && (hx === 3 || hx === 5) && (hy === 3 || hy === 4)) return MUD
+    const damp = blotch(bx, by, 7, 67)
+    return damp > 0.68 ? (damp > 0.8 && rough > 0.75 ? MUD : DIRT[1]) : damp < 0.27 ? DIRT[2] : DIRT[0]
+  }
+  if (rough > 0.12) return hash(bx, by, 68) < 0.5 ? '#7f9a34' : dark // thin, yellowed grass along it
+  return null
+}
+
+/**
  * The field: low swells of grass, one in front of another, and the ways the
  * flock and the shepherd have worn into it. `door`: { x, y } of the house.
+ * (Friends mode's green is one too: friends/partyField.js.)
  */
-function field(W, H, fold, door, rocks) {
-  const top = fieldTop(H)
+export function field(W, H, fold, door, rocks, top = fieldTop(H)) {
   const deep = H - top
   const swells = [0, 0.2, 0.42, 0.66, 0.86].map((at, i) => (x) => top + at * deep + (i ? Math.sin(x / (34 + i * 13) + i * 2.4) * (2 + i * 1.6) + Math.sin(x / (90 + i * 9) + i) * (2 + i * 1.6) : Math.sin(x / 41) * 1.4))
   const mouth = fold.y + fold.ry
@@ -170,27 +197,8 @@ function field(W, H, fold, door, rocks) {
     const edge = Math.round(swells[i](x))
     const grass = GREENS[i]
     const dark = GREENS[Math.min(GREENS.length - 1, i + 2)]
-    // (in blocks of two, so its edges are as chunky as everything else)
-    const bx = x >> 1
-    const by = y >> 1
-    const w = worn(bx * 2, by * 2)
-    if (w > -0.6) {
-      const rough = w + (blotch(bx, by, 5, 61) - 0.5) * 1.15 + (hash(bx, by, 62) - 0.5) * 0.35
-      if (rough > 0.3) {
-        // tufts that have hung on, pebbles, and hoofprints
-        const tuft = blotch(bx, by, 3, 63)
-        if (tuft > 0.72 && rough < 1.05) return hash(x, by, 64) < 0.45 ? RIM : dark
-        const chip = hash(x >> 1, y, 65)
-        if (chip > 0.987) return '#c4c4c4'
-        if (chip > 0.975) return '#8c8c8c'
-        const hx = ((x % 11) + 11) % 11
-        const hy = y % 9
-        if (hash(Math.floor(x / 11), Math.floor(y / 9), 66) < 0.3 && (hx === 3 || hx === 5) && (hy === 3 || hy === 4)) return MUD
-        const damp = blotch(bx, by, 7, 67)
-        return damp > 0.68 ? (damp > 0.8 && rough > 0.75 ? MUD : DIRT[1]) : damp < 0.27 ? DIRT[2] : DIRT[0]
-      }
-      if (rough > 0.12) return hash(bx, by, 68) < 0.5 ? '#7f9a34' : dark // thin, yellowed grass along it
-    }
+    const earth = trodden(x, y, worn((x >> 1) * 2, (y >> 1) * 2), dark)
+    if (earth) return earth
     if (y === edge) return RIM
     // tufts, in little v shapes
     const cx = Math.floor(x / 9)
@@ -238,6 +246,28 @@ const block = (along, up, seed) => {
   if (r > 0.9) return up % 4 === 2 ? '#5ccc34' : '#3c9a2e' // moss
   if (up % 4 === 2) return r < 0.5 ? '#b2b2b2' : '#a0a0a0'
   return STONE[Math.floor(r * 1.1 * STONE.length)] ?? STONE[0]
+}
+
+/** The same wall in a straight line, `w` long. */
+export function straightWall(w) {
+  const h = WALL + 7
+  return outlined(
+    draw(w, h, (x, y) => {
+      const foot = h - 2
+      const stone = Math.floor(x / 5)
+      const y0 = foot - WALL - Math.floor(hash(stone, 1, 72) * 3)
+      if (y < y0 || y > foot) return null
+      const cap = foot - WALL + 3
+      if (y < cap) {
+        if (x % 5 === 0) return MORTAR
+        const r = hash(stone, 3, 72)
+        return r > 0.8 ? (y === y0 ? '#5ccc34' : '#3c9a2e') : y === y0 ? '#d0d0d0' : r < 0.4 ? '#b2b2b2' : '#a0a0a0'
+      }
+      if (y === cap) return MORTAR
+      if (foot - y < 1 + Math.floor(hash(x >> 1, 1, 76) * 4)) return hash(x, y, 76) < 0.4 ? '#a0f064' : '#3eaa26'
+      return block(x, foot - y, 73)
+    }),
+  )
 }
 
 /** The ring, in two halves so the flock can stand between them, and its floor. Each has 4 pixels round it. */

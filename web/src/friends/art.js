@@ -1,8 +1,8 @@
 // Your own art for friends mode, read from assets/friends/. Anything you
-// leave out is drawn by the game (fieldArt.js, puffs.js). See
+// leave out is drawn by the game (partyField.js, puffs.js). See
 // assets/friends/README.md.
 //
-//   assets/friends/meadow.png          the meadow from above, stretched to cover the screen
+//   assets/friends/meadow.png          the green (partyField.js), stretched to cover the screen
 //   assets/friends/meadow-tile.png     ...or a tile, repeated across it
 //   assets/friends/meadow-night.png    the meadow at night (Stray rounds); otherwise it's darkened
 //   assets/friends/sheep/sheep.png     one sheep, tinted to each colour (draw it white)

@@ -19,6 +19,13 @@
   image-rendering: pixelated;
 }
 
+/* the lanterns' light, over the night */
+.pasture__lamps {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
 /* the time of day (set from daylight.js) fades between questions */
 .pasture canvas {
   transition: filter 2.5s ease;

@@ -6,13 +6,16 @@ reloads by itself; on the server, after you push).
 
 Pixel art can be saved at any whole-number size (1x, 2x, 4x, like Piskel's
 export): it's shrunk back to one art pixel per pixel and drawn at the game's
-scale (3 screen pixels per art pixel, a bit less on phones).
+scale (2 screen pixels per art pixel).
 
-## The meadow (seen from high in the sky)
+## The green (the field down the hill from the title)
+
+The sheep walk about on the grass, which starts 30% of the way down: keep the
+sky, the hills and anything tall above that.
 
 | File | What it is |
 |---|---|
-| `meadow.png` | One picture of the whole meadow, stretched to cover the screen (keep the middle interesting: the edges get cut off on phones) |
+| `meadow.png` | One picture of the whole scene, stretched to cover the screen (keep the middle interesting: the edges get cut off on phones) |
 | `meadow-tile.png` | Or a tile that repeats across the screen (make its edges line up) |
 | `meadow-night.png` | Optional: the meadow at night, for Stray rounds. Without it, the meadow is darkened. |
 
@@ -20,15 +23,15 @@ Use one of `meadow.png` or `meadow-tile.png`.
 
 ### Templates to draw over
 
-`templates/` holds the meadow the game draws now, at 1 art pixel per pixel,
+`templates/` holds the green the game draws now, at 1 art pixel per pixel,
 so you can paint over it:
 
 | File | Size | What it is |
 |---|---|---|
-| `templates/meadow.png` | 480 x 300 | The meadow on a computer screen |
-| `templates/meadow-night.png` | 480 x 300 | The same at night (Stray rounds) |
-| `templates/meadow-phone.png` | 130 x 282 | The meadow on a phone (tall) |
-| `templates/meadow-night-phone.png` | 130 x 282 | The phone meadow at night |
+| `templates/meadow.png` | 640 x 400 | The meadow on a computer screen |
+| `templates/meadow-night.png` | 640 x 400 | The same at night (Stray rounds) |
+| `templates/meadow-phone.png` | 195 x 422 | The meadow on a phone (tall) |
+| `templates/meadow-night-phone.png` | 195 x 422 | The phone meadow at night |
 
 The game doesn't read `templates/`. When you're done, save your picture
 straight into this folder as `meadow.png` (and `meadow-night.png` if you

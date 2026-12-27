@@ -37,7 +37,7 @@ let ids = 0
 const newFlock = (x, y, a, t) => ({ id: `f${++ids}`, x, y, a, seats: [], npcs: [], walkUntil: t + rand(5000, 10000), restUntil: 0, resting: false, boostUntil: 0 })
 
 /** The px between sheep in a flock, and how far a flock of `count` reaches from its middle. */
-export const gapOf = (size) => (size.w < 640 ? 24 : 30)
+export const gapOf = (size) => (size.w < 640 ? 26 : 36)
 export const radiusOf = (count, size) => gapOf(size) * 0.7 * Math.sqrt(count + 0.5)
 
 /** A tight bunch round a middle, as in a flock: a sunflower spiral, flattened. */
