@@ -59,4 +59,4 @@ export function volumeOf(kind, s = current) {
   return (s.masterVolume / 100) * ((kind === 'music' ? s.musicVolume : s.effectsVolume) / 100)
 }
 
-export const nightsLabel = (n) => (n === 0 ? 'Endless' : `${n} night${n === 1 ? '' : 's'}`)
+export const nightsLabel = (n) => (n === 0 ? 'Endless' : `${n} round${n === 1 ? '' : 's'}`)

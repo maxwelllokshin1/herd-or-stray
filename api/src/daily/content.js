@@ -44,6 +44,13 @@ export async function readBlocked() {
     .filter(Boolean)
 }
 
+/** Words a nickname can't have in a public room: { whole: [], anywhere: [] }. */
+export async function readBlockedNames() {
+  const text = await readFile(path.join(CONTENT_DIR, 'blocked-names.txt'), 'utf8').catch(() => '')
+  const lines = text.split('\n').map((l) => l.replace(/#.*/, '').trim().toLowerCase()).filter(Boolean)
+  return { whole: [...(await readBlocked()), ...lines.filter((l) => l[0] !== '*')], anywhere: lines.filter((l) => l[0] === '*').map((l) => l.slice(1)) }
+}
+
 // Every spelling a prompt accepts, cleaned: [{ spelling, answer, kind }]
 export function spellingsOf(prompt) {
   const out = []
@@ -54,6 +61,9 @@ export function spellingsOf(prompt) {
   }
   return out
 }
+
+/** The answer given away with the question: the bank's most common one. */
+export const exampleOf = (prompt) => prompt.answers.reduce((a, b) => (b && (!a || b.count > a.count) ? b : a), null)?.name
 
 /** Problems with one prompt in the bank (empty list = fine). */
 export function checkPrompt(prompt, blocked) {
@@ -129,6 +139,7 @@ export async function syncBank(client, bank) {
       )
       for (const r of rows) ids.set(r.name, r.id)
     }
+    await client.query('UPDATE prompts SET example_id = $2 WHERE id = $1', [p.id, ids.get(exampleOf(p)) ?? null])
     // spellings learned from players (and from the old AI referee) are kept;
     // the file wins where they clash
     await client.query(`DELETE FROM answer_spellings WHERE prompt_id = $1 AND kind IN ('name', 'alias', 'typo')`, [p.id])

@@ -1,5 +1,7 @@
 // Your daily scores, kept on this device (localStorage), for the "best daily"
 // card on the title screen. Only finished dailies count (not preview days).
+import { addDays, weekdayOf } from './themes'
+
 const KEY = 'dailyScores'
 
 /** { day: { total, max } } */
@@ -55,4 +57,11 @@ export function recordNight(night, total) {
   if (best?.night === night) return best.before == null ? null : best.before / MOST
   if (!best || total > best.total) localStorage.setItem(NIGHT_KEY, JSON.stringify({ night, total, before: best?.total ?? null }))
   return best ? best.total / MOST : null
+}
+
+/** How many of the week's dailies (Sunday to Saturday) you've played. */
+export function playedIn(day) {
+  const scores = dailyScores()
+  const start = addDays(day, -weekdayOf(day))
+  return Array.from({ length: 7 }, (_, i) => addDays(start, i)).filter((d) => scores[d]).length
 }

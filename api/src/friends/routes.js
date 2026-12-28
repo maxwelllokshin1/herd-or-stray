@@ -6,7 +6,7 @@
 import { Router } from 'express'
 import { pool } from '../db.js'
 import { gameDay } from '../daily/clock.js'
-import { bothWaysBank, readBlocked, readRetired } from '../daily/content.js'
+import { bothWaysBank, readBlocked, readBlockedNames, readRetired } from '../daily/content.js'
 import { resolveGuess } from '../daily/guess.js'
 import { SUGGEST_VIA } from '../daily/text.js'
 import { requestFailed } from '../ops/errors.js'
@@ -32,9 +32,10 @@ function shuffle(list) {
  */
 async function pickQuestions({ count, packs, used, label }) {
   const { rows } = await pool.query(
-    `SELECT id, text, label FROM prompts p
+    `SELECT p.id, p.text, p.label, ex.id AS example_id, ex.name AS example FROM prompts p
+     LEFT JOIN answers ex ON ex.id = p.example_id
      WHERE EXISTS (SELECT 1 FROM answer_spellings s WHERE s.prompt_id = p.id)
-       AND id NOT IN (SELECT prompt_id FROM daily_prompts WHERE day = $1)`,
+       AND p.id NOT IN (SELECT prompt_id FROM daily_prompts WHERE day = $1)`,
     [gameDay()],
   )
   const bank = await bothWaysBank()
@@ -42,7 +43,7 @@ async function pickQuestions({ count, packs, used, label }) {
   const inPacks = rows.filter((r) => !retired.has(r.id) && packs.includes(packOf(r.text)) && (bank.has(r.id) || (label && r.label === label)))
   const fresh = shuffle(inPacks.filter((r) => !used.includes(r.id)))
   const seen = shuffle(inPacks.filter((r) => used.includes(r.id)))
-  return [...fresh, ...seen].slice(0, count).map((r) => ({ promptId: r.id, text: r.text }))
+  return [...fresh, ...seen].slice(0, count).map((r) => ({ promptId: r.id, text: r.text, example: r.example_id == null ? null : { answerId: r.example_id, name: r.example } }))
 }
 
 async function judge(promptId, input) {
@@ -105,7 +106,7 @@ export let barns = null
 
 /** Starts friends mode: the barns saved before a restart come back, and the clock starts. */
 export async function startBarns() {
-  barns = createBarns({ pickQuestions, judge, worldCounts, answerName, tally, store, blocked: await readBlocked() })
+  barns = createBarns({ pickQuestions, judge, worldCounts, answerName, tally, store, blocked: await readBlocked(), rudeNames: await readBlockedNames() })
   await pool.query(`DELETE FROM barns WHERE updated_at < now() - make_interval(hours => $1)`, [KEEP_HOURS])
   const { rows } = await pool.query('SELECT state FROM barns')
   barns.restore(rows.map((r) => r.state))
@@ -147,6 +148,12 @@ const handle = (fn) => async (req, res) => {
 export const barnRoutes = Router()
 
 barnRoutes.post('/', handle(({ playerId, name, dog }) => barns.create({ playerId, name, dog })))
+
+// the public rooms, for the list on the title screen
+barnRoutes.get('/public', (req, res, next) => {
+  res.set('Cache-Control', 'no-store')
+  return handle(() => ({ rooms: barns.openRooms() }))(req, res, next)
+})
 
 // long poll: ?v=<the version you have>. Answers straight away if the barn has
 // changed since, otherwise as soon as it does (or after a while anyway).

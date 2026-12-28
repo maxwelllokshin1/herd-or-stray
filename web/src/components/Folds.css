@@ -1,0 +1,86 @@
+.folds {
+  width: 100%;
+}
+
+.folds__tabs {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+
+/* quieter than the yellow buttons: these only show you something */
+.screen .folds button.fold {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 4px 6px;
+  border-color: #c9b98a;
+  background: #fffbe8;
+  box-shadow: none;
+  font-size: 0.75rem;
+  line-height: 1.15;
+}
+
+.screen .folds button.fold:hover {
+  background: #fff1bf;
+}
+
+.screen .folds button.fold:active {
+  transform: none;
+  box-shadow: none;
+}
+
+.screen .folds button.fold:focus-visible {
+  border-color: #ff8a00;
+}
+
+/* a little pixel arrow, down and then up */
+.fold::after {
+  content: '';
+  flex: none;
+  width: 10px;
+  height: 6px;
+  background: #2a1d3a;
+  clip-path: polygon(0 0, 100% 0, 100% 2px, 8px 2px, 8px 4px, 6px 4px, 6px 6px, 4px 6px, 4px 4px, 2px 4px, 2px 2px, 0 2px);
+}
+
+.screen .folds button.fold[aria-expanded='true'] {
+  border-color: #2a1d3a;
+  background: #ffe88a;
+}
+
+.fold[aria-expanded='true']::after {
+  rotate: 180deg;
+}
+
+.fold .pixel-icon {
+  flex: none;
+  width: 24px;
+  height: 24px;
+}
+
+.folds__body {
+  margin-top: 8px;
+}
+
+.folds__body:not([hidden]) {
+  display: grid;
+  gap: 10px;
+  animation: fold-in 0.16s steps(3) both;
+}
+
+@keyframes fold-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .folds__body:not([hidden]) {
+    animation: none;
+  }
+}

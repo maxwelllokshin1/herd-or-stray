@@ -27,6 +27,7 @@
   gap: 10px;
   text-align: center;
   outline: none;
+  overflow-x: clip; /* (the hand that slaps the demo card reaches in from the side) */
 }
 
 .tutorial__card p,

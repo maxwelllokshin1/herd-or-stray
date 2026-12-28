@@ -18,13 +18,13 @@ Every card asks the same question twice.
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="docs/readme/card-herd.png" alt="The Herd side: Name a job. Doctor scores 120, the number 1 answer"><br><b>1. Herd</b><br>Say what <b>most</b> people say.</td>
-<td align="center" width="33%"><img src="docs/readme/card-stray.png" alt="The Stray side: the same question, with welders typed in"><br><b>2. Flip it: Stray</b><br>Say what almost <b>nobody</b> says.</td>
-<td align="center" width="33%"><img src="docs/readme/card-flip.png" alt="The finished card: 240 out of 240, a perfect flip"><br><b>3. The whole card</b><br>240 is a <b>perfect flip</b>.</td>
+<td align="center" width="33%"><img src="docs/readme/card-herd.png" alt="The Herd side: Name a job. Doctor scores 120"><br><b>1. Herd</b><br>Say what <b>most</b> people say.</td>
+<td align="center" width="33%"><img src="docs/readme/slap.gif" alt="A hand in a tweed sleeve slaps the card over to its Stray side"><br><b>2. Slap! Stray</b><br>Say what almost <b>nobody</b> says.</td>
+<td align="center" width="33%"><img src="docs/readme/card-flip.png" alt="The finished card: 240 out of 240, a perfect flip"><br><b>3. The score</b><br>240 is a <b>perfect flip</b>.</td>
 </tr>
 </table>
 
-You get 20 seconds a side in the daily. "Doctor" is a great Herd answer and a terrible Stray one. The trick is knowing which is which before the clock runs out.
+The moment you answer, the card gets slapped over to its other side. You get 20 seconds a side in the daily. "Doctor" is a great Herd answer and a terrible Stray one. The trick is knowing which is which before the clock runs out.
 
 ## How scoring works
 
@@ -36,9 +36,12 @@ Your answer is ranked against every other answer to that question, from the most
 | **90** | #2 or #3: *Good Ewe* | #7 to #25: *Sly Wolf* |
 | **60** | #4 to #10: *Lost Lamb* | #4 to #6: *Wolf Pup* |
 | **30** | Anything else: *Baa-thetic* | The top 3: *Sheepish* |
+| **0** | The free answer: *Freebie* | The free answer: *Freebie* |
 | **0** | Time ran out: *Fell Asleep* | Time ran out: *Fell Asleep* |
 
-A daily is 3 cards, 2 sides each, so a flawless night is **720**. Score 90% of that and you're the Big Bad Wolf. Score under 30% and you're *More Sheep Than Wolf*.
+**Stuck?** Every question gives away its most obvious answer in brackets, like "Name a job. (Teacher)". You can always say it, but it's worth nothing on either side, and it's left out of the ranking.
+
+A daily is 3 cards, 2 sides each, so a flawless game is **720**. Score 90% of that and you're the Big Bad Wolf. Score under 30% and you're *More Sheep Than Wolf*.
 
 ### It knows what you meant
 
@@ -67,7 +70,7 @@ Playing daily keeps your <img src="docs/readme/icons/turf.png" width="18" alt=""
 
 ## Unlimited: the long walk
 
-Play as many cards as you like, with 10 to 60 seconds a side. You walk across the countryside as you go. Good Herd answers bring sheep running to join you, and Stray answers open your costume a little more.
+Play as many questions as you like, with 10 to 60 seconds a side. You walk across the countryside as you go. Good Herd answers bring sheep running to join you, and Stray answers open your costume a little more.
 
 Then night falls, and the wolf stops pretending.
 
@@ -77,9 +80,9 @@ Then night falls, and the wolf stops pretending.
 
 ## Party mode: 2 to 12 friends
 
-One of you hosts, everyone else joins with a 4-letter code, and you all answer on your own phones.
+One of you creates a room, everyone else joins with its 4-letter code (or make it public, and anyone can hop in from the list of games), and you all answer on your own phones. Your card flips as soon as you've answered, and once everyone's done you see who said what.
 
-<img src="docs/readme/party.png" alt="Party mode: players' sheep gather in flocks by the answer they gave">
+<img src="docs/readme/party.png" alt="Party mode: the scores after a question, with what everyone said on both sides">
 
 - **Herd:** match a friend and you both go up a step (+30).
 - **Stray:** match a friend and you *clash*. It's only worth 30.
@@ -87,7 +90,7 @@ One of you hosts, everyone else joins with a 4-letter code, and you all answer o
 
 ### And then the wolf comes
 
-<img src="docs/readme/party-wolf.png" alt="A survival round under a red moon, with sheepdogs guarding a player in danger">
+<img src="docs/readme/party-wolf.png" alt="The wolf's visit under a red moon, with sheepdogs guarding a player in danger">
 
 At least once a game, the moon turns red and a few players are in danger. They have one Stray question to save themselves: score 90 or more, or the wolf takes **30%** of their points.
 
@@ -117,12 +120,12 @@ Every point you score makes you a better shepherd, and your farm grows with you.
 
 <table>
 <tr>
-<td width="50%"><img src="docs/readme/flock.png" alt="The flock book: 12 coloured sheep and rows of badges"></td>
+<td width="50%"><img src="docs/readme/flock.png" alt="The flock book: 24 sheep and rows of badges, a green tick on each one you have"></td>
 <td width="50%"><img src="docs/readme/kennel.png" alt="The kennel: choose your dog's coat, ears, eyes, bandana and bark"></td>
 </tr>
 </table>
 
-There are 12 sheep to win, each a different colour for a different feat, plus badges in bronze, silver and gold. Five more are secret, and we're not telling.
+There are 24 sheep to win, each for a different feat: plain ones, spotted ones, a Jacob, a sod of glowing turf, a tricolour, a rainbow and one of pure gold. There are badges in bronze, silver and gold too. Eleven more are secret, and we're not telling.
 
 Your sheepdog comes in nine coats. You choose the name, the ears, the eyes, the bandana and even the bark.
 

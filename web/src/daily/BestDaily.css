@@ -12,18 +12,23 @@
   text-align: center;
 }
 
-/* (laid out like the day's job above it) */
-.best-daily__best {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  width: 100%;
-  box-sizing: border-box;
+.best-daily__title {
   margin: 0;
-  padding: 6px 8px;
-  border: 3px solid #2a1d3a;
-  background: #fffbea;
-  text-align: left;
+  font-size: 1.1rem;
+}
+
+/* the day's job and your best: plain lines, no boxes of their own */
+.best-daily__lines {
+  display: grid;
+  gap: 8px;
+  padding: 8px 0 4px;
+  border-top: 3px dotted #c9b98a;
+}
+
+.best-daily__lines .job {
+  padding: 0;
+  border: 0;
+  background: none;
 }
 
 .best-daily__best .sticker {
@@ -39,35 +44,29 @@
   opacity: 0.55;
 }
 
-.best-daily__best strong {
-  display: block;
-  font-size: 0.8rem;
-  font-weight: normal;
-}
-
-.best-daily__best small {
-  font-family: var(--font-text);
-  font-size: 0.7rem;
-  line-height: 1.25;
-}
-
 .best-daily__buttons {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
 }
 
+/* phones: three tiles, a picture over a word or two */
 .screen .best-daily__buttons button {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 6px;
-  padding: 6px 8px 10px;
-  font-size: 0.8rem;
+  padding: 8px 4px 10px;
+  font-size: 0.75rem;
+  line-height: 1.15;
 }
 
-.screen .best-daily__buttons .best-daily__visit {
-  grid-column: 1 / -1;
+.best-daily__tally {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.7rem;
+  opacity: 0.8;
 }
 
 .best-daily__buttons canvas {
@@ -89,5 +88,12 @@
 
   .best-daily__buttons {
     grid-template-columns: 1fr;
+  }
+
+  .screen .best-daily__buttons button {
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 5px 8px 9px;
+    text-align: left;
   }
 }

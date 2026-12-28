@@ -31,10 +31,28 @@ export const nameOf = (s) => (s.color ? SHEEP_COLORS[s.color].name : s.gold ? 'T
 /** The part of its hop a petted animal is in: how many pixels up. */
 export const petLift = (s) => (s.pet > 0 ? Math.round(Math.abs(Math.sin(((PET_STEPS - s.pet) / PET_STEPS) * Math.PI * 2)) * 7) : 0)
 
+// Dyed wool, shared by everywhere there are sheep. Each animation is dyed the
+// first time it's shown: all of them at once would hold up a frame.
+const wool = new Map()
+function dyed(flockArt, breed, dye) {
+  const key = `${breed}${dye.fleece ?? dye.wool ?? dye}`
+  if (!wool.has(key)) {
+    const facing = (dir) => {
+      const frames = {}
+      for (const m of MOODS) {
+        let made = null
+        Object.defineProperty(frames, m, { get: () => (made ??= flockArt[breed][dir][m].map((f) => tinted(f, dye, f.width, dir < 0))) })
+      }
+      return frames
+    }
+    wool.set(key, { [breed]: { 1: facing(1), [-1]: facing(-1) } })
+  }
+  return wool.get(key)
+}
+
 export function createFarm({ rand }) {
   const art = farmArt()
   const home = homeArt()
-  const wool = new Map() // colour -> its recoloured frames, made the first time
   let arc = null
   let time = 0
   let place = { W: 0, H: 0, groundY: 0 }
@@ -46,14 +64,9 @@ export function createFarm({ rand }) {
 
     /** The frames for one sheep: the usual ones, or in its own wool. */
     artFor(flockArt, s) {
-      const hex = s.gold ? GOLD : s.color && s.color !== 'white' ? SHEEP_COLORS[s.color].wool : null
-      if (!hex || !flockArt[s.breed]) return flockArt
-      const key = `${s.breed}${hex}`
-      if (!wool.has(key)) {
-        const dye = (dir) => Object.fromEntries(MOODS.map((m) => [m, flockArt[s.breed][dir][m].map((f) => tinted(f, hex))]))
-        wool.set(key, { [s.breed]: { 1: dye(1), [-1]: dye(-1) } })
-      }
-      return wool.get(key)
+      const dye = s.gold ? GOLD : s.color && s.color !== 'white' ? SHEEP_COLORS[s.color] : null
+      if (!dye || !flockArt[s.breed]) return flockArt
+      return dyed(flockArt, s.breed, dye)
     },
 
     layout({ W, H, groundY }) {

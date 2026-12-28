@@ -1,0 +1,41 @@
+# Nicknames that aren't allowed in a public room, where strangers see them (on
+# top of blocked-words.txt). One word per line, matched as a whole word; with a
+# * in front, anywhere in the name. # starts a comment.
+*fuck
+*cunt
+*nigger
+*nigga
+*faggot
+*hitler
+*whore
+*bitch
+*asshole
+*arsehole
+*porn
+shit
+shite
+bullshit
+shithead
+wanker
+prick
+dick
+dickhead
+cock
+pussy
+penis
+vagina
+tits
+slut
+bastard
+fag
+retard
+spic
+kike
+chink
+tranny
+paki
+nazi
+rape
+rapist
+sex
+sexy

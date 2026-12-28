@@ -1,7 +1,7 @@
 import { pool, withTx } from '../db.js'
 import { addDays, gameDay } from './clock.js'
 import { planDays, readBank } from './content.js'
-import { judge, outcome } from './scoring.js'
+import { judgeAnswer, outcome } from './scoring.js'
 import { cardsOf, maxTotalOf, peek } from './cards.js'
 import { themeFor } from './themes.js'
 import { resolveGuess } from './guess.js'
@@ -48,7 +48,9 @@ export async function tick(now = new Date()) {
          FROM (SELECT pa.answer_id, count(*)::int AS n
                FROM play_answers pa JOIN plays p ON p.id = pa.play_id
                JOIN daily_prompts dp ON dp.day = p.day AND dp.position = pa.position AND dp.label = 'herd'
+               JOIN prompts q ON q.id = dp.prompt_id
                WHERE p.day = $1 AND NOT p.preview AND pa.answer_id IS NOT NULL
+                 AND pa.answer_id IS DISTINCT FROM q.example_id -- (it was given away)
                GROUP BY pa.answer_id) x
          WHERE a.id = x.answer_id`,
         [day],
@@ -172,8 +174,8 @@ async function dayFor(c, requested) {
 
 async function questionsOf(c, day) {
   const { rows } = await c.query(
-    `SELECT dp.position, dp.label, dp.prompt_id, p.text
-     FROM daily_prompts dp JOIN prompts p ON p.id = dp.prompt_id
+    `SELECT dp.position, dp.label, dp.prompt_id, p.text, p.example_id, ex.name AS example
+     FROM daily_prompts dp JOIN prompts p ON p.id = dp.prompt_id LEFT JOIN answers ex ON ex.id = p.example_id
      WHERE dp.day = $1 ORDER BY dp.position`,
     [day],
   )
@@ -216,6 +218,7 @@ function resultOf(q, row) {
     position: q.position,
     label: q.label,
     prompt: q.text,
+    example: q.example,
     answer: row.answer_name ?? null,
     input: row.input,
     share: row.share,
@@ -264,7 +267,7 @@ export async function state({ day: requested, playerId }) {
       if (!row) return { position: q.position, label: q.label, state: 'new' }
       if (!row.locked_at) {
         const remainingMs = Math.max(0, TIME_LIMIT_MS - (Date.now() - new Date(row.opened_at).getTime()))
-        return { position: q.position, label: q.label, state: 'open', prompt: q.text, remainingMs }
+        return { position: q.position, label: q.label, state: 'open', prompt: q.text, example: q.example, remainingMs }
       }
       return { ...resultOf(q, row), state: 'locked' }
     }
@@ -279,7 +282,7 @@ export async function state({ day: requested, playerId }) {
          LEFT JOIN daily_counts dc ON dc.answer_id = a.id AND dc.day = $2 WHERE a.prompt_id = $1`,
         [q.prompt_id, day],
       )
-      peeks[card] = peek(answers, day)
+      peeks[card] = peek(answers.filter((a) => a.name !== q.example), day)
     }
     // days in a row this player has played (not for previews)
     let streak = null
@@ -407,9 +410,9 @@ export async function answer({ day: requested, playerId, position, text }) {
     // an answer added after the day's counts were frozen counts with its own count
     const frozen = counts.find((r) => r.answer_id === m.answerId)
     const { rows: names } = await c.query('SELECT name, count FROM answers WHERE id = $1', [m.answerId])
-    const count = frozen?.count ?? names[0].count
-    const all = counts.map((r) => r.count)
-    const { share, points } = judge(q.label, count, frozen ? all : [...all, count])
+    const scored = counts.map((r) => ({ id: r.answer_id, count: r.count }))
+    if (!frozen) scored.push({ id: m.answerId, count: names[0].count })
+    const { share, points } = judgeAnswer(q.label, m.answerId, scored, q.example_id)
     await c.query(
       `UPDATE play_answers SET locked_at = now(), answer_id = $3, input = $4, share = $5, points = $6
        WHERE play_id = $1 AND position = $2`,

@@ -35,6 +35,18 @@ test('the golden card doubles what is added, and points are always whole steps',
   assert.deepEqual([blind.points.a.base, blind.points.c.base], [90, 60])
 })
 
+test('the example is free: worth nothing on either side, no clash, no match, and it moves nobody else down', () => {
+  const world = { 1: 100, 2: 50, 3: 40, 4: 30, 5: 1 }
+  const answers = { a: { answerId: 1, name: 'Butter' }, b: { answerId: 1, name: 'Butter' }, c: { answerId: 2, name: 'Jam' } }
+  for (const label of ['herd', 'stray']) {
+    const { groups, points } = scoreRound({ label, answers, world, example: 1, times: 2 })
+    const free = groups.find((g) => g.name === 'Butter')
+    assert.deepEqual([free.free, free.points, free.clash, free.wolf], [true, 0, false, false])
+    assert.deepEqual([points.a.total, points.b.total, points.a.matches], [0, 0, 0])
+    assert.equal(points.c.base, label === 'herd' ? 120 : 30) // Jam is the #1 answer now
+  }
+})
+
 test('awards: Chief Shepherd, Lone Wolf of the Night, Wool Twins, Flip of the Night', () => {
   const r1 = { card: 1, ...scoreRound({ label: 'herd', answers: { a: { answerId: 1, name: 'X' }, b: { answerId: 1, name: 'X' }, c: { answerId: 2, name: 'Y' } }, world: {} }) }
   const r2 = { card: 1, ...scoreRound({ label: 'stray', answers: { a: { answerId: 1, name: 'X' }, b: { answerId: 1, name: 'X' }, c: { answerId: 3, name: 'Z' } }, world: {} }) }
@@ -71,7 +83,7 @@ function setup({ prompts: extra = [], random } = {}) {
   let t = 1_000_000
   const clock = { now: () => t, go: (ms) => (t += ms) }
   const prompts = [
-    { promptId: 'toast', text: 'Name something you put on toast.' },
+    { promptId: 'toast', text: 'Name something you put on toast.', example: { answerId: 4, name: 'Apple' } },
     { promptId: 'fruit', text: 'Name a fruit.' },
     ...extra,
   ]
@@ -85,11 +97,12 @@ function setup({ prompts: extra = [], random } = {}) {
       if (text === 'jamm') return { status: 'suggest', suggestion: 'Jam' }
       return hit ? { status: 'match', answerId: hit[0], name: hit[1] } : { status: 'retry', reason: 'not_listed' }
     },
-    worldCounts: async () => ({ 1: 100, 2: 50, 3: 2, 4: 80 }),
+    worldCounts: async () => ({ 1: 100, 2: 50, 3: 2, 4: 80, 8: 10, 9: 5 }),
     answerName: async (id) => Object.values(ANSWERS).find(([n]) => String(n) === String(id))?.[1] ?? null,
     tally: async (list) => void tallies.push(...list),
     random,
     blocked: ['bad'],
+    rudeNames: { whole: ['bad'], anywhere: ['worse'] },
   })
   // keep every phone "connected" as time passes
   const run = async (ms, ids = ['host-0001', 'friend-001', 'friend-002']) => {
@@ -137,85 +150,79 @@ test('a barn: create, join, options, play two cards both ways, awards, play agai
 
   let v = await barns.start({ code: v0.code, playerId: host })
   assert.equal(v.phase, 'slam')
-  assert.equal(v.round.number, 1)
-  assert.equal(v.round.of, 4) // only 2 prompts to pick from, each both ways
-  assert.deepEqual([v.round.label, v.round.card, v.round.cards, v.round.golden, v.round.flips], ['herd', 1, 2, false, true])
-  assert.equal(v.round.prompt, null) // the label slams in first
-  await run(TIMES.slam())
-  v = barns.wait({ code: v0.code, playerId: host }).now
+  assert.deepEqual([v.round.card, v.round.cards, v.round.golden], [1, 2, false]) // only 2 prompts to pick from
+  assert.deepEqual([v.round.prompt, v.round.example], [null, null]) // the card is dealt first
+  await run(TIMES.slam(1))
+  const see = (id = host) => barns.wait({ code: v0.code, playerId: id }).now
+  const say = (id, side, text) => barns.answer({ code: v0.code, playerId: id, side, text })
+  v = see()
   assert.equal(v.phase, 'answer')
   assert.equal(v.round.limitMs, 11_000) // 10s + the 1s grayed-out start
+  assert.deepEqual([v.round.prompt, v.round.example, v.round.side], ['Name something you put on toast.', 'Apple', 'herd'])
+  const start = v.round.leftMs.herd
 
-  assert.deepEqual(await barns.answer({ code: v0.code, playerId: host, text: 'nope' }), { status: 'retry', reason: 'not_listed' })
-  assert.equal((await barns.answer({ code: v0.code, playerId: 'friend-001', text: 'jamm' })).status, 'suggest')
-  assert.equal((await barns.answer({ code: v0.code, playerId: host, text: 'Butter' })).status, 'locked')
-  assert.equal((await barns.answer({ code: v0.code, playerId: 'friend-001', text: 'butter' })).answer, 'Butter')
-  assert.equal((await barns.answer({ code: v0.code, playerId: 'friend-002', text: 'jam' })).answer, 'Jam')
-  // everyone's in: the reveal comes early
-  await run(TIMES.allIn + 250)
-  v = barns.wait({ code: v0.code, playerId: host }).now
+  assert.deepEqual(await say(host, 'herd', 'nope'), { status: 'retry', reason: 'not_listed' })
+  assert.equal((await say('friend-001', 'herd', 'jamm')).status, 'suggest')
+  await assert.rejects(say(host, 'stray', 'kiwi'), /Herd side comes first/)
+  assert.equal((await say(host, 'herd', 'Butter')).status, 'locked')
+  // your own card turns over, with the same time again; nobody else's does
+  v = see()
+  assert.deepEqual([v.phase, v.round.side, v.round.yours], ['answer', 'stray', { herd: 'Butter', stray: null }])
+  assert.equal(v.round.leftMs.stray, 11_000 + TIMES.flip)
+  assert.deepEqual([see('friend-001').round.side, see('friend-001').round.leftMs.herd], ['herd', start])
+  assert.ok(v.players.every((p) => !p.answered))
+  await say(host, 'stray', 'kiwi')
+  assert.deepEqual(see().players.map((p) => p.answered), [true, false, false])
+  await say('friend-001', 'herd', 'butter')
+  await say('friend-001', 'stray', 'apple') // the example
+  await say('friend-002', 'herd', 'jam')
+  assert.equal(see().phase, 'answer') // still waiting for one Stray side...
+  await run(TIMES.flip + 11_000 + TIMES.grace + TIMES.allIn + 500) // ...which runs out of time
+  v = see()
   assert.equal(v.phase, 'reveal')
-  assert.deepEqual(v.result.groups.map((g) => [g.name, g.seats.length, g.wolf]), [['Butter', 2, false], ['Jam', 1, true]])
-  const me = v.you
-  assert.equal(v.result.points[me].total, 120) // the #1 answer
-  assert.deepEqual(v.card[me], { herd: { base: 120, total: 120 } })
-  // the world's answers ride on the main flock: its favourite and its most unique
-  assert.equal(v.result.world.top.name, 'Butter')
-  assert.equal(v.result.world.top.share, 100 / 232)
-  assert.equal(v.result.world.rarest.name, 'Kiwi')
 
-  // likes: a sheep (there's no wolf vote)
-  assert.throws(() => barns.react({ code: v0.code, playerId: host, key: '2', emoji: 'wolf' }), /sheep/)
-  barns.react({ code: v0.code, playerId: 'friend-001', key: '2', emoji: 'sheep' })
-  v = barns.react({ code: v0.code, playerId: host, key: '2', emoji: 'sheep' })
-  assert.equal(v.result.reactions['2'].sheep, 2)
-  assert.deepEqual(v.result.reactions['2'].mine, ['sheep'])
-  v = barns.react({ code: v0.code, playerId: host, key: '2', emoji: 'sheep' }) // tap again: taken back
-  assert.equal(v.result.reactions['2'].sheep, 1)
-  // every answer and like went to the worldwide counts
+  // both sides at once, and the scores
+  const me = v.you
+  const { herd, stray } = v.result
+  assert.deepEqual(herd.groups.map((g) => [g.name, g.seats.length, g.wolf]), [['Butter', 2, false], ['Jam', 1, true]])
+  assert.deepEqual([herd.points[me].total, stray.points[me].total], [120, 120])
+  assert.equal(stray.points[see('friend-001').you].total, 0) // the example gives nothing
+  assert.deepEqual([herd.asleep.length, stray.asleep.length], [0, 1])
+  assert.equal(v.players.find((p) => p.seat === me).score, 240)
+  // the world's answers: its favourite and its most unique, never the example
+  assert.equal(herd.world.top.name, 'Butter')
+  assert.equal(herd.world.top.share, 100 / 247)
+  assert.equal(herd.world.rarest.name, 'Kiwi')
+
+  // likes: a sheep, for an answer on one of the sides
+  const like = (id, emoji = 'sheep', side = 'herd') => barns.react({ code: v0.code, playerId: id, side, key: '2', emoji })
+  assert.throws(() => like(host, 'wolf'), /sheep/)
+  assert.throws(() => like(host, 'sheep', 'stray'), /No such answer/)
+  like('friend-001')
+  v = like(host)
+  assert.deepEqual(v.result.herd.reactions['2'], { sheep: 2, mine: ['sheep'] })
+  assert.equal(like(host).result.herd.reactions['2'].sheep, 1) // tap again: taken back
+  // Herd answers and likes went to the worldwide counts (Stray ones would blur what most people say)
   const answered = tallies.filter((t) => t.kind === 'answer')
   assert.deepEqual(answered.map((t) => [t.playerId, t.promptId, t.answerId]).sort(), [['friend-001', 'toast', 1], ['friend-002', 'toast', 2], ['host-0001', 'toast', 1]])
   assert.deepEqual(tallies.filter((t) => t.kind === 'like').map((t) => [t.playerId, t.answerId]), [['friend-001', 2], ['host-0001', 2]])
 
-  // over to the other side of the card: the same question, no board in between
-  v = await barns.next({ code: v0.code, playerId: host })
-  assert.equal(v.phase, 'slam')
-  assert.deepEqual([v.round.number, v.round.label, v.round.card, v.round.flips], [2, 'stray', 1, false])
-  assert.equal(v.round.prompt, 'Name something you put on toast.')
-  await run(TIMES.slam())
-  assert.equal(barns.wait({ code: v0.code, playerId: host }).now.round.limitMs, 11_000) // the same time again
-  // only two answer; the third runs out of time
-  await barns.answer({ code: v0.code, playerId: host, text: 'kiwi' })
-  await barns.answer({ code: v0.code, playerId: 'friend-001', text: 'apple' })
-  await run(11_000 + TIMES.grace + 250)
-  v = barns.wait({ code: v0.code, playerId: host }).now
-  assert.equal(v.phase, 'reveal')
-  assert.equal(v.result.asleep.length, 1)
-  // Stray answers don't blur what most people say
-  assert.equal(tallies.filter((t) => t.kind === 'answer').length, 3)
-  // now the card's done: the board, with both sides
-  v = await barns.next({ code: v0.code, playerId: host })
-  assert.equal(v.phase, 'board')
-  assert.deepEqual(v.card[me], { herd: { base: 120, total: 120 }, stray: { base: 120, total: 120 } })
-  assert.equal(v.players.find((p) => p.seat === me).score, 240)
-
   // the last card is golden (the wolf has no question here, so it stays away)
   v = await barns.next({ code: v0.code, playerId: host })
-  assert.deepEqual([v.phase, v.round.card, v.round.golden, v.round.label, v.round.prompt], ['slam', 2, true, 'herd', null])
-  await run(TIMES.slam())
-  for (const id of [host, 'friend-001', 'friend-002']) await barns.answer({ code: v0.code, playerId: id, text: 'jam' })
-  await run(TIMES.allIn + 250)
-  v = barns.wait({ code: v0.code, playerId: host }).now
-  assert.deepEqual(v.result.points[me], { base: 120, total: 240, matches: 2 }) // 90, +30 together, doubled
-  await barns.next({ code: v0.code, playerId: host })
-  await run(TIMES.slam())
-  for (const id of [host, 'friend-001', 'friend-002']) await barns.answer({ code: v0.code, playerId: id, text: 'kiwi' })
-  await run(TIMES.allIn + 250)
-  v = barns.wait({ code: v0.code, playerId: host }).now
-  assert.equal(v.result.groups[0].clash, true)
-  assert.equal(v.result.points[me].total, 60) // a clash: 30, doubled
-  await run(TIMES.reveal(1) + TIMES.board + 500)
-  v = barns.wait({ code: v0.code, playerId: host }).now
+  assert.deepEqual([v.phase, v.round.card, v.round.golden, v.round.prompt], ['slam', 2, true, null])
+  await run(TIMES.slam(2))
+  for (const id of [host, 'friend-001', 'friend-002']) {
+    await say(id, 'herd', 'jam')
+    await say(id, 'stray', 'kiwi')
+  }
+  await run(TIMES.allIn + 250) // everyone's in: the scores come early
+  v = see()
+  assert.equal(v.phase, 'reveal')
+  assert.deepEqual(v.result.herd.points[me], { base: 120, total: 240, matches: 2 }) // 90, +30 together, doubled
+  assert.equal(v.result.stray.groups[0].clash, true)
+  assert.equal(v.result.stray.points[me].total, 60) // a clash: 30, doubled
+  await run(TIMES.reveal(3) + 500)
+  v = see()
   assert.equal(v.phase, 'end')
   assert.ok(v.awards.some((a) => a.id === 'twins'))
   // what everyone said, side by side
@@ -230,6 +237,24 @@ test('a barn: create, join, options, play two cards both ways, awards, play agai
   assert.equal(v.game, 2)
   assert.ok(v.players.every((p) => p.score === 0))
   assert.equal(v.players.length, 3)
+})
+
+test('running out of time on Herd turns the card over by itself, with the full time for Stray', async () => {
+  const { barns, run, setCode } = setup()
+  const { code } = barns.create({ playerId: 'host-0001', name: 'Max' })
+  setCode(code)
+  barns.join({ code, playerId: 'friend-001', name: 'Ana' })
+  barns.options({ code, playerId: 'host-0001', timeSeconds: 10 })
+  await barns.start({ code, playerId: 'host-0001' })
+  await run(TIMES.slam(1))
+  await run(11_000 + TIMES.flipLate)
+  const v = barns.wait({ code, playerId: 'host-0001' }).now
+  assert.deepEqual([v.phase, v.round.side], ['answer', 'stray'])
+  assert.ok(Math.abs(v.round.leftMs.stray - 11_000) <= 250)
+  assert.deepEqual(await barns.answer({ code, playerId: 'host-0001', side: 'herd', text: 'jam' }), { status: 'locked', timedOut: true })
+  assert.equal((await barns.answer({ code, playerId: 'host-0001', side: 'stray', text: 'jam' })).answer, 'Jam')
+  await run(11_000 + TIMES.grace + TIMES.allIn + 500) // nobody else answers: it still ends
+  assert.equal(barns.wait({ code, playerId: 'host-0001' }).now.phase, 'reveal')
 })
 
 test('the host leaving hands the barn to the next player; a refresh keeps your seat', async () => {
@@ -315,32 +340,28 @@ test('the wolf comes once a game: rare answers are safe, the rest lose 30% and c
   ids.slice(1).forEach((id, i) => barns.join({ code: v0.code, playerId: id, name: `P${'abcde'[i]}` }))
   barns.options({ code: v0.code, playerId: ids[0], timeSeconds: 10 })
   let v = await barns.start({ code: v0.code, playerId: ids[0] })
-  assert.equal(v.round.of, 8) // the wolf's question isn't one of the 4 cards
+  assert.equal(v.round.cards, 4) // the wolf's question isn't one of them
 
   // play rounds (everyone says Butter) until the wolf comes
-  for (let r = 0; r < 8 && v.phase !== 'danger'; r++) {
-    await run(TIMES.slam(), ids)
-    for (const id of ids) await barns.answer({ code: v0.code, playerId: id, text: 'butter' })
+  for (let r = 0; r < 4 && v.phase !== 'survive'; r++) {
+    await run(TIMES.slam(r + 1), ids)
+    for (const side of ['herd', 'stray']) for (const id of ids) await barns.answer({ code: v0.code, playerId: id, side, text: 'butter' })
     await run(TIMES.allIn + 250, ids)
-    await run(TIMES.reveal(1) + 250, ids)
-    v = barns.wait({ code: v0.code, playerId: ids[0] }).now
-    if (v.phase === 'board') await run(TIMES.board, ids)
+    await run(TIMES.reveal(6), ids)
     v = barns.wait({ code: v0.code, playerId: ids[0] }).now
   }
-  assert.equal(v.phase, 'danger')
-  const after = v.round.number
-  assert.ok([2, 4, 6].includes(after), 'the wolf comes between cards, never after the last')
+  assert.equal(v.phase, 'survive')
+  const after = v.round.card
+  assert.ok([1, 2, 3].includes(after), 'the wolf comes between cards, never after the last')
   const { seats } = v.survival
   assert.equal(seats.length, 2) // a third of 6
-  assert.equal(v.survival.prompt, null)
+  assert.ok(v.survival.remainingMs > 11_000) // longer, to take in what's going on
 
-  await run(TIMES.danger, ids)
   const idOf = (seat) => ids.find((id) => barns.wait({ code: v0.code, playerId: id }).now.you === seat)
   const [rare, common] = seats.map(idOf)
   const safeOne = ids.find((id) => !seats.includes(barns.wait({ code: v0.code, playerId: id }).now.you))
   await assert.rejects(barns.answer({ code: v0.code, playerId: safeOne, text: 'kiwi' }), /safe/)
   v = barns.wait({ code: v0.code, playerId: rare }).now
-  assert.equal(v.phase, 'survive')
   assert.equal(v.survival.prompt, 'Name a snack.')
   assert.equal(v.survival.picked, true)
   const before = Object.fromEntries(v.players.map((p) => [p.seat, p.score]))
@@ -370,11 +391,11 @@ test('the wolf comes once a game: rare answers are safe, the rest lose 30% and c
   await run(TIMES.fate + 250, ids)
   v = barns.wait({ code: v0.code, playerId: rare }).now
   assert.equal(v.phase, 'slam')
-  assert.equal(v.round.number, after + 1)
+  assert.equal(v.round.card, after + 1)
   assert.deepEqual(v.taken, [])
 })
 
-test('a room saved by the version before cards carries on after a restart', async () => {
+test('a room saved by an older version goes back to its lobby after a restart', async () => {
   const { barns, run, setCode } = setup()
   setCode('ABCD')
   const player = (seat, playerId, name) => ({ seat, playerId, name, color: 'white', score: 65, joinedAt: 0, seenAt: 0, left: false })
@@ -389,16 +410,10 @@ test('a room saved by the version before cards carries on after a restart', asyn
     },
   ])
   let v = barns.wait({ code: 'ABCD', playerId: 'host-0001' }).now
-  assert.deepEqual([v.phase, v.round.card, v.round.cards, v.options.cards], ['board', 1, 2, 4])
-  v = await barns.next({ code: 'ABCD', playerId: 'host-0001' })
-  assert.deepEqual([v.phase, v.round.label, v.round.prompt], ['slam', 'stray', null]) // another question: still a secret
-  await run(TIMES.slam(2), ['host-0001', 'friend-001'])
-  await barns.answer({ code: 'ABCD', playerId: 'host-0001', text: 'kiwi' })
-  await barns.answer({ code: 'ABCD', playerId: 'friend-001', text: 'apple' })
-  await run(TIMES.allIn + 250 + TIMES.reveal(2) + TIMES.board + 500, ['host-0001', 'friend-001'])
-  v = barns.wait({ code: 'ABCD', playerId: 'host-0001' }).now
-  assert.equal(v.phase, 'end')
-  assert.equal(v.players[0].score, 65 + 120)
+  assert.deepEqual([v.phase, v.options.cards, v.players.map((p) => p.score)], ['lobby', 4, [0, 0]])
+  v = await barns.start({ code: 'ABCD', playerId: 'host-0001' })
+  await run(TIMES.slam(1), ['host-0001', 'friend-001'])
+  assert.equal(barns.wait({ code: 'ABCD', playerId: 'host-0001' }).now.phase, 'answer')
 })
 
 test('dogs: only looks the game can draw and a clean name get through', () => {
@@ -419,15 +434,14 @@ test("the wolf: a dog on guard halves what he takes and wins its owner 30, but o
   assert.equal(barns.dog({ code, playerId: ids[1], dog: { name: 'Moss' } }).players[1].dog.name, 'Moss')
   assert.throws(() => barns.guard({ code, playerId: ids[0], seat: see(ids[1]).you }), /been and gone/)
   await barns.start({ code, playerId: ids[0] })
-  for (let r = 0; r < 8 && see(ids[0]).phase !== 'danger'; r++) {
-    await run(TIMES.slam(), ids)
-    for (const id of ids) await barns.answer({ code, playerId: id, text: 'butter' })
+  for (let r = 0; r < 3 && see(ids[0]).phase !== 'survive'; r++) {
+    await run(TIMES.slam(r + 1), ids)
+    for (const side of ['herd', 'stray']) for (const id of ids) await barns.answer({ code, playerId: id, side, text: 'butter' })
     await run(TIMES.allIn + 250, ids)
-    await run(TIMES.reveal(1) + 250, ids)
-    if (see(ids[0]).phase === 'board') await run(TIMES.board, ids)
+    await run(TIMES.reveal(6), ids)
   }
   let v = see(ids[0])
-  assert.equal(v.phase, 'danger')
+  assert.equal(v.phase, 'survive')
   const seats = v.survival.seats
   const [rare, caught] = seats.map((s) => ids.find((id) => see(id).you === s))
   const safe = ids.filter((id) => !seats.includes(see(id).you))
@@ -436,7 +450,6 @@ test("the wolf: a dog on guard halves what he takes and wins its owner 30, but o
   assert.throws(() => barns.guard({ code, playerId: safe[0], seat: b }), /not in danger/)
   barns.guard({ code, playerId: safe[0], seat: seats[0] })
   barns.guard({ code, playerId: safe[2], seat: seats[0] })
-  await run(TIMES.danger, ids)
   barns.guard({ code, playerId: safe[0], seat: seats[1] }) // changed their mind
   barns.guard({ code, playerId: safe[1], seat: seats[1] })
   v = see(caught)
@@ -459,4 +472,39 @@ test("the wolf: a dog on guard halves what he takes and wins its owner 30, but o
 
 test('Top Dog: the most friends saved', () => {
   assert.deepEqual(awardsFor([], { a: 1, b: 2 }, { a: 2, b: 1 }).map((x) => [x.id, x.seats, x.about]), [['dog', ['a'], 'Saved 2 friends from the wolf']])
+})
+
+test('a public room is in the list of open games; a private one never is', async () => {
+  const { barns, run, setCode, clock } = setup()
+  const { code } = barns.create({ playerId: 'host-0001', name: 'Max' })
+  setCode(code)
+  assert.deepEqual(barns.openRooms(), []) // private until the host says so
+  barns.join({ code, playerId: 'friend-001', name: 'Ana' })
+  assert.throws(() => barns.options({ code, playerId: 'friend-001', public: true }), /Only the host/)
+  assert.throws(() => barns.options({ code, playerId: 'host-0001', public: 'yes' }), /public or private/)
+  barns.options({ code, playerId: 'host-0001', public: true })
+  const [room, ...more] = barns.openRooms()
+  assert.equal(more.length, 0)
+  assert.deepEqual([room.code, room.host, room.players, room.most, room.colors.length, room.card], [code, 'Max', 2, MAX_PLAYERS, 2, null])
+  assert.ok(!JSON.stringify(room).includes('host-0001')) // nobody's player id
+
+  // no rude names among strangers, but a real name with the letters in it is fine
+  assert.throws(() => barns.join({ code, playerId: 'friend-009', name: 'Bad Al' }), /different nickname/)
+  assert.throws(() => barns.join({ code, playerId: 'friend-009', name: 'W.o.r.s e' }), /different nickname/)
+  barns.join({ code, playerId: 'friend-002', name: 'Badger' })
+
+  // a game that's going can still be joined, below the ones waiting to start
+  await barns.start({ code, playerId: 'host-0001' })
+  assert.equal(barns.openRooms()[0].card, 1)
+  const other = barns.create({ playerId: 'other-0001', name: 'Bad' }).code
+  barns.options({ code: other, playerId: 'other-0001', public: true })
+  assert.deepEqual(barns.openRooms().map((r) => [r.code, r.host]), [[other, 'A shepherd'], [code, 'Max']])
+
+  // its host has gone quiet: it isn't offered
+  await run(TIMES.away + 1000)
+  assert.deepEqual(barns.openRooms().map((r) => r.code), [code])
+  // full: not offered either
+  clock.go(1)
+  for (let i = 0; i < MAX_PLAYERS - 3; i++) barns.join({ code, playerId: `extra-00${i + 10}`, name: `Extra ${'abcdefghijkl'[i]}` })
+  assert.deepEqual(barns.openRooms(), [])
 })

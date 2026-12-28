@@ -379,3 +379,6 @@ export function createHerding({ W, H, top, flock, round = 1, rand }) {
     },
   }
 }
+
+/** Screen pixels to each of the field's: the title's, or a bit smaller where the field would be cramped. */
+export const farmScale = () => Math.max(2, Math.min(Math.round(window.innerHeight / 270), Math.floor(window.innerWidth / 128)))

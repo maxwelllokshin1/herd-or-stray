@@ -26,7 +26,7 @@ async function call(path, body, signal) {
   })
   const data = await res.json().catch(() => ({}))
   if (!res.ok) {
-    const err = new Error(data.error || 'Could not reach the flock')
+    const err = new Error(data.error || 'Could not reach the room')
     err.status = res.status
     throw err
   }
@@ -37,6 +37,8 @@ export const barnApi = {
   create: (name) => call('', { name, dog: myDog() }),
   /** The barn, once it has changed from `version` (waits up to 20s). */
   get: (code, version, signal) => call(`/${code}${version == null ? '' : `?v=${version}`}`, undefined, signal),
+  /** The public rooms anyone can join: [{ code, host, players, most, colors, cards, timeSeconds, card }]. */
+  open: () => call('/public').then((d) => d.rooms),
   join: (code, name) => call(`/${code}/join`, { name, dog: myDog() }),
   leave: (code) => call(`/${code}/leave`, {}),
   color: (code, color) => call(`/${code}/color`, { color }),
@@ -46,9 +48,10 @@ export const barnApi = {
   guard: (code, seat) => call(`/${code}/guard`, { seat }),
   options: (code, options) => call(`/${code}/options`, options),
   start: (code) => call(`/${code}/start`, {}),
-  answer: (code, text) => call(`/${code}/answer`, { text }),
+  /** `side`: herd or stray (nothing for the wolf's question). */
+  answer: (code, text, side) => call(`/${code}/answer`, { text, side }),
   typing: (code, text) => call(`/${code}/typing`, { text }),
   next: (code) => call(`/${code}/next`, {}),
-  react: (code, key, emoji) => call(`/${code}/react`, { key, emoji }),
+  react: (code, side, key, emoji) => call(`/${code}/react`, { side, key, emoji }),
   again: (code) => call(`/${code}/again`, {}),
 }

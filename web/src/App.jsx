@@ -1,15 +1,18 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import GearButton from './components/GearButton'
 import PixelIcon from './components/PixelIcon'
-import WeatherSign from './components/WeatherSign'
+import Folds from './components/Folds'
+import WeatherSign, { WeatherNow } from './components/WeatherSign'
 import VersionTag from './components/VersionTag'
 import PixelTitle from './components/PixelTitle'
 import DailyScreen from './daily/DailyScreen'
 import BestDaily from './daily/BestDaily'
 import Week from './daily/Week'
+import { playedIn } from './daily/best'
 import { myFarm, myFlock } from './daily/collection'
-import { gameToday, themeOn, dayAfter, todaysTheme, untilNext } from './daily/themes'
+import { gameToday, themeOn, dayAfter, untilNext } from './daily/themes'
 import { myDog } from './scene/dogStore'
+import { paintAhead } from './scene/ahead'
 import { startClimate } from './scene/climate'
 import { setFarm } from './scene/farmStore'
 import Tutorial, { TutorialButton } from './tutorial/Tutorial'
@@ -22,6 +25,7 @@ import BarnDoors from './scene/BarnDoors'
 import { isStill } from './daily/moves'
 import SettingsScreen from './settings/SettingsScreen'
 import FriendsScreen from './friends/FriendsScreen'
+import OpenRooms from './friends/OpenRooms'
 import { barnApi, cleanCode, rememberBarn, savedBarn } from './friends/barnApi'
 import { getSettings } from './settings/settings'
 import { setMusic } from './audio/music'
@@ -59,8 +63,7 @@ const cleanName = (value) =>
     .slice(0, 20)
 
 /**
- * Join the game a friend is hosting, straight from the title: type their code
- * and you're in. `ready()` says whether you've picked a name yet (and asks).
+ * Join a friend's room, straight from the title: type their code and you're in. `ready()` says whether you've picked a name yet (and asks).
  */
 function JoinGame({ name, ready, onJoined }) {
   const [code, setCode] = useState('')
@@ -83,7 +86,9 @@ function JoinGame({ name, ready, onJoined }) {
   }
   return (
     <form className="join-game" onSubmit={join}>
-      <label htmlFor="join-code">Join a friend&apos;s game</label>
+      <label htmlFor="join-code">
+        <strong>Join a room</strong> <small>Type the code a friend sent you</small>
+      </label>
       <div className="join-game__row">
         <input
           id="join-code"
@@ -93,7 +98,7 @@ function JoinGame({ name, ready, onJoined }) {
             setCode(cleanCode(e.target.value))
             setError('')
           }}
-          placeholder="CODE"
+          placeholder="ABCD"
           autoCapitalize="characters"
           autoComplete="off"
           spellCheck={false}
@@ -119,10 +124,10 @@ function Greeting({ name, farm, onRename }) {
   const news = farm.today
     ? `${farm.today.total}/${farm.today.max} today. ${themeOn(dayAfter(today)).name} in ${untilNext()}.`
     : minded
-      ? `${myDog().name} minded your fire yesterday. Play today to keep it lit!`
+      ? `${myDog().name} minded your turf fire yesterday. Play today to keep it lit!`
       : current > 0
-        ? "Play today's daily to keep your fire lit."
-        : 'Three new cards are waiting for you.'
+        ? 'Play today to keep your turf fire lit.'
+        : 'Three new questions are waiting for you.'
   return (
     <div className="greeting">
       <p className="greeting__hello">
@@ -131,18 +136,20 @@ function Greeting({ name, farm, onRename }) {
           Change name
         </button>
       </p>
-      {current > 0 && (
-        <p className="greeting__fire">
-          <PixelIcon name="turf" /> Turf fire lit {days}
-        </p>
-      )}
-      <p className="greeting__news">{news}</p>
-      {farm.dailies > 0 && <Week day={today} waiting={!farm.today} />}
+      <p className="greeting__news">
+        {current > 0 && <PixelIcon name="turf" />}
+        <span>
+          {current > 0 && <strong>{days} in a row. </strong>}
+          {news}
+        </span>
+      </p>
     </div>
   )
 }
 
 function TitleScreen({ name, onNameChange, onSelect }) {
+  const today = gameToday()
+  const theme = themeOn(today)
   const [farm] = useState(myFarm)
   const [known, setKnown] = useState(() => !!name.trim()) // been here before: no need to ask
   const [visiting, setVisiting] = useState(false)
@@ -155,9 +162,13 @@ function TitleScreen({ name, onNameChange, onSelect }) {
   useEffect(() => {
     setFarm({ sheep: colors, level: farm.rank.level })
   }, [farm, colors])
+  useEffect(() => {
+    const id = setTimeout(paintAhead, 900, colors) // (once the title's settled)
+    return () => clearTimeout(id)
+  }, [colors])
+  const [friends, setFriends] = useState(false) // the ways to play with them are open
   const [needName, setNeedName] = useState(0) // counts tries without a name, so the message pops each time
   const inputRef = useRef(null)
-  const theme = todaysTheme()
   const missing = needName > 0 && !name.trim()
   // every way into a game needs a name first
   const ready = () => {
@@ -223,29 +234,38 @@ function TitleScreen({ name, onNameChange, onSelect }) {
           </>
         )}
 
-        <h2 className="title-panel__heading">Play</h2>
         <div className="title-panel__modes">
-          <button data-knockable type="button" className={`mode-button${farm.today ? '' : ' mode-button--main'}`} onClick={() => play('daily')}>
-            <span className="mode-button__name">{farm.today ? 'Daily done' : 'Daily'}</span>
-            <span className="mode-button__about">
-              <PixelIcon name={theme.icon} /> {farm.today ? 'See your cards' : theme.name}
+          <button data-knockable type="button" className={`mode-button mode-button--wide${farm.today ? '' : ' mode-button--main'}`} onClick={() => play('daily')}>
+            <PixelIcon name={theme.icon} />
+            <span>
+              <span className="mode-button__name">{farm.today ? "Today's score" : 'Play the daily'}</span>
+              <span className="mode-button__about">{farm.today ? 'You played today. See how you did' : `${theme.name}: 3 questions`}</span>
             </span>
           </button>
           <button data-knockable type="button" className={`mode-button${farm.today ? ' mode-button--main' : ''}`} onClick={() => play('unlimited')}>
             <span className="mode-button__name">Unlimited</span>
-            <span className="mode-button__about">Play as much as you like</span>
+            <span className="mode-button__about">Random questions, by yourself</span>
+          </button>
+          <button data-knockable type="button" className="mode-button" aria-expanded={friends} aria-controls="with-friends" onClick={() => setFriends((v) => !v)}>
+            <span className="mode-button__name">With friends</span>
+            <span className="mode-button__about">Create or join a room</span>
           </button>
         </div>
-
-        <h2 className="title-panel__heading">With friends</h2>
-        <div className="title-panel__friends">
+        <div id="with-friends" className="title-panel__friends" hidden={!friends}>
+          <p className="title-panel__note">2 to 12 players, each on their own phone. One of you creates a room, the others join it. Or hop into a public game.</p>
+          <button data-knockable type="button" className="mode-button" onClick={() => play('host')}>
+            <span className="mode-button__name">Create a room</span>
+            <span className="mode-button__about">You get a code to send to your friends</span>
+          </button>
           <JoinGame name={name} ready={ready} onJoined={() => onSelect('barn')} />
-          <button data-knockable type="button" className="mode-button mode-button--small" onClick={() => play('host')}>
-            <span className="mode-button__name">Host a game</span>
-            <span className="mode-button__about">Get a code for 2 to 12 friends</span>
-          </button>
+          {friends && <OpenRooms name={name} ready={ready} onJoined={() => onSelect('barn')} />}
         </div>
-        <WeatherSign />
+        <Folds
+          items={[
+            { id: 'week', label: `Your week: ${playedIn(today)} of 7`, body: <Week day={today} waiting={!farm.today} /> },
+            { id: 'weather', label: <WeatherNow />, body: <WeatherSign /> },
+          ]}
+        />
       </section>
       <BestDaily farm={farm} onVisit={() => travel('farm')} />
     </main>

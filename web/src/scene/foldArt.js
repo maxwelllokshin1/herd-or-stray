@@ -3,8 +3,9 @@
 // world.js), with a ring of stone for the flock to come home to. Painted by day;
 // the evening comes over it as light (daylight.js), as it does in the daily.
 // Also the shepherd's crook that takes the place of the mouse pointer.
-import { climateNow } from './climate'
+import { climateNow, inSeason, landKey, outside } from './climate'
 import { blotch, canvas, draw, hash, outlined, sprite } from './pixels'
+import { kept } from './warm'
 
 const K = '#000000' // the outline your sprites have
 const STONE = ['#8c8c8c', '#7a7a7a', '#9a9a9a', '#6e6e6e'] // ...and your castles' stone
@@ -174,8 +175,10 @@ export function field(W, H, fold, door, rocks, top = fieldTop(H)) {
         }
       }
   }
-  // how worn the ground is at (x, y): over 0 it shows, and 1 is bare mud
-  const worn = (x, y) => {
+  // how worn the ground is, in blocks of two pixels: over 0 it shows, and 1 is bare mud
+  const across = (W + 1) >> 1
+  const wear = new Float64Array(across * ((H + 1) >> 1)).fill(-1)
+  const track = (x, y) => {
     let w = -1
     if (y > mouth - 12) {
       const down = Math.max(0, y - mouth)
@@ -185,20 +188,26 @@ export function field(W, H, fold, door, rocks, top = fieldTop(H)) {
       const strip = down > 12 ? Math.max(0, 0.9 - Math.abs(off) * 2.3) * Math.min(1, (down - 12) / 18) : 0
       w = 1 - Math.abs(off) ** 1.6 - strip * 1.25
     }
-    for (const s of steps) {
-      const d = Math.hypot(x - s.x, (y - s.y) * 1.5)
-      if (d < 9) w = Math.max(w, 0.62 - d / 9)
-    }
     return w
   }
+  for (let y = Math.max(0, (Math.floor(mouth) - 14) & ~1); y < H; y += 2) for (let x = 0; x < W; x += 2) wear[(y >> 1) * across + (x >> 1)] = track(x, y)
+  for (const s of steps) {
+    for (let y = Math.max(0, (Math.floor(s.y) - 7) & ~1); y < Math.min(H, s.y + 7); y += 2)
+      for (let x = Math.max(0, (Math.floor(s.x) - 10) & ~1); x < Math.min(W, s.x + 10); x += 2) {
+        const d = Math.hypot(x - s.x, (y - s.y) * 1.5)
+        const at = (y >> 1) * across + (x >> 1)
+        if (d < 9) wear[at] = Math.max(wear[at], 0.62 - d / 9)
+      }
+  }
+  const edges = swells.map((swell) => Int16Array.from({ length: W }, (_, x) => Math.round(swell(x))))
   return draw(W, H, (x, y) => {
-    if (y < Math.round(swells[0](x))) return null
-    let i = swells.length - 1
-    while (i > 0 && y < Math.round(swells[i](x))) i--
-    const edge = Math.round(swells[i](x))
+    if (y < edges[0][x]) return null
+    let i = edges.length - 1
+    while (i > 0 && y < edges[i][x]) i--
+    const edge = edges[i][x]
     const grass = GREENS[i]
     const dark = GREENS[Math.min(GREENS.length - 1, i + 2)]
-    const earth = trodden(x, y, worn((x >> 1) * 2, (y >> 1) * 2), dark)
+    const earth = trodden(x, y, wear[(y >> 1) * across + (x >> 1)], dark)
     if (earth) return earth
     if (y === edge) return RIM
     // tufts, in little v shapes
@@ -210,7 +219,7 @@ export function field(W, H, fold, door, rocks, top = fieldTop(H)) {
       if ((ty === 0 && (tx === 0 || tx === 2)) || (ty === 1 && tx === 1)) return dark
     }
     return grass
-  })
+  }, true)
 }
 
 // a picture in the evening's light
@@ -226,12 +235,30 @@ function inEvening(src, colour) {
   return c
 }
 
-/** Everything that stands still behind the sheep: { cliffs, water: [by day, in the evening], surf, tower, field }. */
-export function paintFarm(W, H, fold, door, rocks = []) {
-  const land = cliffs(W, H)
-  const sea = water(W, H)
-  return { cliffs: [land.canvas, inEvening(land.canvas, '#d07a8c')], surf: land.surf, tower: land.tower, water: [sea, inEvening(sea, '#f08c94')], field: field(W, H, fold, door, rocks) }
-}
+const coast = (W, H) =>
+  kept(`cliffs ${W} ${H} ${landKey()}`, () => {
+    const land = cliffs(W, H)
+    const by = (pic) => inSeason(pic, { grass: true })
+    return { surf: land.surf, tower: land.tower, cliffs: [by(land.canvas), by(inEvening(land.canvas, '#d07a8c'))] }
+  })
+const seaOf = (W, H) =>
+  kept(`sea ${W} ${H}`, () => {
+    const sea = water(W, H)
+    return [sea, inEvening(sea, '#f08c94')]
+  })
+
+/** Everything that stands still behind the sheep: { cliffs (in the season's colours), water: [by day, in the evening], surf, tower, field }. */
+export const paintFarm = (W, H, fold, door, rocks = []) => ({ ...coast(W, H), water: seaOf(W, H), field: field(W, H, fold, door, rocks) })
+
+/** The fold's pieces (foldPieces), in the season's colours. */
+export const ringFor = (fold) =>
+  kept(`ring ${fold.rx} ${fold.ry} ${fold.gap} ${landKey()}`, () => {
+    const ring = foldPieces(fold)
+    return { ...ring, floor: inSeason(ring.floor, { grass: true }), back: outside(inSeason(ring.back)), front: outside(inSeason(ring.front)) }
+  })
+
+/** What of the farm can be painted before you get there, a piece at a time. */
+export const farmAhead = (W, H, fold) => [() => coast(W, H), () => seaOf(W, H), () => ringFor(fold)]
 
 // ---- the fold ----------------------------------------------------------------
 
@@ -272,7 +299,7 @@ export function straightWall(w) {
 }
 
 /** The ring, in two halves so the flock can stand between them, and its floor. Each has 4 pixels round it. */
-export function foldPieces({ rx, ry, gap }) {
+function foldPieces({ rx, ry, gap }) {
   const w = rx * 2 + 9
   const h = ry * 2 + WALL + 12
   const cx = rx + 4

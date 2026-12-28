@@ -9,6 +9,71 @@ const INK = {
 }
 
 const GRIDS = {
+  tick: `
+kkkkkkkkkkkk
+kggggggggggk
+kgggggggkkgk
+kggggggkwwkk
+kgggggkwwwkk
+kgkkgkwwwkgk
+kkwwkwwwkggk
+kkwwwwwkgggk
+kgkwwwkggggk
+kggkwkgggggk
+kddddddddddk
+kkkkkkkkkkkk`,
+  bell: `
+.....kk.....
+....kyyk....
+...kywyyk...
+...kywyyk...
+..kyywyyok..
+..kyyyyyok..
+..kyyyyyok..
+.kyyyyyyook.
+.kooooooook.
+..kkkbbkkk..
+....kbbk....
+.....kk.....`,
+  moon: `
+...kkkkk....
+..kyyyyyk...
+.kyyykkkk...
+.kyyk.......
+kyyk....k...
+kyyk...kwk..
+kyyk....k...
+kyyyk.....k.
+.kyyyk...kyk
+.kyyyyykkyk.
+..kyyyyyyk..
+...kkkkkk...`,
+  horseshoe: `
+..kkk..kkk..
+.kjek..kejk.
+.kjk....kjk.
+kjek....kejk
+kjkk....kkjk
+kjek....kejk
+kjkk....kkjk
+kjekk..kkejk
+.kjjekkejjk.
+.kkjkjjkjkk.
+..kkjjjjkk..
+....kkkk....`,
+  star: `
+.....kk.....
+....kyyk....
+....kyyk....
+...kywyyk...
+kkkkywyykkkk
+kyywwyyyyyok
+.kyyyyyyyok.
+..kyyyyyok..
+..kyyyyyok..
+.kyyookoyok.
+.kookk.kook.
+..kk.....kk.`,
   crook: `
 ....kkkk....
 ...kttttk...

@@ -41,6 +41,8 @@ const LINE_HOP_STEPS = 88 // long enough to carry a sheep clear of the fence
 const LINE_HOP_HEIGHT = 8
 const LINE_TAKE_OFF = (LINE_HOP_SPEED * LINE_HOP_STEPS) / 2
 
+const LAYERS = ['farMountains', 'nearMountains', 'farHills', 'midHills', 'meadow'] // back to front (world.js)
+
 /**
  * The animated Irish countryside behind the menus. The view stands still;
  * sheep wander the hills and the meadow (jumping the fence when they walk into
@@ -501,8 +503,15 @@ export default function Pasture() {
 
       // the sky changes along with the CSS light
       if (sky !== skyTarget) sky = Math.abs(skyTarget - sky) <= skyStep ? skyTarget : sky + Math.sign(skyTarget - sky) * skyStep
-      // a new landscape fades in over about 4 seconds
-      if (fade < 1) fade = Math.min(1, fade + 1 / 240)
+      // a new landscape fades in over about 4 seconds (once it's been painted, a layer a step)
+      if (fade < 1) {
+        const next = fade === 0 && LAYERS.find((key) => !looks.get(biome)?.[key])
+        if (next) lookOf(next, biome)
+        else {
+          if (fade === 0) road.ready(biome)
+          fade = Math.min(1, fade + 1 / 240)
+        }
+      }
 
       const blow = 0.6 + climateNow().wind * 2.5
       for (const c of clouds) {
@@ -558,6 +567,7 @@ export default function Pasture() {
       }
       if (fade < 1) {
         each(lookOf(key, biomeFrom))
+        if (!fade) return
         ctx.globalAlpha = fade
         each(lookOf(key, biome))
         ctx.globalAlpha = 1
@@ -753,7 +763,7 @@ export default function Pasture() {
 
       drawLayer('meadow')
       const slid = off(world.meadow)
-      const look = { from: biomeFrom, to: biome, fade }
+      const look = fade ? { from: biomeFrom, to: biome, fade } : { from: biomeFrom, to: biomeFrom, fade: 1 }
       const lit = Math.max(climateNow().dark, Math.min(1, sky - 4.4)) // the lanterns, from sunset on (and in a storm)
       road.drawLane(ctx, slid, look)
       if (lit > 0.3 || !lampsOut) lamps.clearRect(0, 0, W, H)

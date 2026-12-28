@@ -1,60 +1,37 @@
-// The cards themselves: the turn (tap or swipe), the backs, the little deck
-// that keeps track of the night, the Stray Line, and the rules in two banners.
+// The cards themselves: the slap that turns one over, the backs, the little deck
+// that keeps track of the game, the Stray Line, and the rules in two banners.
 // Used by the daily, Unlimited, friends mode and the tutorial, so they all look the same.
-import { useRef, useState, useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { iconUrl } from '../components/icons'
-import { SideBanner } from './QuestionCard'
+import { handArt } from '../scene/handArt'
+import { Example, SideBanner } from './QuestionCard'
 import Sticker from './Sticker'
-import { FLIP_MS } from './moves'
+import { isStill, useCardMoves } from './moves'
+import { MAX_POINTS } from './titles'
 import './Cards.css'
 
-const SWIPE_FROM = 35 // degrees: let go past this and it turns over
-
 /**
- * Holds a card and moves it. `turn` is null or { kind, from, dir }:
- *   out / in     the two halves of a flip (from: degrees it's already at)
+ * Holds a card and moves it. `turn` is null or { kind } (see useCardMoves):
+ *   slap         a hand swings in and slaps it round: the first half of a flip
+ *   in           the other half: the new side comes round
  *   toss / deal  off the table, and a new one from the deck
- * With `onSwipe` you can also drag it round with a finger or the mouse.
  */
-export function FlipCard({ turn, onSwipe, children }) {
-  const card = useRef(null)
-  const drag = useRef(null)
-  const down = (e) => {
-    if (onSwipe && !turn && e.button === 0) drag.current = { x: e.clientX, id: e.pointerId, on: false, deg: 0 }
-  }
-  const move = (e) => {
-    const d = drag.current
-    if (!d || e.pointerId !== d.id) return
-    const dx = e.clientX - d.x
-    if (!d.on) {
-      if (Math.abs(dx) < 10) return
-      d.on = true
-      card.current.setPointerCapture(d.id) // (and the button under it isn't pressed)
-    }
-    d.deg = Math.max(-88, Math.min(88, dx / 2))
-    card.current.style.transform = `rotateY(${d.deg}deg)`
-  }
-  const up = () => {
-    const d = drag.current
-    drag.current = null
-    if (!d?.on) return
-    card.current.style.transform = ''
-    if (Math.abs(d.deg) >= SWIPE_FROM) onSwipe?.(d.deg)
-  }
+export function FlipCard({ turn, children }) {
+  const slap = turn?.kind === 'slap' && !isStill() && handArt()
   return (
-    <div className="flip">
-      <div
-        ref={card}
-        className={`flip__card${turn ? ` flip__card--${turn.kind}` : ''}${onSwipe ? ' flip__card--swipe' : ''}`}
-        style={turn ? { '--from': `${turn.from ?? 0}deg`, '--dir': turn.dir ?? 1 } : undefined}
-        onPointerDown={down}
-        onPointerMove={move}
-        onPointerUp={up}
-        onPointerCancel={up}
-      >
-        {children}
+    <>
+      {slap && <span className="slap-lines" aria-hidden="true" style={{ backgroundImage: `url("${slap.lines}")` }} />}
+      <div className="flip">
+        <div className={`flip__card${turn ? ` flip__card--${turn.kind}` : ''}`}>{children}</div>
+        {slap && (
+          <div className="slap" aria-hidden="true">
+            <img className="slap__burst" src={slap.burst[0]} alt="" />
+            <img className="slap__burst slap__burst--2" src={slap.burst[1]} alt="" />
+            <img className="slap__hand" src={slap.hand} alt="" />
+          </div>
+        )}
       </div>
-    </div>
+    </>
   )
 }
 
@@ -79,7 +56,7 @@ export function Fan({ icon }) {
 }
 
 /**
- * The night so far: a little card for each one, its Herd half green and its
+ * The game so far: a little card for each one, its Herd half green and its
  * Stray half purple once they're answered. `points`: with each card's score;
  * `golden`: the last one is friends mode's golden card.
  */
@@ -112,59 +89,72 @@ export function Rules() {
   )
 }
 
-// where an answer stands on the line, by its side and points (it follows from
-// how it ranked: see judge() in api scoring.js)
-const SPOTS = {
-  herd: { 120: 5, 90: 20, 60: 38, 30: 66 },
-  stray: { 30: 14, 60: 34, 90: 64, 120: 95 },
+const MARKS = [30, 60, 90, 120]
+const SIDE = {
+  herd: { arrow: '\u25c0', sticker: 'sheep', about: 'Everyone says it' },
+  stray: { arrow: '\u25b6', sticker: 'wolf', about: 'Nobody says it' },
 }
 
 /**
- * The Stray Line: a strip of meadow from "everyone says it" to "nobody says
- * it". Your sheep runs to where your Herd answer stands, your wolf to where
- * your Stray one does: the further apart, the better the flip.
+ * How well you did, from the middle out: 0 is the post in the middle. Your
+ * sheep walks left with your Herd answer's points and your wolf right with your
+ * Stray one's, so the further apart they end up, the better the flip.
  */
 export function StrayLine({ sides }) {
+  const of = Object.fromEntries(sides.map((q) => [q.label, q]))
+  const both = ['herd', 'stray'].filter((label) => of[label])
+  const got = (label) => of[label].points ?? 0
   return (
-    <div className="stray-line">
-      {sides.map((q) => {
-        const at = q.timedOut ? 0 : (SPOTS[q.label][q.points] ?? 0)
-        return (
-          <div key={q.position} className={`stray-line__lane stray-line__lane--${q.label}`}>
-            <span className="stray-line__runner" style={{ '--at': at / 100 }}>
-              <Sticker name={q.timedOut ? 'z' : q.label === 'herd' ? 'sheep' : 'wolf'} />
+    <div className="stray-line" role="img" aria-label={both.map((label) => `${label === 'herd' ? 'Herd' : 'Stray'}: ${got(label)} of ${MAX_POINTS}`).join('. ')}>
+      <p className="stray-line__ends">
+        {both.map((label) => (
+          <span key={label}>
+            <b>{SIDE[label].arrow}</b> {SIDE[label].about}
+          </span>
+        ))}
+      </p>
+      <div className="stray-line__track">
+        {both.map((label) => (
+          <div key={label} className={`stray-line__half stray-line__half--${label}${got(label) >= MAX_POINTS ? ' is-full' : ''}`} style={{ '--at': got(label) / MAX_POINTS }}>
+            <span className="stray-line__fill" />
+            <span className="stray-line__runner">
+              <Sticker name={of[label].timedOut ? 'z' : SIDE[label].sticker} />
             </span>
           </div>
-        )
-      })}
-      <p className="stray-line__ends">
-        <span>Everyone says it</span>
-        <span>Nobody says it</span>
-      </p>
+        ))}
+        <span className="stray-line__post" />
+      </div>
+      <div className="stray-line__marks">
+        {both.map((label) => (
+          <div key={label} className={`stray-line__half stray-line__half--${label}`}>
+            {MARKS.map((n) => (
+              <span key={n} className={got(label) === n ? 'is-here' : ''} style={{ '--at': n / MAX_POINTS }}>
+                {n}
+              </span>
+            ))}
+          </div>
+        ))}
+        <span className={`stray-line__zero${both.some((label) => !got(label)) ? ' is-here' : ''}`}>0</span>
+      </div>
     </div>
   )
 }
 
-/** The tutorial's demo: one question, turning over and back. */
+/** The tutorial's demo: one question, slapped over and back. */
 export function FlipDemo() {
   const [side, setSide] = useState('herd')
-  const [turn, setTurn] = useState(null)
+  const [turn, move] = useCardMoves()
   useEffect(() => {
-    const timers = [
-      setTimeout(() => setTurn({ kind: 'out' }), 2200),
-      setTimeout(() => {
-        setSide((s) => (s === 'herd' ? 'stray' : 'herd'))
-        setTurn({ kind: 'in' })
-      }, 2200 + FLIP_MS),
-    ]
-    return () => timers.forEach(clearTimeout)
-  }, [side])
+    const t = setTimeout(() => move('slap', 'in', () => setSide((s) => (s === 'herd' ? 'stray' : 'herd'))), 2200)
+    return () => clearTimeout(t)
+  }, [side, move])
   return (
     <FlipCard turn={turn}>
       <section className={`daily-card daily-card--${side}`}>
         <SideBanner label={side} />
         <p className="daily-card__prompt">Name a fruit.</p>
-        <p className="daily-card__answer">{side === 'herd' ? 'Apple' : 'Kumquat'}</p>
+        <Example name="Apple" />
+        <p className="daily-card__answer">{side === 'herd' ? 'Banana' : 'Kumquat'}</p>
       </section>
     </FlipCard>
   )

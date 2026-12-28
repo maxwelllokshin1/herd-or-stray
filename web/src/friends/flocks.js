@@ -23,7 +23,10 @@
 //   survival   the flocks stop and huddle (scared)
 //   new game   everyone comes back together into one flock
 //
-// Positions here are in screen pixels; SkyView turns them into its targets.
+// This is only where each flock is going and who's in it. How each sheep gets to
+// its place in it, in its own time, is graze.js.
+//
+// Positions here are in screen pixels.
 
 export const WALK_PX_S = 14 // a flock ambling along
 export const BOOST_PX_S = 72 // a flock that just split off, hurrying away
@@ -34,10 +37,10 @@ const rand = (a, b) => a + Math.random() * (b - a)
 const hyp = (x, y) => Math.hypot(x, y)
 
 let ids = 0
-const newFlock = (x, y, a, t) => ({ id: `f${++ids}`, x, y, a, seats: [], npcs: [], walkUntil: t + rand(5000, 10000), restUntil: 0, resting: false, boostUntil: 0 })
+const newFlock = (x, y, a, t) => ({ id: `f${++ids}`, x, y, a, seats: [], npcs: [], walkUntil: t + rand(4000, 8000), restUntil: 0, resting: false, boostUntil: 0 })
 
 /** The px between sheep in a flock, and how far a flock of `count` reaches from its middle. */
-export const gapOf = (size) => (size.w < 640 ? 26 : 36)
+export const gapOf = (size) => (size.w < 640 ? 29 : 43)
 export const radiusOf = (count, size) => gapOf(size) * 0.7 * Math.sqrt(count + 0.5)
 
 /** A tight bunch round a middle, as in a flock: a sunflower spiral, flattened. */
@@ -138,10 +141,10 @@ export function step(w, dt, t, size, fits, open) {
     if (!boosting) {
       if (f.resting && t >= f.restUntil) {
         f.resting = false
-        f.walkUntil = t + rand(6000, 12000)
+        f.walkUntil = t + rand(5000, 9000)
       } else if (!f.resting && t >= f.walkUntil) {
         f.resting = true
-        f.restUntil = t + rand(2500, 6000)
+        f.restUntil = t + rand(6000, 13000) // (sheep graze more than they walk)
       }
     }
     // under a card or off the meadow (the cards moved): straight out of the way
@@ -284,35 +287,42 @@ export function regroup(w, result, n, t, size, at) {
 }
 
 /**
- * Where every sheep should be: { 'p-<seat>' | 'npc-<i>': { x, y (px), speed,
- * lag } }. The players walk at the front of their flock (side by side), the
- * world's sheep in a bunch behind them; one that slept lags behind. Scared:
- * they huddle closer.
+ * Where every sheep should be, roughly: { 'p-<seat>' | 'npc-<i>': { x, y (px),
+ * speed, wait, lag, alert } } (what graze.js calls its `spot`). The players are
+ * toward the front of their flock, the world's sheep in a bunch around and
+ * behind them; one that slept lags behind. They spread out to graze, and
+ * scared, they huddle.
  */
 export function places(w, size, scared) {
   const out = {}
-  const gap = gapOf(size) * (scared ? 0.72 : 1)
   for (const f of Object.values(w.flocks)) {
-    const R = radiusOf(members(f), size) * (scared ? 0.72 : 1)
+    const tight = scared ? 0.72 : f.resting ? 1.15 : 1
+    const gap = gapOf(size) * tight
+    const R = radiusOf(members(f), size) * tight
     const hx = Math.cos(f.a)
     const hy = Math.sin(f.a)
-    const speed = f.speed || WALK_PX_S
+    const speed = scared ? 0 : f.speed || 0
+    // (0 at the front of the flock, 1 at the back: they set off in that order)
+    const put = (key, dx, dy, more) => {
+      const wait = Math.max(0, Math.min(1, 0.5 - (dx * hx + dy * hy) / (2 * R)))
+      out[key] = { x: f.x + dx, y: f.y + dy, speed, wait, alert: scared, ...more }
+    }
     const awake = f.seats.filter((s) => !w.lag.has(s))
     const asleep = f.seats.filter((s) => w.lag.has(s))
     awake.forEach((s, j) => {
       const side = (j - (awake.length - 1) / 2) * gap * 1.6
-      const ahead = f.npcs.length ? R * 0.55 + gap * 0.4 : 0
-      out[`p-${s}`] = { x: f.x + hx * ahead - hy * side, y: f.y + hy * ahead * 0.7 + hx * side * 0.7, speed }
+      // (not in a line: every other one hangs back)
+      const ahead = (f.npcs.length ? R * 0.55 + gap * 0.4 : 0) - (j % 2) * gap * 1.1
+      put(`p-${s}`, hx * ahead - hy * side, hy * ahead * 0.7 + hx * side * 0.7)
     })
     asleep.forEach((s, j) => {
       const side = (j - (asleep.length - 1) / 2) * gap
       const behind = R + gap * 1.6
-      // (it lags: it walks slower than the flock, and catches up when they stop)
-      out[`p-${s}`] = { x: f.x - hx * behind - hy * side, y: f.y - hy * behind * 0.7 + hx * side * 0.7, speed: WALK_PX_S * 0.7, lag: true }
+      put(`p-${s}`, -hx * behind - hy * side, -hy * behind * 0.7 + hx * side * 0.7, { lag: true, speed: 0 })
     })
     f.npcs.forEach((i, k) => {
       const [bx, by] = bunch(k, gap)
-      out[`npc-${i}`] = { x: f.x + bx - hx * gap * 0.4, y: f.y + by - hy * gap * 0.3, speed }
+      put(`npc-${i}`, bx - hx * gap * 0.4, by - hy * gap * 0.3)
     })
   }
   return out

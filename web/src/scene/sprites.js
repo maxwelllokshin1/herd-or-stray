@@ -182,3 +182,7 @@ export function makeSprites() {
     mist: Array.from({ length: 4 }, () => mistWisp(rand)),
   }
 }
+
+let shared = null
+/** The same, one set between the farm and the party's green (the title changes its own: Pasture.jsx). */
+export const spritesHere = () => (shared ??= makeSprites())

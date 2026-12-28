@@ -44,13 +44,17 @@ export const countdown = sound((n) => {
   whistle('D6', 0.09, { from: 'G5', long: 0.28, level: 0.07 })
 })
 
-/** The card turning over: air going up, a thump, then something mysterious. */
-export const flip = sound(() => {
+/** A hand slaps the card over: a swing, the crack as it lands (0.26s in: Cards.css), then something mysterious. */
+export const slap = sound(() => {
   duck(0.9)
-  air(0, { from: 350, to: 2600, seconds: 0.5, level: 0.34 })
-  tune([['E4', 0.08], ['G4', 0.16], ['B4', 0.24], ['E5', 0.32]], { level: 0.09, ring: 0.3 })
-  drum(0.5, { level: 0.5, hz: 70 })
-  tune([['E5', 0.56], ['B5', 0.64], ['G5', 0.72]], { level: 0.15, ring: 0.8 })
+  const hit = 0.26
+  air(0.05, { from: 300, to: 1900, seconds: hit - 0.05, level: 0.3 })
+  air(hit, { from: 2600, to: 900, seconds: 0.09, level: 0.95, sudden: true, echo: 0.35 })
+  air(hit, { from: 700, to: 260, seconds: 0.13, level: 0.7, sudden: true })
+  knock(hit, { hz: 620, level: 0.4 })
+  drum(hit, { level: 0.55, hz: 82 })
+  air(hit + 0.14, { from: 1500, to: 500, seconds: 0.2, level: 0.2 })
+  tune([['E5', 0.6], ['B5', 0.68], ['G5', 0.76]], { level: 0.13, ring: 0.8 })
 })
 
 /** A new card dealt: swish, pat. */

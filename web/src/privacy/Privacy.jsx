@@ -109,6 +109,11 @@ export default function PrivacyNotice({ onClose, onFeedback }) {
             and score while you play together. In a survival round they also see what you type as you type it. Players in other rooms never see them.
           </li>
           <li>
+            <strong>Anyone looking at the public games list,</strong> but only if the host makes your room public (rooms
+            start private). The list shows the host&apos;s nickname, the room&apos;s code, how many players are in, their
+            sheep colours, and how far along the game is. Anyone can then join and see what the other players see.
+          </li>
+          <li>
             <strong>The services that host the game,</strong> which carry its traffic and store its database for us.
           </li>
           <li>

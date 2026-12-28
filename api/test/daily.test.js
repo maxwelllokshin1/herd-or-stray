@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import { SUGGEST_VIA, distance, makeMatcher, normalize, singular } from '../src/daily/text.js'
-import { judge, outcome } from '../src/daily/scoring.js'
+import { judge, judgeAnswer, outcome } from '../src/daily/scoring.js'
 import { cardsOf, maxTotalOf, peek } from '../src/daily/cards.js'
 import { themeFor, worksBothWays } from '../src/daily/themes.js'
 import { packOf } from '../src/friends/packs.js'
@@ -67,6 +67,15 @@ test('points: 30, 60, 90 or 120 by where the answer ranks', () => {
   assert.equal(judge('herd', 25, [25, 25, 50]).share, 0.25)
   // a thousand more rare answers don't make the favourite less popular
   assert.equal(judge('herd', 50, [50, ...Array(1000).fill(1)]).share, 0.5)
+})
+
+test('the example given with the question is worth 0 both ways, and the rest are ranked without it', () => {
+  const rows = [{ id: 1, count: 100 }, { id: 2, count: 50 }, { id: 3, count: 40 }, { id: 4, count: 30 }, { id: 5, count: 1 }]
+  for (const label of ['herd', 'stray']) assert.equal(judgeAnswer(label, 1, rows, 1).points, 0)
+  assert.equal(judgeAnswer('herd', 2, rows, 1).points, 120) // the #1 of what's left
+  assert.equal(judgeAnswer('herd', 2, rows).points, 90) // (no example: as ever)
+  assert.equal(judgeAnswer('stray', '5', rows, '1').points, 120)
+  assert.equal(judgeAnswer('herd', 1, rows, 1).share, judgeAnswer('herd', 1, rows).share) // still a share of everybody
 })
 
 test('cards: two sides of the same prompt, and old one-way dailies', () => {

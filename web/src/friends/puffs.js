@@ -1,5 +1,7 @@
 // The sheep in friends mode, seen from high in the sky: little cloud puffs of
 // wool with a dark face poking out. Each colour is drawn once as pixel art.
+// (`fleece`: a pattern from fleece.js over the wool; `wool` is its main colour.)
+// The API has the same list (COLORS in api/src/friends/barn.js).
 
 export const SHEEP_COLORS = {
   white: { name: 'Snow', wool: '#f6f3ec' },
@@ -14,6 +16,18 @@ export const SHEEP_COLORS = {
   peach: { name: 'Peach', wool: '#f9bb8e' },
   cocoa: { name: 'Cocoa', wool: '#b98867' },
   berry: { name: 'Berry', wool: '#e56d90' },
+  clover: { name: 'Clover', wool: '#7cc46a' },
+  atlantic: { name: 'Atlantic', wool: '#4fb3c4', fleece: 'waves' },
+  heather: { name: 'Heather', wool: '#9a68b8', fleece: 'heather' },
+  speckle: { name: 'Speckle', wool: '#f6f0e2', fleece: 'speckle' },
+  raddle: { name: 'Raddle', wool: '#f6f3ec', fleece: 'raddle' },
+  jacob: { name: 'Jacob', wool: '#fbf5e6', fleece: 'jacob' },
+  turf: { name: 'Turf', wool: '#74503a', fleece: 'turf' },
+  sunset: { name: 'Sunset', wool: '#ff8a6a', fleece: 'sunset' },
+  tricolour: { name: 'Tricolour', wool: '#fbf8ee', fleece: 'tricolour' },
+  starry: { name: 'Starry', wool: '#454a94', fleece: 'starry' },
+  rainbow: { name: 'Rainbow', wool: '#7fd08a', fleece: 'rainbow' },
+  gold: { name: 'Golden', wool: '#ffc933', fleece: 'gold' },
 }
 
 const W = 18

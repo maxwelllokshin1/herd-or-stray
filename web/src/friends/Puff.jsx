@@ -1,3 +1,4 @@
+import { memo } from 'react'
 import { puffUrl } from './puffs'
 import { useFriendsArt } from './art'
 import { sheetStyle, useSprites } from './sprites'
@@ -10,9 +11,10 @@ const FRAME_MS = { idle: 500, walking: 230, sniff: 233, eating: 200 }
  * A player's sheep: the game's sheep sprite with its wool in their colour
  * (sprites.js), playing `action` (idle, walking, sniff or eating) and facing right
  * (facing 1) or left (-1). Your own art in assets/friends/sheep comes first;
- * the little cloud puff shows only until the sprites have loaded.
+ * the little cloud puff shows only until the sprites have loaded. `empty`: just
+ * the room it takes up.
  */
-export default function Puff({ color, className = '', title, action = 'idle', facing = 1 }) {
+function Puff({ color, className = '', title, action = 'idle', facing = 1, empty = false }) {
   const own = useFriendsArt().sheep[color]
   const sheet = useSprites()?.sheep[color]?.[action]
   const flip = facing < 0 ? { scale: '-1 1' } : null
@@ -20,7 +22,7 @@ export default function Puff({ color, className = '', title, action = 'idle', fa
     return (
       // (the outer box bobs and hops; the inner one plays the frames)
       <span className={`puff sprite ${className}`} style={{ '--w': sheet.w, '--h': sheet.h }} role={title ? 'img' : undefined} aria-label={title} title={title}>
-        <span className="sprite__sheet" style={{ ...sheetStyle(sheet, FRAME_MS[action] * sheet.n), ...flip }} />
+        {!empty && <span className="sprite__sheet" style={{ ...sheetStyle(sheet, FRAME_MS[action] * sheet.n), ...flip }} />}
       </span>
     )
   }
@@ -35,3 +37,5 @@ export default function Puff({ color, className = '', title, action = 'idle', fa
     />
   )
 }
+
+export default memo(Puff) // (a party has dozens, and most are just as they were)

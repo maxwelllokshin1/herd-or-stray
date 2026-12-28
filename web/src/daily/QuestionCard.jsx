@@ -35,6 +35,16 @@ export function SideBanner({ label }) {
   )
 }
 
+/** The most obvious answer, given away in brackets: something to say if you're stuck, for no points. */
+export function Example({ name }) {
+  if (!name) return null
+  return (
+    <p className="daily-card__example">
+      <b>({name})</b> <small>free answer, 0 points</small>
+    </p>
+  )
+}
+
 export function Timer({ remainingMs, limitMs, onDone }) {
   const [left, setLeft] = useState(remainingMs)
   const done = useRef(onDone)
@@ -110,7 +120,7 @@ export function Question({ q, limitMs, onLocked, api, of = 5, meta, onText, side
   // how the answer box looks: checking (waiting on the server), right (it
   // counted: shown for a moment before the result), wrong, maybe (Did you mean)
   const [verdict, setVerdict] = useState(null)
-  const [got, setGot] = useState('') // the answer it counted as
+  const [got, setGot] = useState(null) // { name, points }: the answer it counted as (friends find out the points later)
   const done = useRef(false)
   const input = useRef(null)
   // a short cooldown before you can answer: the box is grayed out, then it's yours
@@ -143,9 +153,9 @@ export function Question({ q, limitMs, onLocked, api, of = 5, meta, onText, side
           return onLocked()
         }
         sfx.lockIn()
-        // it counts: a beat of green before the result card
+        // it counts: a beat of green before the card moves on
         setVerdict('right')
-        setGot(r.answer ?? text)
+        setGot({ name: r.answer ?? text, points: r.points })
         setMessage('')
         setSuggestion(null)
         setTimeout(onLocked, RIGHT_HOLD_MS)
@@ -198,6 +208,7 @@ export function Question({ q, limitMs, onLocked, api, of = 5, meta, onText, side
         </p>
       )}
       <h2 className="daily-card__prompt">{q.prompt}</h2>
+      <Example name={q.example} />
       <form className={`answer-form${verdict ? ` answer-form--${verdict}` : ''}${ready ? '' : ' answer-form--cooling'}`} onSubmit={submit}>
         <Timer remainingMs={q.remainingMs} limitMs={limitMs} onDone={handleTimeUp} />
         <input
@@ -209,7 +220,7 @@ export function Question({ q, limitMs, onLocked, api, of = 5, meta, onText, side
             if (suggestion) setSuggestion(null) // they're typing something else
             if (verdict === 'wrong' || verdict === 'maybe') setVerdict(null)
           }}
-          placeholder="Your answer"
+          placeholder="Type here"
           maxLength={60}
           autoComplete="off"
           autoCapitalize="off"
@@ -233,7 +244,9 @@ export function Question({ q, limitMs, onLocked, api, of = 5, meta, onText, side
           </span>
         )}
         {verdict === 'right' && (
-          <span className="daily-card__pop daily-card__got">{got}</span>
+          <span className="daily-card__pop daily-card__got">
+            {got.name} {got.points != null && <b>+{got.points}</b>}
+          </span>
         )}
         {(timeUp || (message && !suggestion)) && (
           <span key={timeUp ? 'time' : tries} className="daily-card__pop">

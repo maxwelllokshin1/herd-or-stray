@@ -36,8 +36,14 @@ async function load() {
     const sheep = Object.fromEntries(await Promise.all(SHEEP_ACTIONS.map(async (a) => [a, await framesIn(files, `sheep/${a}`)])))
     const box = boundsOf(Object.values(sheep).flat())
     const out = {}
-    for (const [colour, { wool }] of Object.entries(SHEEP_COLORS)) {
-      out[colour] = Object.fromEntries(SHEEP_ACTIONS.map((a) => [a, sheetOf(tinted(strip(sheep[a], box), wool), sheep[a].length, box)]))
+    const strips = Object.fromEntries(SHEEP_ACTIONS.map((a) => [a, strip(sheep[a], box)]))
+    for (const [colour, dye] of Object.entries(SHEEP_COLORS)) {
+      // (each is dyed the first time it's shown: there are dozens)
+      out[colour] = {}
+      for (const a of SHEEP_ACTIONS) {
+        let made = null
+        Object.defineProperty(out[colour], a, { get: () => (made ??= sheetOf(tinted(strips[a], dye, box.w), sheep[a].length, box)) })
+      }
     }
     const running = await framesIn(files, 'wolf/running')
     const wolfBox = boundsOf(running)
@@ -71,6 +77,5 @@ export const sheetStyle = (sheet, ms = 600) => ({
   '--w': sheet.w,
   '--h': sheet.h,
   '--n': sheet.n,
-  '--to': sheet.n > 1 ? `${(sheet.n / (sheet.n - 1)) * 100}%` : '0%',
   '--dur': `${ms}ms`,
 })

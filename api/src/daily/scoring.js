@@ -6,7 +6,8 @@
 //   Herd     the #1 answer   #2 or #3       #4 to #10     anything else
 //   Stray    the rarest      #7 to #25      #4 to #6      the top 3
 //
-// Running out of time is 0. Most prompts have a handful of answers people often
+// The example shown with the question is worth 0 on both sides, and the ranking
+// is of all the other answers. Running out of time is 0. Most prompts have a handful of answers people often
 // give and then a long tail tied for the fewest: that tail is "the rarest" on
 // the Stray side (so is anything past #25), and "anything else" on the Herd side.
 export const MAX_POINTS = 120
@@ -35,6 +36,18 @@ export function judge(label, count, counts) {
   if (label === 'herd') points = rank === 1 ? 120 : rank <= 3 ? 90 : rank <= 10 && !tail ? 60 : 30
   else points = rank <= 3 ? 30 : tail || rank > 25 ? 120 : rank <= 6 ? 60 : 90
   return { share: total ? count / total : 0, points }
+}
+
+/**
+ * judge() for one answer of a prompt. `rows`: [{ id, count }], all its answers.
+ * `example`: the id of the one given away with the question.
+ */
+export function judgeAnswer(label, id, rows, example = null) {
+  const is = (r, x) => x != null && String(r.id) === String(x)
+  const count = rows.find((r) => is(r, id)).count
+  const share = count / crowdOf(rows.map((r) => r.count))
+  if (is({ id }, example)) return { share, points: 0 }
+  return { share, points: judge(label, count, rows.filter((r) => !is(r, example)).map((r) => r.count)).points }
 }
 
 // Which animation plays for a result.

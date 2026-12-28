@@ -1,0 +1,74 @@
+/* the public games, on the title screen */
+.open-rooms {
+  padding: 8px 12px;
+  border: 3px solid #2a1d3a;
+  background: #fffbe8;
+}
+
+.open-rooms p {
+  margin: 0;
+}
+
+.open-rooms strong {
+  font-weight: normal;
+}
+
+.open-rooms small {
+  display: block;
+  font-size: 0.7rem;
+  opacity: 0.8;
+}
+
+.open-rooms .open-rooms__none {
+  padding: 6px 0 2px;
+  font-family: var(--font-text);
+  font-size: 0.8rem;
+  line-height: 1.3;
+}
+
+.open-rooms ul {
+  display: grid;
+  gap: 6px;
+  max-height: 230px;
+  margin: 8px 0 2px;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.open-rooms li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border: 3px solid #2a1d3a;
+  background: #dff3c8;
+  text-align: left;
+}
+
+/* a few of who's in, one half behind the next */
+.open-rooms__flock {
+  flex: none;
+  display: flex;
+}
+
+.open-rooms__flock .puff {
+  flex: none;
+  width: 36px;
+}
+
+.open-rooms__flock .puff + .puff {
+  margin-left: -22px;
+}
+
+.open-rooms__about {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.screen .open-rooms li button {
+  flex: none;
+  padding: 6px 12px;
+  background: #ffd23a;
+}

@@ -160,14 +160,38 @@
   color: #2f8a3a;
 }
 
+.daily-card__got b {
+  font-size: 1.3em;
+}
+
+/* the free answer, in brackets under the question */
+.daily-card__example {
+  font-size: 0.95rem;
+}
+
+.daily-card__example b {
+  font-weight: normal;
+}
+
+.daily-card__example small {
+  font-size: 0.7rem;
+  opacity: 0.75;
+}
+
+.card-top__card {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+}
+
 .screen .big-button {
   font-size: 1.2rem;
   padding: 10px 20px;
 }
 
-/* ---- a right answer: an anime impact frame. The card blows out to white,
-   snaps to an inverted black-and-white frame with speed lines, whites out
-   again, then shudders back as the score card comes in. */
+/* ---- a right answer: the card jumps, and lights up once (the impact frame is
+   the slap's, right after: Cards.css) */
 .daily-card--flash {
   position: relative;
   animation: impact 0.5s steps(1) both;
@@ -184,26 +208,12 @@
 
 @keyframes impact {
   0% {
-    transform: scale(1.07);
+    transform: scale(1.05);
   }
-  12% {
-    transform: scale(1.04);
-    filter: invert(1) grayscale(1) contrast(3);
-  }
-  24% {
+  20% {
     transform: scale(1.02);
-    filter: none;
   }
-  36% {
-    transform: translate(-5px, 2px);
-  }
-  48% {
-    transform: translate(4px, -2px);
-  }
-  60% {
-    transform: translate(-2px, 1px);
-  }
-  72%,
+  40%,
   100% {
     transform: none;
   }
@@ -211,17 +221,12 @@
 
 @keyframes impact-white {
   0% {
-    opacity: 1;
+    opacity: 0.7;
   }
-  12% {
+  20% {
     opacity: 0.35;
-    background: repeating-conic-gradient(from 3deg at 50% 50%, #ffffff 0deg 4deg, transparent 4deg 13deg);
   }
-  24% {
-    opacity: 0.85;
-    background: #ffffff;
-  }
-  36%,
+  40%,
   100% {
     opacity: 0;
   }
@@ -322,7 +327,25 @@
   opacity: 0.75;
 }
 
-/* New game | Back to pasture, then Copy score | Share score */
+/* what to do next, then Main menu | Copy | Share, smaller */
+.final__small {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 6px 8px;
+}
+
+.screen .final__buttons .final__small button {
+  padding: 8px 6px;
+  font-size: 0.8rem;
+  background: #fffbe8;
+  box-shadow: inset 0 -4px 0 #e8d9a8, 0 4px 0 #2a1d3a;
+}
+
+.screen .final__buttons .final__small button:hover {
+  background: #fff1bf;
+}
+
 .final__buttons {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -336,7 +359,6 @@
 
 .share-said {
   grid-column: 1 / -1;
-  min-height: 1.2em;
   font-size: 0.8rem;
   color: #2f8a3a;
 }
@@ -514,7 +536,7 @@
   font-size: 0.8em;
 }
 
-/* the daily's final card has no "New game": Back to pasture takes the whole row */
+/* the daily's final card has no "New game": Main menu takes the whole row */
 .final__buttons .final__wide {
   grid-column: 1 / -1;
 }

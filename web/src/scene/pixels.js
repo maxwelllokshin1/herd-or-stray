@@ -39,9 +39,10 @@ export function canvas(w, h) {
 }
 
 // Fill a canvas pixel by pixel: colourAt(x, y) returns a px() value or 0.
-export function paint(w, h, colourAt) {
+// `read`: it'll be read again, so keep it where that's quick (not on the graphics chip).
+export function paint(w, h, colourAt, read = false) {
   const c = canvas(w, h)
-  const g = c.getContext('2d')
+  const g = c.getContext('2d', { willReadFrequently: read })
   const img = g.createImageData(w, h)
   const out = new Uint32Array(img.data.buffer)
   for (let y = 0; y < h; y++) {
@@ -82,14 +83,19 @@ export function loopNoise(period, rand, waves) {
 }
 
 /** Like paint(), with '#rrggbb' colours (or null for nothing). */
-export function draw(w, h, colourAt) {
+export function draw(w, h, colourAt, read = false) {
   const seen = new Map()
+  let last = null // (mostly the same colour as the pixel before)
+  let is = 0
   return paint(w, h, (x, y) => {
     const hex = colourAt(x, y)
     if (!hex) return 0
-    if (!seen.has(hex)) seen.set(hex, px(hex))
-    return seen.get(hex)
-  })
+    if (hex === last) return is
+    last = hex
+    is = seen.get(hex)
+    if (is === undefined) seen.set(hex, (is = px(hex)))
+    return is
+  }, read)
 }
 
 /** A picture with a one-pixel outline round whatever is drawn in it (it needs a pixel to spare on each side). */

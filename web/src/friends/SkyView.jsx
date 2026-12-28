@@ -25,24 +25,25 @@
 //
 // Everything moves in steps, like pixel art. Purely decorative (the cards on
 // top say the same things in words).
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { loadScenery } from '../scene/scenery'
 import { isStill } from '../daily/moves'
 import { landKey, watchClimate } from '../scene/climate'
+import { fixedLoop } from '../effects/pixelCanvas'
+import { setFarm } from '../scene/farmStore'
 import { ART_PX, FIELD_AT, partyField } from './partyField'
 import DogPicture from '../components/DogPicture'
 import Puff from './Puff'
 import { useFriendsArt } from './art'
 import { sheetStyle, useSprites } from './sprites'
-import { nextMood } from '../scene/flockArt'
 import Sticker from '../daily/Sticker'
 import { verdictFor } from './verdict'
-import { emptyWorld, gapOf, places as placesOf, radiusOf, regroup, reunite, step, sync } from './flocks'
+import { emptyWorld, places as placesOf, radiusOf, regroup, reunite, step, sync } from './flocks'
+import { LOOK_MS, newMind, nextMove, whereIs } from './graze'
 import './SkyView.css'
 
 const FLOCK_TICK_MS = 600 // the flocks move on this often
-const SCARED_PHASES = ['danger', 'survive', 'fate']
-const RUN_PX_S = 90 // a sheep hurrying over to another flock
+const SCARED_PHASES = ['survive', 'fate']
 const WOLF_RUN_PX_S = 260 // the wolf, running in
 const EAT_MS = 520 // ...gulping down a sheep on its way
 const GRAB_MS = 350 // ...getting hold of the player
@@ -81,8 +82,7 @@ function layout(barn, movers, world, gone) {
   const here = (seat) => {
     const m = movers[`p-${seat}`]
     return m
-      ? { x: m.x, y: m.y, dx: m.dx + m.gx, dy: m.dy + m.gy, ms: m.ms, delay: m.delay, mood: m.mood, facing: m.facing, pop: m.pop, popKey: m.popKey }
-      : { x: 50, y: 60, dx: 0, dy: 0, ms: 1, delay: 0, mood: 'idle', facing: 1 }
+      ? m : { x: 50, y: 60, ms: 1, mood: 'idle', facing: 1 }
   }
   const sv = barn.survival
   if (sv && SCARED_PHASES.includes(barn.phase)) {
@@ -137,18 +137,18 @@ const labelWidth = (chars, size) => chars * (narrowOf(size) ? 6.6 : 7.6) + 22
 // how far (px) a label centred at x must slide to stay on screen
 const onScreen = (x, w, size) => clamp(x, w / 2 + 4, size.w - w / 2 - 4) - x
 
-function unstack(marks, spots, size, fixed = []) {
+function unstack(marks, at, size, fixed = []) {
   const narrow = narrowOf(size)
   const boxes = Object.entries(marks)
     .map(([seat, m]) => {
-      const s = spots[seat]
+      const s = at(`p-${seat}`)
       if (!s) return null
       const text = Math.max(m.name.length + 5, m.verdict ? m.verdict.text.length + 2 : 0)
       return {
         seat,
-        x: (s.x * size.w) / 100 + s.dx,
+        x: s.x,
         // (a label sits on its sheep's head: the sheep is centred on its spot)
-        y: (s.y * size.h) / 100 + s.dy - (narrow ? 14 : 18),
+        y: s.y - (narrow ? 14 : 18),
         w: labelWidth(text, size),
         h: (m.verdict ? (narrow ? 42 : 47) : narrow ? 26 : 30) + 10,
       }
@@ -178,10 +178,10 @@ function unstack(marks, spots, size, fixed = []) {
 }
 
 /** Where the main flock (the one with the most of the world's sheep) is, in px: its middle and top. */
-function mainFlock(world, movers, size) {
+function mainFlock(world, at) {
   const f = Object.values(world.flocks).reduce((a, b) => (!a || b.npcs.length > a.npcs.length ? b : a), null)
   if (!f || !f.npcs.length) return null
-  const ps = f.npcs.map((i) => movers[`npc-${i}`]).filter(Boolean).map((m) => ({ x: (m.x * size.w) / 100 + m.dx + m.gx, y: (m.y * size.h) / 100 + m.dy + m.gy }))
+  const ps = f.npcs.map((i) => at(`npc-${i}`)).filter(Boolean)
   if (!ps.length) return null
   return { x: ps.reduce((a, p) => a + p.x, 0) / ps.length, y: Math.min(...ps.map((p) => p.y)) }
 }
@@ -287,7 +287,7 @@ function useFlocks(barn, n, size, cards, moversRef) {
     const { barn, n, size } = latest.current
     const at = (key) => {
       const m = moversRef.current[key]
-      return m ? { x: (m.x * size.w) / 100 + m.dx + m.gx, y: (m.y * size.h) / 100 + m.dy + m.gy } : null
+      return m ? { x: (m.x * size.w) / 100, y: (m.y * size.h) / 100 } : null
     }
     // (a moment after the answers pop up)
     const id = setTimeout(() => {
@@ -414,80 +414,72 @@ function WolfRun({ run, player, you, dogs, onEat, onGrab, onChase }) {
 
 // ---- moving about ----
 
-function useMovers(targets) {
+/**
+ * Every sheep, going about in its own time (graze.js) near where its flock
+ * wants it. `spots`: from flocks.js, in px; `pops`: goes up when one comes back in a
+ * poof. Returns { key: { x, y (% of the screen), ms, mood, facing, pop, popKey } }:
+ * where it is, or is on its way to for `ms`. Only the ones doing something new change.
+ * And `at(key)`: where one really is just now, in px, on its way or not.
+ */
+function useMovers(spots, pops) {
   const [movers, setMovers] = useState({})
-  const want = useRef(targets)
-  want.current = targets
-  const doneAt = useRef({})
+  const want = useRef({ spots, pops })
+  want.current = { spots, pops }
+  const now = useRef({ movers: {}, minds: {}, W: window.innerWidth, H: window.innerHeight })
   useEffect(() => {
     const tick = () => {
+      const { spots, pops } = want.current
+      const me = now.current
       const t = performance.now()
       const W = window.innerWidth
       const H = window.innerHeight
-      setMovers((was) => {
-        const next = {}
-        let changed = false
-        for (const [key, to] of Object.entries(want.current)) {
-          const at = was[key]
-          const done = doneAt.current
-          if (!at) {
-            next[key] = { x: to.x, y: to.y, dx: to.dx, dy: to.dy, gx: 0, gy: 0, ms: 1, delay: 0, mood: 'idle', facing: Math.random() < 0.5 ? 1 : -1, popKey: to.popKey ?? 0 }
-            done[key] = t + Math.random() * 3000
-            changed = true
-            continue
-          }
-          if ((to.popKey ?? 0) !== at.popKey) {
-            next[key] = { ...at, x: to.x, y: to.y, dx: to.dx, dy: to.dy, gx: 0, gy: 0, ms: 1, delay: 0, mood: 'idle', pop: true, popKey: to.popKey ?? 0 }
-            done[key] = t + 1500
-            changed = true
-            continue
-          }
-          if (to.x !== at.x || to.y !== at.y || to.dx !== at.dx || to.dy !== at.dy) {
-            const mx = ((to.x - at.x) * W) / 100 + to.dx - at.dx - at.gx
-            const my = ((to.y - at.y) * H) / 100 + to.dy - at.dy - at.gy
-            const dist = Math.hypot(mx, my)
-            const speed = to.catchUp && dist > to.catchUp.px ? to.catchUp.speed : to.speed
-            const ms = Math.max(300, Math.round((dist / speed) * 1000))
-            next[key] = { ...at, x: to.x, y: to.y, dx: to.dx, dy: to.dy, gx: 0, gy: 0, ms, delay: to.delay ?? 0, mood: 'walking', facing: mx < -2 ? -1 : mx > 2 ? 1 : at.facing, arrive: to.face, pop: false }
-            // (a little longer: a walking flock moves its sheep on again before then)
-            done[key] = t + (to.delay ?? 0) + ms + 450
-            changed = true
-            continue
-          }
-          if (t < (done[key] ?? 0)) {
-            next[key] = at
-            continue
-          }
+      if (W !== me.W || H !== me.H) {
+        // the screen changed size: everyone keeps their place on it
+        const fit = (p) => ({ x: (p.x * W) / me.W, y: (p.y * H) / me.H })
+        for (const m of Object.values(me.minds)) Object.assign(m, { from: fit(m.from), to: fit(m.to) })
+        Object.assign(me, { W, H })
+      }
+      const next = {}
+      let changed = false
+      const standing = Object.values(me.minds).map((m) => m.to)
+      const at = (p) => ({ x: (p.x / W) * 100, y: (p.y / H) * 100 })
+      for (const [key, spot] of Object.entries(spots)) {
+        const was = me.movers[key]
+        const popKey = pops[key] ?? 0
+        if (!was || was.popKey !== popKey) {
+          me.minds[key] = newMind({ x: spot.x, y: spot.y }, t)
+          next[key] = { ...at(spot), ms: 1, mood: 'idle', facing: was?.facing ?? (Math.random() < 0.5 ? 1 : -1), pop: !!was, popKey }
           changed = true
-          const { mood, steps } = nextMood(at.mood ?? 'idle', Math.random)
-          if (mood === 'walking') {
-            const roam = to.roam ?? 10
-            const gx = clamp(at.gx + (Math.random() - 0.5) * roam * 1.6, -roam, roam)
-            const gy = clamp(at.gy + (Math.random() - 0.5) * roam * 0.8, -roam / 2, roam / 2)
-            const ms = Math.max(400, Math.round((Math.hypot(gx - at.gx, gy - at.gy) / WALK_PX_S) * 1000))
-            done[key] = t + ms
-            next[key] = { ...at, gx, gy, ms, delay: 0, mood, facing: gx < at.gx ? -1 : gx > at.gx ? 1 : at.facing, arrive: undefined, pop: false }
-          } else {
-            done[key] = t + Math.round(steps * STEP_MS)
-            // just got where it was going: face the way it was told to; otherwise now and then turn round
-            const facing = at.arrive ?? (mood === 'idle' && Math.random() < 0.3 ? -at.facing : at.facing)
-            next[key] = { ...at, mood, delay: 0, facing, arrive: undefined }
-          }
+          continue
         }
-        if (Object.keys(was).length !== Object.keys(next).length) changed = true
-        return changed ? next : was
-      })
+        const mind = me.minds[key]
+        const move = nextMove(mind, was, spot, t, standing.filter((p) => p !== mind.to))
+        if (!move) {
+          next[key] = was
+          continue
+        }
+        next[key] = { ...was, mood: move.mood, facing: move.facing, pop: false, ...(move.to && { ...at(move.to), ms: move.ms }) }
+        changed = true
+      }
+      for (const key of Object.keys(me.minds)) if (!spots[key]) delete me.minds[key]
+      if (!changed && Object.keys(me.movers).length === Object.keys(next).length) return
+      me.movers = next
+      setMovers(next)
     }
     const first = setTimeout(tick, 0)
-    const id = setInterval(tick, 250)
+    const id = setInterval(tick, LOOK_MS)
     return () => {
       clearTimeout(first)
       clearInterval(id)
     }
   }, [])
-  return movers
+  const at = useCallback((key) => {
+    const mind = now.current.minds[key]
+    // (a touch ahead: it's on screen until the next look)
+    return mind ? whereIs(mind, performance.now() + LOOK_MS / 2) : null
+  }, [])
+  return [movers, at]
 }
-
 
 // the meadow a wandering puff may go about in, as % of the screen
 // (below the wall along the top of the green: partyField.js)
@@ -504,7 +496,7 @@ function measureCards() {
   const W = window.innerWidth
   const H = window.innerHeight
   // (a card that turns sits in a box as wide as the screen: measure the card)
-  return [...document.querySelectorAll('.barn > *:not(.barn-notice, .flip), .barn .flip__card > *')]
+  return [...document.querySelectorAll('.barn > *:not(.barn-notice, .flip, .slap-lines), .barn .flip__card > *')]
     .map((el) => el.getBoundingClientRect())
     .filter((b) => b.width > 0 && b.height > 0 && b.bottom > 0 && b.top < H)
     .map((b) => ({
@@ -551,8 +543,6 @@ function clearSpot(p, cards, below = 0) {
   }
   return p
 }
-const STEP_MS = 1000 / 60 // the main game counts in steps of 1/60 s
-const WALK_PX_S = 16 // how fast a sheep ambles round its spot, in screen pixels a second
 const STEP_EVERY_MS = 50 // a moving sheep moves on a step this often (still in steps, but small ones)
 // a CSS timing function that moves in steps, about one every STEP_EVERY_MS
 const stepsFor = (ms) => `steps(${Math.max(3, Math.round(ms / STEP_EVERY_MS))}, end)`
@@ -577,28 +567,19 @@ const MOOD_MS = 700 // day into night, and back
 
 const sharePct = (share) => (share == null ? '' : `${share < 0.01 ? '<1' : Math.round(share * 100)}%`)
 
-// a world sheep's place: its target, plus where it has grazed to round it
 // (the nearer one stands in front: `h` is the screen's height)
-const depth = (s, h) => Math.max(1, Math.round((s.y * h) / 100 + s.dy + (s.gy ?? 0)))
-const npcStyle = (n, h) => ({
-  zIndex: depth(n, h),
-  left: `calc(${n.x}% + ${n.dx + n.gx}px)`,
-  top: `calc(${n.y}% + ${n.dy + n.gy}px)`,
-  transitionDelay: `${n.delay}ms`,
-  transitionDuration: `${n.ms}ms`,
-  transitionTimingFunction: stepsFor(n.ms),
-})
+const depth = (s, h) => Math.max(1, Math.round((s.y * h) / 100))
+// (moved with `translate`, which the browser can do without laying out the page again)
+const spotOf = (s, size) => `${((s.x * size.w) / 100).toFixed(1)}px ${((s.y * size.h) / 100).toFixed(1)}px`
 
 const sheepClass = (p, s, barn) =>
   `sky__sheep sky__sheep--${s.mode}${p.seat === barn.you ? ' is-you' : ''}${p.answered ? ' is-in' : ''}${p.away ? ' is-away' : ''}${s.mood === 'walking' ? ' is-walking' : ''}${s.pop ? ' is-pop' : ''}${s.mode === 'taken' ? ' is-gone' : ''}`
 
 // where a sheep stands, and how it gets there: in steps, like pixel art
-function moveStyle(s) {
+function moveStyle(s, size) {
   const ms = s.ms || MOVE_MS
   return {
-    left: `calc(${s.x}% + ${s.dx}px)`,
-    top: `calc(${s.y}% + ${s.dy}px)`,
-    transitionDelay: `${s.delay}ms`,
+    translate: spotOf(s, size),
     transitionDuration: `${ms}ms`,
     transitionTimingFunction: stepsFor(ms),
   }
@@ -607,7 +588,22 @@ function moveStyle(s) {
 /** A pixel puff of smoke: a sheep coming back (or being eaten). Keyed, so each one plays once. */
 const Poof = () => <span className="sky__poof" aria-hidden="true" />
 
+/** One of the world's sheep: drawn again only when it does something new. */
+const Npc = memo(function Npc({ m, color, size, eaten }) {
+  return (
+    <div className={`sky__sheep sky__npc${m.mood === 'walking' ? ' is-walking' : ''}${m.pop ? ' is-pop' : ''}${eaten ? ' is-eaten' : ''}`} style={{ ...moveStyle(m, size), zIndex: depth(m, size.h) }}>
+      <Puff color={color} action={m.mood} facing={m.facing} />
+      {(m.pop || eaten) && <Poof key={`${m.popKey}-${eaten}`} />}
+    </div>
+  )
+})
+
 export default function SkyView({ barn }) {
+  // the title's countryside is behind all this, out of sight: it can rest
+  useEffect(() => {
+    setFarm({ visiting: true })
+    return () => setFarm({ visiting: false })
+  }, [])
   const ref = useRef(null)
   const size = useSize()
   const art = useFriendsArt() // your meadow, if you've drawn one (art.js)
@@ -636,8 +632,6 @@ export default function SkyView({ barn }) {
       if (!scene) return
       const now = performance.now()
       const time = still ? 0 : Math.floor((now * 60) / 1000)
-      air.clearRect(0, 0, cnv.width, cnv.height)
-      scene.fall(air, time)
       if (moodRef.current !== shown) {
         was = shown
         shown = moodRef.current
@@ -676,7 +670,19 @@ export default function SkyView({ barn }) {
       scenery = own
       make()
     })
-    const id = setInterval(paint, 80)
+    // what's in the air moves smoothly; the rest moves on a few times a second, like pixel art
+    let steps = 0
+    const stop = fixedLoop(
+      () => steps++,
+      () => {
+        if (!scene) return true
+        if (steps % 5 === 0) paint()
+        if (still || steps % 2) return true
+        air.clearRect(0, 0, cnv.width, cnv.height)
+        scene.fall(air, steps)
+        return true
+      },
+    )
     let t
     const onResize = () => {
       clearTimeout(t)
@@ -686,7 +692,7 @@ export default function SkyView({ barn }) {
     return () => {
       gone = true
       unwatch()
-      clearInterval(id)
+      stop()
       clearTimeout(t)
       later.forEach(clearTimeout)
       window.removeEventListener('resize', onResize)
@@ -712,7 +718,7 @@ export default function SkyView({ barn }) {
     if (fateKey) {
       const pos = (key) => {
         const m = moversRef.current[key]
-        return m ? { x: (m.x * window.innerWidth) / 100 + m.dx + m.gx, y: (m.y * window.innerHeight) / 100 + m.dy + m.gy } : null
+        return m ? { x: (m.x * window.innerWidth) / 100, y: (m.y * window.innerHeight) / 100 } : null
       }
       const taken = new Set()
       const caught = sv.result.filter((r) => !r.safe).map((r) => r.seat)
@@ -737,38 +743,21 @@ export default function SkyView({ barn }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [fateKey])
 
-  const targets = useMemo(() => {
-    const T = {}
-    const gap = gapOf(size)
-    for (const [key, p] of Object.entries(places)) {
-      T[key] = {
-        x: (p.x / size.w) * 100,
-        y: (p.y / size.h) * 100,
-        dx: 0,
-        dy: 0,
-        speed: p.speed,
-        // (one that's joining another flock, far off, hurries; one asleep doesn't)
-        catchUp: p.lag ? undefined : { px: gap * 2.5, speed: RUN_PX_S },
-        popKey: pops[key] ?? 0,
-      }
-    }
-    return T
-  }, [places, size, pops])
-  const movers = useMovers(targets)
+  const [movers, at] = useMovers(places, pops)
   moversRef.current = movers
   const { spots, marks, lights, glows } = useMemo(() => layout(barn, movers, world, gone), [barn, movers, world, gone])
   // the world's best answer rides on the main flock: its favourite on a Herd
   // round, its most unique on a Stray one
   const best = (barn.phase === 'reveal' || barn.phase === 'board') && barn.result?.world
   const bestAnswer = best && (barn.round?.label === 'stray' ? best.rarest : best.top)
-  const flockTop = bestAnswer?.name ? mainFlock(world, movers, size) : null
+  const flockTop = bestAnswer?.name ? mainFlock(world, at) : null
   const main = flockTop && (() => {
     const w = labelWidth(Math.max(bestAnswer.name.length + 5, 14), size)
     const x = flockTop.x + onScreen(flockTop.x, w, size)
     const bottom = Math.max(flockTop.y - 26, narrowOf(size) ? 44 : 50)
     return { x, y: bottom, box: { x, w, top: bottom - (narrowOf(size) ? 48 : 54), bottom: bottom + 8 } }
   })()
-  const { lift, shift } = useMemo(() => unstack(marks, spots, size, main ? [main.box] : []), [marks, spots, size, main?.x, main?.y])
+  const { lift, shift } = useMemo(() => unstack(marks, at, size, main ? [main.box] : []), [marks, at, size, main?.x, main?.y])
 
   const label = barn.round?.label
   const wolfVisit = SCARED_PHASES.includes(barn.phase)
@@ -788,7 +777,7 @@ export default function SkyView({ barn }) {
       const seat = Object.keys(marks).find((s) => marks[s].group != null && String(marks[s].group) === String(key))
       const at = seat && spots[seat]
       for (let i = was; i < r.sheep; i++) {
-        add.push({ id: `${key}-like-${Date.now()}-${i}`, sticker: 'sheep', x: at?.x ?? 50, y: at?.y ?? 30, dx: (at?.dx ?? 0) + (Math.random() - 0.5) * 60, dy: at?.dy ?? 0 })
+        add.push({ id: `${key}-like-${Date.now()}-${i}`, sticker: 'sheep', x: at?.x ?? 50, y: at?.y ?? 30, dx: (Math.random() - 0.5) * 60 })
       }
     }
     before.current = now
@@ -823,16 +812,11 @@ export default function SkyView({ barn }) {
       {/* it flips between day and night with a flash */}
       <div key={`${barn.round?.number}-${label}`} className="sky__flash" />
       {glows.map((seat) => (
-        <div key={`spot-${seat}`} className="sky__spotlight" style={moveStyle(spots[seat])} />
+        <div key={`spot-${seat}`} className="sky__spotlight" style={moveStyle(spots[seat], size)} />
       ))}
       {/* the world's sheep, under the players' */}
       {npcs.map((m, i) =>
-        m ? (
-          <div key={`npc-${i}`} className={`sky__sheep sky__npc${m.mood === 'walking' ? ' is-walking' : ''}${m.pop ? ' is-pop' : ''}${eaten.has(i) ? ' is-eaten' : ''}`} style={npcStyle(m, size.h)}>
-            <Puff color={NPC_COLORS[i % NPC_COLORS.length]} action={m.mood} facing={m.facing} />
-            {(m.pop || eaten.has(i)) && <Poof key={`${m.popKey}-${eaten.has(i)}`} />}
-          </div>
-        ) : null,
+        m ? <Npc key={`npc-${i}`} m={m} color={NPC_COLORS[i % NPC_COLORS.length]} size={size} eaten={eaten.has(i)} /> : null,
       )}
       {lights.map((l) => (
         <div key={`danger-${l.key}`} className="sky__spotlight sky__spotlight--danger" style={{ left: `${l.x}%`, top: `${l.y}%` }} />
@@ -840,7 +824,7 @@ export default function SkyView({ barn }) {
       {barn.players.map((p) => {
         const s = spots[p.seat]
         return (
-          <div key={p.seat} className={sheepClass(p, s, barn)} style={{ ...moveStyle(s), zIndex: depth(s, size.h) }}>
+          <div key={p.seat} className={sheepClass(p, s, barn)} style={{ ...moveStyle(s, size), zIndex: depth(s, size.h) }}>
             <Puff color={p.color} action={s.mood ?? 'idle'} facing={s.facing} />
             <span className="sky__name">{p.seat === barn.you ? 'You' : p.name}</span>
             {!chasing.has(p.seat) && guardsOf(p.seat).length > 0 && (
@@ -872,7 +856,7 @@ export default function SkyView({ barn }) {
           : null
         const m = marks[p.seat]
         return (
-          <div key={`tag-${p.seat}`} className={`${sheepClass(p, s, barn)} sky__ghost`} style={moveStyle(s)}>
+          <div key={`tag-${p.seat}`} className={`${sheepClass(p, s, barn)} sky__ghost`} style={moveStyle(s, size)}>
             {tag}
             {m && (
               <p
@@ -892,7 +876,7 @@ export default function SkyView({ barn }) {
                 )}
               </p>
             )}
-            <Puff color={p.color} facing={s.facing} />
+            <Puff color={p.color} facing={s.facing} empty />
             <span className="sky__name">{p.seat === barn.you ? 'You' : p.name}</span>
           </div>
         )
@@ -916,7 +900,7 @@ export default function SkyView({ barn }) {
         />
       ))}
       {floats.map((f) => (
-        <span key={f.id} className="sky__float" style={{ left: `calc(${f.x}% + ${f.dx}px)`, top: `calc(${f.y}% + ${f.dy}px)` }}>
+        <span key={f.id} className="sky__float" style={{ left: `calc(${f.x}% + ${f.dx}px)`, top: `${f.y}%` }}>
           <Sticker name={f.sticker} />
         </span>
       ))}

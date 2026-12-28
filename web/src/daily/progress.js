@@ -44,7 +44,7 @@ export function sceneFor(daily, { feast = false } = {}) {
   let lastRarity = 0
   const effects = {}
   for (const q of daily.questions) {
-    if (q.state !== 'locked' || q.timedOut) continue
+    if (q.state !== 'locked' || !q.points) continue // (out of time, or the free answer: nothing happens)
     if (q.label === 'herd') {
       const n = sheepFor(q.share)
       herd += n
@@ -83,7 +83,7 @@ export function nightStats(daily) {
   for (const q of daily.questions) {
     if (q.state !== 'locked') continue
     out.answered++
-    if (q.timedOut) continue
+    if (!q.points) continue
     if (q.label === 'herd') out.sheep += sheepFor(q.share)
     else out.rarities.push(rarity(q.share))
   }

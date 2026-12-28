@@ -7,7 +7,7 @@
 // side: the moon, stars, lit windows and lanterns) and 'wolf' (his night: the
 // same under a red moon). Everything's made of the title's and the farm's own
 // pieces (scene/), so it always looks like the rest of the game.
-import { climateNow, grassShade, inSeason, outside } from '../scene/climate'
+import { climateNow, grassShade, inSeason, landKey, outside } from '../scene/climate'
 import { drawFlag, drawPennant, drawPlant, drawTree } from '../scene/plants'
 import { cloudFor, createWeatherArt } from '../scene/weatherArt'
 import { farmArt } from '../scene/farmArt'
@@ -16,7 +16,8 @@ import { homeArt, smoke, washing } from '../scene/homeArt'
 import { canvas, hash, seeded } from '../scene/pixels'
 import { drawLantern, drawPole, litWindows, swingAt } from '../scene/roadside'
 import { flowerFrame, peakOf } from '../scene/scenery'
-import { makeSprites } from '../scene/sprites'
+import { spritesHere } from '../scene/sprites'
+import { kept } from '../scene/warm'
 import { buildWorld, skiesFor } from '../scene/world'
 
 /** Screen pixels to each of its own (the sheep's are the same: --sprite-scale in SkyView.css). */
@@ -59,11 +60,26 @@ function litBy(src, colour, c = canvas(src.width, src.height)) {
  * rain or snow, for a canvas over the sheep) }. `scenery`: your own
  * castles, flowers and hills (loadScenery), or null while they load.
  */
-export function partyField(W, H, scenery, calm = false) {
+export const partyField = (W, H, scenery, calm = false) => kept(`party ${W} ${H} ${landKey()} ${!!scenery} ${calm}`, () => paintParty(W, H, scenery, calm))
+
+const partyHills = (W, H, scenery) => {
+  const top = Math.round(H * FIELD_AT)
+  return kept(`hills ${W} ${top} ${!!scenery}`, () => buildWorld(W, Math.round(top / 0.8), scenery?.layers ?? {}))
+}
+const HILLS = ['farMountains', 'nearMountains', 'farHills', 'midHills']
+
+/** What of it can be painted before it's wanted, a piece at a time. */
+export const partyAhead = (W, H, scenery, calm = false) => [
+  ...HILLS.map((key) => () => partyHills(W, H, scenery)[key].canvas),
+  () => partyField(W, H, scenery, calm),
+  ...['day', 'night', 'wolf'].map((mood) => () => partyField(W, H, scenery, calm).ready(mood)),
+]
+
+function paintParty(W, H, scenery, calm) {
   const top = Math.round(H * FIELD_AT)
   const wide = W >= 300
   const rand = seeded(31)
-  const sprites = makeSprites()
+  const sprites = spritesHere()
   const art = farmArt()
   const home = homeArt()
 
@@ -95,7 +111,7 @@ export function partyField(W, H, scenery, calm = false) {
   })).filter((p) => !onDirt(p.x, p.y - 1) && !(p.y < top + 26 && p.x < cottage.x + 116))
 
   // ---- the skyline: the title's own hills, seen from lower down ----
-  const world = buildWorld(W, Math.round(top / 0.8), scenery?.layers ?? {})
+  const world = partyHills(W, H, scenery)
   const castles = [...(scenery?.castles ?? [])].sort((a, b) => a.width - b.width)
   const castle = castles.length ? castles[Math.floor(castles.length / 2)] : null
 
@@ -107,7 +123,7 @@ export function partyField(W, H, scenery, calm = false) {
   const land = () => {
     const c = canvas(W, H)
     const g = c.getContext('2d')
-    for (const key of ['farMountains', 'nearMountains', 'farHills', 'midHills']) {
+    for (const key of HILLS) {
       const layer = world[key]
       const up = key.endsWith('Mountains') ? Math.round(top * 0.16) : 0 // (or the hills would hide them)
       const pic = inSeason(layer.canvas)

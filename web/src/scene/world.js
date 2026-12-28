@@ -1,4 +1,4 @@
-import { hash, loopNoise, paint, px, seeded } from './pixels'
+import { canvas, hash, loopNoise, paint, px, seeded } from './pixels'
 import { customLayer } from './scenery'
 
 // Every layer is pre-painted once into a strip that loops every `period`
@@ -35,6 +35,12 @@ function slopeAt(surface, x) {
   return surface[(x + 1) % p] - surface[(x - 1 + p) % p]
 }
 
+/** A layer, painted the first time its `canvas` is looked at. */
+function layerOf(picture, layer) {
+  let made = null
+  return Object.defineProperty(layer, 'canvas', { get: () => (made ??= picture()) })
+}
+
 function farMountains(H, rand) {
   const period = 1400
   const surface = surfaceOf(period, rand, H * 0.46, H * 0.11, [[2, 1], [3, 0.7], [5, 0.45], [9, 0.25], [17, 0.12], [37, 0.05]])
@@ -48,7 +54,7 @@ function farMountains(H, rand) {
     for (let d = -8; d <= 8; d++) sum += slopeAt(surface, (x + d + period) % period)
     smooth[x] = sum / 17
   }
-  const canvas = paint(period, H, (x, y) => {
+  const picture = () => paint(period, H, (x, y) => {
     const s = surface[x]
     if (y < s) return 0
     // lit (left-facing) and shaded faces; sampling the slope further right
@@ -59,7 +65,7 @@ function farMountains(H, rand) {
     if (s < H * 0.37 && y - s < (H * 0.37 - s) * 0.6) return snow
     return y - s > H * 0.11 ? haze : shade
   })
-  return { canvas, period, speed: 0.06, surface }
+  return layerOf(picture, { period, speed: 0.06, surface })
 }
 
 function nearMountains(H, rand) {
@@ -75,7 +81,7 @@ function nearMountains(H, rand) {
     for (let d = -6; d <= 6; d++) sum += slopeAt(surface, (x + d + period) % period)
     smooth[x] = sum / 13
   }
-  const canvas = paint(period, H, (x, y) => {
+  const picture = () => paint(period, H, (x, y) => {
     const s = Math.round(surface[x])
     if (y < s) return 0
     if (y === s) return rim
@@ -86,7 +92,7 @@ function nearMountains(H, rand) {
     const slope = smooth[(x + Math.round(depth * 0.5)) % period]
     return slope < -0.1 ? greens[0] : slope > 0.1 ? greens[2] : greens[1]
   })
-  return { canvas, period, speed: 0.12, surface }
+  return layerOf(picture, { period, speed: 0.12, surface })
 }
 
 // Patchwork fields split by hedgerows and stone walls (inspo2, inspo4).
@@ -109,7 +115,7 @@ function farHills(H, rand) {
     id++
   }
 
-  const canvas = paint(period, H, (x, y) => {
+  const picture = () => paint(period, H, (x, y) => {
     const s = Math.round(surface[x])
     if (y < s) return 0
     if (y === s) return rim
@@ -124,7 +130,7 @@ function farHills(H, rand) {
     if (isWall) return wall // stone wall
     return hedge
   })
-  return { canvas, period, speed: 0.25, surface }
+  return layerOf(picture, { period, speed: 0.25, surface })
 }
 
 function midHills(H, rand) {
@@ -133,7 +139,7 @@ function midHills(H, rand) {
   const greens = ['#7ede46', '#66cc3a', '#52b832'].map(px)
   const rim = px('#b0f070')
   const wall = px('#d6d6cc')
-  const canvas = paint(period, H, (x, y) => {
+  const picture = () => paint(period, H, (x, y) => {
     const s = Math.round(surface[x])
     if (y < s) return 0
     if (y === s) return rim
@@ -144,23 +150,32 @@ function midHills(H, rand) {
     const slope = slopeAt(surface, x)
     return ramp(greens, 0.3 + slope * 0.4 + depth / (H * 0.25))
   })
-  return { canvas, period, speed: 0.5, surface }
+  return layerOf(picture, { period, speed: 0.5, surface })
 }
 
 function meadow(H, groundY) {
   const period = 512
   const greens = ['#5ccc34', '#4cbc2c', '#3eaa26'].map(px)
   const rim = px('#a0f064')
-  const canvas = paint(period, H, (x, y) => {
+  const picture = () => paint(period, H, (x, y) => {
     if (y < groundY) return 0
     if (y === groundY) return rim
     return ramp(greens, (y - groundY) / (H - groundY))
   })
-  return { canvas, period, speed: 1 }
+  return layerOf(picture, { period, speed: 1 })
 }
 
 /** The sky at each time of day for the farm by the sea (foldArt.js), `h` pixels down to its horizon. */
-export const skiesFor = (W, h) => SKIES.map((colours) => paint(W, h, (x, y) => ramp(colours, (y / h) ** 0.85)))
+export const skiesFor = (W, h) => skiesOf(W, h, h)
+// (`H` pixels tall; the colours have run out `h` pixels down)
+const skiesOf = (W, H, h) => SKIES.map((colours) => {
+  const c = canvas(W, H)
+  const img = c.getContext('2d').createImageData(W, H)
+  const out = new Uint32Array(img.data.buffer)
+  for (let y = 0; y < H; y++) out.fill(ramp(colours, (y / h) ** 0.85), y * W, (y + 1) * W)
+  c.getContext('2d').putImageData(img, 0, 0)
+  return c
+})
 
 // `custom` holds your own art for any layer (see scenery.js); the rest are
 // painted here.
@@ -178,7 +193,7 @@ export function buildWorld(W, H, custom = {}) {
   }
   const layer = (key) => (custom[key] ? customLayer(custom[key], W, H, groundY, painted[key].speed) : painted[key])
   // the lower bands are a little narrower, so the glow hugs the horizon
-  const skies = SKIES.map((colours) => paint(W, H, (x, y) => ramp(colours, (y / (H * 0.58)) ** 0.85)))
+  const skies = skiesOf(W, H, H * 0.58)
   return {
     W,
     H,

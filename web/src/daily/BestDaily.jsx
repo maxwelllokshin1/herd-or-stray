@@ -8,6 +8,7 @@ import { JobLine, RankBar } from './FarmProgress'
 import { myFlock } from './collection'
 import { bestDaily } from './best'
 import { useDog } from '../scene/dogStore'
+import PixelIcon from '../components/PixelIcon'
 import Sticker from './Sticker'
 import './BestDaily.css'
 
@@ -24,26 +25,35 @@ export default function BestDaily({ farm, onVisit }) {
   return (
     <>
       <aside className="best-daily" aria-label="Your farm">
+        <h2 className="best-daily__title">Your farm</h2>
         <RankBar rank={farm.rank} />
-        <JobLine job={farm.job} />
-        <p className={`best-daily__best${best ? '' : ' is-empty'}`}>
-          <Sticker name="crown" />
-          <span>
-            <strong>Best daily</strong>
-            <small>{best ? `${best.total}/${best.max} on ${dateOf(best.day)}` : "None yet. Play today's!"}</small>
-          </span>
-        </p>
+        <div className="best-daily__lines">
+          <JobLine job={farm.job} />
+          <p className={`job best-daily__best${best ? '' : ' is-empty'}`}>
+            <Sticker name="crown" />
+            <span>
+              <strong>Best daily score</strong>
+              <small>{best ? `${best.total}/${best.max} on ${dateOf(best.day)}` : "None yet. Play today's!"}</small>
+            </span>
+          </p>
+        </div>
         <div className="best-daily__buttons">
           <button type="button" onClick={() => setOpen('flock')}>
             <Puff color={mine.at(-1)?.color ?? 'white'} action={mine.length ? 'walking' : 'idle'} className={mine.length ? '' : 'is-hidden'} />
-            Flock {flock.count}/{flock.of}
+            <span>
+              My sheep &amp; badges
+              <small className="best-daily__tally">
+                {flock.count}/{flock.of}
+              </small>
+            </span>
           </button>
           <button type="button" aria-label={`${dog.name}: change how your sheepdog looks`} onClick={() => setOpen('kennel')}>
             <DogFace />
-            {dog.name}
+            Dress up {dog.name}
           </button>
           <button type="button" className="best-daily__visit" onClick={onVisit}>
-            Visit farm
+            <PixelIcon name="crook" />
+            Herd your sheep
           </button>
         </div>
       </aside>

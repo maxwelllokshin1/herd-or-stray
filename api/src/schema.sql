@@ -147,6 +147,10 @@ ALTER TABLE judgements ADD COLUMN IF NOT EXISTS reason text NOT NULL DEFAULT '';
 -- Unlimited: the time per question the player picked in Settings.
 ALTER TABLE unlimited_rounds ADD COLUMN IF NOT EXISTS time_limit_ms integer NOT NULL DEFAULT 20000;
 
+-- The answer shown with the question as an example ("Name a job. (Doctor)"): the
+-- bank's most common one. It's worth 0 on both sides.
+ALTER TABLE prompts ADD COLUMN IF NOT EXISTS example_id integer REFERENCES answers(id) ON DELETE SET NULL;
+
 -- How hard a prompt is (easy, medium, hard): days go from easy to hard.
 ALTER TABLE prompts ADD COLUMN IF NOT EXISTS level text NOT NULL DEFAULT 'medium';
 

@@ -30,10 +30,12 @@ const TITLES = {
   ],
 }
 const ASLEEP = [0, 'Fell Asleep', 'z', '💤'] // time ran out: 0
+const FREE = [0, 'Freebie', 'grass', '🌱'] // the answer given away with the question: 0
 const PERFECT = { sticker: 'crown', emoji: '👑' } // 120
 
 function tierFor(q) {
-  if (q.timedOut || !q.points) return ASLEEP
+  if (q.timedOut) return ASLEEP
+  if (!q.points) return FREE
   return TITLES[q.label].find(([min]) => q.points >= min)
 }
 
@@ -52,7 +54,7 @@ const WHY = {
   herd: { 120: 'The #1 answer!', 90: 'A top 3 answer', 60: 'A top 10 answer', 30: 'Not many people say that' },
   stray: { 120: 'Hardly anyone says that!', 90: 'Not many people say that', 60: 'A top 6 answer', 30: 'A top 3 answer' },
 }
-export const whyFor = (q) => (q.timedOut ? 'Time ran out' : (WHY[q.label][q.points] ?? ''))
+export const whyFor = (q) => (q.timedOut ? 'Time ran out' : q.points === 0 ? 'The free answer: 0 points' : (WHY[q.label][q.points] ?? ''))
 
 /** What a whole card is called, by its points out of the most it could get. */
 const FLIPS = [
@@ -66,7 +68,7 @@ export const flipName = (points, max) => FLIPS.find(([min]) => (points / max) * 
 
 export const maxOf = (daily) => MAX_POINTS * daily.questions.length
 
-// the whole night, by its share of the most it could score
+// the whole game, by its share of the most it could score
 const RANKS = [
   [90, 'Big Bad Wolf'],
   [70, 'Fat Wolf'],
@@ -85,10 +87,9 @@ export function rankFor(daily) {
 const FIRST_DAILY = '2026-12-16'
 export const dailyNumber = (day) => Math.round((Date.parse(`${day}T12:00:00Z`) - Date.parse(`${FIRST_DAILY}T12:00:00Z`)) / 86400000) + 1
 
-/** "Daily #2", or "Night 1 of 3" in an unlimited game. */
+/** "Daily #2", or "Unlimited". */
 export function nightName({ daily, game }) {
-  if (!game) return daily.mode === 'unlimited' ? 'Unlimited' : `Daily #${dailyNumber(daily.day)}`
-  return game.nights ? `Unlimited` : `Unlimited`
+  return game || daily.mode === 'unlimited' ? 'Unlimited' : `Daily #${dailyNumber(daily.day)}`
 }
 
 // ---- the copied / shared score ----
@@ -106,7 +107,7 @@ const pctText = (share) => (share < 0.01 ? '<1%' : `${Math.round(share * 100)}%`
  * most popular Herd one. Null if neither is worth a brag.
  */
 export function hookLine(questions) {
-  const answered = questions.filter((q) => !q.timedOut && q.share != null && q.answer)
+  const answered = questions.filter((q) => !q.timedOut && q.points > 0 && q.share != null && q.answer)
   const rare = answered.filter((q) => q.label === 'stray' && q.share < 0.05).sort((a, b) => a.share - b.share)[0]
   if (rare) return `🐺 Only ${pctText(rare.share)} of players said what I said`
   const common = answered.filter((q) => q.label === 'herd' && q.share >= 0.15).sort((a, b) => b.share - a.share)[0]

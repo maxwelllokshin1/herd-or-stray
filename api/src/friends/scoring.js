@@ -5,8 +5,9 @@
 //   Herd   a friend said it too: one step up (+30, 120 at most)
 //   Stray  a friend said it too: a clash, and it's only worth 30
 //
-// The last card is golden: its points count double.
-import { MAX_POINTS, judge } from '../daily/scoring.js'
+// Giving back the example shown with the question is worth 0 on either side, no
+// matter who else said it. The last card is golden: its points count double.
+import { MAX_POINTS, judgeAnswer } from '../daily/scoring.js'
 
 export const STEP = 30
 export const GOLDEN = 2 // the last card's points, times this
@@ -15,6 +16,7 @@ export const GOLDEN = 2 // the last card's points, times this
  * One side's groups and points.
  *   answers  { seat: { answerId, name } }  (seats that answered; others score 0)
  *   world    { answerId: count }  worldwide counts for the prompt's answers
+ *   example  the id of the answer given away with the question (worth 0)
  *   times    what the points are multiplied by (GOLDEN on the last card)
  * Returns { groups: [{ key, answerId, name, seats, wolf, share, points, clash }],
  *           points: { seat: { base, total, matches } } }
@@ -22,8 +24,8 @@ export const GOLDEN = 2 // the last card's points, times this
  * score. Groups are biggest first; a wolf is an answer only one player gave
  * (when at least two answered).
  */
-export function scoreRound({ label, answers, world, times = 1 }) {
-  const counts = Object.values(world).map(Number)
+export function scoreRound({ label, answers, world, example = null, times = 1 }) {
+  const rows = Object.entries(world).map(([id, count]) => ({ id, count: Number(count) }))
 
   const byAnswer = new Map()
   for (const [seat, a] of Object.entries(answers)) {
@@ -37,17 +39,18 @@ export function scoreRound({ label, answers, world, times = 1 }) {
   const points = {}
   for (const g of groups) {
     const together = g.seats.length > 1
-    g.wolf = !together && answered > 1
+    g.free = example != null && String(g.answerId) === String(example)
+    g.wolf = !together && answered > 1 && !g.free
     // (no worldwide counts to go by: the room alone decides)
-    const known = counts.some((n) => n > 0)
-    const count = Number(world[g.answerId] ?? 0)
-    const all = world[g.answerId] == null ? [...counts, count] : counts
-    const world_ = known ? judge(label, count, all) : { share: 0, points: label === 'herd' ? 60 : MAX_POINTS }
+    const known = rows.some((r) => r.count > 0)
+    const all = world[g.answerId] == null ? [...rows, { id: g.answerId, count: 0 }] : rows
+    const world_ = known ? judgeAnswer(label, g.answerId, all, example) : { share: 0, points: label === 'herd' ? 60 : MAX_POINTS }
     g.share = world_.share
-    g.clash = label === 'stray' && together
-    if (label === 'herd') g.points = Math.min(MAX_POINTS, world_.points + (together ? STEP : 0))
+    g.clash = label === 'stray' && together && !g.free
+    if (g.free) g.points = 0
+    else if (label === 'herd') g.points = Math.min(MAX_POINTS, world_.points + (together ? STEP : 0))
     else g.points = together ? STEP : world_.points
-    for (const seat of g.seats) points[seat] = { base: g.points, total: g.points * times, matches: g.seats.length - 1 }
+    for (const seat of g.seats) points[seat] = { base: g.points, total: g.points * times, matches: g.free ? 0 : g.seats.length - 1 }
   }
   return { groups, points }
 }
@@ -76,6 +79,7 @@ export function awardsFor(results, scores, rescues = {}) {
     for (const [seat, p] of Object.entries(r.points)) matches[seat] = (matches[seat] ?? 0) + p.matches
     for (const g of r.groups) {
       if (g.wolf) wolves[g.seats[0]] = (wolves[g.seats[0]] ?? 0) + 1
+      if (g.free) continue
       for (let i = 0; i < g.seats.length; i++) {
         for (let j = i + 1; j < g.seats.length; j++) {
           const key = [g.seats[i], g.seats[j]].sort().join('+')

@@ -5,8 +5,8 @@
 //   docker compose exec api npm run bots -- ABCD 5    up to 8
 //
 // They pick colours, answer both sides of every card, like answers, face the
-// wolf (and send their dogs to guard whoever he's after), and now and then one runs out of time. Ctrl-C (or leaving the room)
-// sends them home. They only ever talk to this machine: their answers add to
+// wolf (and send their dogs to guard whoever he's after), and now and then one
+// runs out of time. Ctrl-C (or leaving the room) sends them home. They only ever talk to this machine: their answers add to
 // the counts, which the real game doesn't need.
 import { readBank } from '../src/daily/content.js'
 
@@ -69,29 +69,39 @@ process.on('SIGTERM', () => goHome('Sending the friends home.'))
 
 const quietly = (promise) => promise.catch(() => {}) // too late, or the room moved on
 
-async function answerSoon(bot, view, prompt, label) {
+async function answerSoon(bot, view, prompt, label, example) {
   const wolf = view.phase === 'survive'
   if (!wolf && Math.random() < 0.08) return // fell asleep
   await sleep(between(2000, Math.min(9000, (wolf ? view.survival : view.round).limitMs * 0.7)))
-  for (let tries = 0; tries < 3; tries++) {
+  for (let tries = 0; tries < 6; tries++) {
     const text = answerFor(prompt, label)
     if (!text) return
+    if (text === example && Math.random() < 0.8) continue // (they know it's worth nothing)
     if (wolf) {
       for (let n = 2; n < text.length; n += 3) {
         await quietly(call(bot.id, '/typing', { text: text.slice(0, n) }))
         await sleep(180)
       }
     }
-    const r = await quietly(call(bot.id, '/answer', { text }))
+    const r = await quietly(call(bot.id, '/answer', { text, side: label }))
     if (!r || r.status === 'locked') return
     await sleep(600)
   }
 }
 
+// Herd, a moment for the card to turn over, then Stray
+async function answerCard(bot, view) {
+  const { prompt, example } = view.round
+  await answerSoon(bot, view, prompt, 'herd', example)
+  await sleep(2200)
+  await answerSoon(bot, view, prompt, 'stray', example)
+}
+
 async function likeSomething(bot, view) {
   await sleep(between(1500, 5000))
-  const others = view.result.groups.filter((g) => !g.seats.includes(view.you))
-  if (others.length && Math.random() < 0.6) await quietly(call(bot.id, '/react', { key: pick(others).key, emoji: 'sheep' }))
+  const side = pick(['herd', 'stray'])
+  const others = view.result[side].groups.filter((g) => !g.seats.includes(view.you))
+  if (others.length && Math.random() < 0.6) await quietly(call(bot.id, '/react', { side, key: pick(others).key, emoji: 'sheep' }))
 }
 
 async function sendDog(bot, view) {
@@ -106,14 +116,14 @@ async function play(bot, seats) {
   await quietly(call(bot.id, '/color', { color: bot.color }))
   let moment = ''
   while (!home) {
-    const now = [view.game, view.phase, view.round?.number].join()
+    const now = [view.game, view.phase, view.round?.card].join()
     if (now !== moment) {
       moment = now
-      if (view.phase === 'answer') answerSoon(bot, view, view.round.prompt, view.round.label)
-      if (view.phase === 'survive' && view.survival.picked) answerSoon(bot, view, view.survival.prompt, 'stray')
-      if (view.phase === 'danger' && !view.survival.picked) sendDog(bot, view)
+      if (view.phase === 'answer') answerCard(bot, view)
+      if (view.phase === 'survive' && view.survival.picked) answerSoon(bot, view, view.survival.prompt, 'stray', view.survival.example)
+      if (view.phase === 'survive' && !view.survival.picked) sendDog(bot, view)
       if (view.phase === 'reveal') likeSomething(bot, view)
-      if (bot === bots[0]) console.log(view.round ? `card ${view.round.card} of ${view.round.cards}, ${view.round.label}: ${view.phase}` : view.phase)
+      if (bot === bots[0]) console.log(view.round ? `card ${view.round.card} of ${view.round.cards}: ${view.phase}` : view.phase)
     }
     if (view.phase === 'closed') return goHome('The room closed.')
     if (seats.size === bots.length && view.players.every((p) => seats.has(p.seat))) return goHome('Everyone else left.')

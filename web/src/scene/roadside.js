@@ -123,6 +123,8 @@ export function createRoadside({ W, H, groundY }, fenceX, fenceW) {
   return {
     /** The season or the weather has changed the land's colours. */
     repaint: () => looks.clear(),
+    /** Paints it in a landscape's colours, ready to be shown. */
+    ready: lookOf,
     /** Where something in the strip (at `x`) is on the screen. */
     at: (x, slid) => where(x, slid, 60),
     /** The lane, straight onto the meadow. `slid`: how far the meadow has gone by. */

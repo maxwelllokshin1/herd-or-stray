@@ -1,4 +1,4 @@
-// How an answer went, shown over the player's sheep (SkyView) and on the reveal
+// How an answer went, shown over the player's sheep (SkyView) and on the scores
 // card: the same titles as the daily's, by the same points, plus the one thing
 // only a room can do: two friends clashing on a Stray side.
 import { MAX_POINTS, badgeFor, titleFor } from '../daily/titles'
@@ -18,6 +18,7 @@ export function verdictFor(label, group) {
 /** One line for the reveal card about your own answer (its group, or undefined). */
 export function adviceFor(label, group) {
   if (!group) return 'Time ran out'
+  if (group.free) return 'The free answer: 0 points'
   if (group.clash) return 'A friend said it too: only 30'
   if (label === 'herd' && group.seats.length > 1) return group.points >= MAX_POINTS ? 'As good as it gets!' : 'A friend said it too: +30'
   if (label === 'herd') return { 120: 'The #1 answer!', 90: 'A top 3 answer', 60: 'A top 10 answer' }[group.points] ?? 'Not many people say that'

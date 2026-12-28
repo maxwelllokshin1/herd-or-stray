@@ -17,12 +17,12 @@ import { cloudFor, createWeatherArt } from './weatherArt'
 import { isStill } from '../daily/moves'
 import { farmArt, rainbow } from './farmArt'
 import { FEET, frameOf, loadFlockArt } from './flockArt'
-import { HAY, RACK, TROUGH, boulder, bunting, crook, crookCursor, fieldTop, foldPieces, gateFor, gateposts, horizon, paintFarm } from './foldArt'
-import { createHerding } from './herding'
+import { HAY, RACK, TROUGH, boulder, bunting, crook, crookCursor, fieldTop, gateFor, gateposts, horizon, paintFarm, ringFor } from './foldArt'
+import { createHerding, farmScale } from './herding'
 import { homeArt, smoke, washing } from './homeArt'
 import { hash, seeded } from './pixels'
 import { flowerFrame, halved, loadScenery, peakOf } from './scenery'
-import { makeSprites } from './sprites'
+import { spritesHere } from './sprites'
 import { loadWolfArt } from './wolf'
 import { skiesFor } from './world'
 import './HerdField.css'
@@ -63,7 +63,7 @@ export default function HerdField({ sheep: colors, level, round, onCount, onStay
     const farm = createFarm({ rand: Math.random }) // (for the dyed wool and the hearts)
     const art = farmArt()
     const home = homeArt()
-    const sprites = makeSprites()
+    const sprites = spritesHere()
     const stick = crook()
     let scenery = null
     let flockArt = null
@@ -103,8 +103,7 @@ export default function HerdField({ sheep: colors, level, round, onCount, onStay
     const held = new Set()
 
     const layout = () => {
-      // the title's pixels, or a bit smaller where the field would be cramped
-      scale = Math.max(2, Math.min(Math.round(window.innerHeight / 270), Math.floor(window.innerWidth / 128)))
+      scale = farmScale()
       W = Math.ceil(window.innerWidth / scale)
       H = Math.ceil(window.innerHeight / scale)
       cnv.width = W
@@ -138,10 +137,8 @@ export default function HerdField({ sheep: colors, level, round, onCount, onStay
       const onDirt = (x, y) => [0, 3, 6, 9].some((d) => { const i = (Math.min(H - 1, y) * W + Math.min(W - 1, x + d)) * 4; return grass[i] > grass[i + 1] })
       // (in the season's colours, now it's known where the bare earth is)
       view.field = inSeason(view.field)
-      view.cliffs = view.cliffs.map((c) => inSeason(c, { grass: true }))
       skies = skiesFor(W, sea + 2)
-      const ring = foldPieces(fold)
-      pieces = { ...ring, floor: inSeason(ring.floor, { grass: true }), back: outside(inSeason(ring.back)), front: outside(inSeason(ring.front)) }
+      pieces = ringFor(fold)
       gate = gateFor(fold.gap * 2 - 6)
       arc = level >= 6 ? rainbow(Math.round(Math.min(W * 0.7, sea * 2.4))) : null
       rocks = game.rocks.map((r, i) => ({ ...r, img: boulder(r.r, i + round) }))

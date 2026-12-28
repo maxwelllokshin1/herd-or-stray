@@ -75,18 +75,25 @@ export function recolored(img, biome) {
   const g = out.getContext('2d', { willReadFrequently: true })
   g.drawImage(img, 0, 0)
   const data = g.getImageData(0, 0, img.width, img.height)
-  const px = data.data
+  const px = new Uint32Array(data.data.buffer) // (alpha, blue, green, red: see px() in pixels.js)
   const seen = new Map() // pixel art has few colours: work each one out once
-  for (let i = 0; i < px.length; i += 4) {
-    if (!px[i + 3]) continue
-    const key = (px[i] << 16) | (px[i + 1] << 8) | px[i + 2]
-    let to = seen.get(key)
-    if (to === undefined) {
-      const hsl = biome.recolor(...toHsl(px[i], px[i + 1], px[i + 2]))
-      to = hsl ? toRgb(...hsl).map(Math.round) : null
-      seen.set(key, to)
+  const byte = (v) => Math.max(0, Math.min(255, Math.round(v)))
+  let last = 0
+  let is = 0
+  for (let i = 0; i < px.length; i++) {
+    const was = px[i]
+    if (!(was >>> 24)) continue
+    if (was !== last) {
+      last = was
+      is = seen.get(was)
+      if (is === undefined) {
+        const hsl = biome.recolor(...toHsl(was & 255, (was >> 8) & 255, (was >> 16) & 255))
+        const [r, gr, b] = hsl ? toRgb(...hsl).map(byte) : []
+        is = hsl ? ((was & 0xff000000) | (b << 16) | (gr << 8) | r) >>> 0 : was
+        seen.set(was, is)
+      }
     }
-    if (to) [px[i], px[i + 1], px[i + 2]] = to
+    px[i] = is
   }
   g.putImageData(data, 0, 0)
   return out

@@ -8,7 +8,7 @@ import { withTx } from '../db.js'
 import { gameDay } from './clock.js'
 import { bothWaysBank, pickFor } from './content.js'
 import { cardsOf, maxTotalOf, peek } from './cards.js'
-import { judge } from './scoring.js'
+import { judgeAnswer } from './scoring.js'
 import { GameError, TIME_LIMIT_MS } from './service.js'
 import { resolveGuess } from './guess.js'
 import { SUGGEST_VIA } from './text.js'
@@ -44,8 +44,8 @@ export async function unlimitedState({ playerId, round }) {
     const limit = limitOf(await findRound(c, playerId, round))
     await expireLate(c, round, limit)
     const { rows } = await c.query(
-      `SELECT q.*, p.text, a.name AS answer_name FROM unlimited_questions q
-       JOIN prompts p ON p.id = q.prompt_id LEFT JOIN answers a ON a.id = q.answer_id
+      `SELECT q.*, p.text, ex.name AS example, a.name AS answer_name FROM unlimited_questions q
+       JOIN prompts p ON p.id = q.prompt_id LEFT JOIN answers ex ON ex.id = p.example_id LEFT JOIN answers a ON a.id = q.answer_id
        WHERE q.round_id = $1 ORDER BY q.position`,
       [round],
     )
@@ -55,12 +55,13 @@ export async function unlimitedState({ playerId, round }) {
       if (!r.opened_at) return { ...base, state: 'new' }
       if (!r.locked_at) {
         const remainingMs = Math.max(0, limit - (Date.now() - new Date(r.opened_at).getTime()))
-        return { ...base, state: 'open', prompt: r.text, remainingMs }
+        return { ...base, state: 'open', prompt: r.text, example: r.example, remainingMs }
       }
       return {
         ...base,
         state: 'locked',
         prompt: r.text,
+        example: r.example,
         answer: r.answer_name,
         input: r.input,
         share: r.share,
@@ -74,7 +75,7 @@ export async function unlimitedState({ playerId, round }) {
       const { card } = cards.get(r.position)
       if (peeks[card] || !questions.every((x) => x.card !== card || x.state === 'locked')) continue
       const { rows: answers } = await c.query('SELECT name, source, count FROM answers WHERE prompt_id = $1', [r.prompt_id])
-      peeks[card] = peek(answers, String(round))
+      peeks[card] = peek(answers.filter((a) => a.name !== r.example), String(round))
     }
     return {
       mode: 'unlimited',
@@ -204,7 +205,9 @@ export async function unlimitedAnswer({ playerId, round, position, text }) {
     }
     const { rows: counts } = await c.query('SELECT id, name, count FROM answers WHERE prompt_id = $1', [q.prompt_id])
     const hit = counts.find((r) => r.id === m.answerId)
-    const { share, points } = judge(q.label, hit.count, counts.map((r) => r.count))
+    const { rows: given } = await c.query('SELECT example_id FROM prompts WHERE id = $1', [q.prompt_id])
+    const example = given[0]?.example_id
+    const { share, points } = judgeAnswer(q.label, m.answerId, counts, example)
     await c.query(
       `UPDATE unlimited_questions SET locked_at = now(), answer_id = $3, input = $4, share = $5, points = $6
        WHERE round_id = $1 AND position = $2`,
@@ -215,7 +218,8 @@ export async function unlimitedAnswer({ playerId, round, position, text }) {
     // day's own scoring uses counts frozen when it went live, so this never
     // changes the daily mid-day). One vote per player per prompt, so nobody
     // can stuff an answer by replaying the same question over and over.
-    if (q.label === 'herd') await c.query(
+    // (nor does giving back the example)
+    if (q.label === 'herd' && m.answerId !== example) await c.query(
       `UPDATE answers SET count = count + 1
        WHERE id = $1 AND NOT EXISTS (
          SELECT 1 FROM unlimited_questions uq JOIN unlimited_rounds ur ON ur.id = uq.round_id
