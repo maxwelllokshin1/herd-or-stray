@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import * as sfx from '../audio/sfx'
 import Sticker from './Sticker'
+import { useSettings } from '../settings/settings'
 
 const LABELS = {
   herd: { name: 'Herd' },
@@ -35,9 +36,10 @@ export function SideBanner({ label }) {
   )
 }
 
-/** The most obvious answer, given away in brackets: something to say if you're stuck, for no points. */
+/** The helper word: the most obvious answer, given away in brackets for no points. Can be turned off in Settings. */
 export function Example({ name }) {
-  if (!name) return null
+  const { helperWords } = useSettings()
+  if (!name || !helperWords) return null
   return (
     <p className="daily-card__example">
       <b>({name})</b> <small>free answer, 0 points</small>

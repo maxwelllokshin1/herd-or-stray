@@ -21,7 +21,7 @@ export const themeFor = (day) => WEEK[new Date(`${day}T12:00:00Z`).getUTCDay()]
 // The question already says which way to lean ("a popular drink", "an unusual
 // pet"). "Famous" is fine: some painters are still far better known than others.
 const LEANS =
-  /\b(popular|common|unusual|rare|weird|strange|exotic|favou?rite|most|typical|classic|everyone|nobody|best|worst|first)\b/i
+  /\b(popular|common|unusual|rare|weird|strange|exotic|favou?rite|most|typical|classic|everyone|nobody|best(?! picture)|worst|first(?! lady))\b/i
 
 /**
  * Whether a prompt can be asked both ways: it needs a clear most common answer,

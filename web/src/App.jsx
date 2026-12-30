@@ -27,7 +27,7 @@ import SettingsScreen from './settings/SettingsScreen'
 import FriendsScreen from './friends/FriendsScreen'
 import OpenRooms from './friends/OpenRooms'
 import { barnApi, cleanCode, rememberBarn, savedBarn } from './friends/barnApi'
-import { getSettings } from './settings/settings'
+import { getSettings, updateSettings } from './settings/settings'
 import { setMusic } from './audio/music'
 import { installButtonSounds } from './audio/sfx'
 import './App.css'
@@ -287,8 +287,12 @@ function App() {
   }, [])
   const select = (screen) => (FRIENDS.has(screen) ? go(screen) : setScreen(screen))
   const [name, setName] = useState(() => cleanName(localStorage.getItem('playerName')))
-  // the how-to-play slides open with the game (unless turned off in Settings)
-  const [tutorial, setTutorial] = useState(() => start.screen === 'title' && getSettings().tutorialOnStart)
+  // the how-to-play slides open with the game the first time (or every time, if
+  // that's turned on in Settings). The "?" button opens them again
+  const [tutorial, setTutorial] = useState(() => start.screen === 'title' && (getSettings().tutorialOnStart || !getSettings().tutorialSeen))
+  useEffect(() => {
+    if (tutorial) updateSettings({ tutorialSeen: true })
+  }, [tutorial])
   const [privacy, setPrivacy] = useState(false)
   const [feedback, setFeedback] = useState(false)
 

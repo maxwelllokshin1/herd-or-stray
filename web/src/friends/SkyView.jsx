@@ -137,7 +137,7 @@ const labelWidth = (chars, size) => chars * (narrowOf(size) ? 6.6 : 7.6) + 22
 // how far (px) a label centred at x must slide to stay on screen
 const onScreen = (x, w, size) => clamp(x, w / 2 + 4, size.w - w / 2 - 4) - x
 
-function unstack(marks, at, size, fixed = []) {
+function unstack(marks, at, size) {
   const narrow = narrowOf(size)
   const boxes = Object.entries(marks)
     .map(([seat, m]) => {
@@ -155,7 +155,7 @@ function unstack(marks, at, size, fixed = []) {
     })
     .filter(Boolean)
     .sort((a, b) => b.y - a.y)
-  const placed = [...fixed]
+  const placed = []
   const lift = {}
   const shift = {}
   for (const b of boxes) {
@@ -175,15 +175,6 @@ function unstack(marks, at, size, fixed = []) {
     lift[b.seat] = Math.round(b.y - bottom)
   }
   return { lift, shift }
-}
-
-/** Where the main flock (the one with the most of the world's sheep) is, in px: its middle and top. */
-function mainFlock(world, at) {
-  const f = Object.values(world.flocks).reduce((a, b) => (!a || b.npcs.length > a.npcs.length ? b : a), null)
-  if (!f || !f.npcs.length) return null
-  const ps = f.npcs.map((i) => at(`npc-${i}`)).filter(Boolean)
-  if (!ps.length) return null
-  return { x: ps.reduce((a, p) => a + p.x, 0) / ps.length, y: Math.min(...ps.map((p) => p.y)) }
 }
 
 // ---- the flocks ----
@@ -746,18 +737,7 @@ export default function SkyView({ barn }) {
   const [movers, at] = useMovers(places, pops)
   moversRef.current = movers
   const { spots, marks, lights, glows } = useMemo(() => layout(barn, movers, world, gone), [barn, movers, world, gone])
-  // the world's best answer rides on the main flock: its favourite on a Herd
-  // round, its most unique on a Stray one
-  const best = (barn.phase === 'reveal' || barn.phase === 'board') && barn.result?.world
-  const bestAnswer = best && (barn.round?.label === 'stray' ? best.rarest : best.top)
-  const flockTop = bestAnswer?.name ? mainFlock(world, at) : null
-  const main = flockTop && (() => {
-    const w = labelWidth(Math.max(bestAnswer.name.length + 5, 14), size)
-    const x = flockTop.x + onScreen(flockTop.x, w, size)
-    const bottom = Math.max(flockTop.y - 26, narrowOf(size) ? 44 : 50)
-    return { x, y: bottom, box: { x, w, top: bottom - (narrowOf(size) ? 48 : 54), bottom: bottom + 8 } }
-  })()
-  const { lift, shift } = useMemo(() => unstack(marks, at, size, main ? [main.box] : []), [marks, at, size, main?.x, main?.y])
+  const { lift, shift } = useMemo(() => unstack(marks, at, size), [marks, at, size])
 
   const label = barn.round?.label
   const wolfVisit = SCARED_PHASES.includes(barn.phase)
@@ -838,13 +818,6 @@ export default function SkyView({ barn }) {
           </div>
         )
       })}
-      {/* the world's best answer: under the players' answers */}
-      {main && (
-        <p className={`sky__best sky__best--${barn.round?.label === 'stray' ? 'stray' : 'herd'}`} style={{ left: `${main.x}px`, top: `${main.y}px` }}>
-          <span className="sky__best-what">{barn.round?.label === 'stray' ? 'World’s rarest' : 'World’s #1'}</span>
-          {bestAnswer.name} <small>{sharePct(bestAnswer.share)}</small>
-        </p>
-      )}
       {/* the stickers and the answers, on a layer above every sheep: each rides
           on an invisible copy of its sheep, so it moves just as the sheep does */}
       {barn.players.map((p, i) => {

@@ -627,3 +627,16 @@ thanksgivingside     # Name a food you'd find at a Thanksgiving dinner besides t
 restroom             # Name something you find in a public restroom.
 africasights         # Name something found in Africa besides animals.
 southamericasights   # Name something found in South America.
+# Still too open to have a list, found while sorting refused guesses:
+animalsound          # Name the sound an animal makes.
+dogjob               # Name a job that a dog can do.
+trick                # Name a trick you can teach a dog.
+superstition         # Name a superstition.
+magictrick           # Name a magic trick.
+supermarket          # Name a section of a supermarket.
+swissarmy            # Name something that comes in a Swiss Army knife.
+circusact            # Name a circus act.
+jobkids              # Name a job that involves working with kids.
+jobanimal            # Name a job that involves animals.
+nickname             # Name a famous person's nickname.
+colorname            # Name a color that's also something you can eat. (the same as foodcolor)

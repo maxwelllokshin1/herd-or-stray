@@ -114,7 +114,6 @@ export const cleanNickname = (value) =>
  *   judge(promptId, text)                   -> { status: 'match', answerId, name } | { status: 'suggest', suggestion }
  *                                              | { status: 'retry', reason, why }
  *   worldCounts(promptId)                   -> { answerId: count }
- *   answerName(answerId)                    -> the answer's name (optional)
  *   tally([{ playerId, promptId, answerId, kind }])
  *                                           -> answers given and liked add to the
  *                                              worldwide counts (kind: answer | like)
@@ -126,7 +125,7 @@ export const cleanNickname = (value) =>
 /** A half-typed answer, shown live: one line, kept short. */
 const cleanDraft = (text) => String(text ?? '').replace(/\s+/g, ' ').trimStart().slice(0, 40)
 
-export function createBarns({ pickQuestions, judge, worldCounts, answerName = async () => null, tally = async () => {}, store, blocked = [], rudeNames = { whole: [], anywhere: [] }, now = Date.now, random = Math.random }) {
+export function createBarns({ pickQuestions, judge, worldCounts, tally = async () => {}, store, blocked = [], rudeNames = { whole: [], anywhere: [] }, now = Date.now, random = Math.random }) {
   const barns = new Map()
   const waiters = new Map() // code -> Set of { playerId, done(view) }
   const dirty = new Set()
@@ -258,7 +257,7 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
     } catch (err) {
       console.error('[barn] world counts', err.message) // scored on the room alone
     }
-    const best = await worldBest(world, q.example?.answerId)
+    const best = favourite(world, q.example?.answerId)
     if (barn.phase !== 'answer' || barn.round !== round) return // moved on while waiting
     const both = {}
     for (const side of SIDES) {
@@ -285,29 +284,14 @@ export function createBarns({ pickQuestions, judge, worldCounts, answerName = as
   }
 
   /**
-   * The world's answers to a question: the most popular (and its share, which
-   * sets how far off a flock has to be to split away) and the most unique one.
-   * Not the example: that one's no use to anybody.
+   * How popular the world's favourite answer is, as a share: it sets how far off
+   * a flock has to be to split away. (Which one it is stays on the server: the
+   * results only show what the players said.) Not the example.
    */
-  async function worldBest(world, example) {
+  function favourite(world, example) {
     const everyone = Object.entries(world).map(([id, n]) => [id, Number(n)]).filter(([, n]) => n > 0)
-    const total = crowdOf(everyone.map(([, n]) => n))
-    const counts = everyone.filter(([id]) => String(id) !== String(example))
-    if (!counts.length) return null
-    const most = counts.reduce((a, b) => (b[1] > a[1] ? b : a))
-    const least = Math.min(...counts.map(([, n]) => n))
-    const rare = counts.filter(([, n]) => n === least)
-    const pick = rare[Math.floor(random() * rare.length)]
-    const named = async ([id, n]) => {
-      let name = null
-      try {
-        name = await answerName(id)
-      } catch (err) {
-        console.error('[barn] answer name', err.message)
-      }
-      return { name, share: n / total }
-    }
-    return { top: await named(most), rarest: await named(pick) }
+    const counts = everyone.filter(([id]) => String(id) !== String(example)).map(([, n]) => n)
+    return counts.length ? { top: { share: Math.max(...counts) / crowdOf(everyone.map(([, n]) => n)) } } : null
   }
 
   // ---- survival: the wolf comes ----

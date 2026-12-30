@@ -98,7 +98,6 @@ function setup({ prompts: extra = [], random } = {}) {
       return hit ? { status: 'match', answerId: hit[0], name: hit[1] } : { status: 'retry', reason: 'not_listed' }
     },
     worldCounts: async () => ({ 1: 100, 2: 50, 3: 2, 4: 80, 8: 10, 9: 5 }),
-    answerName: async (id) => Object.values(ANSWERS).find(([n]) => String(n) === String(id))?.[1] ?? null,
     tally: async (list) => void tallies.push(...list),
     random,
     blocked: ['bad'],
@@ -189,10 +188,8 @@ test('a barn: create, join, options, play two cards both ways, awards, play agai
   assert.equal(stray.points[see('friend-001').you].total, 0) // the example gives nothing
   assert.deepEqual([herd.asleep.length, stray.asleep.length], [0, 1])
   assert.equal(v.players.find((p) => p.seat === me).score, 240)
-  // the world's answers: its favourite and its most unique, never the example
-  assert.equal(herd.world.top.name, 'Butter')
-  assert.equal(herd.world.top.share, 100 / 247)
-  assert.equal(herd.world.rarest.name, 'Kiwi')
+  // only what the players said is shown: the world's favourite is just a share (never the example's)
+  assert.deepEqual(herd.world, { top: { share: 100 / 247 } })
 
   // likes: a sheep, for an answer on one of the sides
   const like = (id, emoji = 'sheep', side = 'herd') => barns.react({ code: v0.code, playerId: id, side, key: '2', emoji })

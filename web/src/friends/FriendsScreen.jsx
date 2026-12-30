@@ -893,7 +893,6 @@ function Results({ barn, act }) {
   const shown = (p) => (settled ? p.score : p.score - won(p.seat, 'total'))
   const ranked = [...barn.players].sort((a, b) => shown(b) - shown(a))
   const place = (p) => 1 + barn.players.filter((x) => shown(x) > shown(p)).length // (the same score: the same place)
-  const { top, rarest } = result.herd.world ?? {}
   const last = round.card === round.cards
   return (
     <section className="daily-card daily-card--compact daily-card--enter barn-results">
@@ -924,14 +923,6 @@ function Results({ barn, act }) {
           )
         })}
       </div>
-      {top?.name && (
-        <p className="card-peek">
-          <span>
-            Most said: {top.name}
-            {rarest?.name && ` · Rare find: ${rarest.name}`}
-          </span>
-        </p>
-      )}
       <NextBar barn={barn} act={act} label={last ? 'See who won' : round.cards - round.card === 1 ? 'Golden question' : 'Next question'} />
       <h3 className="barn-heading">
         Scores <small>tap an answer to like it</small>

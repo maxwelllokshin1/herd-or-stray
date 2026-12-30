@@ -50,6 +50,21 @@ test('matcher order: exact, other names, plurals, typos, then broad / not listed
   assert.equal(m('  ').result, 'empty')
 })
 
+test('part of a listed answer: asked about, the most popular one', () => {
+  const m = makeMatcher([
+    { spelling: 'lebron james', answerId: 1, kind: 'name', count: 30 },
+    { spelling: 'king james', answerId: 2, kind: 'name', count: 4 },
+    { spelling: 'lemon shark', answerId: 3, kind: 'name', count: 1 },
+    { spelling: 'lemon sole', answerId: 4, kind: 'name', count: 1 },
+    { spelling: 'black and white', answerId: 5, kind: 'name', count: 1 },
+  ])
+  assert.deepEqual(m('lebron'), { result: 'match', answerId: 1, via: 'part', text: 'lebron' })
+  assert.equal(m('James').answerId, 1)
+  assert.ok(SUGGEST_VIA.has('part')) // never locked in without asking
+  assert.equal(m('lemon').result, 'not_listed') // could be either
+  assert.equal(m('white').result, 'not_listed')
+})
+
 test('points: 30, 60, 90 or 120 by where the answer ranks', () => {
   // 40 answers: 100, 99, ... 71, then ten that one person gave
   const counts = [...Array.from({ length: 30 }, (_, i) => 100 - i), ...Array(10).fill(1)]
@@ -267,7 +282,7 @@ test('bank: retired questions are gone, and what is left is factual', async () =
   for (const id of retired) assert.ok(all.has(id), `retired.txt: no question "${id}"`)
   assert.ok(!bank.some((p) => retired.has(p.id)))
   // wording that asks for an opinion, or for anything at all
-  const open = /\b(something you'd|something people|something with|a reason|best|worst|favou?rite|you think of|people (love|hate|think))\b/i
+  const open = /\b(something you'd|something people|something with|a reason|best(?! picture)|worst|favou?rite|you think of|people (love|hate|think))\b/i
   assert.deepEqual(bank.filter((p) => open.test(p.text)).map((p) => p.text), [])
 })
 
@@ -287,7 +302,7 @@ test('a question about a sort of thing takes the specific ones (kinds.js)', asyn
   counts('jobtitle', 'manager at a car wash', 'Manager')
   counts('jobtitle', 'left-handed widget engineer', 'Engineer')
   counts('job', 'cvs store manager', 'Store manager')
-  counts('jobkids', '3rd grade math teacher', 'Teacher')
+  counts('job', '3rd grade math teacher', 'Teacher')
   counts('flower', 'cherry petals', 'Cherry blossom')
   counts('flower', 'Cherry Blossoms', 'Cherry blossom')
   counts('flower', 'rose petals', 'Rose')
@@ -328,6 +343,20 @@ test('a question about a sort of thing takes the specific ones (kinds.js)', asyn
   assert.equal(ask('rodent')('praire dog').answerId, 'Prairie dog')
   // spelling and feature questions still ask first
   assert.ok(SUGGEST_VIA.has(ask('bstart')('polar bear').via))
+})
+
+test("the question's own word on the end of a guess adds nothing, and letters like ø are plain ones", () => {
+  const m = makeMatcher(
+    [
+      { spelling: 'mango', answerId: 'Mango', kind: 'name' },
+      { spelling: normalize('Tromsø'), answerId: 'Tromsø', kind: 'name' },
+    ],
+    ['milkshake', 'drink'],
+  )
+  assert.equal(m('Mango milkshake').answerId, 'Mango')
+  assert.equal(m('mango milkshakes').answerId, 'Mango')
+  assert.equal(m('milkshake drink').result === 'match', false)
+  assert.equal(m('tromso').answerId, 'Tromsø')
 })
 
 test('every spelling in the bank still finds its own answer, and the rules name real questions', async () => {

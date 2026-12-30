@@ -15,13 +15,22 @@ const DEFAULTS = {
   masterVolume: 100,
   musicVolume: 100,
   effectsVolume: 100,
-  tutorialOnStart: true,
+  // the how-to-play slides open by themselves the first time only (tutorialSeen),
+  // unless this is turned on
+  tutorialOnStart: false,
+  tutorialSeen: false,
+  helperWords: true, // the free answer in brackets under a question
 }
 
 function load() {
   try {
     const saved = JSON.parse(localStorage.getItem(KEY) ?? '{}')
     const s = { ...DEFAULTS, ...saved }
+    if (saved.tutorialSeen === undefined) {
+      // from before it was shown once: "Show" was the default then, not a choice
+      s.tutorialOnStart = false
+      s.tutorialSeen = 'tutorialOnStart' in saved || localStorage.getItem('playerName') !== null
+    }
     if (!NIGHT_CHOICES.includes(s.nights)) s.nights = DEFAULTS.nights
     if (!TIME_CHOICES.includes(s.timeSeconds)) s.timeSeconds = DEFAULTS.timeSeconds
     for (const k of ['masterVolume', 'musicVolume', 'effectsVolume']) {

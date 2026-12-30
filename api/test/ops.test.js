@@ -1,5 +1,9 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { readFile } from 'node:fs/promises'
+import { readBank } from '../src/daily/content.js'
+import { checkQuery, fameNeeded } from '../src/daily/lookup.js'
+import { pileOf, rateOf } from '../src/ops/rejects.js'
 import { LEARN, needed, readLearnBlocked, unlearnCommand, usable } from '../src/daily/learn.js'
 import { blame, formatAlert, splitMessage } from '../src/ops/discord.js'
 import { formatReport } from '../src/ops/report.js'
@@ -152,4 +156,40 @@ test('updates: learned answers and bank loads', () => {
     formatBankLoaded({ questions: 1177, answers: 25771 }, { questions: 1180, answers: 25840 }),
     '📚 **Data updated: question bank loaded**\n- 1,180 questions (+3) · 25,840 answers (+69)',
   )
+})
+
+// ---- the live check, and sorting refused guesses ------------------------------
+
+test('live check: the query starts from the guess and keeps every rule', () => {
+  const film = checkQuery({ by: 'P31', of: ['Q11424'], before: { P577: 1980 }, min: 28 }, ['Q1', 'Q2'])
+  assert.match(film, /VALUES \?i \{ wd:Q1 wd:Q2 \}/)
+  assert.match(film, /\(wdt:P31\)\/wdt:P279\* \?x \. VALUES \?x \{ wd:Q11424 \}/)
+  assert.match(film, /YEAR\(\?date\) < 1980/)
+  const town = checkQuery({ by: 'P31', of: ['Q515'], with: { P17: ['Q29'] }, need: ['P18'], min: 30 }, ['Q3'])
+  assert.match(town, /wdt:P17 \?w0 \. VALUES \?w0 \{ wd:Q29 \}/)
+  assert.match(town, /FILTER EXISTS \{ \?i wdt:P18 \[\] \}/)
+  assert.match(checkQuery({ by: 'P171', of: ['Q7377'], min: 40 }, ['Q4']), /wdt:P171\* \?x/)
+  assert.equal(fameNeeded({ min: 4 }), 3)
+  assert.equal(fameNeeded({ min: 40 }), 10)
+})
+
+test('live check: every rule is for a question in the bank, and well formed', async () => {
+  const ids = new Set((await readBank()).map((p) => p.id))
+  const { questions } = JSON.parse(await readFile(new URL('../content/wikidata.json', import.meta.url), 'utf8'))
+  for (const [id, s] of Object.entries(questions)) {
+    assert.ok(ids.has(id), `${id} isn't a question`)
+    assert.match(s.by, /^P\d+(\|P\d+)*$/, id)
+    assert.ok(s.min >= 1 && s.of.length && s.of.every((q) => /^Q\d+$/.test(q)), id)
+  }
+})
+
+test('refused guesses: which pile, and the share of good ones refused', () => {
+  assert.equal(pileOf({ result: 'too_broad' }), 'too broad')
+  assert.match(pileOf({ result: 'match', via: 'fuzzy' }), /^spelling/)
+  assert.equal(pileOf({ result: 'match', via: 'alias' }), 'counts now')
+  assert.match(pileOf({ result: 'match', via: 'exact' }, 'new'), /missing/)
+  assert.match(pileOf({ result: 'not_listed' }, 'invalid', true), /wrong/)
+  assert.equal(pileOf({ result: 'not_listed' }, undefined, false), 'for you to decide')
+  assert.equal(rateOf(0, 0), 0)
+  assert.equal(rateOf(1, 3), 0.25)
 })

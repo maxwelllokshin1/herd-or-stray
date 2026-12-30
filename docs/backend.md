@@ -273,6 +273,12 @@ confirms it.
   `python3 api/scripts/gen_umbrella.py && python3 api/scripts/expand_bank.py`. The
   first shares narrow lists with the broad question above them (every "bird of
   prey" is also "a bird"; the pairs are in `UNDER`), the second merges and checks.
+- Say which questions share answers in [shared.txt](../api/content/shared.txt)
+  (`bird < birdprey` puts every bird of prey on the bird list; `= a b c` shares other names).
+- Pull whole lists from Wikidata: describe the list in [wikidata.json](../api/content/wikidata.json),
+  then run `python3 api/scripts/wikidata.py && python3 api/scripts/expand_bank.py`.
+  Read what it pulled first: Wikidata files coffee under "emotion".
+- New questions go in `api/content/source/30-*.txt` and up; `expand_bank.py` adds them.
 - Change the rules in [text.js](../api/src/daily/text.js) and add a test in
   [daily.test.js](../api/test/daily.test.js). Run `docker compose exec -T api npm test`.
 - To try party mode alone, host a game and run `docker compose exec api npm run bots -- CODE`
@@ -311,6 +317,20 @@ isn't listed or learned again). Each can be undone while the page is open. They
 count right away and survive a reload of `prompts.json`; `unlearn` removes an
 accepted one later. Requests that change something must be JSON, so another site
 can't send them with your saved password.
+
+**The live check** ([lookup.js](../api/src/daily/lookup.js)). For questions in
+`wikidata.json`, a guess that isn't on the list is looked up on Wikidata while
+the player waits (2.5 seconds at most). If something with exactly that name is
+the right sort of thing, it becomes an answer with a count of 1. Each guess is
+checked once per question; the verdict is kept in `judgements`. If Wikidata is
+slow, down or says to wait, the guess is just "not on the list". Only the guess
+is sent. `ANSWER_LOOKUP=0` turns it off.
+
+**Why guesses are refused** ([rejects.js](../api/src/ops/rejects.js)).
+`npm run daily -- rejects 200 --check` sorts the most refused guesses into piles
+(another name, a typo, missing, too broad, wrong). The number to watch is the
+share of *good* guesses refused, per question: it's on `/api/stats` and in the
+Discord report.
 
 **Risk:** player IDs are free to make, so a script could teach the game a junk answer. The blocked-word list and the 3-player minimum help. Raise `minPlayers` once traffic grows.
 

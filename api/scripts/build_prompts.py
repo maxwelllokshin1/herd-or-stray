@@ -50,11 +50,14 @@ DICT = Path('/usr/share/dict/words')
 ARTICLES = re.compile(r'^(a|an|the|some)\s+')
 
 
+PLAIN = str.maketrans({'ß': 'ss', 'æ': 'ae', 'œ': 'oe', 'ø': 'o', 'ł': 'l', 'đ': 'd', 'ð': 'd', 'þ': 'th', 'ı': 'i'})
+
+
 def normalize(text):
     """Same as normalize() in api/src/daily/text.js."""
     t = unicodedata.normalize('NFKD', str(text or ''))
     t = re.sub('[̀-ͯ]', '', t).lower()
-    t = t.replace('&', ' and ')
+    t = t.translate(PLAIN).replace('&', ' and ')
     t = re.sub("['’`]", '', t)
     t = re.sub(r'[^a-z0-9]+', ' ', t).strip()
     return ARTICLES.sub('', t, count=1)
@@ -104,12 +107,12 @@ def parse_answer(raw):
     count = re.search(r'\s*:(\d+)$', raw)  # only a trailing ":12" is a count ("Mission: Impossible" is a name)
     if count:
         raw = raw[:count.start()]
-    parts = re.split(r'\s*([=~])\s*', raw)
-    a = {'name': parts[0].strip(), 'aliases': [], 'typos': [], 'count': int(count.group(1)) if count else None}
+    parts = re.split(r'\s*([=~^])\s*', raw)
+    a = {'name': parts[0].strip(), 'aliases': [], 'typos': [], 'surnames': [], 'count': int(count.group(1)) if count else None}
     for mark, val in zip(parts[1::2], parts[2::2]):
         val = val.strip()
         if val:
-            (a['aliases'] if mark == '=' else a['typos']).append(val)
+            a[{'=': 'aliases', '~': 'typos', '^': 'surnames'}[mark]].append(val)
     return a
 
 

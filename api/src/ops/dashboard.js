@@ -9,6 +9,7 @@ import { createHash, randomBytes, timingSafeEqual } from 'node:crypto'
 import { Router } from 'express'
 import { pool } from '../db.js'
 import { DAILY_TZ, addDays, gameDay } from '../daily/clock.js'
+import { rejectRates } from './rejects.js'
 import { gatherReport } from './report.js'
 import { ReviewError, findAnswers, listRefused, review, undoReview } from './review.js'
 
@@ -124,6 +125,7 @@ export async function gatherStats({ flock = { rooms: 0, players: [] }, now = new
     hours: { today: perHour(today), yesterday: perHour(yesterday), now: hourIn(now) },
     todaySoFar,
     report: await reportCached(now),
+    rejects: await rejectRates(),
   }
 }
 
@@ -256,6 +258,12 @@ const PAGE = `<!DOCTYPE html>
     <div class="row" id="today"></div>
   </section>
   <section class="card">
+    <h2>Good guesses refused, last <span id="ratesDays">14</span> days</h2>
+    <div class="row" id="rate"></div>
+    <p class="muted">Guesses that were turned down and the list takes now. A high question's list needs work.</p>
+    <ul id="rates"></ul>
+  </section>
+  <section class="card">
     <h2>Refused guesses</h2>
     <p class="muted">What players typed that wasn't on the list, most refused first. <b>Accept</b> adds it as an answer (fix the spelling first if you need to), <b>Same as…</b> makes it another name for an answer that's there, <b>No</b> hides it for good. It counts in the game right away.</p>
     <ul id="refused"></ul>
@@ -364,6 +372,12 @@ async function load() {
     $('back').replaceChildren(
       backStat(g.back.dayBack, g.back.dayBase, 'played again the next day'),
       backStat(g.back.weekBack, g.back.weekBase, 'came back within a week'))
+    const j = s.rejects, pct = (x) => (x > 0 && x < 0.001 ? '<0.1' : (x * 100).toFixed(1)) + '%'
+    $('ratesDays').textContent = j.days
+    const rate = el('div', { class: 'stat' })
+    rate.append(el('b', { class: j.rate > 0.05 ? 'bad' : j.rate > 0.02 ? 'warn' : 'good' }, pct(j.rate)), el('span', {}, 'of good guesses (' + n(j.good) + ' refused, ' + n(j.accepted) + ' accepted)'))
+    $('rate').replaceChildren(rate)
+    $('rates').replaceChildren(...(j.worst.length ? j.worst.map((w) => li(w.question + ' ' + pct(w.rate) + ' (' + n(w.good) + ' refused, ' + n(w.accepted) + ' accepted)')) : [li('None', 'muted')]))
     const r = s.report
     $('yesterday').replaceChildren(stat(r.yesterday.players, 'played'), stat(r.yesterday.answers, 'daily answers'), stat(r.yesterday.rounds, 'unlimited rounds'), stat(r.learned, 'answers learned (24h)'))
     const unused = r.unused, days = Math.floor(unused / 3)
@@ -400,7 +414,7 @@ function refusedRow(item) {
   const row = el('li')
   const others = item.spellings.length > 1 ? ' · typed as ' + item.spellings.slice(0, 6).join(', ') + (item.spellings.length > 6 ? '…' : '') : ''
   const about = el('div')
-  about.append(el('b', {}, item.question), el('span', { class: 'muted' }, ' · refused ' + (item.times === 1 ? 'once' : n(item.times) + ' times') + others))
+  about.append(el('b', {}, item.question), el('span', { class: 'muted' }, ' · refused ' + (item.times === 1 ? 'once' : n(item.times) + ' times') + others + (item.checked ? ' · probably wrong (not on Wikidata as one)' : '')))
   const status = el('span', { class: 'bad', role: 'alert' })
 
   const decide = el('div', { class: 'guess' })

@@ -8,6 +8,7 @@ import { pool } from '../db.js'
 import { DAILY_TZ, addDays, gameDay } from '../daily/clock.js'
 import { PLAN_AHEAD_DAYS, PROMPTS_PER_DAY, bothWaysBank } from '../daily/content.js'
 import { dayLabel, learnedLines, n, plain } from './format.js'
+import { rejectRates } from './rejects.js'
 
 const SHOW_ERRORS = 8
 
@@ -75,6 +76,7 @@ export async function gatherReport(env = process.env, now = new Date()) {
     repeats,
     stats,
     learned,
+    rejects: await rejectRates(),
     unused,
     server: {
       backupAt: num(env.BACKUP_AT) && num(env.BACKUP_AT) * 1000,
@@ -106,6 +108,11 @@ export function formatReport(r) {
   if (!r.learned.length) out.push('🧠 No new answers learned')
   else {
     out.push(`🧠 Learned ${r.learned.length} answer${r.learned.length === 1 ? '' : 's'}:`, ...learnedLines(r.learned))
+  }
+  if (r.rejects?.good) {
+    const pct = (x) => `${(x * 100).toFixed(1)}%`
+    const w = r.rejects.worst[0]
+    out.push(`🎯 Good guesses refused: ${pct(r.rejects.rate)} in ${r.rejects.days} days | worst: ${plain(w.question)} ${pct(w.rate)}`)
   }
   out.push('')
 

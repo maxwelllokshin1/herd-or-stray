@@ -129,10 +129,6 @@ body.at-party .pasture {
   z-index: 10000;
 }
 
-.sky__best {
-  z-index: 10001;
-}
-
 .sky__float,
 .sky__flash {
   z-index: 10003;
@@ -514,54 +510,7 @@ body.at-party .pasture {
   50% { opacity: 0; }
 }
 
-/* the world's best answer, riding on the main flock */
-.sky__best {
-  position: absolute;
-  margin: 0;
-  padding: 2px 8px 3px;
-  transform: translate(-50%, -100%);
-  border: 3px solid #2a1d3a;
-  background: #ffd84a;
-  color: #2a1d3a;
-  font-size: 0.85rem;
-  font-weight: bold;
-  line-height: 1.15;
-  text-align: center;
-  white-space: nowrap;
-  box-shadow: 0 3px 0 #2a1d3a;
-  transition: left 0.6s steps(6), top 0.6s steps(6);
-  animation: mark-in 0.35s steps(3) 0.9s both;
-  pointer-events: none;
-}
-
-.sky__best--stray {
-  background: #c9a2f0;
-}
-
-.sky__best small {
-  font-size: 0.7rem;
-  opacity: 0.75;
-}
-
-.sky__best-what {
-  display: block;
-  font-size: 0.62rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-@media (max-width: 640px) {
-  .sky__best {
-    font-size: 0.78rem;
-    padding: 1px 6px 2px;
-  }
-  .sky__best-what {
-    font-size: 0.56rem;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .sky__best,
   .sky__caret,
   .sky__ghost .sky__mark {
     animation: none;

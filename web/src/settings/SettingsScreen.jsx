@@ -153,8 +153,16 @@ export default function SettingsScreen({ onBack, onFeedback, onPrivacy }) {
           options={[true, false]}
           value={s.tutorialOnStart}
           onChange={(tutorialOnStart) => updateSettings({ tutorialOnStart })}
-          format={(v) => (v ? 'Show' : 'Skip')}
+          format={(v) => (v ? 'Every time' : 'First time')}
         />
+        <Choice
+          label="Helper words"
+          options={[true, false]}
+          value={s.helperWords}
+          onChange={(helperWords) => updateSettings({ helperWords })}
+          format={(v) => (v ? 'On' : 'Off')}
+        />
+        <p className="daily-card__small settings__note">A helper word is the free answer in (brackets) under a question. It's worth 0 points.</p>
       </section>
 
       <section className="daily-card settings__card">

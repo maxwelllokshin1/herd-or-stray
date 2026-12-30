@@ -20,7 +20,7 @@ const RULES = {}
 const add = (ids, rule) => {
   for (const id of ids.split(' ')) RULES[id] = rule.extras ? { ...rule, extras: rule.extras.map(singular) } : rule
 }
-add('job jobtitle jobkids jobanimal doctorjob', { kinds: true, extras: JOB })
+add('job jobtitle doctorjob', { kinds: true, extras: JOB })
 add('flower', { kinds: true, extras: PLANT })
 add('tree deciduous evergreen', { kinds: true, extras: [...PLANT, 'wood', 'sapling', 'log'] })
 add('houseplant poisonous bulbplant', { kinds: true, extras: PLANT })
@@ -57,6 +57,7 @@ add('gem rock metaltype', { kinds: true, extras: ['stone', 'gem', 'gemstone', 'c
 add('cloud', { extras: ['cloud'] })
 add('instrument stringinstrument percussion blow', { kinds: true })
 add('tool vehicle boat jewelry makeup hairstyle kitchentool kitchenappliance cleaningsupply fashionitem toy', { kinds: true })
+add('amphibian butterflymoth', { kinds: true, extras: ['frog', 'butterfly', 'moth'] })
 add('dance partnerdance', { kinds: true, extras: ['dance', 'dancing'] })
 add('musicgenre', { kinds: true, extras: ['music'] })
 add('muscle', { extras: ['muscle'] })

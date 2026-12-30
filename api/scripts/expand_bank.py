@@ -6,6 +6,9 @@
     python3 api/scripts/expand_bank.py --base REV start from prompts.json as it was at a git revision
 
 Reads   api/content/expand/*.txt     extra answers for existing questions
+        api/content/shared.txt       which questions share their answers
+        api/content/source/30-*.txt and up   new questions (the format is in build_prompts.py):
+                                     ones the bank doesn't have yet are added
 Writes  api/content/prompts.json     (in place, same formatting)
         api/content/expand/REPORT.md
 
@@ -15,7 +18,8 @@ Format (the same answer syntax as api/content/source, without text or broad word
     fruit                                  the id of a question already in prompts.json
       Soursop =guanabana ~sour sop; Durian:2; Rambutan
 
-"=x" adds an alias, "~x" a typo, ":3" sets the starting count (default 1: a
+"=x" adds an alias, "~x" a typo, "^x" a surname (an alias that two people can
+share, so it never makes them the same answer), ":3" sets the starting count (default 1: a
 new answer starts as rare as it gets, so it scores well on Stray questions and
 grows as players pick it). Answers already accepted for the question (by name,
 alias or plural) are skipped, but their new aliases are added. Anything that
@@ -30,6 +34,7 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_prompts  # noqa: E402
 from build_prompts import normalize, singular, parse_answer, sentence_case  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -78,6 +83,30 @@ def kind_of(text, seen):
     return None
 
 
+def join_doubles(p, log):
+    """One answer that got in twice ("Smorrebrod" and "Smørrebrød"): the first one keeps both counts."""
+    seen, kept = {}, []
+    for a in p['answers']:
+        first = seen.get(normalize(a['name']))
+        if first:
+            log(f'"{a["name"]}" joined to "{first["name"]}"')
+            first['count'] += a['count']
+        else:
+            kept.append(a)
+            seen.setdefault(normalize(a['name']), a)
+        target = first or a
+        for key in ('aliases', 'typos'):
+            mine = [s for s in a.get(key, []) if seen.setdefault(normalize(s), target) is target]
+            if first:
+                have = {normalize(s) for s in [first['name'], *first.get('aliases', []), *first.get('typos', [])]}
+                mine = [*first.get(key, []), *(s for s in mine if normalize(s) not in have)]
+            if mine:
+                target[key] = mine
+            else:
+                target.pop(key, None)
+    p['answers'] = sorted(kept, key=lambda a: -a['count'])
+
+
 def merge(p, new, words, blocked, log):
     seen = {}  # every key the game would look up -> answer name
     for a in p['answers']:
@@ -89,12 +118,13 @@ def merge(p, new, words, blocked, log):
             seen.setdefault(normalize(s), a['name'])
     broad = {normalize(b) for b in p.get('broad', [])}
     broad |= {singular(b) for b in broad}
+    is_broad = lambda k: k in broad or singular(k) in broad
     by_name = {a['name']: a for a in p['answers']}
     rude = lambda s: any(f' {b} ' in f' {normalize(s)} ' for b in blocked)
     added = 0
 
     def free(k, owner):
-        return k and k not in broad and seen.get(k, owner) == owner and seen.get(singular(k), owner) == owner
+        return k and not is_broad(k) and seen.get(k, owner) == owner and seen.get(singular(k), owner) == owner
 
     for a in new:
         name = sentence_case(a['name'])
@@ -102,12 +132,12 @@ def merge(p, new, words, blocked, log):
         if not k or rude(name):
             log(f'skipped "{name}" (empty or blocked word)')
             continue
-        if k in broad or singular(k) in broad:
+        if is_broad(k):
             continue  # the question says this is too broad
         owner = seen.get(k) or seen.get(singular(k))
-        if not owner:  # one of its other names is already an answer: the same thing
-            owner = next((seen.get(normalize(s)) or seen.get(singular(normalize(s))) for s in a['aliases']
-                          if seen.get(normalize(s)) or seen.get(singular(normalize(s)))), None)
+        if not owner:  # one of its other names is already an answer: the same thing (unless they name two)
+            owners = {seen.get(normalize(s)) or seen.get(singular(normalize(s))) for s in a['aliases']} - {None}
+            owner = owners.pop() if len(owners) == 1 else None
         if not owner and p['label'] == 'herd':
             owner = kind_of(singular(k), seen)
             # only when its ending is the answer's own name: "dutch flag" is no
@@ -121,13 +151,13 @@ def merge(p, new, words, blocked, log):
             target = by_name[owner]
             for s in [name, *a['aliases']]:
                 ks = normalize(s)
-                if ks and ks not in seen and singular(ks) not in seen and ks not in broad and not rude(s):
+                if ks and ks not in seen and singular(ks) not in seen and not is_broad(ks) and not rude(s):
                     target.setdefault('aliases', []).append(s)
                     seen[ks] = seen[singular(ks)] = owner
             for s in a['typos']:
                 ks = normalize(s)
                 known = target.get('typos', [])
-                if ks and ks not in seen and ks not in broad and not rude(s) and len(known) < MAX_TYPOS \
+                if ks and ks not in seen and not is_broad(ks) and not rude(s) and len(known) < MAX_TYPOS \
                         and not all(w in words for w in ks.split()):
                     target['typos'] = [*known, s]
                     seen[ks] = owner
@@ -135,7 +165,7 @@ def merge(p, new, words, blocked, log):
         entry = {'name': name, 'count': a['count'] or 1}
         seen[k] = seen[singular(k)] = name
         aliases = []
-        for s in a['aliases']:
+        for s in [*a['aliases'], *a.get('surnames', [])]:
             ks = normalize(s)
             if ks in (k, singular(k)) or ks in aliases:
                 continue
@@ -147,7 +177,7 @@ def merge(p, new, words, blocked, log):
         typos = []
         for s in a['typos']:
             ks = normalize(s)
-            if not ks or ks in seen or ks in broad or rude(s):
+            if not ks or ks in seen or is_broad(ks) or rude(s):
                 continue
             if all(w in words for w in ks.split()):
                 continue  # a real word is not a typo
@@ -163,6 +193,41 @@ def merge(p, new, words, blocked, log):
         added += 1
     p['answers'].sort(key=lambda a: -a['count'])  # stable: ties keep their order
     return added
+
+
+def new_questions(by_id, words, notes):
+    """Questions from source/30-*.txt and up that the bank doesn't have yet."""
+    build_prompts.MAX_ANSWERS = 200  # (whole lists, not just the favourites)
+    prompts, errors = build_prompts.read_sources()
+    fresh = [p for p in prompts if int(p['src'].split('-')[0]) >= 30 and p['id'] not in by_id]
+    return [build_prompts.clean(p, words, notes) for p in fresh], errors
+
+
+def as_new(a, count=1):
+    return {'name': a['name'], 'aliases': list(a.get('aliases', [])), 'typos': list(a.get('typos', [])), 'count': count}
+
+
+def share(by_id, words, blocked, notes):
+    """content/shared.txt: answers that belong on other lists too, and other names the lists have in common."""
+    added, errors = 0, []
+    for line in (CONTENT / 'shared.txt').read_text('utf8').splitlines():
+        line = line.split('#')[0].strip()
+        if not line:
+            continue
+        same = line.startswith('=')
+        ids = line.replace('=', ' ').replace('<', ' ').split()
+        errors += [f'shared.txt: unknown question id "{i}"' for i in ids if i not in by_id]
+        ids = [i for i in ids if i in by_id]
+        if not same:
+            target = by_id[ids[0]]
+            for i in ids[1:]:
+                added += merge(target, [as_new(a) for a in by_id[i]['answers']], words, blocked, notes[ids[0]].append)
+            continue
+        lists = {i: {normalize(a['name']): a for a in by_id[i]['answers']} for i in ids}
+        for i in ids:
+            known = [as_new(a) for j in ids if j != i for k, a in lists[j].items() if k in lists[i] and (a.get('aliases') or a.get('typos'))]
+            merge(by_id[i], known, words, blocked, notes[i].append)
+    return added, errors
 
 
 def game_check():
@@ -191,21 +256,30 @@ def main():
     else:
         bank = json.loads(raw)
     by_id = {p['id']: p for p in bank['prompts']}
+    notes = defaultdict(list)
+    for p in bank['prompts']:
+        join_doubles(p, notes[p['id']].append)
     adds, errors = read_expansions()
     errors += [f'unknown question id "{i}"' for i in adds if i not in by_id]
-    notes = defaultdict(list)
     before = {p['id']: len(p['answers']) for p in bank['prompts']}
+    fresh, bad_lines = new_questions(by_id, words, notes)
+    bank['prompts'] += fresh
+    by_id.update({p['id']: p for p in fresh})
+    errors = [e for e in errors if not any(f'"{p["id"]}"' in e for p in fresh)] + bad_lines
     total = 0
     for pid, new in adds.items():
         if pid in by_id:
             total += merge(by_id[pid], new, words, blocked, notes[pid].append)
+    more, bad_lines = share(by_id, words, blocked, notes)
+    total += more
+    errors += bad_lines
 
     under = sorted((len(p['answers']), p['id'], p['text']) for p in bank['prompts'] if len(p['answers']) < 50)
     sizes = [len(p['answers']) for p in bank['prompts']]
     lines = [
         '# Answer bank expansion: report', '',
         'Built by `python3 api/scripts/expand_bank.py` from `api/content/expand/*.txt`.', '',
-        f'- Questions: {len(sizes)}',
+        f'- Questions: {len(sizes)} ({len(fresh)} new)',
         f'- Answers before: {sum(before.values())}; after: {sum(sizes)} (+{total})',
         f'- Smallest question: {min(sizes)} answers; median {sorted(sizes)[len(sizes) // 2]}; largest {max(sizes)}',
         f'- Questions under 50 answers: {len(under)}', '',

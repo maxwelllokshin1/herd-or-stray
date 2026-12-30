@@ -16,7 +16,7 @@ export function learnedLines(learned) {
     .slice(0, SHOW_LEARNED)
     .map(
       (a, i) =>
-        `${i + 1}. Question: ${plain(a.text)} | Answer: ${plain(a.name)} | ${a.players ?? '?'} players | unlearn = \`${unlearnCommand(a.prompt_id, a.name)}\``,
+        `${i + 1}. Question: ${plain(a.text)} | Answer: ${plain(a.name)} | ${a.players ? `${a.players} players` : 'on Wikidata, or added by you'} | unlearn = \`${unlearnCommand(a.prompt_id, a.name)}\``,
     )
   if (learned.length > SHOW_LEARNED) lines.push(`…and ${learned.length - SHOW_LEARNED} more: \`./deploy/daily.sh learned\``)
   return lines

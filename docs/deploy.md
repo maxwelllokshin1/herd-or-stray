@@ -280,6 +280,7 @@ dc logs --since 1h web                  # Caddy / HTTPS log
 dc exec db psql -U herd herd            # look in the database
 dc exec api npm run daily -- report     # today's daily: plays, misses
 dc exec api npm run daily -- learn --dry
+./deploy/daily.sh rejects --check       # the 200 most refused guesses, sorted by why (checks them on Wikidata)
 ./deploy/daily.sh learned               # answers learned this week, with remove commands
 ./deploy/unlearn.sh fruit "kiwi"        # remove one, for good
 ./deploy/diagnose.sh                    # send the Discord report now

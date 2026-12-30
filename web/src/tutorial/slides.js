@@ -25,6 +25,6 @@ export const SLIDES = [
   {
     demo: 'line',
     title: 'How you score',
-    text: "Each answer gets 30, 60, 90 or 120 points. Your sheep walks left for a good Herd answer, your wolf right for a good Stray one. The further from the middle, the better!\n\nStuck? Every question shows a free answer in (brackets). It always counts, but it's worth 0. So is running out of time.",
+    text: "Each answer gets 30, 60, 90 or 120 points. Your sheep walks left for a good Herd answer, your wolf right for a good Stray one. The further from the middle, the better!\n\nStuck? Every question has a helper word in (brackets). It always counts, but it's worth 0. So is running out of time.",
   },
 ]

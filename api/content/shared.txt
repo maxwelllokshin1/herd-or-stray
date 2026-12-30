@@ -1,0 +1,79 @@
+# Lists that share their answers, so an answer (or another name for one) added
+# to one question reaches every question it belongs on. Used by expand_bank.py.
+#
+#   zoo < bigcat monkey     everything on the lists to the right is also right
+#                           for the question on the left, so it's added there
+#   = lake river sea        the same thing on several of these lists goes by the
+#                           same other names on all of them
+#
+# Only put a list on the right when ALL of its answers fit, as they're written:
+# "Apple" on a list of pies isn't a dessert.
+
+# animals
+reptile < snake
+bird < birdprey flightless
+bug < insectfly
+eggsnotbird < reptile amphibian insectfly
+nolegs < snake
+watermammal < whale
+oceananimal < shark whale
+zoo < bigcat monkey
+extinctanimal < dinosaur
+tree < evergreen deciduous
+= zoo farm pet farmanimal2 oceananimal seacreature reptile rodent bigcat safari australiaanimal arcticanimal rainforestanimal desertanimal herdanimal nocturnal horns spots pouch watermammal nolegs eggsnotbird whale shark snake monkey hibernate changecolor blackwhite endangered extinctanimal venomous amphibian bird birdprey seabird flightless
+= bug insectfly butterflymoth venomous
+= tree evergreen deciduous
+
+# places
+river < europeriver usriver
+island < europeisland usisland caribbeanisland asiaisland islandcountry
+mountain < usmountain volcano
+water < river lake sea gulfstrait canal waterfall asiawater
+europecity < ukcity spain france germany italycity scandinaviacity europecapital
+asiacity < japan chinacity indiacity asiacapital
+africacity < africacapital
+capital < asiacapital europecapital africacapital
+landmark < castle worship famousbridge tallbuilding museumfamous
+= river europeriver usriver water
+= lake water
+= sea water gulfstrait asiawater
+= island europeisland usisland caribbeanisland asiaisland islandcountry
+= mountain usmountain volcano
+= capital asiacapital europecapital africacapital europecity asiacity africacity southamericacity rivercity olympics ukcity spain france germany italycity scandinaviacity japan chinacity indiacity
+= uscity statecapital californiacity texascity olympics
+= landmark castle worship famousbridge tallbuilding museumfamous worldwonders sculpture
+
+# food
+fruit < berry citrus pit redinside
+vegetable < greenveg underground
+greenveg < leafygreen
+spice < herbs
+drink < cocktail wine coffeedrink sodabrand
+sandwich2 < breadworld
+restaurantchain < fastfood
+= fruit berry citrus pit redinside
+= vegetable greenveg underground leafygreen
+= spice herbs
+= dessert dessertworld pastryshop
+= soup stewcurry noodledish ricedish japanesefood chinesefood asianfood indianfood
+= sauce condiment
+
+# people, sports, music and the rest
+instrument < blow stringinstrument percussion
+sport < teamsport watersport icesport racket olympicsport martialart
+dance < partnerdance
+sportslegend < soccerplayer basketballplayer wrestling
+worldleader < uspresident primeminister kingqueen
+villain < batmanvillain
+vehicle < boat aircraft motorcycle
+rock < gem
+illness < vaccine
+= instrument blow stringinstrument percussion
+= sport teamsport watersport icesport racket olympicsport noball
+= uspresident famouspresident worldleader nobelwinner primeminister kingqueen worldfamous
+= scientist inventor nobelwinner philosopher famouswoman explorer worldfamous
+= author poet nobelwinner worldfamous
+= painter composer inventor worldfamous
+= singer rapper actor actress comedian filmdirector celebrity
+= classicmovie scarymovie scifimovie comedymovie bestpicture moviesequel christmasmovie musical
+= greekgod romangod norsegod egyptgod

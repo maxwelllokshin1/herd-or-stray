@@ -16,6 +16,10 @@
 //   learn [--dry]   add answers that enough players typed (the server does this every hour);
 //                   --dry only shows what it would add
 //   learned [days]  answers learned from players in the last 7 (or n) days, with the command to remove each
+//   rejects [n] [--check]
+//                   the 200 (or n) most refused guesses of the last 90 days, sorted into piles, and
+//                   how many good guesses each question refuses; --check looks the unknown ones up on
+//                   Wikidata first, which adds the good ones (about a second each)
 //   unlearn <prompt> <answer>
 //                   remove a learned answer for good (it's never learned again)
 //   diagnose [--send]
@@ -30,6 +34,7 @@ import { tick } from '../src/daily/service.js'
 import { learnAnswers, listLearned, unlearnAnswer, unlearnCommand } from '../src/daily/learn.js'
 import { formatReport, gatherReport } from '../src/ops/report.js'
 import { sendDiscord } from '../src/ops/discord.js'
+import { rejectRates, sortRejects } from '../src/ops/rejects.js'
 
 const [cmd, ...args] = process.argv.slice(2)
 const days = (list) => {
@@ -175,6 +180,17 @@ try {
       }
       break
     }
+    case 'rejects': {
+      const list = await sortRejects({ limit: Number(args.find((a) => /^\d+$/.test(a))) || 200, check: args.includes('--check') })
+      for (const [pile, rows] of [...Map.groupBy(list, (r) => r.pile)].sort((a, b) => b[1].length - a[1].length)) {
+        console.log(`\n${pile}: ${rows.length}`)
+        for (const r of rows) console.log(`  ${String(r.times).padStart(3)}× ${r.prompt_id.padEnd(18)} ${r.input}`)
+      }
+      const { days: since, rate, worst } = await rejectRates()
+      console.log(`\nGood guesses refused, last ${since} days: ${(rate * 100).toFixed(1)}%`)
+      for (const w of worst) console.log(`  ${(w.rate * 100).toFixed(1).padStart(5)}%  ${w.question} (${w.good} refused, ${w.accepted} accepted)`)
+      break
+    }
     case 'unlearn':
       if (args.length < 2) fail('Usage: unlearn <prompt id> <answer>')
       console.log(await unlearnAnswer(args[0], args.slice(1).join(' ')))
@@ -188,7 +204,7 @@ try {
       break
     }
     default:
-      console.log('Commands: check, sync, plan [--redo], rebuild [--force], show [day], preview <day>, report [day], tick, learn [--dry], learned [days], unlearn <prompt> <answer>, diagnose [--send]')
+      console.log('Commands: check, sync, plan [--redo], rebuild [--force], show [day], preview <day>, report [day], tick, learn [--dry], learned [days], rejects [n] [--check], unlearn <prompt> <answer>, diagnose [--send]')
   }
 } catch (err) {
   console.error(err.message)

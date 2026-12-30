@@ -39,17 +39,18 @@ Your answer is ranked against every other answer to that question, from the most
 | **0** | The free answer: *Freebie* | The free answer: *Freebie* |
 | **0** | Time ran out: *Fell Asleep* | Time ran out: *Fell Asleep* |
 
-**Stuck?** Every question gives away its most obvious answer in brackets, like "Name a job. (Teacher)". You can always say it, but it's worth nothing on either side, and it's left out of the ranking.
+**Stuck?** Every question comes with a helper word in brackets, its most obvious answer, like "Name a job. (Teacher)". You can always say it, but it's worth nothing on either side, and it's left out of the ranking. Want it harder? Turn helper words off in the settings.
 
 A daily is 3 cards, 2 sides each, so a flawless game is **720**. Score 90% of that and you're the Big Bad Wolf. Score under 30% and you're *More Sheep Than Wolf*.
 
 ### It knows what you meant
 
-There are more than **90,000 answers** across **553 questions**, and the game tries hard to give you credit:
+There are more than **150,000 answers** across **621 questions**, and the game tries hard to give you credit:
 
 - **Other names count.** "Austin, Texas" is Austin, and "River Nile" is the Nile.
 - **Specific answers count.** "CVS store manager" is a store manager, and a "yellow-rumped warbler" is a warbler.
 - **Typos get a second chance.** Type "lourve" and it asks if you meant the Louvre.
+- **New answers get looked up.** Not on the list? For a lot of questions the game checks Wikidata while you wait, and if you're right, your answer counts and joins the list for everyone.
 - **The herd moves.** Answers that players give nudge the rankings, so what's popular can change over time.
 
 ## A new theme every day

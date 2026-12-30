@@ -3,14 +3,15 @@
 //
 // Keep this in step with what the game really does. What's stored is in
 // api/src/schema.sql; only feedback is sent anywhere (to GitHub, by
-// api/src/feedback/feedback.js; the weather is asked for by the server, with
+// api/src/feedback/feedback.js), and the words of an unlisted guess (to
+// Wikidata, by api/src/daily/lookup.js; the weather is asked for by the server, with
 // nothing about a player); deleting is api/src/daily/privacy.js. Friends
 // mode's rooms are api/src/friends/ (barn.js, routes.js).
 import { useEffect, useRef } from 'react'
 import DeleteData from './DeleteData'
 import './Privacy.css'
 
-const UPDATED = 'December 22, 2026'
+const UPDATED = 'December 29, 2026'
 
 export function PrivacyLink({ onOpen }) {
   return (
@@ -96,6 +97,10 @@ export default function PrivacyNotice({ onClose, onFeedback }) {
             (misspellings are grouped together), it becomes a new answer, counted as if each of them had given it. Only
             the answer is added, never who typed it.
           </li>
+          <li>
+            To check a guess that isn't on the list: on some questions our server looks it up on Wikidata, the free
+            encyclopedia database. Only the words you typed are sent, never your name, player ID or address.
+          </li>
         </ul>
 
         <h3>Who we share it with</h3>
@@ -120,6 +125,10 @@ export default function PrivacyNotice({ onClose, onFeedback }) {
             <strong>GitHub,</strong> the service we use to track bugs and ideas. Feedback that passes our spam filter is
             sent there as the kind and the message only, without your name or player ID. Messages that look like spam are
             never sent.
+          </li>
+          <li>
+            <strong>Wikidata,</strong> which our server asks about a guess that isn't on the list yet. It gets the words of the
+            guess and nothing about you.
           </li>
           <li>Anyone the law requires us to share it with.</li>
         </ul>

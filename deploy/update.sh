@@ -31,11 +31,11 @@ PY
 $COMPOSE up -d --build || fail "the containers didn't build or start"
 docker image prune -f > /dev/null
 
-# wait up to 2 minutes for the api to report healthy
+# wait up to 5 minutes (the question bank loads first) for the api to report healthy
 i=0
 until [ "$(docker inspect -f '{{.State.Health.Status}}' "$($COMPOSE ps -q api)" 2>/dev/null)" = healthy ]; do
   i=$((i + 1))
-  [ $i -ge 24 ] && fail "the api isn't healthy 2 minutes after starting"
+  [ $i -ge 60 ] && fail "the api isn't healthy 5 minutes after starting"
   sleep 5
 done
 $COMPOSE ps

@@ -1,0 +1,13 @@
+# Good guesses that were refused, found with `npm run daily -- rejects`.
+emotion
+  Upset; Pissed off =pissed =ticked off
+computerpart
+  VRAM =video memory =video ram
+harrypotter
+  Ron Weasley ~weasly ~wesley
+japanesefood
+  Poke bowl =poke
+fastfood
+  Naugles
+milkshake
+  Snickerdoodle =snicker doodle

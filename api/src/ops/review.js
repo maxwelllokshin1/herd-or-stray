@@ -16,8 +16,8 @@
 import { pool, withTx } from '../db.js'
 import { readRetired } from '../daily/content.js'
 import { clusterGuesses, displayName, readLearnBlocked, rude } from '../daily/learn.js'
-import { rulesFor } from '../daily/kinds.js'
-import { SUGGEST_VIA, makeMatcher, normalize, singular } from '../daily/text.js'
+import { matcherFor } from '../daily/guess.js'
+import { SUGGEST_VIA, normalize, singular } from '../daily/text.js'
 
 export const REVIEW = {
   days: 90, // older guesses drop off the list
@@ -44,12 +44,6 @@ const WAITING = `
     AND NOT EXISTS (SELECT 1 FROM unlearned u WHERE u.prompt_id = m.prompt_id AND u.spelling = m.normalized)
   GROUP BY 1, 2`
 
-async function matcherFor(db, promptId) {
-  const spellings = await db.query('SELECT spelling, answer_id AS "answerId", kind FROM answer_spellings WHERE prompt_id = $1', [promptId])
-  const broad = await db.query('SELECT term FROM broad_terms WHERE prompt_id = $1', [promptId])
-  return makeMatcher(spellings.rows, broad.rows.map((r) => r.term), rulesFor(promptId))
-}
-
 /**
  * One question's refused guesses, grouped. Pure, so it's unit tested.
  * rows: [{ normalized, input, times }] -> [{ name, times, spellings }], most refused first
@@ -71,13 +65,15 @@ export function groupRefused(rows) {
     .sort((a, b) => b.times - a.times)
 }
 
-/** { items: [{ prompt, question, name, times, spellings }], more } */
+/** { items: [{ prompt, question, name, times, spellings, checked }], more }. checked: Wikidata was asked, and didn't vouch for it. */
 export async function listRefused() {
   const { rows } = await pool.query(`${WAITING} ORDER BY times DESC, m.prompt_id, m.normalized LIMIT $3`, [REVIEW.days, [...(await readRetired())], REVIEW.scan + 1])
   const more = rows.length > REVIEW.scan
   const blocked = await readLearnBlocked()
   const byPrompt = Map.groupBy(rows.slice(0, REVIEW.scan), (r) => r.prompt_id)
   const { rows: prompts } = await pool.query('SELECT id, text FROM prompts WHERE id = ANY($1)', [[...byPrompt.keys()]])
+  const { rows: said } = await pool.query(`SELECT prompt_id, normalized FROM judgements WHERE verdict = 'invalid' AND prompt_id = ANY($1)`, [[...byPrompt.keys()]])
+  const turnedDown = new Set(said.map((r) => `${r.prompt_id}|${r.normalized}`))
   const items = []
   const settled = [] // on the list by now, or rude: not worth looking at again
   for (const { id, text } of prompts) {
@@ -87,7 +83,7 @@ export async function listRefused() {
       if (!keep) settled.push([id, r.normalized])
       return keep
     })
-    for (const g of groupRefused(open)) items.push({ prompt: id, question: text, ...g })
+    for (const g of groupRefused(open)) items.push({ prompt: id, question: text, ...g, checked: g.spellings.some((s) => turnedDown.has(`${id}|${singular(s)}`)) })
   }
   if (settled.length) {
     await pool.query(
@@ -96,7 +92,8 @@ export async function listRefused() {
       [settled.map((s) => s[0]), settled.map((s) => s[1])],
     )
   }
-  items.sort((a, b) => b.times - a.times || a.question.localeCompare(b.question))
+  // the ones Wikidata already turned down are likely wrong: they wait at the end
+  items.sort((a, b) => a.checked - b.checked || b.times - a.times || a.question.localeCompare(b.question))
   return { items: items.slice(0, REVIEW.show), more: more || items.length > REVIEW.show }
 }
 

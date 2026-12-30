@@ -5,11 +5,15 @@ const ARTICLES = /^(a|an|the|some)\s+/
 
 // Lower case, accents and punctuation removed, single spaces, no leading
 // "a"/"an"/"the". Apostrophes are dropped so "Noah's" and "noahs" match.
+// Letters that don't come apart into a plain one and an accent (Tromsø, Łódź)
+const PLAIN = { ß: 'ss', æ: 'ae', œ: 'oe', ø: 'o', ł: 'l', đ: 'd', ð: 'd', þ: 'th', ı: 'i' }
+
 export function normalize(input) {
   return String(input ?? '')
     .normalize('NFKD')
     .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
+    .replace(/[ßæœøłđðþı]/g, (c) => PLAIN[c])
     .replace(/&/g, ' and ')
     .replace(/['’`]/g, '')
     .replace(/[^a-z0-9]+/g, ' ')
@@ -42,14 +46,15 @@ const irregular = (text) =>
 
 /**
  * Builds a matcher for one prompt.
- * spellings: [{ spelling (normalized), answerId, kind: 'name' | 'alias' | 'typo' }]
+ * spellings: [{ spelling (normalized), answerId, kind: 'name' | 'alias' | 'typo', count }]
+ *   (count: how popular the answer is, to pick between several a guess is part of)
  * broad: normalized terms that are too broad
  * rules: how freely this question takes specific answers (kinds.js)
  */
 // Matches that fix the player's spelling, narrow a guess down to the listed
 // answer it's a kind of ("russian beet" -> Beet), or read it as a listed answer:
 // the game asks "Did you mean ...?" before locking these in.
-export const SUGGEST_VIA = new Set(['typo', 'general', 'fuzzy', 'ai'])
+export const SUGGEST_VIA = new Set(['typo', 'general', 'fuzzy', 'ai', 'part'])
 
 export function makeMatcher(spellings, broad = [], { kinds = false, extras = [] } = {}) {
   const ai = new Map() // spellings the old AI referee matched to an answer
@@ -100,6 +105,14 @@ export function makeMatcher(spellings, broad = [], { kinds = false, extras = [] 
       // "rose petals" is a rose; "black", for "black bean", is only a good guess
       if (id != null && !broadSet.has(b)) return { result: 'match', answerId: id, via: b === one ? 'general' : 'extra', text }
     }
+    // the question's own word on the end adds nothing ("mango milkshake" for a milkshake flavor)
+    const words = one.split(' ')
+    while (words.length > 1 && broadSet.has(words.at(-1))) words.pop()
+    const short = words.join(' ')
+    if (short !== one && !broadSet.has(short)) {
+      const id = plural.get(short) ?? plural.get(singular(short))
+      if (id != null) return { result: 'match', answerId: id, via: 'extra', text }
+    }
     if (typo.has(text)) return { result: 'match', answerId: typo.get(text), via: 'typo', text }
     if (ai.has(text)) return { result: 'match', answerId: ai.get(text), via: 'ai', text }
     if (broadSet.has(text) || broadSet.has(one)) return { result: 'too_broad', text }
@@ -126,6 +139,9 @@ export function makeMatcher(spellings, broad = [], { kinds = false, extras = [] 
     // 6. spelled the way it sounds, or run together ("zues", "vango", "bobafet")
     const alike = soundsLike(text, plural) ?? soundsLike(one, plural)
     if (alike) return { result: 'match', answerId: alike, via: 'fuzzy', text }
+    // 7. only part of a listed answer ("lebron", "infinity war", "empire state")
+    const whole = partOf(text, spellings)
+    if (whole != null) return { result: 'match', answerId: whole, via: 'part', text }
     return { result: 'not_listed', text }
   }
 }
@@ -219,6 +235,29 @@ export function soundOf(text) {
     .replace(/(\w)\1+/g, '$1')
     .replace(/\./g, '')
     .replace(/(..)s$/, '$1') // (the list is kept in the singular)
+}
+
+// Little words that say nothing about which answer is meant.
+const SMALL = new Set(['and', 'the', 'of', 'in', 'on', 'for', 'with', 'from', 'to', 'at', 'by', 'or', 'new', 'old', 'big', 'little', 'red', 'blue', 'green', 'black', 'white'])
+
+// The listed answer that has the guess in it as whole words, starting at its
+// first or ending at its last: the most popular one when there are several (and
+// none, if two are as popular as each other). Only ever asked about.
+function partOf(text, spellings) {
+  if (text.length < 4 || SMALL.has(text)) return null
+  let best = null
+  let tied = false
+  for (const s of spellings) {
+    if (s.kind !== 'name' && s.kind !== 'alias' && s.kind !== 'learned') continue
+    if (!s.spelling.startsWith(`${text} `) && !s.spelling.endsWith(` ${text}`)) continue
+    if (best?.answerId === s.answerId) continue
+    const by = (s.count ?? 1) - (best?.count ?? 0)
+    if (by > 0) {
+      best = { answerId: s.answerId, count: s.count ?? 1 }
+      tied = false
+    } else if (by === 0) tied = true
+  }
+  return tied ? null : (best?.answerId ?? null)
 }
 
 // The one answer that sounds the same as the guess (and isn't spelled wildly
