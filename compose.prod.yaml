@@ -28,6 +28,9 @@ services:
     volumes:
       - caddy-data:/data # the HTTPS certificates. Keep this volume.
       - caddy-config:/config
+    networks:
+      - default
+      - edge # how Caddy reaches Purrfection (see web/Caddyfile)
     depends_on:
       api:
         condition: service_healthy
@@ -87,6 +90,10 @@ services:
       retries: 20
     restart: unless-stopped
     <<: *logs
+
+networks:
+  edge:
+    name: edge
 
 volumes:
   db-data:

@@ -43,3 +43,14 @@ www.{$SITE_DOMAIN} {
 		file_server
 	}
 }
+
+# Purrfection, a separate app on this server (its own repo and compose files).
+# If it isn't running, only this address shows an error.
+purrfection.{$SITE_DOMAIN} {
+	encode zstd gzip
+	reverse_proxy purrfection:3000
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+}
